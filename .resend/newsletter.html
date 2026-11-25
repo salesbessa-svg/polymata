@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Newsletter Polymata</title>
+</head>
+
+<!--
+  MODELO DE NEWSLETTER PARA O RESEND (Broadcasts)
+  Use só para contatos que pediram para receber: inscritos no site, clientes
+  e quem respondeu dizendo que quer receber.
+
+  Variáveis do Resend:
+  {{{contact.first_name|Olá}}}  -> primeiro nome do contato (ou "Olá" se não houver)
+  {{{RESEND_UNSUBSCRIBE_URL}}}  -> link de descadastro (obrigatório, não remova)
+
+  Para cada edição, troque os 3 artigos (título, resumo e link) e a frase de abertura.
+-->
+
+<body style="margin: 0; padding: 0; background-color: #f4f5f7; font-family: Arial, Helvetica, sans-serif;">
+
+  <!-- Texto de pré-visualização (aparece ao lado do assunto na caixa de entrada) -->
+  <div style="display: none; max-height: 0; overflow: hidden; mso-hide: all;">
+    Black Friday sem perder margem, o novo limite do MEI e o fim da escala 6x1.
+  </div>
+
+  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="background-color: #f4f5f7;">
+    <tr>
+      <td align="center" style="padding: 30px 12px;">
+
+        <table role="presentation" width="600" cellspacing="0" cellpadding="0" border="0"
+          style="width: 100%; max-width: 600px; background-color: #ffffff; border-radius: 8px; overflow: hidden;">
+
+          <!-- CABEÇALHO -->
+          <tr>
+            <td align="center" style="padding: 22px 30px; background-color: #17243a;">
+              <p style="margin: 0; font-size: 13px; font-weight: bold; letter-spacing: 3px; color: #ffffff;">
+                POLYMATA
+              </p>
+              <p style="margin: 6px 0 0; font-size: 12px; color: #cbd5e1;">
+                Newsletter para quem toca o próprio negócio
+              </p>
+            </td>
+          </tr>
+
+          <!-- ILUSTRAÇÃO -->
+          <tr>
+            <td align="center" style="padding: 32px 24px 0;">
+              <a href="https://polymata.com.br/newsletter" target="_blank" style="text-decoration: none;">
+                <img src="https://polymata.com.br/email/polymata.jpg"
+                  alt="Ilustração Polymata"
+                  width="280"
+                  style="display: block; width: 100%; max-width: 280px; height: auto; margin: 0 auto; border: 0;">
+              </a>
+            </td>
+          </tr>
+
+          <!-- ABERTURA -->
+          <tr>
+            <td style="padding: 30px 35px 10px;">
+              <p style="margin: 0 0 18px; font-size: 16px; line-height: 1.6; color: #263445;">
+                {{{contact.first_name|Olá}}},
+              </p>
+              <p style="margin: 0 0 18px; font-size: 16px; line-height: 1.7; color: #263445;">
+                Novembro chegou com três assuntos que mexem direto no caixa de pequenas empresas.
+                Separamos o essencial de cada um, sem enrolação.
+              </p>
+            </td>
+          </tr>
+
+          <!-- ARTIGOS -->
+          <tr>
+            <td style="padding: 0 35px 10px;">
+              <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+
+                <!-- ARTIGO 1 -->
+                <tr>
+                  <td style="padding: 18px 0; border-top: 1px solid #e8edf2;">
+                    <p style="margin: 0 0 6px; font-size: 11px; font-weight: bold; letter-spacing: 1px; color: #F97316;">
+                      MARKETING &amp; PRESENÇA
+                    </p>
+                    <a href="https://polymata.com.br/newsletter/black-friday-2026-pequenas-empresas-margem" target="_blank"
+                      style="font-size: 18px; line-height: 1.4; font-weight: bold; color: #17243a; text-decoration: none;">
+                      Black Friday 2026: vender muito e lucrar pouco é o risco que ninguém anuncia
+                    </a>
+                    <p style="margin: 8px 0 10px; font-size: 14px; line-height: 1.6; color: #66758a;">
+                      O consumidor está mais endividado e desconfiado. Quem entra só com desconto pode sair com prejuízo.
+                    </p>
+                    <a href="https://polymata.com.br/newsletter/black-friday-2026-pequenas-empresas-margem" target="_blank"
+                      style="font-size: 14px; font-weight: bold; color: #17243a;">
+                      Ler o artigo completo
+                    </a>
+                  </td>
+                </tr>
+
+                <!-- ARTIGO 2 -->
+                <tr>
+                  <td style="padding: 18px 0; border-top: 1px solid #e8edf2;">
+                    <p style="margin: 0 0 6px; font-size: 11px; font-weight: bold; letter-spacing: 1px; color: #34D399;">
+                      TRIBUTÁRIO &amp; FINANÇAS
+                    </p>
+                    <a href="https://polymata.com.br/newsletter/novo-limite-mei-2027-110-mil" target="_blank"
+                      style="font-size: 18px; line-height: 1.4; font-weight: bold; color: #17243a; text-decoration: none;">
+                      Novo limite do MEI: R$ 110 mil em 2027 e a decisão que pode custar caro
+                    </a>
+                    <p style="margin: 8px 0 10px; font-size: 14px; line-height: 1.6; color: #66758a;">
+                      A lei mudou o teto e criou o nanoempreendedor. Entenda o que muda de verdade antes de crescer.
+                    </p>
+                    <a href="https://polymata.com.br/newsletter/novo-limite-mei-2027-110-mil" target="_blank"
+                      style="font-size: 14px; font-weight: bold; color: #17243a;">
+                      Ler o artigo completo
+                    </a>
+                  </td>
+                </tr>
+
+                <!-- ARTIGO 3 -->
+                <tr>
+                  <td style="padding: 18px 0; border-top: 1px solid #e8edf2; border-bottom: 1px solid #e8edf2;">
+                    <p style="margin: 0 0 6px; font-size: 11px; font-weight: bold; letter-spacing: 1px; color: #60A5FA;">
+                      GESTÃO &amp; OPERAÇÃO
+                    </p>
+                    <a href="https://polymata.com.br/newsletter/fim-da-escala-6x1-o-que-muda-para-empresas" target="_blank"
+                      style="font-size: 18px; line-height: 1.4; font-weight: bold; color: #17243a; text-decoration: none;">
+                      A escala 6x1 acabou. Sua empresa está pronta para dezembro?
+                    </a>
+                    <p style="margin: 8px 0 10px; font-size: 14px; line-height: 1.6; color: #66758a;">
+                      A emenda já foi promulgada e o prazo está correndo. Veja como refazer a escala sem perder atendimento.
+                    </p>
+                    <a href="https://polymata.com.br/newsletter/fim-da-escala-6x1-o-que-muda-para-empresas" target="_blank"
+                      style="font-size: 14px; font-weight: bold; color: #17243a;">
+                      Ler o artigo completo
+                    </a>
+                  </td>
+                </tr>
+
+              </table>
+            </td>
+          </tr>
+
+          <!-- CHAMADA -->
+          <tr>
+            <td style="padding: 25px 35px 35px;">
+              <p style="margin: 0 0 22px; font-size: 16px; line-height: 1.7; color: #263445;">
+                Quer aplicar algum desses temas no seu negócio? Responda este e-mail contando
+                o que você precisa. Quem responde é uma pessoa da nossa equipe.
+              </p>
+
+              <table role="presentation" cellspacing="0" cellpadding="0" border="0" align="center" style="margin: 0 auto;">
+                <tr>
+                  <td align="center" bgcolor="#17243a" style="border-radius: 5px;">
+                    <a href="https://polymata.com.br/contato" target="_blank"
+                      style="display: inline-block; padding: 15px 30px; font-size: 15px; font-weight: bold; color: #ffffff; text-decoration: none; border-radius: 5px;">
+                      Falar com a Polymata
+                    </a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- RODAPÉ -->
+          <tr>
+            <td align="center" style="padding: 25px 30px; background-color: #17243a;">
+              <p style="margin: 0 0 10px; font-size: 12px; line-height: 1.6; color: #cbd5e1;">
+                Desenvolvimento digital, comercial e estratégico.
+              </p>
+              <a href="https://polymata.com.br" target="_blank" style="font-size: 12px; color: #ffffff; text-decoration: underline;">
+                polymata.com.br
+              </a>
+              <p style="margin: 20px 0 0; font-size: 11px; line-height: 1.6; color: #94a3b8;">
+                Você recebe esta newsletter porque se inscreveu no site da Polymata ou pediu para receber nossos conteúdos.<br>
+                <a href="{{{RESEND_UNSUBSCRIBE_URL}}}" style="color: #cbd5e1; text-decoration: underline;">Não quero mais receber</a>
+              </p>
+            </td>
+          </tr>
+
+        </table>
+
+      </td>
+    </tr>
+  </table>
+
+</body>
+</html>
