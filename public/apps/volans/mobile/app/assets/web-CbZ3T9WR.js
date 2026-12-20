@@ -1,1 +1,0 @@
-import{i as e,o as t,r as n}from"./movel-BVi1vB6t.js";var r;t((()=>{e(),r=class extends n{async getPluginVersion(){return{version:`web`}}}}))();export{r as CapacitorShareTargetWeb};
