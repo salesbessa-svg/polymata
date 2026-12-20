@@ -211,21 +211,20 @@ export default function Volans() {
         {/* ============ CHAMADA ============ */}
         <section className="border-t border-white/10 px-6 py-24 text-center">
           <RevealText
-            text="O Volans está em desenvolvimento"
+            text="Leve o Volans para o celular"
             as="h2"
             className="mx-auto max-w-3xl text-3xl font-light leading-tight md:text-4xl"
           />
           <RevealBlock delay={0.15}>
             <p className="mx-auto mt-5 max-w-2xl leading-relaxed text-white/60">
-              O aplicativo do celular vai ser publicado aqui quando estiver pronto. Enquanto isso, conheça os outros apps da
-              Polymata ou fale com a gente.
+              Instale o app no celular em poucos toques e ligue ao Volans do seu PC lendo um QR.
             </p>
             <div className="mt-10 flex flex-wrap justify-center gap-4">
               <Link
-                href="/apps"
+                href="/apps/volans/mobile"
                 className="rounded-full bg-[#5EC48E] px-7 py-3 text-sm font-medium text-black transition-colors hover:bg-white"
               >
-                Ver os apps da Polymata
+                Instalar no celular
               </Link>
               <Link
                 href="/contato"
