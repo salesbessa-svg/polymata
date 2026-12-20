@@ -43,10 +43,10 @@ export default function Navbar() {
           </Link>
 
           <Link
-            href="/esportes"
+            href="/apps"
             className="hover:text-white transition"
           >
-            ESPORTES
+            APPS
           </Link>
 
           <Link
@@ -150,11 +150,11 @@ export default function Navbar() {
           </Link>
 
           <Link
-            href="/esportes"
+            href="/apps"
             onClick={() => setIsOpen(false)}
             className="border-b border-white/10 py-5 text-sm tracking-[0.2em] text-white/80 transition hover:text-white"
           >
-            ESPORTES
+            APPS
           </Link>
 
           <Link

@@ -151,6 +151,14 @@ export const SHARE_IMAGES = {
     path: "/compartilhar/polymata-esportes-baseball.png",
     alt: "Polymata Esportes: baseball no Brasil e na universidade com o app nicodemus baseball.",
   },
+  apps: {
+    path: "/compartilhar/polymata-apps.png",
+    alt: "Apps da Polymata: nicodemus baseball para equipes de baseball e Volans, assistente de estudos com IA local.",
+  },
+  volans: {
+    path: "/compartilhar/polymata-volans.png",
+    alt: "Volans, assistente de estudos com IA no seu computador: leituras, flashcards e simulados, também no celular e sem internet.",
+  },
   newsletter: {
     path: "/compartilhar/polymata-newsletter.png",
     alt: "Newsletter Polymata: gestão, impostos, delivery, Google, redes sociais e automação para pequenas empresas.",
