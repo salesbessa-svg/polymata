@@ -84,6 +84,8 @@ export default function Apps() {
         />
 
         <div className="relative mx-auto max-w-4xl text-center">
+          {/* Logo provisória da seção Apps; a oficial substitui public/apps/logo-provisoria.svg. */}
+          <Image src="/apps/logo-provisoria.svg" alt="" width={56} height={56} className="mx-auto mb-6 h-14 w-14 opacity-80" priority />
           <p className="mb-5 text-xs uppercase tracking-[0.35em] text-white/60">Polymata</p>
           <h1 className="text-4xl font-light leading-tight md:text-6xl">Nossos apps</h1>
           <RevealBlock delay={0.1}>
