@@ -22,6 +22,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       images: [img(SHARE_IMAGES.apps.path), img("/esportes/cap.png"), img("/volans/icone.png")] },
     { url: `${SITE_URL}/volans`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.8,
       images: [img(SHARE_IMAGES.volans.path), img("/volans/icone.png")] },
+    { url: `${SITE_URL}/apps/volans/mobile`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.7,
+      images: [img("/volans/icone.png")] },
     { url: `${SITE_URL}/newsletter`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.8,
       images: [img(SHARE_IMAGES.newsletter.path)] },
     { url: `${SITE_URL}/contato`, lastModified: new Date(), changeFrequency: "yearly", priority: 0.6,

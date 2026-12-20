@@ -2,6 +2,23 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   allowedDevOrigins: ["192.168.15.18"],
+  // app do Volans no celular (PWA), gerado no repositório do Volans com npm run build:site
+  async headers() {
+    return [
+      {
+        source: "/apps/volans/mobile/app/:caminho*",
+        headers: [
+          { key: "Content-Security-Policy", value: "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://*.ts.net; base-uri 'self'; form-action 'none'; frame-ancestors 'none'" },
+          { key: "X-Content-Type-Options", value: "nosniff" },
+          { key: "Referrer-Policy", value: "no-referrer" },
+          { key: "Permissions-Policy", value: "camera=(self), microphone=(), geolocation=()" },
+        ],
+      },
+      { source: "/apps/volans/mobile/app/sw.js", headers: [{ key: "Cache-Control", value: "no-cache" }] },
+      { source: "/apps/volans/mobile/app/index.html", headers: [{ key: "Cache-Control", value: "no-cache" }] },
+      { source: "/apps/volans/mobile/app/versao.json", headers: [{ key: "Cache-Control", value: "no-cache" }] },
+    ]
+  },
   // o app nicodemus e buscas antigas apontam para estes endereços
   async redirects() {
     return [
@@ -11,6 +28,8 @@ const nextConfig: NextConfig = {
       // quem procura o app vai direto para ele
       { source: "/nicodemus", destination: "https://www.nicodemus.com.br/", permanent: true },
       { source: "/esportes/beisebol", destination: "/esportes/baseball", permanent: true },
+      // o app do celular não tem página de índice na pasta: abre direto o index.html
+      { source: "/apps/volans/mobile/app", destination: "/apps/volans/mobile/app/index.html", permanent: false },
     ]
   },
 };
