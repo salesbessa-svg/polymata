@@ -1,0 +1,1 @@
+import{i as e,o as t,r as n}from"./movel-Be6Navx_.js";var r;t((()=>{e(),r=class extends n{async getPluginVersion(){return{version:`web`}}}}))();export{r as CapacitorShareTargetWeb};
