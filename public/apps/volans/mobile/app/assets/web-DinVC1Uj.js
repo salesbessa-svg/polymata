@@ -1,1 +1,0 @@
-import{a as e,l as t,s as n}from"./movel-CqAv8LMP.js";var r;t((()=>{n(),r=class extends e{async getPluginVersion(){return{version:`web`}}}}))();export{r as CapacitorShareTargetWeb};
