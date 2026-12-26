@@ -1,0 +1,941 @@
+*	fr-a2-como-e-1	A2	como-e	Descrever 1
+a	bas		baixo	low	@31			Elle parle toujours à voix	basse		.	She always speaks in a low voice.	11933863 lbdx 310468
+a	public		público	seen, known by everyone, open to all	@85			C'est un problème de sécurité	publique		.	It's a public safety concern.	6363548 Aiji 4665529
+a	tranquille		calmo, sereno	calm, quiet	@0			Reste	tranquille	pendant que je parle	.	Be quiet while I'm speaking.	1342480 sacredceltic 247140
+a	haut		alto	high, tall	@1			D'en bas, la maison paraissait très	haute		.	From below, the house seemed very tall.	8833306 Julien_PDC 2255619
+a	social		social	social, related to society, living in society	@3			C'est un problème	social		.	It's a social problem.	3214961 Dreamk33 3214498
+a	pire		pior	worse, comparative degree of mauvais, worst	@0			Le	pire	reste encore à venir	.	The worst is yet to come.	5406048 Aiji 3140252
+a	dangereux		arriscado, perigoso	dangerous	@2			C'est un homme très	dangereux		.	He is very a dangerous man.	4711019 sacredceltic 292080
+a	triste		triste	sad	@0			Ça me rend	triste	d'entendre ça	.	I am sad to hear it.	12433 U2FS 41755
+a	spécial		especial, extraordinário	special	@3			Je ne vois rien de	spécial		.	I don't see anything special.	12063935 Rovo 2276192
+a	national		nacional	national	@3			Il est devenu un héros	national		.	He became a national hero.	1336833 sacredceltic 296439
+a	nombreux		muitos, numerosos	numerous, many	@2			J'ai de	nombreuses	petites voitures	.	I have many model cars.	2209418 sacredceltic 321969
+a	amoureux		apaixonado	in love	@2			Je pense que je suis	amoureux		.	I think I'm in love.	2025292 sacredceltic 1887708
+a	américain		americano	of, pertaining to America, anglophone	@1			Il est le seul	américain	ayant traversé la Manche à la nage	.	He is the only American to have swum the English Channel.	427790 sciuro 428088
+a	magnifique		esplêndido, brilhante	magnificent, splendid	@0			Le mariage royal fut un événement	magnifique		.	The royal wedding was a magnificent occasion.	138932 hortusdei 49458
+a	politique		político, política	political	@0			L'année dernière a connu d'importants changements	politiques	au Japon	.	Last year saw a big political change in Japan.	1580055 sacredceltic 244726
+a	doux		doce, macio, macios	soft, sweet, mild	1ce|0|1ces			J'aime que ce soit	doux		.	I like that it's soft.	1122965 sacredceltic 8216266
+a	entier		inteiro, todo	whole, entire, integer	@8			Aviez-vous lu le livre en	entier		?	Did you read the whole book?	12253 sak_sm 43847
+a	capable		capaz	able, capable	@0			Je suis	capable	de le faire	.	I'm able to do it.	11662477 Aiji 4887839
+a	bleu		azul	blue, very rare, underdone	@1			Pourquoi le ciel est-il	bleu		?	Why is the sky blue?	811314 sacredceltic 2595655
+a	sympa		legal, simpático	nice, likeable, appealing	@0			J'ai rencontré plein de gens	sympas		.	I met a lot of nice people.	6637426 Aiji 5214627
+a	étrange		estranho, esquisito	strange, foreign	@0			J'ai entendu un son	étrange		.	I heard a strange sound.	135299 Micsmithel 322678
+a	cool		legal, descontraído	cool				Nous sommes complètement	cool	avec ça	.	We're totally cool with that.	4827387 mkacfr 4822527
+a	excellent		excelente	excellent, splendid	@1			Vous avez fait un	excellent	travail	.	You did an excellent job.	1077982 Anthony 16171
+a	proche		próximo, junto	close, near	@0			C'est un ami très	proche		.	He is my close friend.	15507 Micsmithel 300008
+a	exact		exato	exact, precise	@1			J'aimerais savoir l'heure	exacte		.	I'd like to know the exact time.	128827 nimfeo 271598
+a	fier		orgulhoso	proud, gratified, prideful	@8			Je n'en suis pas	fier		.	I'm not proud of it.	1612360 sacredceltic 2548221
+*	fr-a2-comunicacao-1	A2	comunicacao	Comunicação 1
+s	secret	m le	segredo, sigilo	secret, secrecy	0s			Je vais te dire un	secret		.	I'll tell you a secret.	14983 sacredceltic 66765
+s	liste	f la	lista, tabela	list	0s			Je vais le mettre sur la	liste		.	I'll put it on the list.	11166617 Aiji 2546055
+s	information	f l'	informação	information, piece of information], news	0s			J'ai juste besoin d'	informations		.	I just need some information.	11216965 lbdx 2372818
+s	signe	m le	sinal	sign, gesture	0s			Peux-tu me donner un	signe		?	Can you give me a sign?	5644186 narnar 3151607
+s	chanson	f la	canção, modinha	song	0s			Je connais beaucoup de	chansons	françaises	.	I know a lot of French songs.	8031220 Aiji 6788745
+s	langue	f la	língua, idioma	language, tongue	0s			Je ne parle pas votre	langue		.	I don't speak your language.	2529935 sacredceltic 2276207
+s	site	m le	site, local, sítio	website, site	0s			Ce	site	a l'air pas mal	.	This website seems quite good.	778981 sysko 778982
+s	télé	f la	tevê	TV, telly	0s			Ne regardez pas trop la	télé		!	Don't watch too much TV.	2321818 sacredceltic 2320389
+s	dossier	m le	pasta, dossiê	folder, dossier, case	0s			Le	dossier	est vide	.	The folder is empty.	6627295 GB3 6627238
+s	titre	m le	título, cabeçalho	heading, title, share	0s			Quel est le	titre	du livre	?	What's the title of the book?	589837 sysko 7810470
+s	radio	f la	rádio	radio, tuner	0s			J'ai entendu cela à la	radio		.	I heard it on the radio.	441126 jerom 255910
+s	série	f la	série	series, serial, television program in installments	0s			Il vient de publier une	série	intéressante d'articles	.	He has just published an interesting series of articles.	3995 TRANG 2173
+s	terme	m le	termo, vocábulo	term, terms, deadline	0s			Il voit tout en	termes	d'argent	.	He sees everything in terms of money.	130966 Aiji 290351
+s	condition	f la	condição	term, condition, state	0s			Quelle est l'autre	condition		?	What's the other condition?	6560292 sacredceltic 4016593
+s	fil	m le	fio	yarn, thread, grain	0s			Sa vie ne tient qu'à un	fil		.	His life is hanging by a thread.	10665216 AutoBot 1079065
+s	page	f la	página, lauda	page, web page, page boy	0s			J'ai lu la première	page		.	I've read the first page.	6396091 Aiji 3539000
+s	blague	f la	piada	joke, pouch, especially for tobacco	0s			J'ai ri à sa	blague		.	I laughed at his joke.	467479 sacredceltic 465030
+s	acte	m l'	ato, ação, certidão	act	0s			Ce fut un	acte	de courage	.	It was an act of courage.	4557632 sacredceltic 2258968
+s	contraire	m le	contrário	opposite	0s			Il a fait le	contraire		.	He did the opposite.	1151744 sacredceltic 1504455
+s	code	m le	código, senha	code	0s			Le	code	source est libre	.	The source code is freely available.	1339967 sacredceltic 11294659
+s	contrat	m le	contrato	contract	0s			Nous avons besoin d'un	contrat		.	We need to have a contract.	474037 sacredceltic 464426
+s	anglais	m l'	inglês	English	0			Je ne peux parler qu'	anglais		.	I can only speak English.	6114779 Whidou 2455902
+*	fr-a2-atos-1	A2	atos	Atividades 1
+s	action	f l'	ação, atividade	action, act, stock	0s			C'est un film d'	action		?	Is it an action movie?	4534333 Sisyphe 4530126
+s	meurtre	m le	assassinato	murder	0s
+s	poste	m le	posto, cargo, correio	job, post, post office	0s			J'ai laissé tomber mon	poste		.	I gave up my job.	1140359 sacredceltic 1140176
+s	visite	f la	visita	visit	0s			Quand puis-je te rendre	visite		?	When can I visit you?	331128 TRANG 66387
+s	marché	m le	mercado, compra	market, deal, contract	0s			Je me suis rendu au	marché		.	I went to the market.	1130215 sacredceltic 1098058
+s	rôle	m le	papel	role, character	0s			Tu dois accepter ton	rôle		.	You must accept your role.	1586705 sacredceltic 1659623
+s	étude	f l'	estudo	study	0s			J'aimerais faire mes	études	à Paris	.	I'd like to study in Paris.	3581 le_petit_ane_gris 1761
+s	décision	f la	decisão	decision	0s			Tu as pris la bonne	décision		.	You made the right decision.	11058351 Aiji 10306040
+s	vol	m le	voo; roubo	stealing, theft, flight	0s			Combien de temps dure le	vol		?	How long is the flight?	1594769 Petrus 735883
+s	soin	m le	cuidado, preocupação	care	0s			Qui a pris	soin	de vous	?	Who took care of you?	4551108 sacredceltic 3402405
+s	départ	m le	partida, começo	departure, start	0s			Il avança son	départ	de deux jours	.	He advanced his departure by two days.	132583 Aiji 299402
+s	rendez-vous	m le	encontro, compromisso, consulta marcada	appointment, date, rendezvous	0
+s	mesure	f la	medida, medição	measure, measurement	0s			Les	mesures	doivent être précises	.	The measurements need to be precise.	5931637 Aiji 2599463
+s	mouvement	m le	movimento, andamento	movement, motion	0s			Il a joué un rôle clé dans le	mouvement		.	He played a key role in the movement.	2307626 sacredceltic 2307535
+s	contact	m le	comunicação, contacto	contact, rapport	0s			Veuillez écrire ici votre adresse de	contact		.	Please write your contact address here.	1391134 sacredceltic 1391126
+s	combat	m le	batalha, combate	combat, battle, military combat	0s			Il a été tué au	combat		.	He was slain in battle.	10968204 lbdx 300683
+s	attaque	f l'	ataque, crise	attack	0s			L'	attaque	nous a pris par surprise	.	The attack caught us by surprise.	11776820 lbdx 9001396
+s	enquête	f l'	inquérito, investigação	inquest, investigation, survey	0s			L'	enquête	est toujours en cours	.	The investigation is still active.	11266375 lbdx 5409520
+s	emploi	m l'	emprego, posto	job, employment, use	0s			Je viens de perdre mon	emploi		.	I just lost my job.	12313236 lbdx 2372778
+s	œuvre	f l'	obra	work, book, activity	0s			Je ne veux pas exécuter tes basses	œuvres		.	I don't want to do your dirty work.	4902047 sacredceltic 1640967
+s	tort	m le	culpa, erro, dano	wrong, error, fault	0s			Je suppose que j'avais	tort		.	I guess I was wrong.	2426480 sacredceltic 2330048
+s	activité	f l'	atividade	activity, occupation, profession	0s			La ville était pleine d'	activité		.	The town was full of activity.	337007 sysko 48964
+*	fr-a2-pensamento-1	A2	pensamento	Ideias 1
+s	impression	f l'	impressão, impresso	impression, overall effect of something, print	0s			Nous avons fait bonne	impression,	je pense	.	We made a good impression, I think.	5344211 Aiji 3819896
+s	habitude	f l'	hábito, costume	habit	0s			Il a perdu l'	habitude	de fumer	.	He got out of the habit of smoking.	131165 Micsmithel 291670
+s	relation	f la	relação	relationship, relation	0s			Je crois que notre	relation	est terminée	.	I think our relationship is over.	5320757 Blabla 5320765
+s	règle	f la	regra, preceito	rule, regulation, ruler	0s			Il y a trop de	règles		.	There are too many rules.	5816457 Aiji 2995274
+s	expérience	f l'	experiência, experimento	experience, experiment, trial	0s			Nous apprenons tous par l'	expérience		.	We all learn by experience.	4868359 sacredceltic 262855
+s	sentiment	m le	sentimento	sentiment, general thought, opinion	0s			Le	sentiment	général est que cela est incorrect	.	The general feeling is that it's wrong.	1966315 nimfeo 27348
+s	programme	m le	programa	program	0s			Quel type de	programmes	télé aimes-tu	?	What kind of TV programs do you like?	8352820 zarisi 8352278
+s	connerie	f la	besteira, idiotice	stupidity, foolish act, bullshit	0s			J'ai claqué tout mon fric en	conneries		.	I spent all my money on stupid stuff.	3598603 sacredceltic 3600742
+s	note	f la	nota	mark, grade, note	0s			Elle obtient de bonnes	notes	en anglais	.	She gets good marks in English.	805022 U2FS 312675
+s	adresse	f l'	endereço, destreza, habilidade	address, skill, adroitness	0s			J'ai pu trouver son	adresse		.	I could find his address.	127716 Julien_PDC 1312943
+s	lien	m le	ligação, link	link, tie, bond	0s			J'ai ouvert le	lien		.	I opened the link.	11924224 zogwarg 10158528
+s	réalité	f la	realidade	reality, actuality, realia	0s			En	réalité,	je l'ai écrit	.	Actually, I did write it.	4233246 sacredceltic 3823452
+s	mémoire	f la	memória	memory, dissertation, paper	0s			C'est encore frais dans ma	mémoire		.	It is still fresh in my memory.	799755 U2FS 20212
+s	détail	m le	detalhe	detail	0s			Il l'a expliqué en	détail		.	He explained it in detail.	131095 hortusdei 299660
+s	pensée	f la	pensamento	thought, reflection, meditation	0s			Il est perdu dans ses	pensées		.	He is lost in thought.	489457 Goofy 297194
+s	goût	m le	gosto	taste, flavour, discrimination	0s			Je n'aime pas le	goût		.	I don't like the taste.	12193107 felix63 5389360
+s	test	m le	teste, prova	test, tryout, cupel	0s			Vous avez tous passé le	test		.	You all passed the test.	7862666 Aiji 3358597
+s	ennui	m l'	tédio, problema	trouble, issue, boredom	0s			Ça pourrait poser de gros	ennuis		.	It could be big trouble.	2045601 sacredceltic 1897689
+s	respect	m le	respeito	respect	0s			J'ai perdu tout	respect	pour toi	.	I've lost all respect for you.	1478567 sacredceltic 6893352
+s	intention	f l'	intenção	intention	0s			Qu'as-tu l'	intention	de faire	?	What do you intend to do?	464103 sacredceltic 16259
+*	fr-a2-v-fala-1	A2	v-fala	Verbos: falar 1
+v	éviter		evitar, esquivar	to avoid, to dodge, to shun	1|1s|1|2ons|1z|1nt|=a évité|2ait|0a	@9		J'espère que nous pouvons	éviter	cela	.	I hope we can avoid that.	6275643 Aiji 5639107
+v	pardonner		desculpar, perdoar	to pardon, to forgive, to excuse	1|1s|1|2ons|1z|1nt|=a pardonné|2ait|0a	2a|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0as|0ez|0iez|0ons|0ont|2iez|2ions|2ât|2èrent|2ée|2ées|2és		J'espère que tu me	pardonneras		.	I hope you'll forgive me.	8654391 colique 2360993
+v	remercier		agradecer	to thank, to fire	1|1s|1|2ons|1z|1nt|=a remercié|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0ais|0ait|0as|0ez|0ons|0ont|2âmes|2èrent|2ée|2és		Je te	remercie	pour ton temps	.	Thank you for your time.	1490253 sacredceltic 954312
+v	signer		assinar, firmar, firmar contrato	to sign, to cross oneself	1|1s|1|2ons|1z|1nt|=a signé|2ait|0a	2a|2ai|2aient|2ais|2ant|2asse|0ai|0aient|0ais|0ait|0as|0ez|0iez|0ions|0ons|0ont|2iez|2âmes|2ât|2èrent|2ée|2ées|2és		Il nous faut un reçu	signé		.	We need a signed receipt.	6843478 Aiji 247987
+v	répéter		repetir, recordar, ensaiar	to repeat, to rehearse, to practice	4ète|4ètes|4ète|2ons|1z|4ètent|=a répété|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0as|0ez|0iez|2iez|2ions|2ât|2èrent|2ée|2ées|2és		Je n'aime pas me	répéter		.	I don't like repeating myself.	8427075 Aiji 2871528
+v	discuter		discutir	to discuss, to argue, to debate	1|1s|1|2ons|1z|1nt|=a discuté|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0ez|0iez|0ions|0ons|0ont|2iez|2ions|2âmes|2ât|2èrent|2ée|2ées|2és		Je ne veux pas en	discuter		.	I don't want to discuss it.	2217240 sacredceltic 2012639
+v	défendre		defender, proteger, proibir	to defend, to forbid	2s|2s|2|2ons|2ez|2ent|=a défendu|2ait|1a	2aient|2ais|2ant|2e|2es|2iez|2ions|2irent|2is|2it|1ai|1aient|1ais|1ait|1as|0z|1iez|1ons|1ont|2ue|2ues|2us|2ît		Il m'a fallu me	défendre		.	I had to defend myself.	2431365 sacredceltic 2331773
+v	annoncer		anunciar, noticiar	to announce, to declare, to predict	1|1s|1|3çons|1z|1nt|=a annoncé|3çait|0a	@86		La date exacte sera	annoncée	plus tard	.	The exact date will be announced later.	8412256 lbdx 8359144
+v	signifier		significar, querer dizer, notificar por via judicial	to signify, to mean	1|1s|1|2ons|1z|1nt|=a signifié|2ait|0a	2a|2aient|2ais|2ant|0ai|0ait|2ât|2èrent|2ée|2ées		Je ne	signifie	rien pour toi	.	I mean nothing to you.	10830316 sacredceltic 10830059
+v	causer		causar, conversar	to speak, to talk, to cause	1|1s|1|2ons|1z|1nt|=a causé|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0as|0ez|0ions|0ons|0ont|2iez|2ions|2âmes|2èrent|2ée|2ées|2és		Nous ne voulons	causer	aucun ennui	.	We don't want to cause any trouble.	2019533 sacredceltic 2016971
+v	plaisanter		gracejar	to joke	1|1s|1|2ons|1z|1nt|=a plaisanté|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ais|0as|0ons|2iez|2ions|2èrent		Il l'a dit pour	plaisanter		.	He said it as a joke.	981111 sacredceltic 434990
+v	parier		apostar	to bet	1|1s|1|2ons|1z|1nt|=a parié|2ait|0a	2a|2aient|2ais|2ant|0ai|0ais|0ait|0iez		Je	parie	que tu sais ceci	.	I bet you know this.	3229495 Dreamk33 2294108
+v	commander		pedir, encomendar, mandar	to order	1|1s|1|2ons|1z|1nt|=a commandé|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0ait|0as|0ez|0ons|0ont|2iez|2ions|2ât|2èrent|2ée|2ées|2és		Je vous ai	commandé	un verre	.	I ordered you a drink.	2390118 sacredceltic 2389584
+v	avouer		confessar, admitir	to confess, to avow, to approve	1|1s|1|2ons|1z|1nt|=a avoué|2ait|0a	2a|2ai|2aient|2ais|2ant|2as|0ai|0aient|0ais|0ait|0as|0ez|0iez|0ions|0ont|2iez|2ions|2âmes|2ât|2èrent|2ée|2ées|2és		On l'a forcée à	avouer		.	She was forced to confess.	3355136 Rovo 317129
+v	interdire		proibir	to forbid, to ban, to interdict	2s|2s|2t|2sons|2sez|2sent|=a interdit|2sait|1a	1ai|1aient|1ais|1ait|0nt|2saient|2sais|2sant|2se|2siez|2ssent|2te|2tes|2ts|3ît		Je t'	interdis	de faire ça	.	I forbid you to do that.	9010115 Aiji 6270767
+v	livrer		entregar	to deliver, to hand over, to practise	1|1s|1|2ons|1z|1nt|=a livré|2ait|0a	@87		Nous pouvons le	livrer	ce soir	.	We can deliver it this evening.	5359150 Aiji 242637
+v	moquer		zombar de, zoar	to make fun, to be indifferent, to not care	1|1s|1|2ons|1z|1nt|=a moqué|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0as|0ez|0iez|0ont|2iez|2ions|2ât|2èrent|2ée|2ées|2és		Je ne me	moquerais	jamais de toi	.	I would never make fun of you.	7063939 Aiji 2952698
+v	entraîner		exercitar, carregar, portar	to coach, to train, to exercise	1|1s|1|2ons|1z|1nt|=a entraîné|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0as|0ez|0iez|0ont|2iez|2ât|2èrent|2ée|2ées|2és		Je m'	entraîne	avec mes amis	.	I'm training with my friends.	6877122 Micsmithel 6873092
+v	convaincre		convencer, persuadir	to convince, to persuade, to convict	2s|2s|2|3quons|3quez|3quent|=a convaincu|3quait|1a	1ai|1ait|1as|0z|1ons|1ont|2ue|2ues|2us|3quaient|3quant|3que|3ques|3quiez|3quirent|3quis|3quit		Je n'en suis pas	convaincu		.	I'm not convinced of that.	4561722 sacredceltic 2544728
+*	fr-a2-pessoas-1	A2	pessoas	Gente e profissões 1
+s	oncle	m l'	tio	uncle	0s			Je suis resté avec mon	oncle		.	I stayed with my uncle.	2939765 Rovo 253227
+s	prince	m le	príncipe	prince	0s			J'aimerais être un	prince		.	I wish I were a prince.	6380941 Aiji 246623
+s	soldat	m le	soldado	soldier	0s			Il a été	soldat	pendant la guerre	.	He was a soldier during the war.	1516481 Aiji 813142
+s	membre	m le	membro	member, limb	0s			Je suis	membre	de l'équipe	.	I'm a member of the team.	1623777 sacredceltic 1619573
+s	gosse	m le	criança	child, kid, testicle	0s			Je surveillerai ton	gosse,	ce soir	.	I'll take care of your child tonight.	588983 sacredceltic 243304
+s	pote	m le	camarada	mate, buddy	0s			Quoi que tu dises, mon	pote		.	Whatever you say, buddy.	2164847 sacredceltic 11011800
+s	gamin	m le	garoto, criança, pivete	kid, street urchin, street kid	0s			J'étais	gamin	à l'époque	.	I was a kid at that time.	7745608 lbdx 7727907
+s	ministre	m le	ministro	minister, indigo bunting	0s			Le premier	ministre	rencontra la presse	.	The Prime Minister met with the press.	808769 sacredceltic 266168
+s	acteur	m l'	ator, atriz, artista	actor	0s			Je n'ai jamais voulu être	acteur		.	I never wanted to be an actor.	7986269 Aiji 6029336
+s	colonel	m le	coronel	colonel	0s			Il tient le rang de	colonel		.	He holds the rank of colonel.	133510 Micsmithel 304637
+s	témoin	m le	testemunha, luz de aviso	witness, best man, baton	0s			J'en ai été	témoin		.	I was a witness.	7763124 sacredceltic 2549551
+s	héros	m le	herói	hero	0			Il est devenu un	héros	national	.	He became a national hero.	1336833 sacredceltic 296439
+s	directeur	m le	diretor	director, school principal	0s			Nous avons rendez-vous avec le	directeur		.	We have an appointment with the director.	12311043 lbdx 9446567
+s	diable	m le	diabo	devil, rogue, hand truck	0s			J'ai vendu mon âme au	diable		.	I sold my soul to the devil.	10499799 pkill 10499811
+s	juge	m le	juiz, juíza	judge, referee	0s			Je n'aimerais pas faire	juge		.	I wouldn't like being a judge.	962047 felix63 962048
+s	idiot	m l'	imbecil, parvo	idiot	0s			Le monde est plein d'	idiots		.	The world is full of idiots.	712255 guryushika 1324449
+s	lieutenant	m le	tenente	lieutenant, deputy, right-hand man	0s			Il fut rétrogradé au rang de	lieutenant		.	He was demoted to the rank of lieutenant.	808970 sacredceltic 678274
+s	cousin	m le	primo	cousin, cranefly, mosquito	0s			Je veux que tu rencontres mon	cousin		.	I want you to meet my cousin.	1166053 Danquebec 250209
+s	inspecteur	m l'	inspetor, inspector	inspector, assessor	0s			Tom est un	inspecteur		.	Tom is an inspector.	6820796 Rockaround 6662354
+s	tante	f la	tia, bicha	aunt	0s			Je vais rester chez ma	tante		.	I'm staying at my aunt's.	11483513 Aiji 253246
+s	étranger	m l'	estrangeiro, forasteiro, exterior	foreigner, stranger, foreign place	0s			Je suis toujours un	étranger	ici	.	I'm still a stranger here.	6877083 Micsmithel 6873140
+s	ange	m l'	anjo	angel	0s			Avez-vous jamais vu un	ange		?	Have you ever seen an angel?	6795800 felix63 6796163
+s	camarade	mf le/la	camarada, companheiro	buddy, mate, comrade	0s			Aimes-tu tes	camarades	de classe	?	Do you like your classmates?	1099443 sacredceltic 1098270
+s	tueur	m le	homicida, assassino	killer, slaughterer	0s
+s	patient	m le	paciente	patient, outpatient, condemned man	0s			Je vous demande d'être	patient		.	I ask you to be patient.	11041164 Aiji 10191404
+s	époux	m l'	esposo, marido, cônjuge	male spouse, husband, spouse	0			Je ne suis plus votre	époux		.	I'm not your husband anymore.	4860605 sacredceltic 1891092
+s	joueur	m le	jogador	player	0s			Êtes-vous un	joueur	d'équipe	?	Are you a team player?	3642764 sacredceltic 3172420
+s	grand-père	m le	avô	grandfather	5s-pères
+s	grand-mère	f la	avó	grandmother	0s
+s	auteur	m l'	autor	author, inventor, perpetrator	0s			Qui est l'	auteur	de ce livre	?	Who's the author of that book?	8925278 lbdx 8924821
+*	fr-a2-geral-1	A2	geral	Mistura 1
+s	art	m l'	arte	art	0s			Je ne m'intéresse pas à l'	art		.	I don't have any interest in art.	9738204 lbdx 6663453
+s	chat	m le	gato, gata	cat, tom, chat	0s			J'ai laissé entrer le	chat		.	I let the cat in.	1257236 sacredceltic 1256610
+s	peau	f la	pele, couro	skin of a person, animal, hide	0x			Merci d'avoir sauvé ma	peau		.	Thanks for saving my hide.	10971203 lbdx 3722236
+s	animal	m l'	animal	animal	1ux			Je connais le nom de cet	animal		.	I know the name of this animal.	537779 sacredceltic 254601
+s	quartier	m le	bairro	quarter, district, piece	0s			Je désire rester dans mes	quartiers		.	I want to stay in my quarters.	7763316 Aiji 2013954
+s	robe	f la	vestido	dress, frock, fur	0s			Achète la	robe	que tu veux	.	Buy any dress you like.	138668 hortusdei 240673
+s	moitié	f la	metade	half, significant other	0s			Le travail est à	moitié	fait	.	The job is half done.	479603 sacredceltic 245360
+s	solution	f la	solução	solution	0s			Avez-vous trouvé la	solution	au problème	?	Have you found the solution to the problem?	12310570 lbdx 8215760
+s	jean	m le	calça jeans	pair of jeans	0s			Mon frère m'a donné un	jean		.	My brother gave me a pair of jeans.	8898 Petro1 237873
+s	vaisseau	m le	nave, navio, vaso	ship, vessel	0x			Nous devons retourner au	vaisseau		.	We must get back to the ship.	7973395 Micsmithel 1963122
+s	oiseau	m l'	pássaro, ave	bird	0x			J'aurais aimé être un	oiseau		.	I wish I were a bird.	8049 Apex 72120
+s	espace	mf l'	espaço	space	0s			Ils veulent plus d'	espace		.	They want more space.	5329148 Aiji 4502816
+s	champ	m le	campo	wide open space, area of study, vector field	0s			J'ai dû agir sur-le-	champ		.	I had to act at once.	2430688 sacredceltic 2331753
+s	passage	m le	passagem, trecho, trecho de texto	event, Circulation, traffic	0s			Un arbre tombé bloquait le	passage		.	A fallen tree blocked the path.	828724 sacredceltic 279591
+s	entrée	f l'	entrada	entrance, way in, entry	0s			Je t'attends à l'	entrée		.	I'll wait for you at the entrance.	12366510 lbdx 8929864
+s	chaussure	f la	sapato, calçado	shoe, shoe industry	0s			Il me faut mettre mes	chaussures		.	I have to put my shoes on.	2565615 sacredceltic 2360558
+s	vêtement	m le	roupa, vestuário	garment, item of clothing, clothes	0s			Il me faut changer de	vêtements		.	I have to change clothes.	2054837 sacredceltic 1887373
+s	trace	f la	traço, rasto	trace, track	0s			Il a disparu sans laisser de	trace		.	He disappeared without a trace.	3905 TRANG 2096
+s	bombe	f la	bomba	bomb, aerosol, hottie	0s			Comment savais-tu pour la	bombe		?	How did you know about the bomb?	5783251 Aiji 2891315
+s	bête	f la	bicho, bobo	beast, animal, fool	0s			J'étais assez	bête	pour y croire	.	I was foolish enough to believe it.	6629 TRANG 256992
+s	reine	f la	rainha	queen	0s			Le roi et la	reine	arrivent	.	The king and queen are coming.	8731605 Julien_PDC 1148295
+s	mètre	m le	metro	metre, meter	0s			Ça fait trois	mètres	de long	.	This is three meters long.	5912832 Aiji 1098069
+*	fr-a2-acontecimentos-1	A2	acontecimentos	Acontecimentos
+s	accident	m l'	acidente, sinistro	accident	0s			Je viens d'avoir un	accident		.	I just had an accident.	10940023 lbdx 263688
+s	résultat	m le	conclusão, resultado	outcome, result, bottom line	0s			Il n'est pas content du	résultat		.	He is unsatisfied with the result.	816202 sacredceltic 290744
+s	bruit	m le	barulho, rumor, boato	noise, rumor, report	0s			Nous avons fait beaucoup de	bruit		.	We made a lot of noise.	5939110 Aiji 5447229
+s	course	f la	corrida, compras, recados	race, run, running	0s			Il a encore gagné la	course		.	He won the race again.	129943 Julien_PDC 283290
+s	occasion	f l'	ocasião	occasion, opportunity, secondhand	0s			Vous avez eu plein d'	occasions		.	You had plenty of opportunity.	4142230 sacredceltic 3730222
+s	campagne	f la	campanha, campo	campaign, country, countryside	0s			Mes parents vivent à la	campagne		.	My parents live in the country.	1351385 sacredceltic 252077
+s	avance	f l'	avanço, vantagem, adiantamento	progression, advance, advances	0s			Pouvez-vous me payer à l'	avance		?	Can you pay me in advance?	128979 Aiji 273623
+s	défense	f la	defesa, proibição	defence, prohibition	0s			Qu'avez-vous à dire pour votre	défense		?	What do you have to say in your defense?	11232311 lbdx 2601386
+s	changement	m le	mudança	change	0s			Tout	changement	n'est pas mauvais	.	Not all change is bad.	4860284 sacredceltic 4666920
+s	urgence	f l'	urgência, emergência	emergency, urgency	0s			Rapporte à la salle d'	urgence		.	Report to the emergency room.	572711 sacredceltic 18791
+s	succès	m le	sucesso, êxito	success, achievement	0			Il est sûr de son	succès		.	He is sure of success.	130839 dominiko 298793
+s	victoire	f la	vitória	victory, win	0s			La	victoire	est à vous	.	The victory is yours.	8731635 Julien_PDC 3727521
+s	destin	m le	destino	destiny, fate	0s			Je ne crois pas au	destin		.	I don't believe in fate.	2420674 sacredceltic 2275960
+s	miracle	m le	milagre	miracle	0s			J'ai été sauvé comme par	miracle		.	I was saved as if by a miracle.	4890984 sacredceltic 2971722
+s	valise	f la	mala	case, suitcase	0s			Je ne trouve pas ma	valise		.	I can't find my suitcase.	10471530 Aiji 250337
+*	fr-a2-como-e-2	A2	como-e	Descrever 2
+a	terrible		terrível	terrible, great, excellent	@0			Ce fut un jour	terrible		.	It was a terrible day.	1106203 sacredceltic 441955
+a	personnel		pessoal	personal	@5			C'est affaire de goût	personnel		.	It's a matter of personal taste.	1664091 sacredceltic 1655631
+a	riche		rico	rich	@0			Il est loin d'être	riche		.	He is far from rich.	5133499 sacredceltic 289485
+a	intéressant		interessante	interesting	@1			Ne le trouvez-vous pas	intéressant		?	Don't you find it interesting?	2589924 sacredceltic 2275379
+a	parfait		perfeito, absoluto	perfect	@1			Il est loin d'être	parfait		.	He is far from perfect.	3278158 sacredceltic 294901
+a	incroyable		incrível, inacreditável	incredible	@0			Tu as fait un boulot	incroyable		.	You did an incredible job.	8285802 Aiji 3358355
+a	second		segundo	second	@1			Tournez au	second	feu à gauche	!	Turn left at the second traffic light.	3487372 sacredceltic 2827762
+a	nécessaire		necessário, preciso	necessary	@0			Le travail est un mal	nécessaire		.	Work is a necessary evil.	8823991 Aiji 6076676
+a	inutile		inútil	useless, unnecessary	@0			C'est	inutile	d'essayer	.	It's useless to try.	5427713 pititnatole 3636280
+a	stupide		estúpido, imbecil	stupid	@0			Ai-je l'air si	stupide		?	Do I look that stupid?	6210353 Aiji 2711975
+a	merveilleux		maravilhoso, admirável	marvelous, brilliant	@2			J'ai passé un moment	merveilleux		.	I had a marvelous time.	12889 mouche 3618782
+a	principal		principal	main, key	@3			Nous sommes à l'entrée	principale		.	We're at the main gate.	11816530 Aiji 11731966
+a	deuxième		segundo	second	@0			Tournez au	deuxième	feu à gauche	!	Turn left at the second traffic light.	3487369 sacredceltic 2827762
+a	vert		verde	green, environmentally friendly	@1			Attends que le feu soit	vert		.	Wait till the light turns green.	181269 Romira 268841
+a	censé		suposto, que deveria	supposed to, meant to	@1			Où suis-je	censé	m'asseoir	?	Where am I supposed to sit?	5419908 Aiji 3223015
+a	horrible		horrível	horrible	@0			C'est	horrible	de dire ça	.	That's a horrible thing to say.	11882897 lbdx 3308470
+a	énorme		enorme, imenso	enormous, huge	@0			C'est un contrat	énorme		.	It's a huge contract.	1800497 sacredceltic 3441979
+a	mignon		fofo, bonitinho, atraente	cute	@7			Je pensais qu'elle était	mignonne		.	I thought she was cute.	7540 sacredceltic 482275
+a	vide		vazio	empty, blank, vacant	@0			Je pense que la boîte est	vide		.	I think the box is empty.	7449043 Aiji 3737585
+a	intelligent		inteligente	intelligent	@1			C'est un jeune homme	intelligent		.	He's an intelligent young man.	1903110 sacredceltic 1879681
+a	rapide		rápido, veloz	fast, rapid	@0			J'étais toujours le plus	rapide		.	I was always the fastest.	5689593 Yemana 5639895
+a	militaire		militar	military, militaristic	@0			Il voulait être un grand chef	militaire		.	He wanted to be a great military leader.	982177 sacredceltic 803177
+a	commun		comum	common	@1			Il n'a aucun sens	commun		.	He has no common sense.	3648942 sacredceltic 299727
+a	moindre		menor	smallest, slightest, lower	@0			Il s'énerve pour la	moindre	chose	.	He gets angry at the slightest thing.	11950044 lbdx 2266257
+a	unique		único, exclusivo	unique, only	@0			Elle a enterré son fils	unique		.	She has buried her only son.	585172 sacredceltic 310105
+a	naturel		natural	natural	@5			Il est mort de mort	naturelle		.	He died of natural causes.	1173821 sacredceltic 1475708
+*	fr-a2-v-mente-1	A2	v-mente	Verbos: pensar
+v	prévoir		prever, planejar	to plan, to anticipate, to foresee	1s|1s|1t|2yons|2yez|1ent|=a prévu|2yait|0a	3it|1e|1es|0ait|2yaient|2yais|2yant|2yions|3ue|3ues|3us		Je ne	prévois	pas de perdre	.	I don't plan on losing.	2509171 sacredceltic 2276163
+v	attraper		apanhar	to catch, to trap	1|1s|1|2ons|1z|1nt|=a attrapé|2ait|0a	@49		Je vous ai laissée m'	attraper		.	I let you catch me.	2384139 sacredceltic 2377429
+v	régler		regularizar, pagar	to sort out, to settle, to set	=règle|=règles|=règle|2ons|1z|=règlent|=a réglé|2ait|0a	2a|2ai|2aient|2ais|2ant|2asse|0ai|0ais|0ait|0as|0ez|0ions|0ons|0ont|2iez|2ions|2ât|2èrent|2ée|2ées|2és		Nous avons un compte à	régler		.	We have a score to settle.	12189182 lbdx 2953631
+v	retenir		reter, memorizar, guardar	to remember, to hold back, to rein in	4iens|4iens|4ient|2ons|2ez|4iennent|=a retenu|2ait|4iendra	2aient|2ais|2ant|1ez|1ons|2ue|2ues|2us|4iendrai|4iendraient|4iendrais|4iendrait|4iendras|4iendrez|4iendrions|4iendrons|4iendront|4ienne|4iennes|4inrent|4ins|4int|4înmes|4înt		Je ne vous	retiendrai	pas trop longtemps	.	I won't keep you too long.	2590300 sacredceltic 2361806
+v	considérer		considerar, refletir	to consider, to think of	4ère|4ères|4ère|2ons|1z|4èrent|=a considéré|2ait|0a	2a|2ai|2aient|2ais|2ant|2assent|0ai|0aient|0ais|0ait|0as|0iez|0ions|0ons|2iez|2ions|2ât|2èrent|2ée|2ées|2és		Je ne	considère	pas cela cher	.	I don't consider that expensive.	7811038 Aiji 4664869
+v	étudier		estudar, preparar	to study	1|1s|1|2ons|1z|1nt|=a étudié|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0ais|0ait|0as|0ez|0ions|0ons|2èrent|2ée|2ées|2és		Je suis venu ici pour	étudier		.	I came here to study.	5291316 Aiji 813505
+v	douter		duvidar, estar em dúvida	to doubt, to suspect, to have an inkling	1|1s|1|2ons|1z|1nt|=a douté|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0ais|0ait|0as|0ez|0iez|0ont|2iez|2ions|2ât|2èrent|2ée|2és		Désolé d'avoir	douté	de toi	.	I'm sorry I doubted you.	9730019 lbdx 2545913
+v	juger		julgar, achar	to judge, to try, to deem	1|1s|1|1ons|1z|1nt|=a jugé|1ait|0a	@88		Je t'ai	jugée	trop vite	.	I judged you too quickly.	11234741 lbdx 6742963
+v	deviner		adivinhar, acertar	to guess, to work out, to sense	1|1s|1|2ons|1z|1nt|=a deviné|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0as|0ez|0iez|0ont|2ions|2âmes|2ât|2èrent|2ée|2ées|2és			Devine	combien ça m'a coûté	?	Guess what that cost me.	5273861 Marieexchange 5273837
+v	contrôler		controlar, revisar	to check, to examine, to control	1|1s|1|2ons|1z|1nt|=a contrôlé|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0ais|0ait|0as|0ez|0iez|0ons|0ont|2iez|2ions|2âmes|2èrent|2ée|2ées|2és		Tu devrais faire	contrôler	tes yeux	.	You should get your eyes checked.	1462193 sacredceltic 1454316
+v	surprendre		surpreender	to surprise, to overhear, to discover	2s|2s|2|3ons|3ez|3nent|=a surpris|3ait|1a	3aient|3ais|3ant|1ai|1aient|1ais|1ait|1as|0z|1ons|1ont|3iez|3ions|3ne|5irent|5ise|5ises|5it|5ît		Je suis aussi	surpris	que vous	.	I'm as surprised as you.	11556253 lbdx 6872929
+v	lier		atar, amarrar	to link, to associate, to thicken	1|1s|1|2ons|1z|1nt|=a lié|2ait|0a	2a|2ai|2aient|2ais|2ant|2asse|0ais|0ait|0as|0ont|2âmes|2ât|2èrent|2ée|2ées|2és		Le voleur était pieds et poings	liés		.	The thief was bound hand and foot.	1182908 sacredceltic 36819
+v	étonner		surpreender	to surprise	1|1s|1|2ons|1z|1nt|=a étonné|2ait|0a	@9		Je suis	étonné	de vous voir	.	I'm surprised to see you.	10242 sacredceltic 71177
+v	confirmer		confirmar	to confirm, to uphold, to be confirmed	1|1s|1|2ons|1z|1nt|=a confirmé|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ait|0ez|0ont|2ions|2âmes|2ât|2èrent|2ée|2ées|2és		J'aimerais	confirmer	l'heure de départ	.	I'd like to confirm the departure time.	128402 christian63 266864
+v	identifier		identificar	to identify	1|1s|1|2ons|1z|1nt|=a identifié|2ait|0a	2a|2ai|2aient|2ais|2ant|2assent|0ai|0ais|0ait|0ez|0ont|2ât|2èrent|2ée|2ées|2és		On m'a demandé d'	identifier	le corps	.	I was asked to identify the body.	3480907 Lulantis 3480805
+v	résoudre		resolver	to resolve, to make up one's mind	3s|3s|3t|4lvons|4lvez|4lvent|=a résolu|4lvait|1a	4lurent|4lus|4lut|4lvaient|4lvais|4lvant|4lve|4lves|4lviez|1ai|1aient|1ais|1ait|1as|0z|1ons|1ont		J'espère que cela soit	résolu	rapidement	.	I hope this is resolved quickly.	5353318 Aiji 4499394
+*	fr-a2-v-sentir-1	A2	v-sentir	Verbos: sentir
+v	craindre		temer	to fear	3s|3s|3t|4gnons|4gnez|4gnent|=a craint|4gnait|1a	4gnaient|4gnais|4gnant|4gne|4gnes|4gniez|4gnions|4gnirent|4gnis|4gnissent|4gnit|4gnît|1ai|1aient|1ais|1ait|1as|1iez|1ons|1ont|3te|3tes|3ts		Je n'ai rien à	craindre		.	I have nothing to fear.	8111124 Aiji 8143545
+v	souhaiter		esperar, desejar	to wish, to hope, to wish someone well	1|1s|1|2ons|1z|1nt|=a souhaité|2ait|0a	@11		Je te	souhaite	la même chose	.	I wish you the same.	1184205 belgavox 455769
+v	apprécier		gostar de, apreciar	to like, to appreciate, to evaluate	1|1s|1|2ons|1z|1nt|=a apprécié|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0as|0ez|0iez|0ions|0ons|0ont|2ions|2ât|2èrent|2ée|2ées|2és		J'	apprécie	ce que je fais	.	I like what I do.	2383893 sacredceltic 2377616
+v	ressentir		sentir	to feel	3s|3s|2|2ons|2ez|2ent|=a ressenti|2ait|0a	2aient|2ais|2ant|2e|2es|1e|1es|1ez|1ons|0ai|0ais|0ait|0as|0ent|0ez|0iez|0ions|0ont|1s|1t|2îmes|2ît		C'est ce que je	ressens		.	This is how I feel.	2269872 sacredceltic 2230337
+v	regretter		lamentar	to regret, to miss, to occurred	1|1s|1|2ons|1z|1nt|=a regretté|2ait|0a	@15		Je	regrette	de l'avoir fait	.	I regret having done it.	3692493 Elliv 9584690
+v	plaindre		reclamar	to pity, to complain	3s|3s|3t|4gnons|4gnez|4gnent|=a plaint|4gnait|1a	4gnaient|4gnais|4gnant|4gne|4gnes|4gniez|4gnions|4gnirent|4gnis|4gnit|4gnît|1ai|1aient|1ais|1ait|1as|0z|1iez|1ions|1ont|3te|3tes|3ts		Qui suis-je pour me	plaindre		?	Who am I to complain?	7982865 Aiji 4666961
+v	désirer		desejar	to desire, to want	1|1s|1|2ons|1z|1nt|=a désiré|2ait|0a	2a|2aient|2ais|2ant|0aient|0ais|0ait|0as|0iez|0ions|0ont|2iez|2ions|2ât|2ée|2ées|2és		Je veux que tu me	désires		.	I want you to want me.	919179 sacredceltic 919176
+v	ennuyer		aborrecer, enfadar	to annoy, to bother, to afflict with boredom	3ie|3ies|3ie|2ons|1z|3ient|=a ennuyé|2ait|3iera	3ierai|3ieraient|3ierais|3ierait|3ieras|3ierez|3ieriez|3ierions|3ierons|3ieront|2a|2ai|2aient|2ais|2ant|2iez|2ions|2ât|2èrent|2ée|2ées|2és		Je m'	ennuyais	donc je suis parti	.	I was bored, so I left.	6878474 GB3 6666663
+v	énerver		irritar, perder a calma	to vex, to get on one's nerves, to unnerve	1|1s|1|2ons|1z|1nt|=a énervé|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ait|0ont|2iez|2ions|2âmes|2ée|2ées|2és		Ne t'	énerve	pas comme ça	.	Don't get so riled up.	10136758 lbdx 7908130
+v	haïr		odiar	to hate	2is|2is|2it|1ssons|1ssez|1ssent|=a haï|1ssait|0a	1e|1es|0ai|0aient|0ais|0ait|0as|0ez|0iez|0ons|0ont|1s|1ssaient|1ssais|1ssant|1sse|1sses|1ssiez|1ssions|1t		Je ne le	hais	pas	.	I don't hate him.	2312404 sacredceltic 2311404
+v	provoquer		provocar, desafiar	to provoke, to bring on	1|1s|1|2ons|1z|1nt|=a provoqué|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0ez|0iez|0ions|0ons|0ont|2ions|2ât|2èrent|2ée|2ées|2és		Cela a	provoqué	un déluge de critiques	.	This provoked a flurry of criticism.	11032215 lbdx 10770443
+*	fr-a2-lugares-1	A2	lugares	Lugares
+s	intérieur	m l'	interior	interior, inside	0s			J'aimerais aller à l'	intérieur		.	I'd like to go inside.	7802577 Aiji 2011697
+s	milieu	m le	centro, metade, meio	middle, center, setting	0x			Celui du	milieu	est le mien	.	The middle one is mine.	6287745 Aiji 3168161
+s	coin	m le	canto, ângulo, cunha	corner, area, part	0s			Ils vivent tous dans le	coin		.	They all live in the area.	10984646 lbdx 10983386
+s	bord	m le	margem, aba, bordo	border, edge, side	0s			Il est passé de l'autre	bord		.	He went over to the other side.	1337297 sacredceltic 299826
+s	position	f la	posição	position	0s			Je comprends parfaitement votre	position		.	I understand your position perfectly.	474150 sacredceltic 16863
+s	zone	f la	zona	zone	0s			La	zone	est maintenant en construction	.	The area is built up now.	1292287 sacredceltic 57920
+s	source	f la	fonte, manancial, origem	source, spring, origin	0s			C'était la	source	de ses problèmes	.	That was the source of his troubles.	7809867 felix63 43092
+s	nord	m le	norte	north	0s			L'hiver est froid dans le	nord		.	Winter in the north is cold.	10755566 TheSnail 10753953
+s	enfer	m l'	inferno, trevas, demônio	Hell, hell	0s			La guerre, c'est l'	enfer		.	War is hell.	2195888 sacredceltic 2195466
+s	région	f la	região	region, area, bigger than a département	0s			Cette	région	s'est complètement transformée	.	This region has completely changed.	497274 sacredceltic 497476
+s	direction	f la	direção	direction, director of the administration, organisation	0s			Dans quelle	direction	est-il allé	?	Which direction did he go?	4706501 sacredceltic 292045
+s	terrain	m le	terreno, campo	field, ground, landscape	0s			Notre équipe gagne du	terrain		.	Our team is gaining ground.	3642729 sacredceltic 23464
+s	origine	f l'	origem, procedência	origin, start, beginning	0s			Ce mot est également d'	origine	française	.	This word is also French in origin.	533563 zmoo 59337
+s	sud	m le	sul	south	0s			Ma maison est face au	sud		.	My house faces to the south.	7811 sacredceltic 250561
+s	parc	m le	parque	park, playpen, pen	0s			Je l'ai vu dans le	parc		.	I saw him in the park.	1118102 sacredceltic 257352
+s	domaine	m le	área, campo, propriedade	domain, field, zone	0s			C'est dans le	domaine	public	.	It's in the public domain.	11229539 lbdx 4494195
+s	siège	m le	cerco, sítio, lugar	seat, chair, headquarters	0s			J'ai trouvé un	siège	vide	.	I found an empty seat.	9165779 Julien_PDC 9161904
+s	port	m le	porto, porta	port, harbour, harbour city	0s			Le bateau est maintenant au	port		.	The ship is now in the harbor.	418605 jerom 45683
+s	frontière	f la	fronteira, limite	boundary, frontier	0s			Sa vanité ne connaît pas de	frontières		.	Her vanity knows no bounds.	809725 sacredceltic 663007
+s	territoire	m le	território	territory	0s			Le chien a marqué son	territoire		.	The dog marked its territory.	7745873 lbdx 7446390
+s	ouest	m l'	oeste, ocidente	west	0s			Le soleil se couche à l'	ouest		.	The sun sets in the west.	1949344 sacredceltic 275141
+*	fr-a2-v-mover-1	A2	v-mover	Verbos: mover-se
+v	risquer		arriscar, avançar	to run the risk of, to be likely to, to risk	1|1s|1|2ons|1z|1nt|=a risqué|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0as|0ez|0iez|0ions|0ons|0ont|2iez|2ions|2ât|2ée|2ées|2és		Il	risqua	sa vie pour la sauver	.	He risked his life to save her.	905863 sacredceltic 302888
+v	avancer		avançar, progredir	to advance, to go forward, to progress	1|1s|1|3çons|1z|1nt|=a avancé|3çait|0a	0ai|0ais|0ait|0ez|0ons|0ont|2iez|2ions|2èrent|2ée|2ées|2és|3ça|3çai|3çaient|3çais|3çant|3çâmes|3çât		L'armée	avança	vers l'ennemi	.	The army advanced on the enemy.	1906950 Wakano 237806
+v	accompagner		acompanhar	to accompany, to escort	1|1s|1|2ons|1z|1nt|=a accompagné|2ait|0a	@9		J'aimerais que tu m'	accompagnes		.	I'd like you to accompany me.	11547176 lbdx 2013633
+v	échapper		escapar, fugir	to escape, to evade, to drop an object unintentionally	1|1s|1|2ons|1z|1nt|=a échappé|2ait|0a	@11		Tu ne peux pas m'	échapper		.	You can't escape from me.	7995988 Aiji 2854408
+v	atteindre		alcançar, atingir, acertar	to reach, to attain, to achieve	3s|3s|3t|4gnons|4gnez|4gnent|=a atteint|4gnait|1a	4gnaient|4gnais|4gnant|4gne|4gnes|4gnions|4gnirent|4gnis|4gnissent|4gnit|4gnîmes|4gnît|1ai|1aient|1ais|1ait|1as|0z|1ons|1ont|3te|3tes|3ts		Il a	atteint	son but	.	He reached his goal.	1011701 Quazel 389166
+v	retirer		retirar	to withdraw, to get out, to take off	1|1s|1|2ons|1z|1nt|=a retiré|2ait|0a	@11		Je	retire	ce que j'ai dit	.	I take back what I said.	2120998 gillux 242033
+v	filer		partir, ir embora	to leave, to get going, to pass	1|1s|1|2ons|1z|1nt|=a filé|2ait|0a	@9			File	dans ta voiture	!	Get into your car.	3640665 sacredceltic 3636095
+v	traverser		atravessar	to cross, to go across	1|1s|1|2ons|1z|1nt|=a traversé|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0as|0ez|0ons|0ont|2iez|2ions|2âmes|2èrent|2ée|2ées|2és		Je l'ai vu	traverser	la route	.	I saw him cross the road.	127609 Aiji 260130
+v	diriger		dirigir, encaminhar	to run, to direct, to supervise	1|1s|1|1ons|1z|1nt|=a dirigé|1ait|0a	@89		Nous nous	dirigeons	dans la bonne direction	.	We're headed in the right direction.	5379291 sacredceltic 5378776
+v	remonter		subir de novo, voltar a subir, armar	to go back up, to come back up, to go back	1|1s|1|2ons|1z|1nt|=est remonté|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ait|0as|0ez|0iez|0ons|0ont|2iez|2ions|2âmes|2ât|2èrent|2ée|2ées|2és		Je suis	remonté	dans ma voiture	.	I got back in my car.	8656158 Julien_PDC 6666948
+v	dépêcher		apressar-se	to hasten, to hurry up, to send	1|1s|1|2ons|1z|1nt|=a dépêché|2ait|0a	2a|2ai|2aient|2ais|2ant|0ais|0ons|2ions|2ât|2èrent|2ée|2ées|2és			Dépêche	-toi ou tu seras en retard	!	Hurry up or you'll be late.	1849300 sacredceltic 1839475
+v	fuir		fugir	to flee, to escape, to leak	1s|1s|1t|2yons|2yez|1ent|=a fui|2yait|0a	1e|1es|0ai|0aient|0ais|0ait|0as|0ent|0ez|0iez|0ions|0ons|0ont|1sse|2yaient|2yais|2yant|2yiez|2yions		Le toit	fuit	quand il pleut	.	The roof leaks when it rains.	5592735 Scorpionvenin14 5592733
+v	baisser		baixar	to lower, to go down, to fall	1|1s|1|2ons|1z|1nt|=a baissé|2ait|0a	@32		Elle a	baissé	la voix	.	She lowered her voice.	10918347 lbdx 315371
+v	rouler		rodar, andar, girar	to ride, to drive, to roll	1|1s|1|2ons|1z|1nt|=a roulé|2ait|0a	@9		La balle a	roulé	sous la table	.	The ball rolled under the table.	11171595 lbdx 10240081
+v	rapporter		relatar, se referir	to bring back, to take back, to report	1|1s|1|2ons|1z|1nt|=a rapporté|2ait|0a	@15			Rapporte	-le quand tu as fini	.	Bring it back when you're done.	1776132 sacredceltic 1774338
+v	enfuir		fugir	to flee, to escape	1s|1s|1t|2yons|2yez|1ent|=a enfui|2yait|0a	1e|1es|0ai|0aient|0ais|0ait|0as|0ent|0ont|2yaient|2yais|2yant|2yiez		L'esclave essaya de s'	enfuir		.	The slave tried to escape.	1820488 sacredceltic 1820244
+v	repartir		partir de novo	to leave again, to go back, to restart	3s|3s|2|2ons|2ez|2ent|=est reparti|2ait|0a	2aient|2ais|2ant|2e|2es|1e|1es|1ez|1ons|0ai|0aient|0ais|0ait|0as|0ent|0ez|0ons|0ont|1s|1sse|1t|2îmes|2ît		Je pense que nous devrions	repartir		.	I think we should head back.	2411552 sacredceltic 2408465
+v	réunir		reunir-se	to bring together, to gather, to collect	1s|1s|1t|1ssons|1ssez|1ssent|=a réuni|1ssait|0a	1e|1es|0ai|0aient|0ais|0ait|0as|0ent|0ons|0ont|1ssaient|1ssais|1ssant|1sse|1sses|1ssions|2îmes		Nous nous	réunirons	dans trois heures	.	We'll meet in three hours.	6285811 Aiji 2713336
+v	reculer		recuar, andar para trás, adiar	to go backwards, to move back, to put back	1|1s|1|2ons|1z|1nt|=a reculé|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0as|0ons|0ont|2ât|2èrent|2ée|2ées|2és		Veuillez	reculer	et rester derrière la ligne	.	Please step back and keep behind the line.	513126 Goofy 273383
+v	chasser		caçar, expulsar, afastar	to hunt, to drive off, to chase	1|1s|1|2ons|1z|1nt|=a chassé|2ait|0a	@47		Est-ce que tu sais	chasser		?	Do you know how to hunt?	7482729 Micsmithel 5930447
+v	couler		fluir, afundar	to flow, to run, to sink	1|1s|1|2ons|1z|1nt|=a coulé|2ait|0a	@90		J'ai le nez qui	coule		.	I have a runny nose.	588413 sacredceltic 318207
+v	glisser		deslizar, escorregar	to slip, to slide, to glide	1|1s|1|2ons|1z|1nt|=a glissé|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0ez|0iez|0ons|0ont|2ions|2âmes|2ât|2èrent|2ée|2ées|2és		Ne	glisse	pas sur la glace	.	Don't slip on the ice.	9576761 Aiji 3022625
+v	déplacer		deslocar	to move, to shift, to move around	1|1s|1|3çons|1z|1nt|=a déplacé|3çait|0a	0ai|0aient|0ait|0as|0ez|0ons|0ont|2iez|2ions|2èrent|2ée|2ées|2és|3ça|3çai|3çaient|3çais|3çant|3çât		Il	déplaça	le bureau à droite	.	He moved the desk to the right.	131804 Aiji 295072
+v	voyager		viajar	to travel, to voyage	1|1s|1|1ons|1z|1nt|=a voyagé|1ait|0a	1a|1aient|1ais|1ant|0ai|0ais|0ait|0as|0ez|0iez|0ons|0ont|2iez|2ions|2èrent		Je veux	voyager	à l'étranger	.	I want to travel abroad.	9742355 lbdx 9741459
+v	tendre		esticar	to stretch out, to tighten, to hand	2s|2s|2|2ons|2ez|2ent|=a tendu|2ait|1a	2aient|2ais|2ant|2e|2iez|2ions|2irent|2is|2issent|2it|1ai|1aient|1ais|1ait|1ons|1ont|2ue|2ues|2us|2ît		Il	tendit	la lettre à la secrétaire	.	He handed the letter to the secretary.	132546 Aiji 299233
+v	ramasser		pegar, juntar	to pick up, to collect, to huddle up	1|1s|1|2ons|1z|1nt|=a ramassé|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0as|0ont|2iez|2ions|2ât|2èrent|2ée|2ées|2és		Elle a	ramassé	de belles pierres	.	She picked up beautiful stones.	7142179 Micsmithel 310744
+*	fr-a2-ligacoes-1	A2	ligacoes	Palavras de ligação
+p	chacun		todos, cada um	each, each one, every				Je connais	chacun	d'entre vous	.	I know each one of you.	5369490 Aiji 2375866
+l	parmi		entre, no meio de, dentro de	among, amongst, amid				Il compte	parmi	mes amis	.	He is included among my friends.	3797626 sacredceltic 298008
+l	hors		fora	outside, out of, apart from				Je courus	hors	de la maison	.	I ran out of the house.	2390620 sacredceltic 2389922
+l	lorsque		quando, depois que	when				Appelle-nous	lorsque	tu y arriveras	!	Call us when you get there.	1849980 sacredceltic 1839423
+e	allô		alô	hello					Allô,	en quoi puis-je vous être utile	?	Excuse me, but do you need any help?	13658 sacredceltic 30977
+p	tel		tal, certo	such, like, as				Je le dis	tel	que c'est	.	I tell it like it is.	10560514 sacredceltic 1166661
+p	lequel		qual	which, that, which one					Lequel	cela va-t-il être	?	Which is it going to be?	4132077 sacredceltic 3730374
+n	sept		sete	seven				Je me lève vers	sept	heures	.	I get up around seven.	2424542 sacredceltic 2329573
+l	malgré		despeito de, apesar de	despite, in spite of, against will				Je l'aime	malgré	ses défauts	.	I love him despite his faults.	4550863 Whidou 238511
+l	puisque		já que, vez que, porque	since, because					Puisque	tu es ici, tu peux m'aider	.	Since you're here, you can help me.	607577 qdii 462438
+p	moi-même		eu mesmo	myself
+n	huit		oito	eight				Je me réveille à	huit	heures	.	I wake up at eight.	7992513 Aiji 7798499
+n	neuf		nove; novo	nine, brand new, very new				Pouvez-vous passer à	neuf	heures	?	Can you come at nine?	571856 sacredceltic 72284
+p	celui-là		aquele	that one, former
+l	durant		durante	during, while				Il a dû pleuvoir	durant	la nuit	.	It must've rained during the night.	493251 sacredceltic 6681194
+n	mille		mil	thousand, one thousand				J'ai fait ça	mille	fois	.	I've done this a thousand times.	6067114 Aiji 2359474
+l	auprès		próximo, perto	nearby				Il s'assit	auprès	d'elle	.	He sat next to her.	1910234 sacredceltic 302850
+p	mien		meu	mine, my own				Celui du milieu est le	mien		.	The middle one is mine.	6287745 Aiji 3168161
+p	lui-même		ele mesmo	himself, itself
+n	cent		cem	hundred				Nous avons couru un	cent	mètres	.	We ran a hundred-meter dash.	1069841 sacredceltic 247791
+e	bravo		bravo, parabéns	bravo, hear
+n	vingt		vinte	twenty				Elle vient d'avoir	vingt	ans	.	She has just turned twenty.	4765031 sacredceltic 1185765
+p	soi		si	oneself, himself, herself				C'est chacun pour	soi		.	It's every man for himself.	1706595 sacredceltic 1690601
+p	celui-ci		este, esta	this one, latter
+*	fr-a2-sentimentos-1	A2	sentimentos	Sentimentos
+s	honte	f la	vergonha	shame	0s			Il a couvert sa famille de	honte		.	He has brought shame upon his family.	1830332 sacredceltic 1829650
+s	surprise	f la	surpresa	surprise	0s			Je suis aussi	surprise	que toi	.	I'm as surprised as you.	11556283 Aiji 6872929
+s	colère	f la	raiva, ira	anger, rage, wrath	0s			Il a essayé de retenir sa	colère		.	He tried to restrain his anger.	133015 Archibald 301885
+s	joie	f la	alegria, gozo	joy	0s			Il ne se sentait pas de	joie		.	He was beside himself with joy.	131801 Micsmithel 289376
+s	espoir	m l'	esperança	hope	0s			L'homme a perdu tout	espoir		.	The man lost all hope.	5741018 Yemana 45361
+s	pitié	f la	pena, piedade	pity, mercy	0s			Elle a eu	pitié	de lui	.	She took pity on him.	3451163 Scorpionvenin14 887467
+s	dommage	m le	pena, dano	shame, pity, damage	0s				Dommage	qu'il ne puisse pas venir	!	It is a pity that he can't come.	1995106 nimfeo 284324
+s	volonté	f la	vontade, querer	wish, will	0s			J'ai fait cela contre ma	volonté		.	I did it against my will.	6391 Vercingetorix 258257
+s	désir	m le	desejo, anseio	desire	0s			C'est un	désir	humain fondamental	.	It's a fundamental human desire.	1544642 sacredceltic 1544045
+s	faveur	f la	favor	favour	0s			Elle a parlé en sa	faveur		.	She spoke up for him.	4760547 sacredceltic 316355
+s	horreur	f l'	horror	horror	0s			Je vais regarder un film d'	horreur		.	I'm going to see a horror film.	1248221 rene1596 33129
+*	fr-a2-estados-1	A2	estados	Situações
+s	faim	f la	fome	hunger	0s			Ce pauvre chat est presque mort de	faim		.	This poor cat almost died of hunger.	1589209 sacredceltic 1588705
+s	santé	f la	saúde	health	0s			Je vous envie votre bonne	santé		.	I envy your good health.	474386 sacredceltic 17247
+s	silence	m le	silêncio, pausa	silence	0s			Elle s'assit là en	silence		.	She sat there in silence.	4765498 sacredceltic 2675077
+s	liberté	f la	liberdade	liberty, freedom. 1688	0s			J'ai pris la	liberté	de l'appeler	.	I took the liberty of calling her.	949297 sacredceltic 265004
+s	opération	f l'	operação	operation	0s			Comment s'est passée l'	opération		?	How did the operation go?	10907906 lbdx 10906843
+s	risque	m le	risco	risk	0s			Il a pris un gros	risque		.	He took a big risk.	1793898 sacredceltic 1792461
+s	danger	m le	perigo, risco	danger, jeopardy	0s			Elles sont peut-être en	danger		.	They may be in danger.	4528105 sacredceltic 2570944
+s	objet	m l'	coisa, complemento	thing, object, in particular crafted	0s			C'est un	objet	ancien	.	It's an ancient object.	10491603 pkill 10493064
+s	bonheur	m le	felicidade, alegria	happiness, goodhap, good fortune	0s			Sais-tu ce qu'est le	bonheur		?	Do you know what happiness is?	6219198 Aiji 2044718
+s	maladie	f la	doença	illness, disease	0s			Elle se remit de sa longue	maladie		.	She recovered from her long illness.	1055081 sacredceltic 315863
+s	douleur	f la	dor	pain, distress	0s			La	douleur	n'est pas partie	.	The pain hasn't gone away.	5689449 Yemana 5435624
+s	présence	f la	presença	presence	0s			Je me sens gêné en sa	présence		.	I feel awkward in his presence.	3448114 Scorpionvenin14 68095
+s	couple	m le	casal, par	sexual relationship, pair of something, couple of something	0s			Le vieux	couple	le prit pour mort	.	The old couple gave him up for lost.	136536 hortusdei 297228
+s	crise	f la	crise	crisis, attack, fit	0s			La	crise	aurait pu être prévue	.	The crisis could've been foreseen.	9821021 sacredceltic 9821015
+s	presse	f la	imprensa, prensa	press, papers, haste	0s			C'est juste un	presse	-papier	.	This is just a paperweight.	7125030 Aiji 1453518
+s	ombre	m l'	sombra	shade, shadow, darkness	0s			Allons nous asseoir à l'	ombre		.	Let's go sit in the shade.	6545438 Aiji 2495040
+s	hasard	m le	acaso, azar, risco	chance, coincidence, hazard	0s			Je l'ai rencontrée par	hasard		.	I met her by chance.	9092 Petro1 18135
+s	retraite	f la	aposentadoria, pensão	retirement, retreat, pension	0s			Il a pris sa	retraite	à 65 ans	.	He retired at the age of 65.	783953 Anthaus 288621
+s	folie	f la	loucura, tolice	madness, folly	0s			Ce serait de la	folie	de recommencer	.	It would be crazy to do that again.	5741529 Yemana 5398452
+s	responsabilité	f la	responsabilidade	responsibility, legal liability	0s			J'en prends l'entière	responsabilité		.	I take full responsibility for this.	5802904 Toynop 2407167
+s	blessure	f la	ferida, ferimento	wound, injury	0s			La	blessure	est-elle très profonde	?	Is the wound very deep?	4245013 mouche 2509431
+s	grâce	f la	graça	grace, charm, favour	0s			Je veux que vous imploriez	grâce		.	I want you to beg for mercy.	2488748 sacredceltic 2013006
+s	sommeil	m le	sono	sleep, sleepiness	0s			J'ai trop	sommeil	pour manger	.	I'm too sleepy to eat.	3662494 sacredceltic 3154818
+s	gaz	m le	gás, gases, peido	gas, flatulence, gasoline	0			Où dois-je payer pour le	gaz		?	Where do I pay for the gas?	781408 melospawn 38169
+s	bienvenue	f la	boas-vindas	welcome	0s			Où que vous alliez, vous serez	bienvenue		.	Wherever you go, you'll be welcomed.	470059 sacredceltic 16482
+s	amitié	f l'	afeição, amizade	friendship, amity	0s			Notre	amitié	n'a pas duré	.	Our friendship did not last.	588665 sacredceltic 23333
+*	fr-a2-qualidades-1	A2	qualidades	Qualidades
+s	niveau	m le	nível, grau, andar	level	0x			Le	niveau	de la mer monte	.	The sea level is rising.	7547440 Micsmithel 5397255
+s	nombre	m le	número	number	0s			C'est un	nombre	plutôt important	.	It is quite a big number.	8357404 zarisi 42769
+s	couleur	f la	cor, tinta, naipe	color, colour, suit	0s			De quelle	couleur	est ta voiture	?	What color is your car?	10518312 lbdx 3377175
+s	regard	m le	olhar	look, glance, sight	0s			Ne me jette pas ce	regard		!	Don't give me that look.	2041185 sacredceltic 1860468
+s	calme	m le	calma	calmness, stillness	0s			Essaie de rester	calme,	d'accord	?	Try to stay calm, OK?	12216394 lbdx 6060443
+s	valeur	f la	valor	value, worth, quality	0s			C'est de grande	valeur		.	It is of great value.	1652322 Rovo 42241
+s	contrôle	m le	controle	control, verification, checking	0s			Je n'en ai aucun	contrôle		.	I have no control over it.	2565600 sacredceltic 2360116
+s	justice	f la	justiça	justice	0s			Je veux la	justice		.	I want justice.	2427359 sacredceltic 2247444
+s	nature	f la	natureza, índole, caráter	nature, lexical category	0s			Quelle est la	nature	de votre urgence	?	What's the nature of your emergency?	6668650 Aiji 3114021
+s	beauté	f la	beleza, beldade, bela	beauty	0s			Sa	beauté	a attiré son attention	.	Her beauty drew his attention.	11241782 lbdx 309659
+s	voie	f la	via, estrada, conduto	way, track, lane	0s			Suis-je sur la bonne	voie		?	Am I on the right track?	11429 gillux 3666221
+s	différence	f la	diferença, resto	difference	0s			Je ne vois pas la	différence		.	I don't see the difference.	2527793 sacredceltic 2276195
+s	courage	m le	ânimo, coragem	courage	0s			Ce fut un acte de	courage		.	It was an act of courage.	4557632 sacredceltic 2258968
+s	secours	m le	socorro	aid, assistance	0			Elle est venue à mon	secours		.	She came to my aid.	15534 Julien_PDC 308367
+s	importance	f l'	importância	importance, significance	0s			C'est de la plus haute	importance		.	It is of the utmost importance.	11582921 lbdx 2701798
+s	mode	m le	moda; modo	fashion, trend, method	0s			Ses vêtements sont passés de	mode		.	His clothes are out of fashion.	846367 U2FS 287470
+s	qualité	f la	qualidade	quality	0s			Si vous voulez de la	qualité,	payez-la	!	If you want quality, pay for it.	4404190 sacredceltic 4398816
+s	taille	f la	tamanho, estatura, cintura	size, waist, waistline	0s			Le prix dépend de la	taille		.	The price depends on the size.	746286 Jio15 276969
+s	accès	m l'	acesso, ataque	access, attack, sudden fit	0			Ils ont	accès	à la bibliothèque	.	They have access to the library.	1356225 sacredceltic 306941
+s	autorité	f l'	autoridade, competência	authority	0s			J'ai du mal à accepter l'	autorité		.	I have a problem dealing with authority.	4142262 sacredceltic 3730228
+s	limite	f la	limite, confins	limit	0s			Quelle est la	limite	de vitesse, ici	?	What is the speed limit here?	3259282 sacredceltic 3259283
+s	style	m le	estilo, linguagem	style, fashion, trend	0s			Chacun a son propre	style		.	Everyone has their own style.	1302924 sacredceltic 1302682
+s	mine	f la	mina, aparência, cara	appearance, physical aspect, mine	0s			Cette	mine	fermera ses portes le mois prochain	.	This mine will close down next month.	181454 Romira 59294
+s	poids	m le	peso	weight	0			Il te faut perdre du	poids		.	You need to lose weight.	2270252 sacredceltic 2269454
+s	puissance	f la	potência, poder, estado	power, dominion	0s			La troisième	puissance	de 3 est 27	.	3 to the third power is 27.	333416 sysko 72720
+s	chiffre	m le	algarismo, cifra	number, figure, digit i.e. 0	0s			Combien de	chiffres	a ce nombre	?	How many digits does that number have?	11146255 lbdx 2258687
+s	identité	f l'	identidade	identity	0s			Son	identité	doit être gardée secrète	.	His identity must be kept secret.	1623560 sacredceltic 1621040
+s	distance	f la	distância	distance	0s			La foule observait à bonne	distance		.	The crowd watched from a safe distance.	10759672 lbdx 3238925
+s	avantage	m l'	vantagem, lucro	advantage	0s			C'est à son	avantage		.	It is to his advantage.	1053876 sacredceltic 42164
+*	fr-a2-v-ser-1	A2	v-ser	Verbos: ser e estar
+v	mériter		merecer	to deserve, to merit	1|1s|1|2ons|1z|1nt|=a mérité|2ait|0a	2a|2aient|2ais|2ant|2assent|0ai|0aient|0ais|0ait|0as|0iez|0ont|2iez|2ions|2ât|2ée|2ées|2és		Nous	méritons	tous d'y aller	.	We all deserve to go.	4872395 sacredceltic 4850176
+v	partager		dividir, repartir	to share, to divide up, to divide	1|1s|1|1ons|1z|1nt|=a partagé|1ait|0a	1a|1ai|1aient|1ais|1ant|0ai|0aient|0ais|0ait|0as|0ez|0iez|0ions|0ons|0ont|1âmes|1ât|2iez|2ions|2èrent|2ée|2ées|2és		Est-ce que tu vas	partager	ça	?	Are you going to share that?	4473974 Petrus 4458088
+v	prouver		provar	to prove	1|1s|1|2ons|1z|1nt|=a prouvé|2ait|0a	@91		J'arrive à te le	prouver		.	I can prove it to you.	1842783 sacredceltic 1841704
+v	appartenir		pertencer	to belong, to concern	4iens|4iens|4ient|2ons|2ez|4iennent|=a appartenu|2ait|4iendra	2aient|2ais|2ant|1ez|1ons|2ues|4iendrai|4iendraient|4iendrais|4iendrait|4iendras|4iendrons|4iendront|4ienne|4ins|4inssent|4int|4înt		Est-ce que ceci t'	appartient		?	Does this belong to you?	7290476 Aiji 3818048
+v	reposer		descansar, repousar, assentar sobre	to be based on, to rest, to repose	1|1s|1|2ons|1z|1nt|=a reposé|2ait|0a	@47		J'ai envie de me	reposer		.	I feel like a rest.	12617 engone 40025
+v	représenter		representar, desenhar	to represent, to re-present	1|1s|1|2ons|1z|1nt|=a représenté|2ait|0a	@90		Il	représentait	sa classe à la réunion	.	He represented his class at the meeting.	130860 sacredceltic 289763
+v	supporter		suportar, apoiar	to bear, to support	1|1s|1|2ons|1z|1nt|=a supporté|2ait|0a	@15		Elle ne	supporte	pas le bruit	.	She can't bear the noise.	134000 Micsmithel 311155
+v	durer		durar, continuar	to last	1|1s|1|2ons|1z|1nt|=a duré|2ait|0a	2a|2aient|2ant|2assent|0ai|0aient|0ais|0ait|0as|0ez|0ont|2ât|2èrent|2ée|2ées		Je pensais que ça allait	durer		.	I thought it would last.	11566610 Aiji 2546210
+v	concerner		dizer respeito a, afetar	to concern	1|1s|1|2ons|1z|1nt|=a concerné|2ait|0a	2aient|2ant|0aient|0ait|2ât|2èrent|2ée|2ées|2és		Je ne suis pas	concerné	par ceci	.	I am not concerned with this.	1345005 sacredceltic 253505
+v	cesser		parar, cessar	to cease, to stop	1|1s|1|2ons|1z|1nt|=a cessé|2ait|0a	2a|2ai|2aient|2ais|2ant|2asse|0ai|0aient|0ais|0ait|0as|0ez|0iez|0ons|0ont|2iez|2ions|2âmes|2ât|2èrent|2ée		Il ne	cesse	jamais de réfléchir	.	He never stops to think.	4710844 sacredceltic 293209
+v	séparer		separar	to separate, to split up, to cause to come apart	1|1s|1|2ons|1z|1nt|=a séparé|2ait|0a	@32		On devrait peut-être se	séparer		.	Maybe we should split up.	12313176 lbdx 5744768
+v	dépendre		depender, pertencer	to depend, to rely	2s|2s|2|2ons|2ez|2ent|=a dépendu|2ait|1a	2aient|2ais|2ant|2e|2ions|2it|1aient|1ait|0z|1ont|2ît		Ça	dépend	de beaucoup de choses	.	It depends on many things.	5933965 Aiji 4853369
+v	survivre		sobreviver	to survive, to outlive	3s|3s|3t|2ons|2ez|2ent|=a survécu|2ait|1a	2aient|2ais|2ant|2e|2es|2iez|2ions|1ai|1aient|1ais|1ait|1as|0z|1iez|1ons|1ont|4écurent|4écus|4écut|4écûmes|4écût		J'ai fait ça pour	survivre		.	I did that to survive.	7853348 Aiji 6731191
+v	traîner		puxar, arrastar	to lie about, to sit around, to pull	1|1s|1|2ons|1z|1nt|=a traîné|2ait|0a	@32		Arrête de	traîner	les pieds	.	Quit dragging your feet.	11179846 lbdx 4498142
+v	menacer		ameaçar, intimidar	to threaten, to endanger, to jeopardise	1|1s|1|3çons|1z|1nt|=a menacé|3çait|0a	0aient|0ait|0as|0iez|0ont|2iez|2ions|2èrent|2ée|2ées|2és|3ça|3çaient|3çais|3çant|3çât		Il	menaça	de le rendre public	.	He threatened to make it public.	816196 sacredceltic 291496
+v	impliquer		implicar, abranger	to involve, to imply, to implicate	1|1s|1|2ons|1z|1nt|=a impliqué|2ait|0a	2a|2aient|2ant|0ai|0ais|0ait|0ons|0ont|2ions|2ât|2ée|2ées|2és		Êtes-vous	impliqué	dans la politique	?	Are you involved in politics?	548835 sacredceltic 500548
+v	contenir		conter	to contain, to hold back, to hold	4iens|4iens|4ient|2ons|2ez|4iennent|=a contenu|2ait|4iendra	2aient|2ais|2ant|2ue|2ues|2us|4iendrai|4iendraient|4iendrait|4ienne|4inrent|4ins|4int|4înt		Il essayait de	contenir	sa colère	.	He tried to hold back his anger.	133014 nimfeo 301882
+v	éloigner		distanciar	to distance, to draw, to remove	1|1s|1|2ons|1z|1nt|=a éloigné|2ait|0a	@87		Il s'est	éloigné	du groupe	.	He strayed from his group.	2719962 Wakano 289773
+v	imposer		impor, sobrepor	to impose, to be required, to be called for	1|1s|1|2ons|1z|1nt|=a imposé|2ait|0a	2a|2ai|2aient|2ais|2ant|2assent|0ai|0aient|0ais|0ait|0ez|0ions|0ons|0ont|2iez|2ât|2èrent|2ée|2ées|2és		Un couvre-feu a été	imposé	dans la ville	.	A curfew was imposed on the city.	128991 nimfeo 273766
+v	convenir		concordar, combinar	to suit, to be convenient for, to admit	4iens|4iens|4ient|2ons|2ez|4iennent|=a convenu|2ait|4iendra	2aient|2ais|2ant|1ez|2ue|2ues|2us|4iendrai|4iendraient|4iendrais|4iendrait|4iendras|4iendrez|4iendrions|4iendrons|4iendront|4ienne|4inrent|4ins|4int|4înmes|4înt		N'importe quel moment me	conviendra		.	Any time will suit me.	1040295 sacredceltic 66185
+v	hésiter		hesitar, vacilar	to hesitate	1|1s|1|2ons|1z|1nt|=a hésité|2ait|0a	@92		Il a	hésité	pendant un moment	.	He hesitated for a while.	440733 bourdu 290112
+v	résister		resistir, fazer frente a	to resist	1|1s|1|2ons|1z|1nt|=a résisté|2ait|0a	@92		Il me faut	résister		.	I must resist.	3598067 Rovo 1313257
+v	assister		assistir	to attend, to be present, to witness	1|1s|1|2ons|1z|1nt|=a assisté|2ait|0a	2a|2ai|2aient|2ais|2ant|2as|0ai|0aient|0ais|0ait|0as|0ez|0iez|0ons|0ont|2iez|2ions|2âmes|2ât|2èrent|2ée|2ées|2és		J'aimerais	assister	à la fête	.	I'd like to attend the party.	545723 sacredceltic 516475
+*	fr-a2-construcoes-1	A2	construcoes	Construções
+s	mur	m le	muro, parede	wall	0s			Il se tenait contre le	mur		.	He stood against the wall.	4428017 sacredceltic 292649
+s	fenêtre	f la	janela	window	0s			Je suis allé à la	fenêtre		.	I went to the window.	10722582 Fenrir 11953863
+s	cour	f la	pátio, corte	courtyard, backyard, court	0s			Ma	cour	peut accueillir plus de dix personnes	.	My backyard can hold more than ten people.	180252 hortusdei 24152
+s	appartement	m l'	apartamento, aposentos	apartment, flat	0s			Mon	appartement	est proche d'ici	.	My apartment is near here.	135132 Cocorico 321476
+s	pont	m le	ponte, convés	bridge, deck	0s			Ce	pont	est fait en bois	.	The bridge is built of wood.	1012952 Quazel 48655
+s	restaurant	m le	restaurante	restaurant	0s			J'ai travaillé dans un	restaurant		.	I worked in a restaurant.	6780514 Micsmithel 6787908
+s	usine	f l'	fábrica	factory, mill, works	0s			Mon père travaille à l'	usine		.	My father works in a factory.	478738 sacredceltic 477355
+s	théâtre	m le	teatro, palco	theatre	0s			Il adore se rendre au	théâtre		.	He loves going to the theater.	1313141 sacredceltic 1312934
+s	château	m le	castelo	castle	0x			Je veux habiter dans un	château		.	I want to live in a castle.	3674149 Aiji 1106301
+s	cadre	m le	quadro, executivo, ambiente	frame, scope, framework	0s			Nous étions assis face aux	cadres		.	We sat face to face with executives.	1450631 hortusdei 28789
+s	bâtiment	m le	construção, edifício	building, edifice, building industry	0s			Ne va pas dans ce	bâtiment		.	Don't go in that building.	6365637 Aiji 2275232
+*	fr-a2-v-perceber-1	A2	v-perceber	Verbos: perceber
+v	souffrir		sofrer, aceitar	to suffer, to endure	2e|2es|2e|2ons|2ez|2ent|=a souffert|2ait|0a	3erte|3ertes|3erts|2aient|2ais|2ant|1ez|1ons|0ai|0aient|0ais|0ait|0as|0ent|0ez|0iez|0ions|0ons|0ont|1s|1sse|1ssent|1t|2ît		Il	souffre	d'un mal de tête	.	He is suffering from a headache.	1189510 rene1596 302008
+v	couvrir		cobrir	to cover up, to cover	2e|2es|2e|2ons|2ez|2ent|=a couvert|2ait|0a	3erte|3ertes|3erts|2aient|2ais|2ant|1ez|0ai|0aient|0ais|0ait|0as|0ent|0ez|0ons|0ont|1s|1t|2ît		Je ne peux plus te	couvrir		.	I can't cover for you anymore.	8107375 Aiji 1951445
+v	remarquer		notar, reparar	to notice, to observe, to point out	1|1s|1|2ons|1z|1nt|=a remarqué|2ait|0a	2a|2ai|2aient|2ais|2ant|2as|0ai|0aient|0ais|0ait|0as|0ez|0iez|0ont|2iez|2ions|2âmes|2ât|2èrent|2ée|2ées|2és		Je ne voulais pas me faire	remarquer		.	I didn't want to be noticed.	12240130 Aiji 8340451
+v	surveiller		supervisionar, ficar de olho em	to monitor, to survey	1|1s|1|2ons|1z|1nt|=a surveillé|2ait|0a	2a|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0as|0ez|0ons|0ont|2iez|2ions|2ât|2ée|2ées|2és		Nous étions	surveillés	de façon permanente	.	We were under constant surveillance.	3984789 Scorpionvenin14 3983916
+v	rater		perder, falhar	to miss, to screw up, to mess up	1|1s|1|2ons|1z|1nt|=a raté|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0ais|0ait|0as|0ez|0iez|0ons|0ont|2iez|2ions|2èrent|2ée|2ées|2és		J'ai	raté	le dernier train	.	I missed the last train.	8042391 Rovo 411317
+v	sonner		soar, vibrar	to ring, to sound	1|1s|1|2ons|1z|1nt|=a sonné|2ait|0a	@93		J'ai entendu mon téléphone	sonner		.	I heard my phone ring.	3483128 Lulantis 2360745
+v	apparaître		aparecer	to appear, to seem, to spawn	4is|4is|2|4issons|4issez|4issent|=a apparu|4issait|1a	4issaient|4issais|4issant|4isse|4issiez|4issions|1ai|1aient|1ais|1ait|1as|0z|1ions|1ons|1ont|5ue|5ues|5urent|5us|5ussent|5ut|5ût		Il	apparaît	souvent à la télé	.	He often appears on TV.	131476 Archibald 139061
+v	observer		observar	to observe, to watch, to note	1|1s|1|2ons|1z|1nt|=a observé|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0ez|0ons|0ont|2iez|2ions|2âmes|2èrent|2ée|2ées|2és		Je t'ai	observé	depuis ton arrivée	.	I've been watching you since you arrived.	11188084 lbdx 3721777
+v	enterrer		enterrar	to bury, to inter, to ditch	1|1s|1|2ons|1z|1nt|=a enterré|2ait|0a	@50		Pourquoi ne pas	enterrer	le trésor ici	?	Why don't we bury the treasure here?	11813547 lbdx 7989538
+v	révéler		revelar	to reveal, to give away, to emerge	4èle|4èles|4èle|2ons|1z|4èlent|=a révélé|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0as|0ez|0ons|0ont|2iez|2ât|2èrent|2ée|2ées|2és		Elle nous a	révélé	son secret	.	She revealed her secret to us.	4775499 sacredceltic 314471
+v	apercevoir		perceber, notar	to see, to glimpse, to realize	6çois|6çois|6çoit|2ns|3ez|6çoivent|=a aperçu|3ait|3ra	3aient|3ais|3ant|3iez|3ions|3rai|3raient|3rais|3rait|3ras|3rez|3rons|3ront|6çoive|6çoives|6çue|6çues|6çurent|6çus|6çussent|6çut|6çûmes|6çût		Je m'en suis	aperçu		.	I could see that.	1468884 sacredceltic 1467591
+v	soigner		cuidar, curar, cuidar de	to look after, to take care of, to treat	1|1s|1|2ons|1z|1nt|=a soigné|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0as|0ez|0ons|0ont|2iez|2èrent|2ée|2ées|2és		Elle a	soigné	sa jambe cassée	.	She treated his broken leg.	15654 nimfeo 1304617
+v	noter		notar, escrever nota sobre	to note, to notice, to grade	1|1s|1|2ons|1z|1nt|=a noté|2ait|0a	@94		J'ai	noté	le numéro de téléphone	.	I made a note of the telephone number.	9707466 lbdx 254595
+v	subir		sofrer, passar por	to undergo, to be subjected to, to suffer	1s|1s|1t|1ssons|1ssez|1ssent|=a subi|1ssait|0a	1e|1es|0ai|0aient|0ais|0ait|0as|0ent|0ez|0ions|0ons|0ont|1ssaient|1ssais|1ssant|1sse|1sses|1ssiez|1ssions|2ît|2îtes		Il se décida à	subir	l'opération	.	He decided to have the operation.	858989 sacredceltic 858844
+*	fr-a2-grupos-1	A2	grupos	Grupos e instituições
+s	classe	f la	classe, turma, sala de aula	class, type, cohort	0s			Je suis en salle de	classe		.	I am in the classroom.	940830 sacredceltic 436381
+s	mission	f la	missão	mission	0s			Quelle est votre	mission		?	What is your mission?	8660751 Julien_PDC 2646749
+s	village	m le	aldeia, povoado	village	0s			Je vis dans un petit	village		.	I live in a small village.	8064896 Aiji 4499711
+s	club	m le	clube	club	0s			Il a laissé tomber le	club		.	He dropped out of the club.	3696892 gege_veggie 2258333
+s	compagnie	f la	companhia	company	0s			Voudriez-vous un peu de	compagnie		?	Would you like a little company?	7089163 Aiji 3183585
+s	entreprise	f l'	empresa	company, business, enterprise	0s			L'	entreprise	est dans le rouge	.	The company is in the red.	1595448 sacredceltic 756113
+s	ennemi	m l'	inimigo	enemy	0s			Je sais qui est mon	ennemi		.	I know who my enemy is.	695243 qdii 695242
+s	bande	f la	faixa, banda, bando	band, strip, stripe	0s			Tu fais désormais partie de la	bande		.	You're part of the gang now.	4195770 sacredceltic 3729311
+s	église	f l'	igreja, casa de oração	church	0s			Ma maison est près de l'	église		.	My house is near the church.	338022 sysko 338021
+s	réunion	f la	reunião, assembleia	meeting, set union	0s			Je serai présent à la	réunion		.	I'll be at the meeting.	1106820 sacredceltic 9447394
+s	université	f l'	universidade	university	0s			Où es-tu allée à l'	université		?	Where did you go to university?	11748302 lbdx 8452967
+s	tas	m le	monte, pilha	heap, pile, thing	0			J'ai un	tas	de choses à faire	.	I have loads of things to do.	2022918 sacredceltic 5240975
+s	rencontre	f la	encontro	meeting, encounter, fixture	0s			J'apprécie vraiment que tu me	rencontres		.	I really appreciate you meeting with me.	2392411 sacredceltic 2390784
+s	réseau	m le	rede, trama	network	0x			Un	réseau	de chemin de fer s'étend sur tout le Japon	.	A network of railroads spreads all over Japan.	129784 Aiji 281793
+s	lycée	m le	liceu	public secondary school	0s			Je suis allé dans un	lycée	public	.	I went to a public high school.	9771899 lbdx 4498983
+s	population	f la	população	population, public	0s			C'est 20% de la	population	mondiale	.	That's 20% of the world's population.	488342 mamat 55556
+s	organisation	f l'	organização	organization	0s			Comment pouvez-vous contribuer à notre	organisation		?	How can you contribute to our organisation?	590834 sacredceltic 461445
+s	tribunal	m le	tribunal	court, court of law, tribunal	1ux			Je ne veux pas terminer au	tribunal		.	I don't want to end up in court.	6363600 Aiji 2014647
+s	communauté	f la	comunidade	community, commonwealth	0s			Ça profitera à la	communauté		.	That will benefit the community.	2135444 sacredceltic 42334
+s	forêt	f la	floresta	forest	0s			Je me suis perdu dans la	forêt		.	I got lost in the forest.	480374 sacredceltic 255821
+s	paquet	m le	pacote	packet, parcel, pack	0s			J'ai un	paquet	pour vous	.	I have a package for you.	8031082 Aiji 2358771
+s	commission	f la	comissão	commission, errand, message	0s			À combien s'élève la	commission		?	How much is the commission?	3638113 gillux 266029
+s	économie	f l'	economia, poupança	economy, economics	0s			Pourquoi devrions-nous étudier l'	économie		?	Why should we study economics?	1174568 belgavox 1105336
+s	association	f l'	associação	association, society, combination	0s			Notre	association	ne dura pas longtemps	.	My association with him did not last long.	130050 Julien_PDC 284410
+s	troupe	f la	tropa, trupe	troop	0s			Les	troupes	avaient plein d'armes	.	The troops had plenty of arms.	1019690 U2FS 48596
+s	nation	f la	nação	nation	0s			La	nation	entière veut la paix	.	The whole nation wants peace.	4426263 sacredceltic 273764
+s	commissaire	m le	comissário, comissária	chief of police, head of police, commissioner	0s			Le	commissaire	-priseur parlait trop vite pour être compris	.	The auctioneer spoke too fast to be understood.	10465773 lbdx 8983350
+*	fr-a2-objetos-1	A2	objetos	Objetos
+s	base	f la	base	base, basis	0s			Il n'est pas revenu à la	base	hier	.	He didn't come back to the base yesterday.	487538 sacredceltic 244347
+s	ferme	f la	fazenda	farm, roof truss	0s			Ils ont parié la	ferme,	là-dessus	.	They've bet the farm on it.	2185951 sacredceltic 2184272
+s	morceau	m le	pedaço, bocado	piece, slice, work	0x			Puis-je en avoir un	morceau		?	May I have a piece of it?	882103 sacredceltic 1745537
+s	jardin	m le	jardim, horto	garden	0s			Nous n'avons pas de	jardin		.	We don't have a garden.	5403536 Aiji 2546301
+s	sortie	f la	saída	exit, way out, release	0s			Je vais vous montrer la	sortie		.	I'll show you the way out.	2596991 sacredceltic 2544837
+s	produit	m le	produto, coisa	product, production	0s			Notre pays est riche en	produits	de la mer	.	Our country is rich in marine products.	533680 Snout 29176
+s	étage	m l'	andar, pavimento	floor, storey, stage	0s			Notre appartement est au deuxième	étage		.	Our apartment is on the third floor.	3378653 sacredceltic 3378654
+s	charge	f la	carga, encargo, acusação	load, burden, responsibility	0s			Il faut que je	charge	mon téléphone	.	I need to charge my phone.	8302143 Aiji 6064917
+s	toit	m le	telhado, teto	roof	0s			Le chat est sur le	toit		.	The cat is on the roof.	2764559 Micsmithel 2764552
+s	cellule	f la	célula, cela	cell, table cell	0s			Le corps humain est composé de milliards de petites	cellules		.	The human body is composed of billions of small cells.	12003886 lbdx 270629
+s	station	f la	estação	station	0s			Elle est descendue à la	station	suivante	.	She got off at the next station.	395079 sysko 314548
+*	fr-a2-v-mudanca-1	A2	v-mudanca	Verbos: mudar
+v	lancer		lançar	to start, to launch, to throw	1|1s|1|3çons|1z|1nt|=a lancé|3çait|0a	0ai|0aient|0ais|0ait|0as|0ez|0ons|0ont|2iez|2ions|2èrent|2ée|2ées|2és|3ça|3çai|3çaient|3çais|3çant|3ças|3çâmes|3çât		Je vais te	lancer	la balle	.	I'll throw the ball to you.	11081992 Aiji 6220505
+v	brûler		queimar	to burn, to pass an obstacle, to blow	1|1s|1|2ons|1z|1nt|=a brûlé|2ait|0a	2a|2ai|2aient|2ais|2ant|2asse|2assent|0ai|0aient|0ais|0ait|0as|0ez|0ons|0ont|2iez|2ions|2ât|2èrent|2ée|2ées|2és		Un enfant	brûlé	craint le feu	.	A burnt child dreads fire.	455642 chtof 455224
+v	ajouter		acrescentar, adicionar	to add, to append	1|1s|1|2ons|1z|1nt|=a ajouté|2ait|0a	@84		Je n'ai rien à	ajouter		.	I have nothing to add.	487838 franzmimm 2573349
+v	recommencer		recomeçar	to restart, to start over	1|1s|1|3çons|1z|1nt|=a recommencé|3çait|0a	0ai|0aient|0ais|0ait|0as|0ez|0iez|0ions|0ons|0ont|2iez|2ions|2èrent|2ée|2ées|2és|3ça|3çai|3çaient|3çais|3çant|3çâmes|3çât		Ne pouvons-nous pas	recommencer		?	Can't we start again?	3640036 sacredceltic 3636395
+v	organiser		organizar	to organise, to plan an event	1|1s|1|2ons|1z|1nt|=a organisé|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0ais|0ait|0ez|0iez|0ons|0ont|2iez|2ions|2âmes|2ât|2èrent|2ée|2ées|2és		Il vous faut être plus	organisé		.	You gotta get more organized.	1989220 sacredceltic 1989211
+v	remplir		encher, preencher	to fill, to fill up, to fill in	1s|1s|1t|1ssons|1ssez|1ssent|=a rempli|1ssait|0a	0ai|0aient|0ais|0ait|0as|0ent|0ez|0ons|0ont|1ssaient|1ssais|1ssant|1sse|1sses|1ssiez|1ssions|2ît		Mon cœur était	rempli	de joie	.	My heart was filled with joy.	3927 zmoo 4945663
+v	remplacer		substituir	to replace	1|1s|1|3çons|1z|1nt|=a remplacé|3çait|0a	0ai|0aient|0ais|0ait|0as|0ez|0iez|0ons|0ont|2iez|2èrent|2ée|2ées|2és|3ça|3çai|3çaient|3çais|3çant|3çât		Personne ne peut te	remplacer		.	No one can replace you.	5300969 pititnatole 2192790
+v	élever		elevar, erguer, criar	to raise, to bring up	4ève|4èves|4ève|2ons|1z|4èvent|=a élevé|2ait|4èvera	2a|2ai|2aient|2ais|2ant|2iez|2ions|2ât|2èrent|2ée|2ées|2és|4èverai|4èveraient|4èverais|4èverait|4èveras|4èveriez|4èverons|4èveront		N'	élevez	pas la voix	!	Don't raise your voice.	2401996 sacredceltic 2396004
+v	réparer		consertar, reparar	to repair, to fix	1|1s|1|2ons|1z|1nt|=a réparé|2ait|0a	2a|2aient|2ais|2ant|0ai|0aient|0ait|0as|0ez|0ons|0ont|2iez|2ions|2èrent|2ée|2ées|2és		J'ai fait	réparer	ma voiture	.	I got my car fixed.	11179091 lbdx 6667066
+v	briser		quebrar, partir	to break, to snap	1|1s|1|2ons|1z|1nt|=a brisé|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0as|0ez|0iez|0ons|0ont|2ions|2ât|2èrent|2ée|2ées|2és		Elle le vit	briser	la fenêtre	.	She saw him break the window.	1347263 sacredceltic 887367
+v	débarrasser		tirar	to clear, to rid, to relieve	1|1s|1|2ons|1z|1nt|=a débarrassé|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0ais|0ait|0as|0ez|0ons|0ont|2iez|2ât|2èrent|2ée|2ées|2és		De quoi puis-je me	débarrasser		?	What can I get rid of?	4557711 sacredceltic 2358628
+v	pleuvoir		chover	to rain	-|-|4t|-|-|-|=a plu|3ait|3ra	3aient|3ant|3e|3ent|3rait		Il peut	pleuvoir	à tout moment	.	It may rain any minute.	8539 sacredceltic 241646
+v	crever		morrer, furar, arrebentar	to snuff it, to pop one's clogs, to have a puncture	4ève|4èves|4ève|2ons|1z|4èvent|=a crevé|2ait|4èvera	2a|2aient|2ais|2ant|2iez|2ions|2ât|2èrent|2ée|2ées|2és|4èverai|4èveraient|4èverais|4èverait|4èveras|4èverez|4èveriez|4èverons|4èveront		Je	crève	d'envie de la revoir	.	I am dying to see her again.	449880 sacredceltic 308823
+v	transformer		alterar, modificar	to transform	1|1s|1|2ons|1z|1nt|=a transformé|2ait|0a	2a|2ai|2aient|2ais|2ant|2as|0ai|0aient|0ais|0ait|0as|0iez|0ons|0ont|2iez|2ât|2èrent|2ée|2ées|2és		Le château a été	transformé	en un merveilleux musée	.	The castle was transformed into a marvelous museum.	4293891 Khirthash 46218
+v	exploser		explodir, estalar	to explode	1|1s|1|2ons|1z|1nt|=a explosé|2ait|0a	@95		J'ai vu la voiture	exploser		.	I saw the car explode.	9547706 Aiji 2406097
+v	relever		notar, destacar, erguer	to heighten, to raise, to stand up	4ève|4èves|4ève|2ons|1z|4èvent|=a relevé|2ait|4èvera	2a|2ai|2aient|2ais|2ant|2iez|2ions|2âmes|2ât|2èrent|2ée|2ées|2és|4èverai|4èveraient|4èverais|4èverait|4èveras|4èverez|4èverions|4èverons|4èveront		Je vous	relève	de votre service	.	I'm relieving you of duty.	806112 sacredceltic 695160
+v	augmenter		aumentar	to increase, to augment	1|1s|1|2ons|1z|1nt|=a augmenté|2ait|0a	2a|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0as|0ez|0ont|2ions|2ât|2èrent|2ée|2ées|2és		Le nombre de femmes qui travaillent	augmente		.	The number of working women is increasing.	12356759 lbdx 280197
+v	réduire		reduzir	to reduce, to cut, to shorten	2s|2s|2t|2sons|2sez|2sent|=a réduit|2sait|1a	1ai|1aient|1ait|1ons|1ont|2saient|2sais|2sant|2se|2ses|2sions|2sirent|2sis|2sit|2sît|2te|2tes|2ts		Pourriez-vous	réduire	un peu le prix	?	Could you reduce the price a little?	335436 TRANG 30470
+v	éclater		estourar, explodir	to burst, to break, to boom	1|1s|1|2ons|1z|1nt|=a éclaté|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0as|0iez|0ont|2iez|2ât|2èrent|2ée|2ées|2és		Ils ont tous	éclaté	de rire	.	They all burst out laughing.	335913 pierrephi 3183738
+v	concentrer		concentrar	to concentrate	1|1s|1|2ons|1z|1nt|=a concentré|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0ais|0ait|0ons|0ont|2iez|2ions|2ée|2ées|2és		Nous devons nous	concentrer	là-dessus	.	We must concentrate on that.	4923056 sacredceltic 2953696
+v	rompre		romper, quebrar, terminar	to break, to snap, to break up	2s|2s|2t|2ons|2ez|2ent|=a rompu|2ait|1a	2aient|2ais|2ant|2e|2iez|2irent|2is|2issent|2it|1ai|1aient|1ais|1ait|0z|1ions|1ons|2ue|2ues|2us|2ît		Je pense que nous devrions	rompre		.	I think we should break up.	2398110 sacredceltic 2396130
+*	fr-a2-corpo-1	A2	corpo	Corpo e saúde
+s	jambe	f la	perna, calça	leg	0s			Je ne sens pas mes	jambes		.	I can't feel my legs.	8305688 Aiji 1887127
+s	bouche	f la	boca, foz	mouth	0s			Pourquoi ta	bouche	est-elle si grande	?	Why is your mouth so big?	180529 Aiji 36498
+s	doigt	m le	dedo	finger, toe	0s			Je peux mettre ça sur ton	doigt		?	Can I put this on your finger?	9934920 Micsmithel 9849488
+s	oreille	f l'	orelha, ouvido	ear	0s			Ce chien a de grandes	oreilles		.	That dog has big ears.	11953309 zogwarg 10901774
+s	nez	m le	nariz	nose, someone who invents perfumes	0			A-t-elle un gros	nez		?	Does she have a big nose?	3670088 sacredceltic 3375220
+s	dent	f la	dente	tooth, cog	0s			Il souffre d'un mal de	dents		.	He is suffering from a toothache.	440782 bourdu 288168
+s	sein	m le	seio, peito	breast, bosom	0s			Je nourris mon bébé au	sein		.	I'm breast-feeding my baby.	135088 RaspaKrusto 320948
+s	cerveau	m le	cérebro	brain	0x			Il a un bon	cerveau		.	He has a good brain.	10764739 Rovo 301985
+s	arrière	m l'	traseira, parte de trás, zagueiro	back, rear, shooting guard	0s			Je peux m'asseoir à l'	arrière		?	May I sit in the back?	11765372 lbdx 8596382
+s	drogue	f la	entorpecente, narcótico	drug	0s			La	drogue	peut détruire ta vie	.	Drugs can ruin your life.	1600879 sacredceltic 1600874
+s	cigarette	f la	cigarro	cigarette	0s			Quelle marque de	cigarettes	fumez-vous	?	What brand of cigarettes do you smoke?	3245402 sacredceltic 2270121
+s	genou	m le	joelho	knee, lap	0x			Viens, assieds-toi sur mes	genoux		.	Come, sit on my lap.	8961189 lbdx 3222950
+s	front	m le	testa, frente	forehead, front, frontline	0s			Il m'a embrassé sur le	front		.	He kissed me on the forehead.	132284 Aiji 297798
+s	lèvre	f la	lábio	lip	0s			Il se mordit la	lèvre		.	He bit his lip.	2343440 sacredceltic 2006504
+s	épaule	f l'	ombro	shoulder	0s			J'ai pleuré sur son	épaule		.	I cried on his shoulder.	2221689 sacredceltic 2221095
+s	cou	m le	pescoço	neck	0s			Il m'a attrapé par le	cou		.	He caught me by the neck.	621936 U2FS 297896
+s	larme	f la	lágrima, gota, pingo	tear, teardrop, drop	0s			Il avait honte de ses	larmes		.	He was ashamed of his tears.	1180146 rene1596 304780
+s	médicament	m le	medicamento, remédio	drug, medication	0s			Nous avons un	médicament	pour vous	.	We have medicine for you.	2058372 sacredceltic 1893840
+s	cadavre	m le	cadáver, defunto	corpse, cadaver, empty bottle	0s			Un ours ne touchera pas un	cadavre		.	A bear will not touch a dead body.	9078 Apex 18078
+s	os	m l'	osso	bone, snag, hitch	0			Il donna un	os	au chien	.	He gave the dog a bone.	830217 sacredceltic 295969
+s	poil	m le	cabelo, pêlo	hair, bristle	0s			Mon chat perd ses	poils		.	My cat is shedding hair.	9736161 lbdx 4351813
+*	fr-a2-comida-1	A2	comida	Comida e bebida
+s	vin	m le	vinho	wine	0s			Vas-y doucement avec le	vin		.	Go easy on the wine.	10973110 lbdx 3818522
+s	fric	m le	grana	dosh, dough	0s			Prends le	fric	et tire-toi	!	Take the money and run.	1533473 sacredceltic 1530908
+s	dîner	m le	jantar, janta	dinner, evening meal	0s			On ne peut pas rester	dîner		.	We can't stay for dinner.	7701938 Maxence 1954913
+s	bière	f la	cerveja, caixão	beer, coffin, bier	0s			Je n'ai pas de	bière		.	I don't have any beer.	12355043 lbdx 7113850
+s	glace	f la	sorvete, gelo	ice cream, ice, mirror	0s			Je veux manger de la	glace		.	I want to eat ice cream.	7339547 Rockaround 1370839
+s	repas	m le	refeição, comida	meal, repast	0			Elle nous a servi un bon	repas		.	She served us a good meal.	4775438 sacredceltic 314078
+s	gâteau	m le	bolo	sponge cake	0x			On t'a fait un	gâteau		.	We made you a cake.	7088930 Aiji 3313140
+s	déjeuner	m le	almoço	lunch, luncheon, breakfast	0s			Je prévois de sauter le	déjeuner		.	I plan to skip lunch.	6154638 Scorpionvenin14 3199055
+s	alcool	m l'	álcool	alcohol, especially domestic, spirits	0s			Avez-vous quelque chose sans	alcool		?	Do you have anything non-alcoholic?	10592 hirymnak 67310
+s	pomme	f la	maçã	apple, faucet, showerhead	0s			Il m'a lancé la	pomme		.	He threw me the apple.	4711530 sacredceltic 570947
+s	poulet	m le	frango	chicken, policeman	0s			Le	poulet	est un peu trop sec	.	The chicken is a bit too dry.	4122307 GB3 4121144
+*	fr-a2-v-social-1	A2	v-social	Verbos: conviver
+v	rejoindre		ir ter com alguém, juntar	to join, to join up, to reach	3s|3s|3t|4gnons|4gnez|4gnent|=a rejoint|4gnait|1a	4gnaient|4gnais|4gnant|4gne|4gnes|4gniez|4gnions|4gnirent|4gnis|4gnisse|4gnissent|4gnit|4gnîmes|4gnît|1ai|1aient|1ais|1ait|1as|0z|1ions|1ons|1ont|3te|3tes|3ts		J'aimerais que vous nous	rejoigniez		.	I'd like you to join us.	7785846 Aiji 2011953
+v	épouser		casar-se com, adaptar-se a, moldar-se a	to marry, to wed, to get married	1|1s|1|2ons|1z|1nt|=a épousé|2ait|0a	@15		Je veux que tu m'	épouses		.	I want you to marry me.	10897936 Lumpawurump 2011796
+v	tenter		tentar, induzir em tentação	to attempt, to tempt, to be desirable	1|1s|1|2ons|1z|1nt|=a tenté|2ait|0a	@9		Avez-vous même été	tenté		?	Were you even tempted?	4134417 sacredceltic 3730339
+v	obliger		compelir	to oblige, to require, to help	1|1s|1|1ons|1z|1nt|=a obligé|1ait|0a	1a|1ai|1aient|1ais|1ant|0ai|0ais|0ait|0as|0ez|0iez|0ont|1ât|2iez|2èrent|2ée|2ées|2és		J'ai été	obligé	de sortir, hier	.	I was obliged to go out yesterday.	1676033 sacredceltic 257750
+v	dégager		partir, ir embora	to free, to clear, to give off	1|1s|1|1ons|1z|1nt|=a dégagé|1ait|0a	1a|1ai|1aient|1ant|0aient|0ais|0ait|0ont|1ât|2èrent|2ée|2ées|2és		Il	dégagea	la neige du chemin	.	He cleared the path of snow.	4552033 sacredceltic 267656
+v	oser		ousar	to dare	1|1s|1|2ons|1z|1nt|=a osé|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0ais|0ait|0as|0ez|0iez|0ions|0ons|0ont|2iez|2ions|2âmes|2ât|2èrent|2ée|2ées|2és		J'	ose	dire qu'il a raison	.	I dare say he is right.	804772 sacredceltic 274985
+v	engager		contratar, recrutar, comprometer	to hire, to sign, to pledge	1|1s|1|1ons|1z|1nt|=a engagé|1ait|0a	1a|1ai|1aient|1ais|1ant|0ai|0aient|0ais|0ait|0iez|0ions|0ons|0ont|1âmes|1ât|2iez|2ions|2èrent|2ée|2ées|2és		J'ai été	engagé	par mon oncle	.	I was hired by my uncle.	7697823 Maxence 253230
+v	profiter		aproveitar, lucrar, servir	to take advantage of, to make the most of, to be profitable	1|1s|1|2ons|1z|1nt|=a profité|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0as|0ez|0iez|0ons|0ont|2iez|2ions|2âmes|2ât|2èrent|2ée		Ne le laisse pas	profiter	de toi	.	Don't let him take advantage of you.	3662060 THURET 2258190
+v	virer		virar, girar, demitir	to transfer	1|1s|1|2ons|1z|1nt|=a viré|2ait|0a	@93		Je vais	virer	l'argent	.	I will transfer the money.	12349112 lbdx 455765
+v	poursuivre		continuar, prosseguir, perseguir	to pursue, to chase, to carry on	3s|3s|3t|2ons|2ez|2ent|=a poursuivi|2ait|1a	2aient|2ais|2ant|2e|2es|2ie|2ies|2iez|2ions|2irent|2is|2it|1ai|1aient|1ais|1ait|1as|0z|1ions|1ons|1ont|2îmes|2ît		Puis-je	poursuivre	mon voyage	?	Can I continue my trip?	1398718 Delapouite 325568
+v	respecter		respeitar	to respect, to comply with, to meet	1|1s|1|2ons|1z|1nt|=a respecté|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0as|0ez|0ons|0ont|2iez|2ions|2ât|2ée|2ées|2és		Chaque personne qui le connaît le	respecte		.	Everyone who knows him respects him.	972098 NomadSoul 958780
+v	libérer		libertar, soltar, liberar	to liberate, to set free, to vacate	4ère|4ères|4ère|2ons|1z|4èrent|=a libéré|2ait|0a	@19		Ces prisonniers ont été	libérés	hier	.	Those prisoners were set free yesterday.	1332117 sacredceltic 1332081
+v	forcer		forçar, obrigar	to force	1|1s|1|3çons|1z|1nt|=a forcé|3çait|0a	0ai|0ais|0ait|0as|0ez|0ont|2iez|2ions|2èrent|2ée|2ées|2és|3ça|3çai|3çaient|3çais|3çant|3çât		Je l'ai	forcé	à partir	.	I forced him to go.	8506384 Aiji 2238534
+v	bosser		trabalhar, estudar intensamente	to work, to labour, to train	1|1s|1|2ons|1z|1nt|=a bossé|2ait|0a	2a|2aient|2ais|2ant|0ai|0ais|0ait|0as|0ez|2iez|2ions		Il va falloir	bosser	dur si tu veux passer l'examen	.	You'll have to work hard if you want to pass the exam.	6574760 Micsmithel 263438
+v	former		formar, treinar	to form, to train, to educate	1|1s|1|2ons|1z|1nt|=a formé|2ait|0a	@96		Elle a été	formée	comme médecin	.	She was trained as a doctor.	11287678 lbdx 312532
+v	grandir		aumentar	to grow up, to grow, to get bigger	1s|1s|1t|1ssons|1ssez|1ssent|=a grandi|1ssait|0a	1e|0ai|0aient|0ais|0ait|0as|0ent|0ez|0iez|0ons|0ont|1ssaient|1ssais|1ssant|1sse|1sses|1ssions|2ît		Plus nous	grandissons,	plus notre mémoire faillit	.	As we grow older, our memory becomes weaker.	129836 sacredceltic 282173
+v	soutenir		apoiar, defender	to support, to maintain, to argue	4iens|4iens|4ient|2ons|2ez|4iennent|=a soutenu|2ait|4iendra	2aient|2ais|2ant|1ez|1ons|2ue|2ues|2us|4iendrai|4iendraient|4iendrais|4iendrait|4iendras|4iendrez|4iendriez|4iendrons|4iendront|4ienne|4iennes|4inrent|4ins|4int|4înt		Je ne	soutiens	pas ses idées	.	I don't support his ideas.	12034913 lbdx 260632
+v	participer		participar	to participate, to donate	1|1s|1|2ons|1z|1nt|=a participé|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0as|0ez|0ons|0ont|2iez|2ions|2ât|2èrent|2és		J'aimerais que tu	participes		.	I'd like you to participate.	11072960 Aiji 2013031
+v	mêler		misturar, intervir	to mix, to meddle in, to interfere in	1|1s|1|2ons|1z|1nt|=a mêlé|2ait|0a	2a|2ai|2aient|2ais|2ant|2asse|0ai|0aient|0ais|0ait|0ont|2iez|2ions|2ât|2èrent|2ée|2ées|2és		Pourquoi devrais-je m'en	mêler		?	Why should I interfere?	4085042 sacredceltic 3730582
+v	arracher		arrancar	to uproot, to pull up, to pull off	1|1s|1|2ons|1z|1nt|=a arraché|2ait|0a	@51		On ne peut pas l'	arracher		.	You can't pull it off.	2075351 sacredceltic 1954709
+v	unir		unir, juntar	to unite, to join, to combine	1s|1s|1t|1ssons|1ssez|1ssent|=a uni|1ssait|0a	1e|1es|0ai|0aient|0ait|0ent|0ez|0ions|0ons|0ont|1ssaient|1ssais|1ssant|1sse|1sses|1ssiez|1ssions|2ît		Il faudrait voir à	unir	les efforts	.	We should consider a combined effort.	1136435 sacredceltic 1370764
+v	gêner		incomodar	to hinder, to hamper, to bother	1|1s|1|2ons|1z|1nt|=a gêné|2ait|0a	2a|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0ons|0ont|2iez|2ât|2ée|2ées|2és		Le bruit ne nous	gêne	pas	.	The noise doesn't bother us.	6813486 GB3 6799266
+v	gérer		administrar, gerir	to manage, to rule, to rock	=gère|=gères|=gère|2ons|1z|=gèrent|=a géré|2ait|0a	2a|2ais|2ant|0ai|0ais|0ez|0iez|2ée|2ées|2és		Je pense que nous pouvons	gérer		.	I think we can manage.	5366540 Aiji 3722341
+v	commettre		cometer	to commit	3s|3s|3|2ons|2ez|2ent|=a commis|2ait|1a	2aient|2ais|2ant|2e|2es|2iez|2ions|1ai|1aient|1ais|1ait|1as|0z|5irent|5ise|5ises|5it|5ît		Il a	commis	un acte illégal	.	He committed an illegal act.	8624827 sacredceltic 293595
+v	voter		votar	to vote	1|1s|1|2ons|1z|1nt|=a voté|2ait|0a	2a|2aient|2ais|2ant|0ai|0ais|0ait|0as|0ez|0ons|0ont|2iez|2ions|2èrent|2ée|2ées|2és		C'est votre devoir de	voter		.	It's your duty to vote.	2168735 sacredceltic 2168727
+v	joindre		juntar, contatar	to join, to connect, to reach	3s|3s|3t|4gnons|4gnez|4gnent|=a joint|4gnait|1a	4gnaient|4gnais|4gnant|4gne|4gnes|4gniez|4gnions|4gnirent|4gnis|4gnissent|4gnit|4gnîmes|1ai|1aient|1ais|1ait|1as|0z|1iez|1ons|1ont|3ts		Je veux me	joindre	à vous	.	I want to join you.	5347396 Aiji 2916903
+v	louer		alugar	to rent, to lease, to praise	1|1s|1|2ons|1z|1nt|=a loué|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0as|0iez|0ons|2ions|2âmes|2èrent|2ée|2ées|2és		Je ne saurais assez la	louer		.	I cannot praise her enough.	2009767 sacredceltic 261331
+v	annuler		anular, revogar	to cancel	1|1s|1|2ons|1z|1nt|=a annulé|2ait|0a	@97		Je dois	annuler	notre rendez-vous	.	I must cancel our appointment.	9707609 lbdx 2387255
+v	fabriquer		fazer, formar	to make, to build, to fabricate	1|1s|1|2ons|1z|1nt|=a fabriqué|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0ais|0ait|0ez|0ons|0ont|2iez|2ions|2èrent|2ée|2ées|2és		Cela fut-il difficile à	fabriquer		?	Was it difficult to make?	1538573 GeeZ 244299
+v	gâcher		estragar, desperdiçar	to ruin, to spoil, to mess up	1|1s|1|2ons|1z|1nt|=a gâché|2ait|0a	2a|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0as|0ez|0iez|2iez|2ât|2ée|2ées|2és		Je ne veux pas tout	gâcher		.	I don't want to mess it up.	10604586 lbdx 9001321
+v	établir		estabelecer	to establish, to set up, to make out	1s|1s|1t|1ssons|1ssez|1ssent|=a établi|1ssait|0a	1e|1es|0ai|0aient|0ais|0ait|0ent|0ez|0ions|0ons|0ont|1ssaient|1ssais|1ssant|1sse|1sses|1ssions|2ît		Elle a	établi	un nouveau record du monde	.	She set a new world record.	4775521 sacredceltic 315296
+v	inscrire		inscrever	to sign up, to inscribe, to jot down	2s|2s|2t|2vons|2vez|2vent|=a inscrit|2vait|1a	1ai|1aient|1ais|1ait|1as|2te|2tes|2ts|2vaient|2vais|2vant|2ve|2virent|2vis|2vit		Où puis-je m'	inscrire		?	Where can I sign up?	12147926 felix63 12239332
+v	faillir		quase fazer	to almost do something, to fail		1|0ai|0ent|1s|1t|2îmes		J'ai	failli	rater le bus	.	I almost missed the bus.	11759035 Aiji 6866257
+v	autoriser		autorizar, habilitar	to authorise, to allow	1|1s|1|2ons|1z|1nt|=a autorisé|2ait|0a	2a|2ai|2aient|2ais|2ant|2assent|0ai|0ais|0ait|0ez|0ons|0ont|2iez|2ions|2ât|2èrent|2ée|2ées|2és		Je t'	autorise	à y aller	.	I'm allowing you to go.	1852013 sacredceltic 1851348
+v	renoncer		renunciar	to renounce, to waive, to resign	1|1s|1|3çons|1z|1nt|=a renoncé|3çait|0a	0ai|0aient|0ais|0ait|0as|0ez|0iez|0ions|0ons|0ont|2iez|2ions|2èrent|2ée|3ça|3çai|3çaient|3çais|3çant|3çât		Je ne	renoncerai	pas, peu importe ce que tu dis	.	I won't quit, no matter what you say.	1352869 sacredceltic 1352710
+v	visiter		visitar	to visit	1|1s|1|2ons|1z|1nt|=a visité|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ait|0as|0ez|0ons|2iez|2ions|2âmes|2ât|2èrent|2ée|2ées|2és		On a	visité	notre ancienne école	.	We visited our old school.	11323344 lbdx 249361
+v	disputer		disputar, brigar, discutir	to take part in, to dispute	1|1s|1|2ons|1z|1nt|=a disputé|2ait|0a	2a|2aient|2ais|2ant|0ai|0aient|0ait|0ez|0ons|0ont|2iez|2ions|2âmes|2ât|2èrent|2ée|2ées|2és		Que vous ne vous le	disputiez		!	You two fight it out.	7035664 sacredceltic 3342804
+*	fr-a2-natureza-1	A2	natureza	Mundo natural
+s	fleur	f la	flor	flower, bloom, flowering plant	0s			Il s'y connaît bien en	fleurs		.	He knows a lot about flowers.	1502134 sacredceltic 294503
+s	trou	m le	buraco, oco, furo	hole, blank, pause in conversation	0s			Je suis tombé dans un	trou		.	I fell into a hole.	8616923 Aiji 2335890
+s	banque	f la	banco	bank	0s			Je suis allé à la	banque		.	I went to the bank.	7415108 lbdx 3154910
+s	vent	m le	vento, sopro	wind, flatulence, empty words	0s			Un jour je courrai comme le	vent		.	Someday I'll run like the wind.	3335 trotter 1519
+s	sol	m le	chão, solo	ground, floor, soil	0s			Je me suis assis sur le	sol		.	I sat down on the ground.	8269960 Aiji 5916349
+s	île	f l'	ilha	island	0s			Peu de gens vivent sur l'	île		.	Few people live on the island.	12215 sacredceltic 44750
+s	montagne	f la	montanha, monte	mountain	0s			Nous nous rendons à la	montagne		.	We're going to the mountains.	8366318 sacredceltic 6874225
+s	planète	f la	planeta	planet	0s			Nous vivons tous sur la	planète	Terre	.	We all live on planet Earth.	4550457 Whidou 681737
+s	énergie	f l'	energia	energy, motivation	0s			Je n'ai pas l'	énergie		.	I don't have the energy.	2422003 sacredceltic 2276049
+s	lune	f la	lua	Moon, month, particularly a lunar month	0s			C'était la pleine	lune	hier	.	It was a full moon yesterday.	8703336 Julien_PDC 3756423
+s	étoile	f l'	estrela, astro	star, bull	0s			Le ciel est rempli d'	étoiles		.	The sky is full of stars.	441433 Archibald 18278
+s	piste	f la	pista, rasto, faixa	track, trail, lead	0s			Vous êtes sur la bonne	piste		.	You're on the right track.	482146 sacredceltic 17344
+s	côte	f la	costela, costa	rib, coast, hill	0s			Je suis de la	côte	Est	.	I'm from the East Coast.	2028521 sacredceltic 1912019
+s	plage	f la	praia	beach, range	0s			Nous nous rendîmes à la	plage		.	We went to the beach.	3642558 sacredceltic 2769836
+s	pression	f la	pressão	pressure, popper, snap	0s			Je travaille mieux sous la	pression		.	I work better under pressure.	8063716 Aiji 718864
+s	pluie	f la	chuva	rain, loads of things	0s			Ne reste pas sous la	pluie		.	Stay out of the rain.	1286756 sacredceltic 26765
+s	star	f la	estrela, celebridade	star	0s			Qui est ta	star	de télé préférée	?	Who's your favorite TV star?	334110 Lumpawurump 908670
+s	malheur	m le	infortúnio, desgraça	mishap, misfortune, sadness	0s			Un	malheur	n'arrive jamais seul	.	When it rains, it pours.	139264 Aiji 26846
+s	fruit	m le	fruta, fruto	fruit	0s			Je ne veux pas de	fruit		.	I don't want any fruit.	1611570 martin9 1611607
+s	échange	m l'	troca	exchange	0s			Le combat a débuté par un	échange	rapide de coups	.	The fight began with the rapid exchange of blows.	12012767 lbdx 2571457
+s	chaleur	f la	calor	heat	0s			Mon chat souffre de la	chaleur		.	My cat is suffering from the heat.	1654365 sacredceltic 1654326
+s	neige	f la	neve	snow, crystalline frozen precipitation, cocaine	0s			Je me suis perdu dans la	neige		.	I got lost in the snow.	5427705 pititnatole 272588
+s	univers	m l'	universo	universe	0			Sommes-nous seuls dans l'	univers		?	Are we alone in the universe?	1510872 Hikari 1632238
+s	feuille	f la	folha, folha de papel	sheet, leaf, ear	0s			Les	feuilles	tombaient sur le sol	.	The leaves fell to the earth.	414071 jerom 323604
+*	fr-a2-v-geral-1	A2	v-geral	Verbos: mistura
+v	attaquer		atacar, abordar	to attack, to begin, to undertake	1|1s|1|2ons|1z|1nt|=a attaqué|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0as|0ez|0iez|0ions|0ons|0ont|2iez|2âmes|2ât|2èrent|2ée|2ées|2és		L'ennemi a	attaqué	par derrière	.	The enemy attacked from behind.	11792334 lbdx 2268110
+v	réaliser		realizar, perceber	to realise, to realize, to direct	1|1s|1|2ons|1z|1nt|=a réalisé|2ait|0a	@98		Finalement, il a	réalisé	son erreur	.	At last, he realized his error.	442755 ajira86 39888
+v	blesser		ferir	to wound, to injure, to hurt one's feelings	1|1s|1|2ons|1z|1nt|=a blessé|2ait|0a	2a|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0as|0ez|0iez|0ons|0ont|2iez|2ât|2èrent|2ée|2ées|2és		Personne d'autre ne fut	blessé		.	No one else was injured.	3649029 sacredceltic 874869
+v	produire		produzir, acontecer, ocorrer	to produce, to yield, to happen	2s|2s|2t|2sons|2sez|2sent|=a produit|2sait|1a	1aient|1ais|1ait|1as|0z|1iez|1ons|1ont|2saient|2sais|2sant|2se|2ses|2sions|2sirent|2sis|2sit|2sît|2te|2tes|2ts		Je savais que ça se	produirait		.	I knew this would happen.	2218680 sacredceltic 2213737
+v	récupérer		recuperar, reaver	to get back, to recover, to reclaim	4ère|4ères|4ère|2ons|1z|4èrent|=a récupéré|2ait|0a	@50		J'essaye de	récupérer	mes enfants	.	I'm trying to get my children back.	5353209 Aiji 2540045
+v	fumer		fumar	to smoke, to emit smoke, to steam	1|1s|1|2ons|1z|1nt|=a fumé|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0as|0ez|0ons|2iez|2ions|2âmes|2ât|2èrent|2ée|2ées|2és		Ça te dérange si je	fume		?	Do you mind if I smoke?	653987 qdii 40624
+v	construire		construir, fazer, formar	to build	2s|2s|2t|2sons|2sez|2sent|=a construit|2sait|1a	1ai|1aient|1ais|1ait|1as|0z|1iez|1ons|1ont|2saient|2sais|2sant|2se|2siez|2sions|2sirent|2sis|2sit|2sît|2te|2tes|2ts		Quand as-tu	construit	ta maison	?	When did you build your house?	6607308 GB3 6351018
+v	respirer		respirar, relaxar	to breathe	1|1s|1|2ons|1z|1nt|=a respiré|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0ais|0ait|0as|0ez|0ons|0ont|2iez|2ions|2ât|2èrent|2ée|2ées|2és		J'ai mal quand je	respire		.	It hurts when I breathe.	11741557 Aiji 11586408
+v	publier		publicar, anunciar	to publish, to release	1|1s|1|2ons|1z|1nt|=a publié|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0ez|0ions|0ons|0ont|2ât|2èrent|2ée|2ées|2és		Quand votre livre sera-t-il	publié		?	When will your book be published?	997878 sacredceltic 997873
+v	fatiguer		cansar, aborrecer	to tire, to wear out, to drain	1|1s|1|2ons|1z|1nt|=a fatigué|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0as|2ât|2èrent|2ée|2ées|2és		Je me sentais un peu	fatiguée		.	I felt a bit tired.	6637389 Aiji 5858087
+v	prêter		emprestar, dar lugar a	to lend, to lend itself to, to attribute	1|1s|1|2ons|1z|1nt|=a prêté|2ait|0a	@37		Il te	prêtera	sûrement son livre	.	He'll lend you his book.	131903 dominiko 295634
+v	sourire		sorrir	to smile	2s|2s|2t|2ons|2ez|2ent|=a souri|2ait|1a	2aient|2ais|2ant|2e|2es|2ions|1ai|1aient|1ais|1ait|1as|0nt|1ons|1ont|3îmes|3ît		Il	sourit	et dit au-revoir	.	He smiled and said goodbye.	4711307 sacredceltic 303034
+v	posséder		possuir, ter	to own, to possess	4ède|4èdes|4ède|2ons|1z|4èdent|=a possédé|2ait|0a	2a|2aient|2ais|2ant|2asse|0ai|0aient|0ais|0ait|0as|0ez|0ont|2iez|2ions|2ât|2ée|2ées|2és		Il vendit tout ce qu'il	possédait		.	He sold all that he owned.	1525752 sacredceltic 1525427
+v	accorder		conceder, outorgar, concordar	to grant, to make correspond grammatically, to come to an agreement	1|1s|1|2ons|1z|1nt|=a accordé|2ait|0a	2a|2ai|2aient|2ais|2ant|2as|2assent|0ai|0aient|0ais|0ait|0as|0ez|0iez|0ons|0ont|2iez|2ions|2ât|2èrent|2ée|2ées|2és		Merci de m'	accorder	la permission	.	Thank you for granting me permission.	1257661 sacredceltic 1256214
+v	refaire		refazer	to redo, to do over, to remake	2s|2s|2t|2sons|2tes|4ont|=a refait|2sait|4era	2saient|2sais|2sant|2sions|2te|2ts|3sse|3ssent|3sses|3ssiez|4erai|4erais|4erait|4eras|4erions|4erons|4eront|4irent|4is|4it|4îmes|4ît		Je ne l'ai jamais	refait		.	I never did it again.	4227811 sacredceltic 2473520
+v	dépasser		ultrapassar, exceder	to overtake, to go past, to exceed	1|1s|1|2ons|1z|1nt|=a dépassé|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0as|0ions|0ont|2iez|2ions|2âmes|2ât|2èrent|2ée|2ées|2és		L'offre	dépassera	bientôt la demande	.	Supply will soon overtake demand.	11949627 lbdx 19283
+v	inventer		inventar	to invent	1|1s|1|2ons|1z|1nt|=a inventé|2ait|0a	@48		Je me demande qui l'	inventa		.	I wonder who invented it.	129212 Aiji 276247
+v	habiller		cobrir, vestir	to dress, to get dressed	1|1s|1|2ons|1z|1nt|=a habillé|2ait|0a	2a|2ai|2aient|2ais|2ant|2as|0ai|0aient|0ais|0ait|0as|0ez|0ons|2iez|2ions|2âmes|2ât|2èrent|2ée|2ées|2és		Il me faut maintenant m'	habiller		.	I have to get dressed now.	2565610 sacredceltic 2360477
+v	nourrir		alimentar, nutrir	to feed, to nourish, to nurture	1s|1s|1t|1ssons|1ssez|1ssent|=a nourri|1ssait|0a	1e|1es|0ai|0aient|0ais|0ait|0as|0ent|0ez|0ions|0ons|0ont|1ssaient|1ssais|1ssant|1sse|1sses|1ssiez|1ssions|2ît		J'ai oublié de	nourrir	mon chien	.	I forgot to feed my dog.	7745874 lbdx 7457011
+v	viser		apontar, mirar	to aim, to target, to issue with a visa	1|1s|1|2ons|1z|1nt|=a visé|2ait|0a	2a|2ai|2aient|2ais|2ant|2as|0ai|0aient|0ais|0ait|0ont|2iez|2ions|2ée|2ées|2és		Tu ne	vises	pas assez haut	.	You're not aiming high enough.	2173464 sacredceltic 2171076
+v	combattre		combater, batalhar	to fight, to combat, to oppose	3s|3s|3|2ons|2ez|2ent|=a combattu|2ait|1a	2aient|2ais|2ant|2e|2es|2iez|2ions|2irent|2it|1ai|1aient|1ais|1ait|1as|0z|1iez|1ons|1ont|2ue|2ues|2us|2ît		N'abandonne pas sans	combattre		.	Don't give in without a fight.	11720111 lbdx 11720110
+v	confier		confiar, contar com	to entrust, to confide	1|1s|1|2ons|1z|1nt|=a confié|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0as|0ez|0iez|2ions|2âmes|2ât|2èrent|2ée|2ées|2és		Elle a	confié	une lettre à son mari	.	She entrusted her husband with a letter.	10564203 lbdx 316758
+v	fournir		fornecer, dar	to supply, to provide, to put in	1s|1s|1t|1ssons|1ssez|1ssent|=a fourni|1ssait|0a	1e|1es|0ai|0aient|0ait|0ent|0ez|0ons|0ont|1ssaient|1ssais|1ssant|1sse|1ssiez|1ssions|2îmes|2ît		Il leur	fournit	de la nourriture	.	He provided them with food.	4711281 sacredceltic 302541
+v	accueillir		acolher, cumprimentar	to welcome, to accommodate, to host	2e|2es|2e|2ons|2ez|2ent|=a accueilli|2ait|2era	2aient|2ais|2ant|2erai|2eraient|2erait|2eras|2erez|2eriez|2erons|2eront|1e|1es|0ent|1s|1t|2ît		Où que vous alliez, vous serez bien	accueillis		.	Wherever you may go, you'll be welcomed.	1077997 Anthony 38088
+v	rigoler		rir, brincar	to laugh, to especially laugh out loud, to joke	1|1s|1|2ons|1z|1nt|=a rigolé|2ait|0a	2a|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0as|0ez|0ont|2iez|2ions|2èrent		Essaie de ne pas	rigoler		.	Try not to laugh.	5680689 Yemana 5675415
+v	développer		desenvolver, revelar	to develop, to deploy, to unfold	1|1s|1|2ons|1z|1nt|=a développé|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0ez|0ont|2ât|2èrent|2ée|2ées|2és		Il a	développé	sa propre théorie	.	He developed his own theory.	4711022 sacredceltic 298582
+v	réserver		reservar, guardar	to reserve, to make a reservation, to put aside	1|1s|1|2ons|1z|1nt|=a réservé|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0ait|0iez|0ont|2iez|2ions|2ât|2èrent|2ée|2ées|2és		J'ai	réservé	pour ce soir	.	I have a reservation for tonight.	11461374 Aiji 243328
+v	abattre		abater, derrubar, matar	to shoot dead, to cut down, to destroy	3s|3s|3|2ons|2ez|2ent|=a abattu|2ait|1a	2aient|2ais|2ant|2e|2es|2iez|2ions|2irent|2is|2it|1ai|1aient|1ais|1ait|1as|0z|1iez|1ons|1ont|2ue|2ues|2us		Beaucoup d'arbres ont été	abattus		.	Many trees were cut down.	15142 sacredceltic 3658424
+v	guérir		curar	to cure, to heal, to recover	1s|1s|1t|1ssons|1ssez|1ssent|=a guéri|1ssait|0a	1e|1es|0ai|0ais|0ait|0as|0ez|0ons|0ont|1ssaient|1ssais|1ssant|1sse|1sses|1ssiez|2ît		La blessure n'est pas encore	guérie		.	The wound is not yet healed.	1347299 sacredceltic 267352
+v	priver		privar	to deprive	1|1s|1|2ons|1z|1nt|=a privé|2ait|0a	2a|2ai|2aient|2ais|2ant|2asse|0ai|0aient|0ais|0ait|0as|0iez|2iez|2ions|2ât|2èrent|2ée|2ées|2és		L'accident le	priva	de la vue	.	The accident deprived him of his sight.	1147665 Wittydev 47151
+*	fr-a2-adverbios-1	A2	adverbios	Quando, como e quanto
+d	complètement		completamente, totalmente	completely				J'ai	complètement	perdu la face	.	I have lost face completely.	135399 nimfeo 31752
+d	simplement		simplesmente, apenas, com simplicidade	simply				Pourrais-tu l'expliquer plus	simplement		?	Could you explain it more simply?	5576624 Aiji 4651858
+d	absolument		absolutamente, totalmente, com certeza	absolutely, totally, at all costs				Ceci n'a	absolument	aucun sens	.	This makes absolutely no sense.	7771202 Aiji 3050815
+d	doucement		devagar, suavemente	gently, softly, quietly				Il a frappé	doucement	à la porte	.	He quietly knocked at the door.	1466578 ahtapot 300545
+d	debout		verticalmente, em pé	standing, stood up, awake				Nous nous sommes tous mis	debout		.	All of us stood up.	4550381 sacredceltic 248328
+d	probablement		provavelmente	probably				C'était	probablement	de ma faute	.	It was probably my fault.	5959380 Aiji 3824729
+d	environ		aproximadamente, cerca de	about, close to				Combien as-tu d'argent	environ		?	About how much money do you have?	6837762 GB3 6837028
+d	dedans		aí dentro, ali dentro	towards the inside, inwardly				Nous pouvons nous cacher là-	dedans		.	We can hide in here.	4466569 sacredceltic 4463167
+d	finalement		finalmente	finally, eventually, last				J'ai	finalement	obtenu le poste	!	I finally got a job.	479177 sacredceltic 30231
+d	là-dedans		lá dentro, aí dentro	inside there, in this affair, with this
+d	justement		justamente	precisely, exactly, actually				C'est	justement	ça, le plaisir	!	That's the fun of it.	9971279 Rovo 9971294
+d	certainement		com certeza	certainly, probably				J'ai	certainement	eu beaucoup de chance	.	I certainly have had great luck.	5659994 Scorpionvenin14 5659969
+d	immédiatement		imediatamente	immediately				J'ai	immédiatement	pensé à vous	.	I immediately thought of you.	4550647 sacredceltic 2361030
+d	cependant		no entanto, entretanto, enquanto isso	however, nevertheless, meanwhile					Cependant,	je pourrais me tromper	.	However, I could be mistaken.	7967348 Aiji 7627793
+d	désormais		de agora em diante, daqui em diante	henceforth, from now on				On ne parle que le français	désormais		.	From now on, we'll only speak French.	2323652 felix63 2323659
+d	notamment		principalmente	especially, in particular, notably
+d	parfaitement		perfeitamente	perfectly				Je crois qu'ils se correspondent	parfaitement		.	I believe they're a perfect match.	1679176 sacredceltic 1676720
+d	là-haut		lá em cima	up there
+d	rapidement		rapidamente, depressa, superficialmente	speedily, quickly				Il nous faut le faire	rapidement		.	We must do it quickly.	3679049 sacredceltic 3678650
+d	apparemment		aparentemente, pelo visto	apparently					Apparemment	le bus est en retard	.	Apparently, the bus is late.	495197 Bruno 498010
+d	marre		basta	enough				J'en ai plus que	marre		.	I have more than enough.	6384736 Scorpionvenin14 6387079
+d	sérieusement		seriamente, sério	seriously				Ne le prends pas aussi	sérieusement		!	Don't take it so seriously.	331050 hortusdei 507748
+d	directement		diretamente	directly				Puis-je faire le numéro	directement		?	Can I dial direct?	129421 Julien_PDC 278248
+d	évidemment		evidentemente, claro	of course, evidently					Évidemment,	il va pleuvoir demain	.	Evidently, it's going to rain tomorrow.	792126 melospawn 38330
+d	autrement		de outro modo, senão, caso contrário	differently, in another way				Désormais, je vois la vie	autrement		.	I see life differently now.	8540 sacredceltic 241689
+d	au-dessus		acima	above
+d	heureusement		felizmente	luckily, fortunately, happily					Heureusement,	le temps était au beau	.	Luckily, the weather was good.	919111 sacredceltic 6029608
+d	totalement		totalmente	totally				Je n'en suis pas	totalement	convaincue	.	I'm not totally convinced of that.	6936937 Aiji 2540490
+d	malheureusement		infelizmente	unfortunately, sadly					Malheureusement,	personne ne nous le dit	.	Unfortunately, no one told us.	8458315 sacredceltic 5263527
+d	franchement		sinceramente, abertamente	really, downright, frankly				Je veux que vous parliez	franchement		.	I want you to speak frankly.	2043461 sacredceltic 2042945
+*	fr-a2-casa-1	A2	casa	A casa por dentro
+s	boîte	f la	caixa, boate, balada	box, tin, can	0s			Je n'ai pas de	boîte		.	I don't have a box.	6167112 Aiji 259926
+s	cuisine	f la	cozinha	kitchen, culinary art, cuisine	0s			Reste en dehors de ma	cuisine		!	Stay out of my kitchen.	4550841 sacredceltic 2891868
+s	bain	m le	banho	bath	0s			Je prends un	bain	par jour	.	I bathe once a day.	678984 sysko 523958
+s	bar	m le	bar, balcão	bar, bass	0s			Je me suis assis au	bar		.	I sat at the bar.	6843711 Aiji 5852485
+s	bouteille	f la	garrafa	bottle, alcohol, experience	0s			Où est la	bouteille	de vin	?	Where is the bottle of wine?	7001881 felix63 7003107
+s	poche	f la	bolso	pocket, pouch	0s			Mon téléphone est dans ma	poche		.	My phone is in my pocket.	10971281 lbdx 10147191
+s	salon	m le	salão	living room, show, exhibition	0s			Nous nous sommes reposés dans le	salon		.	We relaxed in the living room.	5531810 guyniv 5531776
+s	coupe	f la	taça, corte	cup, haircut, cut	0s				Coupe	le papier en deux moitiés	.	Cut the paper in half.	4958914 franlexcois 4964949
+s	caisse	f la	caixa	box, crate, checkout	0s			Le chat est dans la	caisse		.	The cat is in the box.	1838901 sacredceltic 1837850
+s	chaise	f la	cadeira, assento	chair, seat	0s			Je suis tombé de ma	chaise		.	I fell off the chair.	5959586 MarieAnne 5958201
+s	couverture	f la	cobertor, coberta, capa	blanket, cover, covering	0s			Disposez-vous d'assez de	couvertures		?	Do you have enough blankets?	1099539 sacredceltic 1096511
+*	fr-a2-ferramentas-1	A2	ferramentas	Ferramentas e máquinas
+s	match	m le	partida	match, game	0s			Nous sommes prêts pour le	match		.	We're ready for the game.	6843708 Aiji 3824469
+s	arbre	m l'	árvore	axle, drive shaft	0s			Le conducteur ivre a endommagé un	arbre		.	The drunk driver damaged a tree.	1679041 sacredceltic 1677819
+s	machine	f la	máquina	machine, device, engine	0s			Il a fait réparer la vieille	machine		.	He had the old machine fixed.	131997 hirymnak 296124
+s	appareil	m l'	aparelho, máquina, sistema	apparatus, device, telephone	0s			Cet	appareil	ne fonctionne pas	.	This device doesn't work.	8761514 felix63 7958459
+s	arrêt	m l'	parada, sentença	stopping, checking, stop	0s			Ceci est un	arrêt	de bus	.	This is a bus stop.	3696916 gege_veggie 3698146
+s	caméra	f la	câmera	video camera	0s			Dirigez la	caméra	vers ce groupe	.	Aim the video camera at that group.	1102078 sacredceltic 680135
+s	couteau	m le	faca, peixe navalha	knife, razor clam	0x			Je n'ai pas de	couteau		.	I don't have a knife.	3258545 nimfeo 3258546
+s	bus	m le	ônibus	bus	0			J'ai mangé dans le	bus		.	I ate on the bus.	1850286 sacredceltic 1847830
+s	ordinateur	m l'	computador	computer, computing device	0s			Je n'ai pas d'	ordinateur		.	I don't have a computer.	1774387 sacredceltic 1773405
+s	moteur	m le	motor	motor, engine, mover	0s			Il a laissé le	moteur	tourner	.	He left the motor running.	3483022 Lulantis 289392
+s	transport	m le	transporte	transport	0s			Nous ne disposons d'aucun moyen de	transport		.	We have no means of transportation.	4561874 sacredceltic 2641587
+s	internet	m l'	internet	Internet	0s			Je ne peux pas me connecter à	internet		.	I can't connect to the Internet.	11778513 lbdx 680571
+*	fr-a2-v-maos-1	A2	v-maos	Verbos: usar as mãos
+v	charger		carregar	to load, to charge	1|1s|1|1ons|1z|1nt|=a chargé|1ait|0a	1a|1ai|1aient|1ais|1ant|0ai|0aient|0ais|0ait|0as|0ez|0ons|0ont|1ât|2iez|2ions|2èrent|2ée|2ées|2és		Vous pouvez	charger	votre téléphone là-bas	.	You can charge your phone over there.	10700547 lbdx 10706582
+v	arranger		arranjar, arrumar	to arrange, to repair, to fix	1|1s|1|1ons|1z|1nt|=a arrangé|1ait|0a	1a|1ai|1aient|1ais|1ant|0ai|0aient|0ais|0ait|0as|0ez|0ions|0ons|0ont|1ât|2iez|2ions|2èrent|2ée|2ées|2és		J'espère qu'on peut	arranger	ça	.	I hope we can fix that.	6573074 Micsmithel 6033355
+v	installer		instalar	to install, to place, to settle	1|1s|1|2ons|1z|1nt|=a installé|2ait|0a	2a|2ai|2aient|2ais|2ant|2asse|0ai|0aient|0ais|0ait|0as|0ez|0ions|0ons|0ont|2iez|2ions|2âmes|2ât|2èrent|2ée|2ées|2és		Je veux faire	installer	le téléphone	.	I want to have a telephone installed.	499564 sacredceltic 279332
+v	placer		colocar, pôr	to place, to seat	1|1s|1|3çons|1z|1nt|=a placé|3çait|0a	@86		Je fus	placé		.	I was ushered to my seat.	964491 sacredceltic 258307
+v	marquer		marcar, assinalar	to mark, to mark down, to score	1|1s|1|2ons|1z|1nt|=a marqué|2ait|0a	@80		Je veux	marquer	plus de buts	.	I want to score more goals.	12198500 lbdx 5193561
+v	emporter		levar, arrancar	to take away, to take, to blow away	1|1s|1|2ons|1z|1nt|=a emporté|2ait|0a	@48		Tu ne l'	emporteras	pas au paradis	.	You can't take it with you.	1041376 sacredceltic 1040745
+v	attirer		atrair	to attract, to lure, to entice	1|1s|1|2ons|1z|1nt|=a attiré|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0ez|0iez|0ons|0ont|2iez|2ions|2ât|2èrent|2ée|2ées|2és		Il a cherché à	attirer	son attention	.	He tried to attract her attention.	1521787 sacredceltic 302771
+v	laver		lavar	to wash, to wash oneself	1|1s|1|2ons|1z|1nt|=a lavé|2ait|0a	2a|2ai|2aient|2ais|2ant|2asse|0ai|0ais|0ait|0as|0ez|0ions|0ons|0ont|2ions|2èrent|2ée|2ées|2és		Je l'ai vu	laver	la voiture	.	I saw him wash the car.	130003 Aiji 283828
+v	taper		bater, golpear, digitar	to hit, to beat, to slap	1|1s|1|2ons|1z|1nt|=a tapé|2ait|0a	2a|2ai|2aient|2ais|2ant|2as|0ai|0aient|0ais|0ait|0as|0ez|0iez|0ont|2iez|2âmes|2èrent|2ée|2ées|2és			Tape	-le avec un bâton	.	Hit it with a stick.	11294649 lbdx 6029438
+v	déposer		depor, depositar	to put down, to lay down, to drop off	1|1s|1|2ons|1z|1nt|=a déposé|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0as|0ez|0ions|0ons|0ont|2iez|2ions|2âmes|2ât|2èrent|2ée|2ées|2és		Je veux	déposer	de l'argent	.	I want to deposit some money.	135520 nimfeo 324789
+v	serrer		apertar, guardar, arrumar	to squeeze, to tighten, to shake	1|1s|1|2ons|1z|1nt|=a serré|2ait|0a	@99		Je veux vous	serrer	la main	.	I want to shake your hand.	2470631 sacredceltic 2033200
+v	fonctionner		funcionar	to function, to work	1|1s|1|2ons|1z|1nt|=a fonctionné|2ait|0a	2a|2aient|2ais|2ant|2assent|0aient|0ait|0ont|2ât		Cela	fonctionne	-t-il pour vous	?	Does that work for you?	3816456 sacredceltic 3731988
+v	nettoyer		limpar	to clean, to wipe clean	3ie|3ies|3ie|2ons|1z|3ient|=a nettoyé|2ait|3iera	3ierai|3ieraient|3ierais|3ierait|3ieras|3ierez|3ierons|2a|2ai|2aient|2ais|2ant|2iez|2ât|2èrent|2ée|2ées|2és		J'ai fait	nettoyer	ma chambre	.	I had my room cleaned.	466462 mamat 319607
+v	éteindre		extinguir, apagar, dissipar	to turn off, to put out, to extinguish	3s|3s|3t|4gnons|4gnez|4gnent|=a éteint|4gnait|1a	4gnaient|4gnais|4gnant|4gne|4gnes|4gnions|4gnirent|4gnis|4gnit|4gnît|1ai|1aient|1ais|1ait|1as|0z|1ons|1ont|3te|3tes|3ts		Comment est-ce que j'	éteins	ça	?	How do I turn this off?	3684397 AlgideAmygdale 3680897
+v	enfermer		trancar, fechar	to lock up, to lock in, to imprison	1|1s|1|2ons|1z|1nt|=a enfermé|2ait|0a	@97		Je suis	enfermé	hors de ma chambre	.	I'm locked out of my room.	8755983 Aiji 7740244
+v	coller		colar, grudar	to stick, to glue, to place	1|1s|1|2ons|1z|1nt|=a collé|2ait|0a	2a|2ai|2aient|2ais|2ant|2as|0ai|0ais|0ait|0as|0ez|0ont|2iez|2ions|2èrent|2ée|2ées|2és		N'utilise pas trop de	colle		.	Don't use too much glue.	6670642 GB3 6670637
+v	rechercher		buscar, escavar	to search for, to seek, to search again	1|1s|1|2ons|1z|1nt|=a recherché|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0ais|0ait|0ions|0ons|0ont|2iez|2ions|2ée|2ées|2és		Ne	recherchez	-vous pas de travail	?	Aren't you looking for work?	8089124 sacredceltic 6102546
+v	allumer		acender, ligar	to turn on, to light, to set alight	1|1s|1|2ons|1z|1nt|=a allumé|2ait|0a	@100		Nous avons réussi à	allumer	un feu	.	We managed to light a fire.	7883158 Aiji 7678383
+v	coincer		prender, emperrar	to wedge, to jam, to corner	1|1s|1|3çons|1z|1nt|=a coincé|3çait|0a	0ai|0ais|0ait|0iez|0ons|0ont|2iez|2èrent|2ée|2ées|2és|3ça|3çaient|3çais|3çant		Il était	coincé	dans un boulot sans perspective	.	He was trapped in a dead-end job.	11225355 lbdx 505172
+v	appuyer		apertar, apoiar	to press, to push, to support	3ie|3ies|3ie|2ons|1z|3ient|=a appuyé|2ait|3iera	3ierai|3ieraient|3ierais|3ierait|3ieras|3ierez|3ierons|3ieront|2a|2ai|2aient|2ais|2ant|2iez|2âmes|2ât|2èrent|2ée|2ées|2és		Tous ses amis ont	appuyé	son projet	.	All his friends backed his plan.	4873062 sacredceltic 287732
+v	écraser		esmagar, derrotar	to squash, to mash, to crush	1|1s|1|2ons|1z|1nt|=a écrasé|2ait|0a	@19		Si le plafond tombait, il serait	écrasé		.	If the ceiling fell, he would be crushed.	7982973 Aiji 278778
+v	presser		apertar, pressionar, apressar	to squeeze, to squash, to urge	1|1s|1|2ons|1z|1nt|=a pressé|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ait|0ont|2iez|2ions|2ât|2èrent|2és		Est-ce que vous êtes	pressé		?	Are you in a hurry?	9283 TRANG 19736
+v	attacher		prender, atar	to affix, to bind, to attach	1|1s|1|2ons|1z|1nt|=a attaché|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0ais|0ait|0as|0ez|0ions|0ont|2iez|2ions|2ât|2èrent|2ée|2ées|2és		Je suis toujours	attaché	à ce vélo	.	I am still attached to this bicycle.	3642501 sacredceltic 255632
+v	accrocher		pendurar, engatar	to hook, to hook up, to pick up	1|1s|1|2ons|1z|1nt|=a accroché|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0ez|0iez|0ont|2iez|2ions|2ât|2èrent|2ée|2ées|2és		Il s'	accrocha	à son travail	.	He stuck to his job.	139810 hortusdei 297056
+v	saisir		agarrar, entender	to take hold of, to grab, to grasp mentally	1s|1s|1t|1ssons|1ssez|1ssent|=a saisi|1ssait|0a	1e|1es|0ai|0ais|0ait|0as|0ent|0ez|0ions|0ons|0ont|1ssaient|1ssais|1ssant|1sse|1sses|1ssiez|1ssions|2ît		Elle le	saisit	par la main	.	She grabbed him by the hand.	1341623 sacredceltic 887165
+v	fixer		cravar, encarar	to fix, to fasten, to arrange	1|1s|1|2ons|1z|1nt|=a fixé|2ait|0a	@9		Il me	fixa	et ne dit rien	.	He stared at me and said nothing.	132355 nimfeo 298075
+v	ranger		arrumar, ordenar	to put away, to put aside, to order	1|1s|1|1ons|1z|1nt|=a rangé|1ait|0a	1a|1ai|1aient|1ais|1ant|0ai|0ais|0ait|0as|0ez|0ons|0ont|1âmes|1ât|2ions|2èrent|2ée|2ées|2és		Peux-tu	ranger	la vaisselle dans l'armoire	?	Will you put the dishes away in the cupboard?	575142 sacredceltic 244968
+v	bloquer		bloquear	to block, to barricade, to impede	1|1s|1|2ons|1z|1nt|=a bloqué|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0ais|0ait|0ont|2iez|2ât|2èrent|2ée|2ées|2és		Un arbre tombé	bloquait	le passage	.	A fallen tree blocked the path.	828724 sacredceltic 279591
+v	endormir		adormecer, dormir	to put to sleep	3s|3s|3t|2ons|2ez|2ent|=a endormi|2ait|0a	2aient|2ais|2ant|2e|2es|1ons|0ai|0aient|0ais|0ait|0ent|0ez|0ions|0ont|1s|1sse|1t|2îmes|2ît		L'ennuyeuse conférence du professeur m'a	endormi		.	The professor's boring lecture put me to sleep.	11124409 Aiji 19023
+v	balancer		balançar	to toss, to throw away, to denounce	1|1s|1|3çons|1z|1nt|=a balancé|3çait|0a	0ai|0aient|0ais|0ait|0as|0ez|0iez|0ont|2iez|2ions|2èrent|2ée|2ées|2és|3ça|3çai|3çaient|3çais|3çant			Balancez	votre bras d'avant en arrière	.	Swing your arm back and forth.	10727116 Micsmithel 326605
+v	fouiller		revistar, escavar, buscar	to search, to frisk, to go into	1|1s|1|2ons|1z|1nt|=a fouillé|2ait|0a	2a|2ai|2aient|2ais|2ant|2asse|0ai|0ais|0ait|0as|0ons|0ont|2iez|2èrent|2ée|2ées|2és		Nous disposons d'un mandat pour	fouiller	votre propriété	.	We have a warrant to search your property.	4142113 sacredceltic 3730248
+v	planter		plantar	to plant, to drive in, to pitch	1|1s|1|2ons|1z|1nt|=a planté|2ait|0a	@94		J'ai	planté	un arbre	.	I planted a tree.	5263518 martin9 5263914
+v	mordre		morder, atacar metais	to bite, to encroach	2s|2s|2|2ons|2ez|2ent|=a mordu|2ait|1a	2aient|2ais|2ant|2e|2es|2ions|2irent|2is|2issent|2it|1ai|1aient|1ais|1ait|1as|0z|1ont|2ue|2ues|2us|2ît		On dirait que le chien	mord		.	I guess the dog bites.	432349 qdii 432347
+*	fr-a2-tempo-1	A2	tempo	Tempo
+s	époque	f l'	época, idade	time, epoch	0s			J'étais nouveau à l'	époque		.	I was new at that time.	8382600 Aiji 7972169
+s	siècle	m le	século	century	0s			Cet arbre a plus d'un	siècle		.	This tree is more than a century old.	1488021 arnxy20 1488012
+s	avenir	m l'	futuro	future	0s			Je m'inquiète pour mon	avenir		.	I worry about my future.	4275660 mariezou 4275666
+s	saison	f la	temporada, estação	season	0s			C'est la	saison	sèche, ici	.	It's the dry season here.	3797733 sacredceltic 61651
+s	présent	m le	presente	now, present moment, present tense	0s			Je pense que c'est un	présent		.	I think it is a gift.	4244640 mouche 2294034
+s	anniversaire	m l'	aniversário	birthday, anniversary	0s			Je l'ai eu pour mon	anniversaire		.	I got it for my birthday.	11813473 lbdx 2329616
+s	dimanche	m le	domingo	Sunday	0s			Nous ne travaillons jamais le	dimanche		.	We never work on Sunday.	1171931 sacredceltic 22774
+s	vacance	f la	férias (no plural)	holidays, vacation, vacancy	0s			Nous avons passé de bonnes	vacances		.	We had a lovely holiday.	11108037 Aiji 11110091
+s	date	f la	data	date	0s			Je me suis trompé de	date		.	I got the date wrong.	10187810 felix63 10469714
+s	samedi	m le	sábado	Saturday	0s			Vas-tu à l'école le	samedi		?	Do you have school on Saturdays?	633780 qdii 279528
+s	période	f la	período	period, in interval of time, era	0s			De quelle	période	est ce tableau	?	What period is this painting from?	3655621 sacredceltic 681714
+s	mai	m le	maio	May	0s			Son anniversaire est le cinq	mai		.	His birthday is May 5th.	641295 bojnin 556605
+s	mars	m le	março	March	0				Mars	est le troisième mois de l'année	.	March is the third month of the year.	5068892 martin9 2140607
+s	vitesse	f la	velocidade, rapidez	speed, gear	0s			Il conduisait la voiture à pleine	vitesse		.	He was driving the car at full speed.	343188 Corvus 300785
+s	septembre	m le	setembro	September	0s			L'école commence en	septembre	en Europe	.	School starts in September in Europe.	376705 TRANG 30030
+s	midi	m le	meio-dia	noon, midday, south	0s			Je l'ai rencontré vers	midi		.	I met him about noon.	237251 hortusdei 284880
+s	juin	m le	junho	June	0s			Nous recevons beaucoup de pluie en	juin		.	We have a lot of rain in June.	1348515 sacredceltic 247562
+s	hiver	m l'	inverno	winter	0s			Nous avons eu un	hiver	difficile	.	We had a difficult winter.	7063957 Aiji 5077360
+s	naissance	f la	nascimento	birth, invention	0s			Quelle est ta date de	naissance		?	What's your date of birth?	844084 RaspaKrusto 3730767
+s	vendredi	m le	sexta-feira	Friday	0s			L'accident a eu lieu	vendredi		.	The accident occurred on Friday.	12145 engone 47106
+s	lundi	m le	segunda-feira	Monday	0s			Le	lundi	je ne travaille pas	.	I don't work on Mondays.	605444 qdii 605463
+s	juillet	m le	julho	July	0s			Je commencerai à travailler le premier	juillet		.	I will start working on July first.	10113 dominiko 72380
+s	lendemain	m le	dia seguinte	day after, next day	0s			Les deux généraux se rencontrèrent de nouveau le	lendemain		.	The two generals met again the next day.	1083057 sacredceltic 807399
+s	octobre	m l'	outubro	October	0s			Nous l'avons fait le 20	octobre		.	We did that on October 20th.	7355703 tras 7316777
+s	avril	m l'	abril	April, having 30 days	0s			Il aura dix ans en	avril	prochain	.	He will be ten next April.	6919718 Rockaround 290001
+s	août	m l'	agosto	August	0s			Il est revenu en	août	dernier	.	He came back last August.	130884 Micsmithel 289927
+s	janvier	m le	janeiro	January	0s			Je l'ai rencontré en	janvier		.	I met him in January.	1016303 sacredceltic 641118
+s	enfance	f l'	infância	childhood	0s			Ici, j'ai vécu mon	enfance		.	Here is where I spent my childhood.	11963918 Fenrir 11963922
+s	novembre	m le	novembro	November	0s
+s	noël	m le	natal	Christmas, Christmas carol, A Christmas gift	0s				Noël	approche, n'est-ce pas	?	Christmas is soon, isn't it?	1340402 sacredceltic 387466
+*	fr-a2-como-e-3	A2	como-e	Descrever 3
+a	court		curto, breve	short	@1			Je connais un chemin plus	court		.	I know a shorter route.	3345739 sacredceltic 2375836
+a	pur		puro	pure	@1			L'air est	pur	dans le coin	.	The air is pure around here.	181187 Romira 61357
+a	international		internacional	international	@3			Le problème de la drogue est	international		.	The drug problem is international.	571274 sacredceltic 322288
+a	ridicule		ridículo	ridiculous	@0			Le faire aurait été	ridicule		.	Doing that would've been ridiculous.	12232878 Aiji 5851132
+a	nu		nu, despido	naked, nude	@1			Les enfants nageaient tout	nus		.	The children were swimming in the nude.	11923338 lbdx 4690652
+a	frais		fresco	fresh, cool, recent	2îche|0|2îches			Il y faisait beau et	frais		.	It was nice and cool there.	1339563 sacredceltic 325803
+a	réel		verdadeiro, verídico	real	@5			Comment ceci peut-il être	réel		?	How can this be real?	6926799 Aiji 5004171
+a	sacré		sacro, sagrado	sacred, holy, hell of a	@1			La vie humaine est	sacrée		.	Human life is sacred.	3392287 sacredceltic 3391915
+a	responsable		responsável	responsible	@0			Je me sens quelque peu	responsable		.	I feel a little responsible.	2415980 sacredceltic 2325970
+a	faible		débil, fraco	weak, low, small	@0			En fait, le risque est	faible		.	The risk is actually low.	10948343 lbdx 10936345
+a	sexuel		sexual	sexual	@5
+a	honnête		honesto, fiel, moralista	honest, decent, acceptable	@0			Il est difficile d'être	honnête		.	It's hard to be honest.	8027056 Aiji 6704027
+a	saint		santo, sagrado	saintly, holy	@1			Je ne suis pas un	saint		.	I'm no saint.	1932570 sacredceltic 1932075
+a	méchant		malvado, maligno, mau	mean, unkind, bad	@1			Tu es un homme si	méchant		.	You're such a mean man.	5616279 Aiji 792401
+a	léger		leve, ligeiro	light, slight	@8			J'ai pris un repas	léger		.	I ate a light lunch.	488006 Goofy 257167
+a	dingue		doido	mad, crazy, incredible	@0			Le monde est un endroit	dingue		.	The world is a crazy place.	4472727 sacredceltic 4471282
+a	utile		útil	useful	@0			Je pensais que ça pourrait être	utile		.	I thought it might be useful.	2137683 sacredceltic 1961347
+a	profond		profundo	deep, profound, rural	@1			La blessure est-elle très	profonde		?	Is the wound very deep?	4245013 mouche 2509431
+a	privé		privado	private	@1			Puis-je vous voir en	privé		?	May I see you in private?	6560449 Aiji 3821388
+a	rare		raro, escasso	rare	@0			Je pense que c'est très	rare		.	I think this is very rare.	7060910 Aiji 5216768
+a	particulier		especial	particular, peculiar	@8			Je n'accuse personne en	particulier		.	I'm not accusing anyone in particular.	12327419 lbdx 5366065
+a	charmant		charmoso	charming	@1			Elle n'est pas moins	charmante	que sa sœur	.	She is no less charming than her sister.	134326 sacredceltic 313922
+a	puissant		poderoso, potente	powerful, mighty	@1			Il est riche et	puissant		.	He's rich and powerful.	1804306 sacredceltic 1804034
+a	coupable		culpado	guilty, culpable, responsible	@0			Je m'en suis senti	coupable		.	I felt guilty about it.	2306080 sacredceltic 2304843
+a	superbe		soberbo	superb, excellent, haughty	@0			Vous avez fait un	superbe	travail	.	You've done a superb job.	11156117 lbdx 3354515
+a	sec		seco	dry, dried, lean	=sèche|0s|=sèches			C'est la saison	sèche,	ici	.	It's the dry season here.	3797733 sacredceltic 61651
+a	suivant		seguinte, próximo	next, following	@1			L'homme entra dans la pièce	suivante		.	The man entered the next room.	1422545 sacredceltic 45383
+*	fr-a2-atos-2	A2	atos	Atividades 2
+s	sexe	m le	sexo, transa	sex, sex organ	0s			Certains poissons sont capables de changer de	sexe		.	Some fish are able to change their gender.	570082 sacredceltic 560498
+s	toilette	f la	banheiro (no plural)	routine of grooming, cleaning, toilet	0s			Nous n'avons pas de papier	toilette		.	We don't have any toilet paper.	11730736 lbdx 9981841
+s	effort	m l'	esforço, pressão	effort	0s			C'était un	effort	d'équipe	.	It was a team effort.	6936850 Aiji 5008763
+s	métier	m le	profissão, ofício, arte	job, profession, skill	0s			Je ne voulais pas ce	métier		.	I didn't want that job.	5270619 BabyAzerty 2011753
+s	culture	f la	cultura	culture, farming, cultivation	0s			Ce médecin est un homme de	culture		.	This doctor is a man of culture.	458883 sacredceltic 843952
+s	procès	m le	processo	trial, lawsuit	0			La vérité éclata finalement à son	procès		.	The truth finally came out at his trial.	486609 sacredceltic 286381
+s	sport	m le	esporte, desporto	sport	0s			Le	sport	ne m'intéresse pas	.	I don't care for sports.	6578654 Kenji75018 254031
+s	arrivée	f l'	chegada	arrival	0s			Tu es	arrivée	juste à temps	.	You arrived just in time.	10346595 Aiji 2262797
+s	geste	m le	gesto	gesture, move, motion	0s			Je voulais juste faire un	geste		.	I just wanted to make a gesture.	5666556 Scorpionvenin14 5666380
+s	carrière	f la	carreira, pedreira	career, quarry, racecourse	0s			Je dois penser à ma	carrière		.	I have my career to think of.	12003767 lbdx 2359973
+s	violence	f la	violência	violence, act of violence	0s			Nous devons nous débarrasser de la	violence		.	We must do away with violence.	1225751 sacredceltic 321219
+s	costume	m le	terno, roupa	task, outfit	0s			Vos chaussures ne vont pas avec ce	costume		.	Your shoes don't go with that outfit.	439046 franzmimm 1166440
+s	vente	f la	venda	sale	0s			Elle a mis sa maison en	vente		.	She has put her house up for sale.	134202 sacredceltic 312855
+s	élection	f l'	eleição	election	0s			As-tu voté à la dernière	élection		?	Did you vote in the last election?	1927348 sacredceltic 1925370
+s	formation	f la	formação, treinamento, capacitação	education, training, formation	0s			Quelle sorte de	formation	as-tu reçue	?	What kind of training have you had?	958397 sacredceltic 954566
+s	production	f la	produção	production	0s			La	production	est faible	.	Production is low.	4548409 sacredceltic 4495152
+s	traitement	m le	tratamento	treatment, processing	0s			Quel type de	traitement	recevrai-je	?	What kind of treatment will I get?	4963724 franlexcois 36624
+s	leçon	f la	aula, ensinamento, lição	lesson	0s			Nous avons six	leçons	par jour	.	We have six lessons a day.	753273 Sushiman 27433
+s	bataille	f la	batalha, golpe	battle, war	0s			Es-tu prêt pour la	bataille		?	Are you ready for the battle?	8628481 Julien_PDC 10490812
+s	développement	m le	desenvolvimento	development	0s			Tenez-moi au courant de tout nouveau	développement		.	Keep me apprised of any further developments.	806111 sacredceltic 695164
+s	aventure	f l'	aventura	adventure, venture, affair	0s			J'aimerais partir à l'	aventure	avec toi	.	I'd love to go on an adventure with you.	4604683 franlexcois 4603849
+s	protection	f la	proteção	protection	0s			Je suis responsable de sa	protection		.	I am responsible for her protection.	787939 melospawn 249996
+s	analyse	f l'	análise	analysis	0s			Je veux que tu	analyses	ceci	.	I want you to analyze this.	5945683 Aiji 2012693
+*	fr-a2-comunicacao-2	A2	comunicacao	Comunicação 2
+s	cinéma	m le	cinema, filme	cinema, filmmaking	0s			Pourquoi ne pas aller au	cinéma		?	Why not go to the movies?	499535 sacredceltic 26477
+s	spectacle	m le	espetáculo, show	show, spectacle, sight	0s			Je suis venu voir le	spectacle		.	I came to see the show.	10809053 Aiji 2300262
+s	mensonge	m le	mentira	lie, falsehood	0s			Je savais que c'était un	mensonge		.	I knew it was a lie.	3602601 sacredceltic 3590849
+s	marque	f la	marca	brand, mark	0s			Quelle	marque	de cigarettes fumez-vous	?	What brand of cigarettes do you smoke?	3245402 sacredceltic 2270121
+s	discours	m le	discurso, fala	speech, address	0			J'avais un	discours	de prêt	.	I had a speech ready.	2429270 sacredceltic 2331632
+s	conversation	f la	conversação	conversation	0s			Un nouveau sujet arriva dans la	conversation		.	A new topic came up in conversation.	1182290 rene1596 269245
+s	félicitation	f la	parabéns	congratulation	0s				Félicitations	pour votre victoire	.	Congratulations on your victory.	11538588 Aiji 3818801
+s	texte	m le	texto, letra	text, lines, SMS	0s			Ce	texte	est difficile à lire	.	This text is hard to read.	6545576 Aiji 1079079
+s	chapeau	m le	chapéu	hat, introductory text, lead of an article	0x			Il ne porte pas de	chapeau		.	He has no hat on.	1902610 sacredceltic 2042278
+s	examen	m l'	exame, prova	exam, test, examination	0s			Comment s'est passé l'	examen		?	How did the exam go?	128086 sacredceltic 263436
+s	chaîne	f la	corrente, canal de TV	channel, chain, hi-fi	0s			Puis-je changer de	chaîne		?	Can I change the channel?	4784977 sacredceltic 40189
+s	danse	f la	dança	dance	0s			Lève-toi et	danse	avec nous	.	Get up and dance with us.	8382585 Aiji 8030141
+s	cri	m le	grito	cry, shout	0s			Un	cri	s'éleva de la foule	.	A cry arose from the crowd.	1215061 sacredceltic 237751
+s	émission	f l'	programa, emissão	programme, show, emission	0s			Quelle	émission	as-tu regardée hier	?	Which program did you watch yesterday?	640077 Micsmithel 69394
+s	vidéo	f la	vídeo	video	0s			Les jeux-	vidéos	sont mauvais pour vous	.	Video games are bad for you.	7862076 Aiji 1201047
+s	matière	f la	matéria	subject, material, matter	0s			L'histoire est ma	matière	préférée	.	History is my favorite subject.	12263417 lbdx 12263369
+s	stop	m le	stop, pare	stop sign, brake lights, stop lights	0s			J'ai dit	stop		.	I said stop.	4681907 sacredceltic 3360546
+s	signal	m le	sinal	signal	1ux			Il nous a donné le	signal	pour commencer	.	He gave us the signal to begin.	132196 sacredceltic 297361
+s	concert	m le	concerto	concert	0s			Je suis allé à un	concert		.	I went to a concert.	11540342 Aiji 1887955
+s	document	m le	documento, ato, auto	document, file	0s			Je vous ai dit de signer le	document		.	I told you to sign the document.	2398074 sacredceltic 2396145
+s	crédit	m le	crédito	credit, course credit	0s			Puis-je utiliser ma carte de	crédit		?	Can I use my credit card?	940987 sacredceltic 269805
+s	dessin	m le	desenho	drawing, design	0s			Elle a posé pour un	dessin		.	She posed for a drawing.	12016492 lbdx 312964
+*	fr-a2-geral-2	A2	geral	Mistura 2
+s	don	m le	doação, dom	gift, talent, donation	0s			La musique est un	don	de Dieu	.	Music is a gift from God.	1551240 sacredceltic 1551289
+s	tableau	m le	pintura, quadro, tabela	painting, writing board, chart	0x			Le	tableau	ne sera pas vendu	.	The painting won't be sold.	3655641 sacredceltic 3107245
+s	unité	f l'	unidade, união	unit, unity, ones	0s			L'idée maîtresse de son discours était l'	unité		.	The main idea in his speech was unity.	1083231 sacredceltic 807333
+s	connaissance	f la	conhecimento, conhecido	knowledge, acquaintance	0s			Il a de bonnes	connaissances	en français	.	He has a good knowledge of French.	131344 Micsmithel 292621
+s	camion	m le	caminhão	lorry, truck	0s			Je me trouverai dans le	camion		.	I'll be in the truck.	2053707 sacredceltic 1890871
+s	taxi	m le	táxi	taxi, taxi driver, helicopter	0s			Elle est montée dans un	taxi		.	She got in the taxi.	134033 sacredceltic 311542
+s	perte	f la	perda, prejuízo	loss, ruin, undoing	0s			Je suis désolé pour votre	perte		.	I'm sorry about your loss.	5317012 Aiji 2544676
+s	nourriture	f la	alimento, comida	food, nourishment	0s			Nous fûmes à court de	nourriture		.	We ran out of food.	1314691 sacredceltic 268809
+s	fer	m le	ferro	iron, horseshoe, steel tip	0s			Tu as laissé le	fer	allumé	.	You left the iron on.	7793349 Aiji 2423828
+s	événement	m l'	acontecimento	event	0s			Cet	événement	l'a rendu célèbre	.	The event made him famous.	1404383 serpico 1104707
+s	trésor	m le	tesouro	treasure	0s			Pourquoi ne pas enterrer le	trésor	ici	?	Why don't we bury the treasure here?	11813547 lbdx 7989538
+s	somme	m le	soma, importância	sum, total, nap	0s			Fais un petit	somme		!	Take a nap.	4625991 sacredceltic 2250041
+s	millier	m le	milhar	thousand	0s			Des	milliers	de gens étaient présents	.	Thousands of people were there.	947109 sacredceltic 24497
+s	secteur	m le	setor	sector, area, vicinity	0s			N'allez pas dans ce	secteur		.	Don't go into that area.	11474240 Aiji 67949
+s	version	f la	versão	event, translation	0s			As-tu vu la	version	non approuvée	?	Have you seen the uncensored version?	1623632 sacredceltic 1620963
+s	fusil	m le	fuzil, espingarda	rifle, gun	0s			Pose le	fusil	sur la table	.	Toss the gun onto the table.	941996 sacredceltic 941997
+s	vache	f la	vaca	cow	0s			Notre	vache	ne nous donne pas de lait	.	Our cow doesn't give us any milk.	10755 Apex 65570
+s	assurance	f l'	seguro, confiança, segurança	insurance, self-confidence, assurance	0s			Puis-je faire jouer mon	assurance	maladie	?	Can I use my medical insurance?	1101079 sysko 27890
+s	chemise	f la	camisa	shirt, folder, chemise	0s			Il me faut changer de	chemise		.	I need to change my shirt.	2584679 sacredceltic 2387580
+s	fiancé	m le	noivo	fiancé	0s			Il est	fiancé	à ma sœur	.	He is engaged to my sister.	497287 sacredceltic 497284
+s	queue	f la	cauda, rabo, fila	tail, queue, line	0s			Il faut que vous fassiez la	queue		.	You have to wait in line.	401369 qdii 401361
+*	fr-a2-v-fala-2	A2	v-fala	Verbos: falar 2
+v	déclarer		declarar, declinar	to declare, to declare oneself, to state that	1|1s|1|2ons|1z|1nt|=a déclaré|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0ais|0ait|0iez|0ions|0ons|0ont|2iez|2ions|2ât|2èrent|2ée|2ées|2és		Je n'ai rien à	déclarer		.	I have nothing to declare.	14668 Archibald 436683
+v	nommer		chamar, denominar	to name, to call, to nominate	1|1s|1|2ons|1z|1nt|=a nommé|2ait|0a	@101		Comment	nomme	-t-on cet oiseau	?	What do you call this bird?	555287 sacredceltic 57816
+v	indiquer		apontar, assinalar	to show, to indicate, to point to	1|1s|1|2ons|1z|1nt|=a indiqué|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0as|0ez|0iez|0ons|2iez|2ions|2ât|2èrent|2ée|2ées|2és		Pouvez-vous m'	indiquer	le chemin	?	Can you show me the way?	746307 Cocorico 3328114
+v	renvoyer		devolver, mandar de volta, adiar	to send back, to resend, to retransmit	3ie|3ies|3ie|2ons|1z|3ient|=a renvoyé|2ait|4erra	4errai|4erraient|4errais|4errait|4erras|4errez|4errions|4errons|4erront|2a|2ai|2aient|2ais|2ant|2iez|2ions|2ât|2èrent|2ée|2ées|2és		Ne me	renvoyez	pas chez moi, je vous en prie	!	Don't send me home, please.	2401988 sacredceltic 2396006
+v	admettre		admitir, concordar	to admit, to accept	3s|3s|3|2ons|2ez|2ent|=a admis|2ait|1a	2aient|2ais|2ant|2e|2es|2iez|2ions|1ai|1aient|1ais|1ait|1as|0z|1iez|1ons|1ont|5irent|5ise|5ises|5it|5ît		J'	admets	que je suis fatigué	.	I admit that I'm tired.	7793336 Aiji 4756799
+v	accuser		acusar, delatar	to accuse, to find fault with, to acknowledge receipt of something	1|1s|1|2ons|1z|1nt|=a accusé|2ait|0a	2a|2ai|2aient|2ais|2ant|0aient|0ais|0ait|0ez|0iez|0ions|0ons|0ont|2iez|2ions|2ât|2èrent|2ée|2ées|2és		Il a été	accusé	de vol	.	He was accused of theft.	2217833 sacredceltic 292330
+v	téléphoner		telefonar, ligar	to call, to ring	1|1s|1|2ons|1z|1nt|=a téléphoné|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0as|0ez|0iez|0ons|0ont|2iez|2ions|2ât|2és		Je veux	téléphoner	à mon oncle	.	I want to call my uncle.	11113935 Aiji 8924410
+v	interroger		interrogar	to question, to interrogate	1|1s|1|1ons|1z|1nt|=a interrogé|1ait|0a	@89		La police t'a déjà	interrogé		?	Have the police questioned you yet?	11247758 lbdx 3142909
+v	condamner		condenar	to sentence, to punish, to condemn	1|1s|1|2ons|1z|1nt|=a condamné|2ait|0a	@51		L'accusé a été	condamné	à mort	.	The accused was sentenced to death.	134740 nimfeo 317896
+v	exprimer		exprimir, espremer	to express, to express oneself	1|1s|1|2ons|1z|1nt|=a exprimé|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0ais|0ait|0as|0ez|0ont|2iez|2ions|2ât|2èrent|2ée|2ées|2és		Il ne savait pas comment s'	exprimer		.	He didn't know how to express himself.	588995 sacredceltic 296113
+v	supplier		suplicar	to implore, to beseech	1|1s|1|2ons|1z|1nt|=a supplié|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0as|0ez|0iez|0ont|2ât|2ée|2és		Je vous	supplie	de m'aider	.	I beg you to help me.	1784056 sacredceltic 1779892
+v	enregistrer		gravar, registrar	to record for later replay, to use, to tape a movie	1|1s|1|2ons|1z|1nt|=a enregistré|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0ait|0as|0ez|0ons|0ont|2iez|2ions|2ée|2ées|2és		Je pense qu'	enregistrer	est important	.	I think that recording is important.	862283 sacredceltic 752192
+v	insister		insistir	to insist, to emphasize	1|1s|1|2ons|1z|1nt|=a insisté|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0aient|0ais|0ait|0as|0ons|2iez|2ions|2ât|2èrent		Je le ferai, si vous	insistez		.	I'll do it, if you insist.	9075 sacredceltic 18010
+v	trahir		trair	to betray, to give away, to reveal	1s|1s|1t|1ssons|1ssez|1ssent|=a trahi|1ssait|0a	1e|1es|0ai|0aient|0ais|0ait|0as|0ent|0ez|0iez|0ons|0ont|1ssaient|1ssais|1ssant|1sse|1ssiez|1ssions		Comment as-tu pu nous	trahir		?	How could you betray us?	10966499 lbdx 10291222
+v	prétendre		afirmar, alegar, pretender	to claim, to allege, to expect	2s|2s|2|2ons|2ez|2ent|=a prétendu|2ait|1a	2aient|2ais|2ant|2e|2iez|2ions|2irent|2is|2issent|2it|1ai|1aient|1ais|1ait|1as|1ont|2ue|2ues|2us|2ît		Je n'ai jamais	prétendu	être parfait	.	I never claimed I was perfect.	11229496 lbdx 5642762
+v	contacter		contactar	to contact	1|1s|1|2ons|1z|1nt|=a contacté|2ait|0a	2a|2ais|2ant|0ai|0aient|0ais|0ait|0as|0ez|0ons|0ont|2iez|2ions|2ée|2ées|2és		Je vous	contacterai	quand je le pourrai	.	I'll contact you when I can.	8403243 Aiji 2543682
+v	adresser		enviar, mandar	to direct, to address	1|1s|1|2ons|1z|1nt|=a adressé|2ait|0a	2a|2ai|2aient|2ais|2ant|2assent|0ai|0aient|0ais|0ait|0as|0ez|0ons|0ont|2iez|2ions|2âmes|2ât|2èrent|2ée|2ées|2és		À qui est	adressée	la lettre	?	Who's the letter addressed to?	7790951 Aiji 7046364
+v	saluer		cumprimentar, saudar	to greet, to salute, to wave to	1|1s|1|2ons|1z|1nt|=a salué|2ait|0a	@100		Elle m'a	salué	de la main	.	She waved her hand to me.	4775464 sacredceltic 314218
+v	informer		informar, noticiar	to inform, to enlighten	1|1s|1|2ons|1z|1nt|=a informé|2ait|0a	2a|2ai|2aient|2ais|2ant|0ai|0ais|0as|0ez|0ons|0ont|2iez|2ions|2èrent|2ée|2ées|2és		Je n'en étais pas	informé		.	I wasn't informed of this.	2590259 sacredceltic 2544948
+*	fr-a2-pessoas-2	A2	pessoas	Gente e profissões 2
+s	officier	m l'	oficial	officer	0s			Il est	officier	de l'armée	.	He is an army officer.	1087594 sacredceltic 304636
+s	voisin	m le	vizinho, vizinha	neighbour, neighbor	0s			C'est l'un de mes	voisins		.	He is one of my neighbors.	458182 sacredceltic 460639
+s	monstre	m le	monstro	monster, hideous person, fiend	0s			Je ne suis pas un	monstre		.	I'm not a monster.	1848528 sacredceltic 1839534
+s	voleur	m le	ladrão	robber, thief	0s			Je sais qui est le	voleur		.	I know who the thief is.	7816992 Aiji 2376495
+s	artiste	mf l'	artista	artist	0s			Tu es un très bon	artiste		.	You're a very good artist.	6904952 Rockaround 2713323
+s	personnage	m le	personagem, pessoa	character, person	0s			Elle a totalement changé son	personnage		.	She has totally changed her character.	4766119 sacredceltic 310997
+s	élève	mf l'	aluno, aluna	schoolchild, pupil, schoolboy	0s			Deux mille	élèves	fréquentent l'école	.	There are 2,000 students in the school.	915953 sacredceltic 48952
+s	commandant	m le	comandante	commander, major	0s			Ils commençaient à perdre foi en leur	commandant		.	They were beginning to lose faith in their commander.	1056619 sacredceltic 802701
+s	journaliste	mf le/la	jornalista	journalist, reporter, anchor	0s			Vous êtes un bon	journaliste		.	You're a good journalist.	4102966 Scorpionvenin14 4275683
+s	allemand	m l'	alemão	German	0s
+s	démon	m le	demônio	demon, daemon	0s
+s	propriétaire	mf le/la	proprietário	owner, property owner, landlord	0s			Je suis le	propriétaire	de la maison	.	I'm the owner of the house.	10748818 lbdx 10748801
+s	chasse	f la	caça, caçada	hunt, hunting	0s			Disposez-vous d'un permis de	chasse		?	Do you have a hunting license?	1554126 sacredceltic 1553518
+s	prêtre	m le	sacerdote, clérigo	priest	0s			Mon frère est devenu	prêtre		.	My brother has become a priest.	650588 U2FS 649936
+s	champion	m le	campeão	champion	0s			C'est un	champion	du monde en puissance	.	He is a potential world champion.	132733 sacredceltic 300263
+s	sorcier	m le	bruxo, feiticeiro	sorcerer, magician	0s			C'est un puissant	sorcier		.	He's a powerful sorcerer.	1791442 sacredceltic 1790818
+s	juif	m le	judeu	Jew	0s
+s	maire	m le	prefeito, administrador de aldeia	mayor	0s			Ils l'ont choisie pour être	maire		.	They elected her to be the mayor.	779560 GeeZ 680792
+s	policier	m le	policial, polícia	policeman, police officer, police movie	0s			Le	policier	a poursuivi le voleur	.	The policeman chased the thief.	11226762 lbdx 48467
+s	collègue	mf le/la	colega	colleague	0s			J'ai beaucoup de	collègues		.	I have many colleagues.	9780111 rat 9550208
+s	assassin	m l'	assassino	assassin, other murderer	0s			L'	assassin	étouffa sa victime avec un oreiller	.	The assassin smothered his victim with a pillow.	801674 sacredceltic 718427
+s	génie	m le	gênio	genius, engineering, genie	0s			C'est peut-être un	génie		.	He may be a genius.	132997 Aiji 301760
+s	invité	m l'	convidado, hóspede	guest	0s			J'ai loué la chambre d'	invités		.	I rented out the guest bedroom.	2404214 sacredceltic 2404149
+s	citoyen	m le	cidadão	citizen	0s			Je suis un	citoyen	du monde	.	I'm a citizen of the world.	942454 sacredceltic 1313351
+s	partenaire	mf le/la	parceiro, companheiro	partner	0s			J'ai un	partenaire	en affaires	.	I have a business partner.	2565552 sacredceltic 2358671
+s	employé	m l'	empregado, assalariado	employee, nonmanagerial worker	0s			Je suis un de tes	employés		.	I'm one of your employees.	6926605 Aiji 5858817
+s	candidat	m le	candidato	candidate	0s			Ils devaient trouver le meilleur	candidat	possible	.	They had to find the strongest candidate possible.	1684355 belgavox 802659
+s	secrétaire	mf le/la	secretário	secretary, writing desk, secretaire	0s			C'est le	secrétaire	particulier du patron	.	He is the boss's private secretary.	132504 Aiji 299010
+s	infirmier	m l'	enfermeiro, enfermeira	nurse	0s			Je suis l'	infirmier	de nuit	.	I'm the night shift nurse.	9950813 Micsmithel 9969753
+s	rat	m le	ratazana	rat, sweetheart, scrooge	0s			Il y a beaucoup de	rats		.	There are a lot of rats.	6473239 Aiji 4189486
+s	prof	mf le/la	professor	teacher, professor	0s			Qui est ton	prof	d'anglais	?	Who is your English teacher?	6716682 Aiji 237726
+*	fr-a2-pensamento-2	A2	pensamento	Ideias 2
+s	souci	m le	cuidado, problema	worry, concern, problem	0s			Plus d'argent, plus de	soucis		.	More money means more problems.	1550342 martin9 7968282
+s	science	f la	ciência	science	0s			Êtes-vous le professeur de	sciences		?	Are you the science teacher?	6461214 Aiji 4013117
+s	foi	f la	crença, fé	Faith	0s			C'est un homme de	foi		.	He is a man of faith.	4552202 sacredceltic 299800
+s	fonction	f la	função, cargo, emprego	function, role	0s			Autant que je sache, une telle	fonction	n'existe pas	.	As far as I know, such a function doesn't exist.	6736897 Aiji 2991084
+s	odeur	f l'	cheiro, hálito	smell, odour	0s			L'	odeur	ne me dérange pas	.	I don't mind the smell.	10624893 lbdx 6271839
+s	conscience	f la	consciência	conscience, consciousness	0s			Tu as quelque chose sur la	conscience		?	Do you have a guilty conscience?	5655445 Yemana 3825583
+s	élément	m l'	elemento, componente	element	0s			Vous n'êtes pas dans votre	élément,	ici	.	You don't fit in here.	2403253 sacredceltic 2402219
+s	talent	m le	talento	talent, gift	0s			Il fait bon usage de ses	talents		.	He makes good use of his talents.	333167 sysko 298722
+s	principe	m le	princípio, conceito	principle, beginning, start	0s			C'est contraire à mes	principes		.	That goes against my principles.	3469080 Lulantis 10551950
+s	fantôme	m le	fantasma	ghost	0s			J'ai vraiment vu un	fantôme		.	I actually saw a ghost.	3884509 sacredceltic 261766
+s	opinion	f l'	opinião	opinion	0s			Vous ai-je demandé votre	opinion		?	Did I ask your opinion?	3640017 sacredceltic 3636398
+s	modèle	m le	modelo	model, example, template	0s			Nous n'avons pas ce	modèle	en magasin	.	We don't have that model in stock.	11985064 lbdx 6980488
+s	vision	f la	visão	vision, sight	0s			Il est un homme de	vision		.	He is a man of vision.	132791 Julien_PDC 300629
+s	théorie	f la	teoria	theory	0s			La	théorie	n'est pas encore admise	.	The theory is not accepted yet.	4860330 sacredceltic 43493
+s	cible	f la	alvo	target, aim, goal	0s			Nous avons tous raté la	cible		.	We all missed the target.	6947500 Aiji 2545087
+s	empreinte	f l'	impressão, impressão digital	imprint	0s			Je ne vois aucune	empreinte	nulle part	.	I don't see any footprints anywhere.	2527756 sacredceltic 2323048
+s	méthode	f la	método	method, book, textbook	0s			C'est la meilleur	méthode		.	This is the best method.	7763251 Aiji 5346394
+s	possibilité	f la	possibilidade	possibility	0s			Je vois un monde de	possibilités		.	I see a world of possibilities.	8976920 Aiji 5649301
+s	repos	m le	repouso	rest, ease	0			Je pense avoir besoin de	repos		.	I think I need a rest.	5803165 Toynop 5588116
+*	fr-a2-como-e-4	A2	como-e	Descrever 4
+a	enceinte		grávida	pregnant	@0			Je croyais qu'elle était	enceinte		.	I thought she was pregnant.	3273247 nimfeo 7173793
+a	formidable		formidável	fantastic, tremendous, fearsome	@0			Tu es	formidable		.	You are fantastic.	7232882 Micsmithel 1255541
+a	supérieur		superior	superior, above, higher than	@1			Il appartient à la classe	supérieure		.	He belongs to the upper class.	818950 sacredceltic 299707
+a	nerveux		nervoso	nervous, anxious, nerve	@2			Je suis juste un peu	nerveux		.	I'm just a little nervous.	3184516 sacredceltic 2544743
+a	final		final	final, expressing purpose	@3			La décision	finale	appartient au président	.	The final decision rests with the president.	530836 nekouma 243962
+a	véritable		verdadeiro	veritable	@0			Il n'a aucun	véritable	ami	.	He has no real friends.	1922212 sacredceltic 1745659
+a	actuel		atual	current	@5			Je suis content de ma situation	actuelle		.	I'm content with my current position.	10965904 lbdx 6873007
+a	total		total	total	@3			Quel est le nombre	total	d'étudiants	?	What is the total number of students?	459942 sacredceltic 271836
+a	troisième		terceiro	third	@0			Je suis descendu au	troisième	arrêt	.	I got off at the third stop.	11772230 lbdx 8359830
+a	complet		completo, lotado, cheio	full, without room for more, complete	@25			Je suis désolé, ce vol est	complet		.	I'm sorry, that flight is full.	1011302 sacredceltic 735903
+a	joyeux		alegre, contente	joyful, happy	@2				Joyeuse	fête de la Saint-Patrick	!	Happy St. Patrick's Day!	9851168 Micsmithel 6783462
+a	double		duplo	double, two	@0			Il vous faudra payer le	double		.	You'll have to pay double.	2289310 sacredceltic 2270623
+a	précis		preciso, certo	specific, explicit, calculated	@6			Peux-tu être un peu plus	précis		?	Can you be a bit more specific?	8747843 marioo 6048843
+a	local		local	local	@3			Il fut transporté vers un hôpital	local		.	He was transported to a local hospital.	1612352 sacredceltic 1611205
+a	économique		econômico	economy, economic	@0			Cette voiture est très	économique	en essence	.	This car is very economical on gas.	791299 melospawn 58738
+a	lourd		pesado	heavy, annoying, drag	@1			Mon sac d'école est très	lourd		.	My book bag is very heavy.	2342912 nimfeo 689915
+a	portable		portátil	portable	@0			Je n'ai pas de	portable		.	I don't have a mobile.	7695909 Maxence 10697405
+a	médical		médico	medical	@3			J'aimerais passer un examen	médical		.	I'd like to have a medical examination.	11472330 Aiji 239081
+a	européen		europeu	European	@7			Tu as l'air	européen		.	You look European.	1459554 sacredceltic 954759
+a	mondial		mundial	global, worldwide	@3			La Première Guerre	mondiale	a commencé en 1914	.	The First World War began in 1914.	10974029 lbdx 10724777
+a	officiel		oficial	official	@5			Cette liste n'est pas	officielle		.	This list isn't official.	4857200 sacredceltic 7492824
+a	agréable		agradável, ameno	pleasurable, nice	@0			C'était	agréable	de parler avec vous	.	It was nice talking to you.	8377754 Aiji 1897730
+a	célèbre		famoso, célebre	famous	@0			Il est devenu un acteur	célèbre		.	He became a famous actor.	133475 Micsmithel 304453
+a	demi		meio, meia	half	@1			La pièce dure deux heures et	demie		.	The play lasts two and a half hours.	683224 Paiooooo 512912
+a	sombre		escuro, sombrio, melancólico	dark	@0			Il fait très	sombre	là-dedans	.	It's very dark in here.	5899407 Aiji 3733331
+a	professionnel		profissional	professional	@5			Est-ce ton opinion	professionnelle		?	Is that your professional opinion?	6363618 Aiji 4013957

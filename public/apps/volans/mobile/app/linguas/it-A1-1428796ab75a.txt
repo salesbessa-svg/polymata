@@ -1,0 +1,615 @@
+*	it-a1-ligacoes-1	A1	ligacoes	Palavras de ligação 1
+p	mi		me	me, to me, Used as ethical dative				Lei	mi	ha usata	.	You used me.	2577252 Guybrush88 2577245
+p	si		se	oneself, himself, each other				Nessuno	si	fida più di lui	.	No one trusts him anymore.	3035756 Guybrush88 2494134
+l	ma		mas	but, however, on the contrary				A me piacerebbe,	ma	non posso	.	I'd like to, but I can't.	7265605 Guybrush88 5738601
+l	da		de, por	from, at, to + -'s				Potrei andare a piedi	da	qui	.	I could walk from here.	3570898 Guybrush88 2308195
+p	ti		te, ti	you, accusative				Io	ti	ho fatto un favore	.	I did you a favor.	2010150 Guybrush88 1887162
+l	se		se	if, whether, oneself				Gli importa solo di	se	stesso	.	He only cares about himself.	7097061 Guybrush88 2199347
+p	ci		nos; lá, aí	us, ourselves, each other				Noi	ci	vedremo la settimana prossima	.	We'll see each other next week.	3643931 Guybrush88 2763238
+p	me		mim, me	me, Used as ethical dative, alternative form of mi				Anche a	me	piaceva l'Australia	.	I used to like Australia, too.	7373709 Guybrush88 7163838
+p	tutto		tudo, todo	all, everything, entirely					Tutto	quello che voglio sei tu	.	All I want is you.	852666 Guybrush88 324940
+p	te		você, ti	you, thee, accusative					Te	ne posso prendere di più	.	I can get you more.	4152622 Guybrush88 2300726
+l	quando		quando	when, since, since when				Tu	quando	sei arrivato a casa	?	When did you get home?	3636801 Guybrush88 70187
+p	ne		disso, dele	of this, of that, of them				Se	ne	vada da qui	.	Get away from here.	1539485 Guybrush88 62055
+e	oh		oh	oh					Oh,	mi dispiace così tanto	.	Oh, I'm so sorry.	6678723 Guybrush88 3447148
+p	quello		aquele, aquilo	that, those, that one				A me è piaciuto tutto	quello		.	I liked all of that.	4985730 Guybrush88 4980037
+e	ok		ok, tudo bem	OK					OK,	sei libero di andare a casa	.	OK, you're free to go home.	7222205 Guybrush88 6391749
+p	tutti		todos	all, everybody				Tu sei mancato a	tutti	noi	.	We all have missed you.	3594348 Guybrush88 32104
+l	perché		porque, por que	because, why, so					Perché	questo è il mio lavoro	?	Why is this my job?	8014779 Guybrush88 7306602
+e	beh		bem, então	well					Beh,	vale la pena di provare	.	Well, it's worth a try.	3866808 Guybrush88 3737539
+l	su		sobre	on, upon, up				Tutti gli occhi erano puntati	su	di lei	.	Everyone's eyes were fixed upon her.	1548524 Guybrush88 32244
+e	ehi		ei	hey					Ehi,	ho detto che mi dispiaceva	.	Hey, I said I was sorry.	6784380 Guybrush88 3575389
+p	niente		nada	nothing, no, any				Lui non ha	niente	da fare	.	He has nothing to do.	1306613 Guybrush88 294298
+*	it-a1-adverbios-1	A1	adverbios	Quando, como e quanto 1
+d	anche		também	also, too, even					Anche	tu lo riesci a fare	.	You can do it, too.	8629690 Guybrush88 3819148
+d	più		mais	more, comparative degree of molto, anymore				Te ne posso prendere di	più		.	I can get you more.	4152622 Guybrush88 2300726
+d	ora		agora, neste momento	now				Il mio braccio sta bene	ora		.	My arm is fine now.	7037686 Guybrush88 5953549
+d	mai		nunca	never, ever, always				Non faccio	mai	il mio letto	.	I never make my bed.	6712941 Guybrush88 588278
+d	allora		então	then, so, well				Io non la vedo da	allora		.	I haven't seen her since then.	5346685 Guybrush88 41741
+d	prima		antes	before, earlier, sooner				Io ho letto questo libro	prima		.	I've read this book before.	4281023 Guybrush88 6910016
+d	ancora		ainda, de novo	still, again, more				Io non ne ho	ancora	uno	.	I still don't have one.	4888644 Guybrush88 4888534
+d	così		assim, tão	so, like this, that				Non riesco a mangiare	così	tanto	.	I can't eat that much.	6536525 Guybrush88 6532189
+d	davvero		de verdade, realmente	really, in fact, certainly				Io amo	davvero	il mio lavoro	.	I really love my job.	7042452 Guybrush88 5364985
+d	quindi		portanto	therefore, hence, then				E	quindi		?	Then what?	1426846 Guybrush88 53035
+d	sempre		sempre	always, still				Io ho	sempre	voluto un cane	.	I always wanted a dog.	2748644 Guybrush88 2291856
+d	forse		talvez, incerteza	maybe, perhaps					Forse	ho bisogno di un avvocato	.	Maybe I need a lawyer.	3384948 Guybrush88 3384923
+d	vi		vocês	there, here					Vi	ho detto di restare qui	.	I told you to stay here.	2612138 Guybrush88 2612081
+d	proprio		mesmo, bem	really, quite, just				Non potevo	proprio	dire di no	.	I just couldn't say no.	2193311 hitori37 1887428
+d	fuori		fora	outside				Io voglio che tu vada	fuori		.	I want you to go outside.	4969920 Guybrush88 2033160
+d	adesso		agora	now				Il mio braccio sta bene	adesso		.	My arm is fine now.	7037687 Guybrush88 5953549
+d	meglio		melhor	better, best				So che posso fare di	meglio		.	I know I can do better.	6728385 Guybrush88 2375978
+d	già		já	already, yet, yes				Lui ha	già	detto di sì	.	He has already said yes.	1535632 Guybrush88 290307
+d	ecco		eis, aqui está	thing, here is, appearing beings					Ecco	quello che ho imparato	.	Here's what I learned.	5759313 Guybrush88 5759259
+d	ce		lá, ali	reinforcing particle, do				Lei	ce	l'ha un cane	?	Do you have a dog?	2523707 Guybrush88 1195261
+d	appena		logo que, assim que, apenas	just, recently, soon as				Ho	appena	perso il mio lavoro	.	I just lost my job.	2565160 Guybrush88 2372778
+d	dentro		dentro de, para dentro, adentro	inside, indoors, inwardly				Io farei meglio a tornare	dentro		.	I'd better get back inside.	2738363 Guybrush88 2544321
+d	insieme		juntos, junto	together, at the same time				Andiamo a scuola a piedi	insieme		.	We walk to school together.	6784559 Guybrush88 2543916
+d	subito		imediatamente, imediatamente depois	at once, immediately				Le porto	subito	il conto	.	I'll bring you the bill immediately.	4642 Pharamp 2420
+d	meno		menos	less, not, non-				Bevi	meno	e dormi di più	.	Drink less and sleep more.	1010890 Guybrush88 266120
+d	avanti		adiante, à frente	forward, ahead, before				Va'	avanti	e fa' quello che vuoi	.	Go ahead and do what you want.	9009726 Amiria 9009251
+d	comunque		de qualquer forma, em todo caso	anyway, but, anyhow				L'idea è stupida	comunque		.	The idea is stupid anyway.	3437685 Guybrush88 2711962
+d	abbastanza		bastante, suficientemente	enough, sufficiently, quite				Semplicemente non me ne frega	abbastanza		.	I just don't care enough.	2118937 Guybrush88 2118887
+d	nemmeno		nem	not even, not … either				Il re non leggerebbe	nemmeno	il messaggio	.	The king would not even read the message.	3673517 Guybrush88 807428
+d	quasi		quase	almost, nearly				Io ho	quasi	fatto un errore	.	I nearly made a mistake.	3487374 Guybrush88 67451
+*	it-a1-ligacoes-2	A1	ligacoes	Palavras de ligação 2
+p	qualcosa		algo, alguma coisa	something, anything				Ho bisogno di	qualcosa	da mangiare	.	I need something to eat.	5709515 Guybrush88 2064660
+p	altro		outro	other, another, other man				Lo dica in un	altro	modo	.	Say it in another way.	3618251 Guybrush88 41792
+p	cui		que, qual	whom, which, to whom				Questo è l'ufficio in	cui	lavora	.	This is the office in which he works.	756454 Guybrush88 508258
+p	li		os	them, the				Io non	li	conosco per niente	.	I don't know them at all.	3465902 Guybrush88 3383930
+l	dopo		após, depois de	after, later, next					Dopo	quello è andato a casa	.	After that, he went home.	3623710 Guybrush88 48096
+p	qualcuno		alguém	someone, somebody, anyone					Qualcuno	ci ha mandato un regalo	.	Someone sent us a gift.	6852060 Guybrush88 6846871
+p	voi		vocês, vós	you				Io ho fatto questo per	voi		.	I did this for you.	3485581 Guybrush88 939654
+l	senza		sem	without, -less, coxless				Tu vai avanti	senza	di me	.	You go on without me.	5370916 Guybrush88 1110467
+p	nessuno		nenhum, ninguém	no one, nobody, none					Nessuno	ti ha detto di parlare	.	Nobody told you to talk.	3540209 Guybrush88 3181238
+p	ogni		cada	each, every				Io vado al lavoro	ogni	giorno	.	I go to work every day.	3703878 Guybrush88 261838
+l	tra		entre, dentro de, em	between, among, in				È tutto finito	tra	di noi	.	It's all over between us.	1837290 Guybrush88 33580
+p	qualche		algum, alguma	some, any, about				Ti posso aiutare in	qualche	modo	?	Can I help you somehow?	5071164 Guybrush88 2833905
+p	tanto		tanto	so much, so many, much				Non riesco a mangiare così	tanto		.	I can't eat that much.	6536525 Guybrush88 6532189
+n	tre		três	three				Lui è morto	tre	anni fa	.	He died three years ago.	822062 Guybrush88 822043
+p	stesso		mesmo	same, equal, same person				Io riesco a fare lo	stesso		.	I can do the same.	6820072 Guybrush88 2300678
+p	nulla		nada	nothing, anything				Lui non ha	nulla	da fare	.	He has nothing to do.	1306611 Guybrush88 294298
+l	sotto		abaixo de, debaixo de, embaixo	under, beneath, below				L'ho nascosto	sotto	al mio letto	.	I hid it under my bed.	4158157 Guybrush88 1864530
+e	basta		basta, chega	enough				Possiamo andare a casa e	basta		?	Can we just go home?	3414439 Guybrush88 1886263
+e	ah		ah	ah
+e	okay		ok, tudo bem	okay				Proviamo a velocizzare le cose,	okay		?	Let's try to speed things up, okay?	2706194 Guybrush88 2007289
+e	eh		hein, né	eh, huh				Primo giorno di lavoro,	eh		?	First day on the job, huh?	8720818 Bethanielle 7132022
+l	secondo		segundo, de acordo com	according to, per, second				Ti potrei parlare per un	secondo		?	Could I talk to you a second?	5486147 Guybrush88 3181684
+*	it-a1-geral-1	A1	geral	Mistura 1
+s	volta	f la	vez	time, instance, turn	1e			Io mi sento solo a	volte		.	I get lonely at times.	2393530 Guybrush88 264116
+s	persona	f la	pessoa	person, pl people, body	1e			Lei che genere di	persona	è	?	What kind of person is she?	1331095 Guybrush88 1188696
+s	modo	m il	maneira, jeito	manner, way, style	1i			Io lo voglio a	modo	mio	.	I want it my way.	5868434 Guybrush88 5758189
+s	posto	m il	lugar	place, spot, seat	1i			Lui mi ha tenuto un	posto		.	He kept a seat for me.	1278600 Guybrush88 297668
+s	favore	m il	favor	favour, favor	1i			Io ti ho fatto un	favore		.	I did you a favor.	2010150 Guybrush88 1887162
+s	tipo	m il	tipo, cara	person, fellow, type	1i			Leggo tutti i	tipi	di libri	.	I read all kinds of books.	1204286 Guybrush88 253185
+s	mano	f la	mão	hand, help, support	1i			Io ho un libro in	mano		.	I have a book in my hand.	4430231 Guybrush88 258450
+s	soldo	m il	dinheiro	money, penny, cent	1i			Mi diede un po' di	soldi		.	He gave me some money.	1268724 Guybrush88 297476
+s	via	f la	rua, via	street, path, way	1e			Abbiamo preso la	via	più rapida	.	We took the quickest route.	4231527 Guybrush88 3312831
+s	ragione	f la	razão, motivo	right, reason, intellect	1i			In un certo senso ha	ragione		.	He is right in a sense.	350394 martin 288906
+s	forza	f la	força	force, strength	1e			Io non ho la sua	forza		.	I don't have your strength.	4843571 Guybrush88 2276062
+s	porta	f la	porta	door, gate, goal	1e			Ho chiuso a chiave la	porta		?	Did I lock the door?	2411159 Guybrush88 1552566
+s	occhio	m l'	olho	eye, hilum	1			Io mi feci controllare gli	occhi		.	I had my eyes checked.	2032191 Guybrush88 1887335
+s	paura	f la	medo, temor	fear, worry, anxiety	1e			Rideva per coprire la sua	paura		.	She laughed to cover her fear.	1677462 Guybrush88 309955
+s	amore	m l'	amor	love, sex, sex act	1i			Io voglio trovare l'	amore	vero	.	I want to find true love.	4466386 Guybrush88 2210329
+s	strada	f la	rua, caminho	road, way, street	1e			La	strada	è piena di auto	.	The street is full of cars.	622714 Guybrush88 44983
+s	macchina	f la	carro, máquina	car, motorcar, machine	1e			La	macchina	nuova è di lei	.	The new car is hers.	954941 riccioberto 46112
+s	terra	f la	terra	ground, soil, planet	1e			Il ristorante si trova al piano	terra		.	The restaurant is on the ground floor.	3770323 valealb 462900
+s	dollaro	m il	dólar	dollar	1i			L'ho venduta per dieci	dollari		.	I sold it for ten dollars.	481773 Pharamp 41929
+s	foto	f la	foto	photo, snap	0			Lei gli ha mostrato la	foto		.	She showed him the photo.	1326274 Guybrush88 607245
+s	sangue	m il	sangue	blood	1i			Io ho perso molto	sangue		.	I lost a lot of blood.	2822933 Guybrush88 2822925
+s	stanza	f la	quarto, cômodo	room, stanza	1e			La sua	stanza	è molto piccola	.	Her room is very small.	5694403 Guybrush88 1580056
+s	auto	f l'	carro, auto	auto, auto literary work	0			Questa fabbrica produce 500	auto	al giorno	.	This factory produces 500 automobiles a day.	1153085 Guybrush88 59309
+s	piede	m il	pé	foot	1i			Cosa ti è successo al	piede		?	What happened to your foot?	4286861 Guybrush88 3129518
+*	it-a1-como-e-1	A1	como-e	Descrever 1
+a	solo		só, apenas	alone, by oneself, only	@1			Non l'ho fatto da	solo		.	I didn't do it alone.	6133987 Guybrush88 2208390
+a	vero		verdadeiro, real	true, real, genuine	@1			È	vero	in un certo senso	.	It is true in a sense.	3973937 Guybrush88 42796
+a	nuovo		novo	new	@1			Mi piace il mio	nuovo	lavoro	.	I like my new job.	4751481 Guybrush88 1364642
+a	sicuro		seguro, certo, positivo	certain, sure, safe	@1			Quanto è	sicuro	il mio lavoro	?	How secure is my job?	5753560 Guybrush88 5753433
+a	giusto		certo, correto, justo	just, right	@1			Lui ha fatto la cosa	giusta		.	He did the right thing.	3000275 Guybrush88 1663858
+a	pronto		pronto	ready, prepared, willing	@1			Sei	pronto	per andare a letto	?	Are you ready for bed?	3898116 Guybrush88 2646649
+a	piccolo		pequeno	small, little, young	@1			La sua stanza è molto	piccola		.	Her room is very small.	5694403 Guybrush88 1580056
+a	primo		primeiro	first, initial, main	@1			Questo è il mio	primo	giorno	.	This is my first day.	6689954 Guybrush88 3424212
+a	ultimo		último	last, recent, current	@1			È stato l'	ultimo	a partire	.	He was the last to leave.	2896188 Guybrush88 1838092
+a	unico		só	only, sole, unique	@3			Ha visto morire il suo	unico	figlio	.	She had her only son die.	1275313 riccioberto 310104
+a	vecchio		velho	old, outworn, old-fashioned	@7			Il mio cane è molto	vecchio		.	My dog is very old.	6070544 Guybrush88 6068999
+a	bravo		bom no que faz, competente	good, skilful, well-behaved	@1			Lui non è	bravo	come avvocato	.	He is no good as a lawyer.	2565775 Guybrush88 303588
+a	serio		sério	serious, earnest	@7			Mi dica che non è	serio		.	Tell me you're not serious.	3267910 Guybrush88 3200441
+a	felice		feliz	happy, glad, blessed	@2			Lui non è per niente	felice		.	He isn't happy at all.	4073876 Guybrush88 290399
+a	importante		importante	important	@2			La musica è	importante	per me	.	Music is important to me.	4984431 Guybrush88 4983573
+a	strano		estranho, esquisito	strange, odd, whimsical	@1			Lui ha fatto un sogno	strano		.	He had a strange dream.	3116561 Guybrush88 303557
+a	diverso		diverso	different, diverse	@1			Lui è	diverso	da suo fratello	.	He differs from his brother.	2428112 Guybrush88 295673
+a	prossimo		próximo, seguinte	next, very near, near	@1			Spero di non essere il	prossimo		.	I hope I'm not next.	6668449 Guybrush88 6667004
+a	possibile		possível	possible	@2			Ho corso il più veloce	possibile		.	I ran as fast as possible.	4469464 Guybrush88 252189
+a	migliore		melhor	better, best	@10			Questo è il mio	migliore	amico	.	This is my best friend.	3750325 Guybrush88 3732604
+a	fantastico		fabuloso, fantástico, genial	fantastic, wonderful, fabulous	@3			La sua macchina nuova è	fantastica		.	His new car is wonderful.	934552 zhou24 466132
+a	forte		forte	strong, loud, stressed	@2			Lui è	forte	come un cavallo	.	He is strong as a horse.	1520025 Guybrush88 292079
+a	difficile		difícil	difficult, hard	@2			Io so che questo è	difficile		.	I know this is hard.	2023071 Guybrush88 1887502
+a	lungo		longo, comprido	long	@11			Io non starò qui a	lungo		.	I won't be here long.	2586431 Guybrush88 2547890
+a	stupido		idiota	stupid, daft	@1			Lo so che questo è	stupido		.	I know this is stupid.	4990006 Guybrush88 4977839
+a	alto		alto	high, tall, deep	@1			Lui è il ragazzo più	alto		.	He is the tallest boy.	2223982 Guybrush88 293827
+a	perfetto		perfeito	perfect	@1			La sua vita è così	perfetta		.	Your life is so perfect.	1155612 Guybrush88 1155610
+a	ottimo		ótimo	very good, very fine	@1			Tom è un	ottimo	amico	.	Tom is a very good friend.	2612196 Guybrush88 1025134
+a	pieno		cheio, pleno	full	@1			Ho un lavoro a tempo	pieno		.	I have a full-time job.	2822341 Guybrush88 2821597
+a	giovane		jovem	young, youthful	@2			Lui non è un po'	giovane		?	Isn't he a bit young?	4720713 Guybrush88 1981468
+a	divertente		divertido, engraçado	funny, amusing, whimsical	@2			Io l'ho trovata molto	divertente		.	I found her very amusing.	4395015 Guybrush88 311812
+*	it-a1-v-mente-1	A1	v-mente	Verbos: pensar
+v	pensare		pensar, achar	to think, to think about someone, to realize	3o|3i|2|3iamo|2te|2no|=ha pensato|2va|3erà	@0		Lui	pensa	che io la ami	.	He thinks I love her.	2415018 Guybrush88 1151900
+v	credere		crer, acreditar	to believe, to think	3o|3i|2|3iamo|2te|3ono|=ha creduto|2va|1à	2tti|2mmo|2ttero|2ste|2sti|3è|2vamo|2vano|2vate|2vi|2vo|1ai|1anno|0mo|0te|1ò|0bbe|0bbero|0i|0mmo|0ste|0sti|3a|3ano|3iate|2sse|2ssero|2ssi|2ssimo|3uta|3ute|3uti		Non	credere	a quello che dice	.	Don't believe what he says.	2993675 Guybrush88 286171
+v	trovare		achar, encontrar	to find, to think, to believe	3o|3i|2|3iamo|2te|2no|=ha trovato|2va|3erà	@0		Non riuscivo a	trovare	un lavoro	.	I couldn't find a job.	6867347 Guybrush88 6272880
+v	conoscere		conhecer	to know, to meet, to recognise	3o|3i|2|3iamo|2te|3ono|=ha conosciuto|2va|1à	@52		Io non	conosco	il mio QI	.	I don't know my IQ.	4887871 Guybrush88 4887821
+v	ricordare		recordar, lembrar	to remember, to recall, to remind	3o|3i|2|3iamo|2te|2no|=ha ricordato|2va|3erà	@0		Riesci a	ricordare	il suo nome	?	Can you remember his name?	1525099 Guybrush88 1465945
+v	controllare		verificar, averiguar	to check, to verify, to control	3o|3i|2|3iamo|2te|2no|=ha controllato|2va|3erà	@0		Io mi feci	controllare	gli occhi	.	I had my eyes checked.	2032191 Guybrush88 1887335
+v	scegliere		escolher	to choose	6lgo|3|2|3amo|2te|6lgono|=ha scelto|2va|1à	2mmo|2ste|2sti|6lse|6lsero|6lsi|2vamo|2vano|2vate|2vi|2vo|1ai|1anno|0mo|0te|0bbe|0bbero|0i|0mmo|0ste|0sti|3ate|6lga|6lgano|2sse|2ssero|2ssi|2ssimo|6lta|6lte|6lti		Io spero che loro ci	scelgano		.	I hope they choose us.	7040765 Guybrush88 5752009
+v	decidere		decidir	to decide, to make up one's mind, to fix	3o|3i|2|3iamo|2te|3ono|=ha deciso|2va|1à	@9		Io ho	deciso	di non andare	.	I decided not to go.	3418641 Guybrush88 241095
+v	intendere		entender, compreender, pretender	to understand, to grasp, to mean	3o|3i|2|3iamo|2te|3ono|=ha inteso|2va|1à	@13		Ho	inteso	quello che ho detto	.	I meant what I said.	2933552 Guybrush88 261757
+v	dimenticare		esquecer	to forget	3o|3hi|2|3hiamo|2te|2no|=ha dimenticato|2va|3herà	@4		Non	dimenticare	quello che ho detto	.	Don't forget what I said.	3749223 Guybrush88 3732532
+v	accettare		aceitar	to accept, to admit, to go along with	3o|3i|2|3iamo|2te|2no|=ha accettato|2va|3erà	@0		Non posso	accettare	il tuo regalo	.	I can't accept your gift.	387347 Pharamp 1872231
+v	imparare		aprender	to learn, to teach	3o|3i|2|3iamo|2te|2no|=ha imparato|2va|3erà	@0		Io l'ho	imparato	a scuola	.	I learned it in school.	4416019 Guybrush88 2377273
+v	risolvere		resolver	to solve, to resolve, to settle	3o|3i|2|3iamo|2te|3ono|=ha risolto|2va|1à	@43		Non riesco a	risolvere	questo problema	.	I can't solve this problem.	1633296 Guybrush88 56690
+*	it-a1-v-perceber-1	A1	v-perceber	Verbos: perceber
+v	vedere		ver	to see, to look at, to meet	3o|3i|2|3iamo|2te|3ono|=ha visto|2va|3rà	2mmo|2ste|2sti|=vide|=videro|=vidi|2vamo|2vano|2vate|2vi|2vo|3rai|3ranno|3remo|3rete|3rò|3rebbe|3rebbero|3rei|3remmo|3reste|3resti|3a|3ano|3iate|2sse|2ssero|2ssi|2ssimo|3uta|3ute|3uti|3uto		Io riesco a	vedere	la luce	.	I can see the light.	4358204 Guybrush88 323700
+v	sentire		ouvir, escutar, sentir	to hear, to feel, to smell	3o|2|3e|2amo|2te|3ono|=ha sentito|2va|1à	@12		Io mi	sento	male per lei	.	I feel bad for her.	2939625 Guybrush88 1637339
+v	sembrare		parecer	to seem, to look, to sound	3o|3i|2|3iamo|2te|2no|=è sembrato|2va|3erà	@0		Lei l'ha fatto	sembrare	facile	.	You made it look easy.	4118255 Guybrush88 4076842
+v	guardare		olhar, assistir, ver	to look at, to watch, to look	3o|3i|2|3iamo|2te|2no|=ha guardato|2va|3erà	@0		Io ho provato a non	guardare		.	I tried not to look.	2574864 Guybrush88 2548414
+v	ascoltare		escutar	to listen to, to obey, to auscultate	3o|3i|2|3iamo|2te|2no|=ha ascoltato|2va|3erà	@0		A me piace	ascoltare	la musica	.	I like listening to music.	2392093 Guybrush88 256342
+v	scoprire		descobrir	to discover, to find out, to uncover	3o|2|3e|2amo|2te|3ono|=ha scoperto|2va|1à	@25		Io devo solo	scoprire	il perché	.	I just need to find out why.	4353486 Guybrush88 3378951
+v	parere		parecer	to look, to seem	4io|3i|2|4iamo|2te|4iono|=è parso|2va|3rà	2mmo|2ste|2sti|3ve|3vero|3vi|2vamo|2vano|2vate|2vi|2vo|3rai|3ranno|3remo|3rete|3rò|3rebbe|3rebbero|3rei|3remmo|3reste|3resti|4ia|4iano|4iate|2sse|2ssero|2ssi|2ssimo|3sa|3se|3si			Pare	che lei ti odi	.	She seems to hate you.	1137497 Guybrush88 310281
+v	nascondere		esconder, encobrir	to hide, to conceal, to disguise	3o|3i|2|3iamo|2te|3ono|=ha nascosto|2va|1à	@44		Non si	nasconda	sotto il letto	.	Don't hide under the bed.	1309990 Guybrush88 354576
+v	presentare		apresentar	to present, to introduce	3o|3i|2|3iamo|2te|2no|=ha presentato|2va|3erà	@0		Lui mi ha	presentato	sua sorella	.	He introduced his sister to me.	2894514 Guybrush88 481624
+v	suonare		tocar, soar	to play, to ring, to sound	3o|3i|2|3iamo|2te|2no|=ha suonato|2va|3erà	@0		Ho sentito il mio telefono	suonare		.	I heard my phone ring.	4419472 Guybrush88 2360745
+v	notare		notar, reparar	to notice, to note	3o|3i|2|3iamo|2te|2no|=ha notato|2va|3erà	@0		Ha	notato	il suo vestito nuovo	?	Did you notice her new dress?	5005246 Guybrush88 309446
+*	it-a1-tempo-1	A1	tempo	Tempo
+s	anno	m l'	ano	year	1i			L'ho fatto l'	anno	scorso	.	I did it last year.	4888000 Guybrush88 4887822
+s	tempo	m il	tempo, clima	time, age, tempo	1i			Io ho bisogno di molto	tempo		.	I need lots of time.	2571156 Guybrush88 2387495
+s	giorno	m il	dia	day	1i			Mi dia un	giorno	o due	.	Give me a day or two.	4273107 Guybrush88 3151554
+s	momento	m il	momento	moment, momentum	1i			Ci dia un	momento,	per favore	.	Give us a moment, please.	4428346 Guybrush88 2645083
+s	settimana	f la	semana	week	1e			Ci si vede tra due	settimane		.	See you in two weeks.	2394540 Guybrush88 2394537
+s	minuto	m il	minuto	minute, moment	1i			A me serve solo un	minuto		.	I just need a minute.	2032182 Guybrush88 1887441
+s	mese	m il	mês	month	1i			Ci si vede tra tre	mesi		.	See you in three months.	6564018 Guybrush88 3822280
+s	sera	f la	noite	evening	1e			Di solito sei a casa la	sera		?	Are you usually home in the evenings?	8559507 Guybrush88 5937117
+s	notte	f la	noite	night	1i			Non riesco a guidare di	notte		.	I can't drive at night.	8165484 Guybrush88 7538534
+s	festa	f la	festa	holiday, feast, fair	1e			Che	festa	è stata ieri	?	What holiday was it yesterday?	8425449 Guybrush88 8385707
+s	attimo	m l'	momento, instante	moment, instant, bit	1i			Le ho chiesto di aspettare un	attimo		.	I asked her to wait a moment.	1629666 Guybrush88 411316
+s	giornata	f la	dia	day	1e			La	giornata	è iniziata molto bene	.	The day started very well.	2052702 Guybrush88 5739652
+s	futuro	m il	futuro	future, future tense	1i			Mi preoccupo per il mio	futuro		.	I worry about my future.	8731628 Guybrush88 4275666
+s	mattina	f la	manhã	morning	1e			Io vado a scuola ogni	mattina		.	I go to school every morning.	3693492 Guybrush88 2662147
+*	it-a1-v-ser-1	A1	v-ser	Verbos: ser e estar
+v	aspettare		esperar	to wait for, to await	3o|3i|2|3iamo|2te|2no|=ha aspettato|2va|3erà	@0		Io ho	aspettato	per molto tempo	.	I waited a long time.	2582651 Guybrush88 2547931
+v	bisognare		ser preciso, ser necessário	to it is necessary to, to one must, to be needed	3o|3i|2|3iamo|2te|2no|=è bisognato|2va|3erà	@0		Ho	bisogno	solo di un gatto	.	I need only one cat.	3050525 Guybrush88 1572800
+v	vivere		viver	to live, to be alive, to subsist	3o|3i|2|3iamo|2te|3ono|=ha vissuto|2va|3rà	@45		Ho un posto in cui	vivere		.	I have a place to live.	9233191 Guybrush88 9233168
+v	servire		servir, ser preciso	to be useful, to be necessary, to serve	3o|2|3e|2amo|2te|3ono|=ha servito|2va|1à	@12		Io voglio	servire	il mio paese	.	I want to serve my country.	5289143 Guybrush88 5193559
+v	tenere		ter, manter	to hold, to keep	3go|=tieni|=tiene|3iamo|2te|3gono|=ha tenuto|2va|4rrà	@20		Il mio lavoro mi	tiene	occupato	.	My work keeps me busy.	3362118 Guybrush88 2046721
+v	continuare		continuar	to continue, to keep on doing, to resume	3o|3i|2|3iamo|2te|2no|=ha continuato|2va|3erà	@0		Non posso	continuare	a fare questo	.	I can't keep doing this.	2927985 Guybrush88 953395
+v	mentire		mentir	to lie, to falsify, to fake	3o|2|3e|2amo|2te|3ono|=ha mentito|2va|1à	@12		Mi è stato chiesto di	mentire		.	I was asked to lie.	2565932 Guybrush88 2548847
+v	mancare		faltar, sentir falta	to be lacking, to be missing, to be absent	3o|3hi|2|3hiamo|2te|2no|=è mancato|2va|3herà	@4		Tu sei	mancato	a tutti noi	.	We all have missed you.	3594348 Guybrush88 32104
+v	importare		importar	to be important, to matter, to import	3o|3i|2|3iamo|2te|2no|=ha importato|2va|3erà	@0		Non	importa	quello che ha detto	.	It doesn't matter what he said.	3665777 Guybrush88 852236
+v	contare		contar, importar, ter valor	to count, to matter, to include	3o|3i|2|3iamo|2te|2no|=ha contato|2va|3erà	@0		Tu puoi	contare	su di noi	.	You can count on us.	4264258 Guybrush88 4264226
+v	riguardare		dizer respeito, rever, olhar de novo	to concern, to regard, to take care of	3o|3i|2|3iamo|2te|2no|=ha riguardato|2va|3erà	@0		Non sembrare così felice a	riguardo		.	Don't look so happy about it.	5073168 Guybrush88 2044694
+v	smettere		deixar, parar	to stop, to cease	3o|3i|2|3iamo|2te|3ono|=ha smesso|2va|1à	@18		È ora di	smettere	di aspettare	.	It's time to stop waiting.	5634016 Guybrush88 5077490
+v	interessare		interessar	to concern, to involve, to be interesting	3o|3i|2|3iamo|2te|2no|=ha interessato|2va|3erà	@0		Non lo so e non mi	interessa		.	I don't know, nor do I care.	2596754 Guybrush88 33482
+v	toccare		tocar, ser a vez de, caber a	to touch, to be entitled to, to be up to	3o|3hi|2|3hiamo|2te|2no|=ha toccato|2va|3herà	@4		Lei gli ha	toccato	la spalla	.	She touched him on the shoulder.	3291760 Guybrush88 887468
+v	esistere		existir	to exist, to be	3o|3i|2|3iamo|2te|3ono|=è esistito|2va|1à	@37		Credo che l'amore non	esista		.	I think love doesn't exist.	1927660 Shadd 1977843
+v	durare		durar	to last, to bear, to endure	3o|3i|2|3iamo|2te|2no|=ha durato|2va|3erà	@0		È stato divertente finché è	durato		.	It was fun while it lasted.	3808146 Guybrush88 1196944
+v	valere		valer	to be worth, to be valid, to apply	3go|3i|2|3iamo|2te|3gono|=ha valso|2va|4rrà	@53		Le vecchie regole non	valgono		.	The old rules don't apply.	3943937 Guybrush88 2276876
+v	meritare		merecer	to deserve, to merit, to be worth	3o|3i|2|3iamo|2te|2no|=ha meritato|2va|3erà	@0		Lo so che me lo	merito		.	I know I deserve this.	2439966 Guybrush88 2375984
+*	it-a1-v-ter-1	A1	v-ter	Verbos: dar e ter
+v	dovere		dever, ter de	to owe	=devo|=devi|=deve|4bbiamo|2te|=devono|=ha dovuto|2va|3rà	2tti|2mmo|2ttero|2ste|2sti|3é|2vamo|2vano|2vate|2vi|2vo|3rai|3ranno|3remo|3rete|3rò|3rebbe|3rebbero|3rei|3remmo|3reste|3resti|=debba|=debbano|4bbiate|2sse|2ssero|2ssi|2ssimo|3uta|3ute|3uti		Io gli	devo	il mio successo	.	I owe my success to him.	1307518 Guybrush88 246857
+v	dare		dar	to give, to yield, to bear	=do|2i|=dà|=diamo|2te|2nno|=ha dato|2va|1à	=dài|=dò|=demmo|=deste|=desti|=diede|=diedero|=diedi|2vamo|2vano|2vate|2vi|2vo|1ai|1anno|0mo|0te|1ò|0bbe|0bbero|0i|0mmo|0ste|0sti|=dia|=diano|=diate|=desse|=dessero|=dessi|=dessimo|2ta|2ti		Mi	dia	un giorno o due	.	Give me a day or two.	4273107 Guybrush88 3151554
+v	perdere		perder	to lose, to waste, to miss	3o|3i|2|3iamo|2te|3ono|=ha perso|2va|1à	2mmo|2ste|2sti|4se|4sero|4si|2vamo|2vano|2vate|2vi|2vo|1ai|1anno|0mo|0te|1ò|0bbe|0bbero|0i|0mmo|0ste|0sti|3a|3ano|3iate|2sse|2ssero|2ssi|2ssimo		Io non ho niente da	perdere		.	I have nothing to lose.	2950502 Guybrush88 971046
+v	pagare		pagar	to pay, to pay for, to compensate	3o|3hi|2|3hiamo|2te|2no|=ha pagato|2va|3herà	@4		Non c'è bisogno di	pagare		.	There's no need to pay.	6132049 Guybrush88 3821567
+v	rendere		tornar, render, dar lucro	to give back, to return, to render	3o|3i|2|3iamo|2te|3ono|=ha reso|2va|1à	@13		Lo shock ha	reso	Tom senza parole	.	The shock rendered Tom speechless.	7247971 Guybrush88 2959127
+v	ricevere		receber	to receive, to get, to accommodate	3o|3i|2|3iamo|2te|3ono|=ha ricevuto|2va|1à	@38		Io non ho	ricevuto	un invito	.	I didn't get an invitation.	5796105 Guybrush88 3439397
+v	offrire		oferecer	to offer, to treat	3o|2|3e|2amo|2te|3ono|=ha offerto|2va|1à	@25		Io ho così tanto da	offrire		.	I have so much to offer.	7031871 Guybrush88 3726355
+v	rubare		roubar	to steal, to commit a theft	3o|3i|2|3iamo|2te|2no|=ha rubato|2va|3erà	@0		Io non posso	rubare	per te	.	I can't steal for you.	2834228 Guybrush88 1954923
+v	vendere		vender	to sell	3o|3i|2|3iamo|2te|3ono|=ha venduto|2va|1à	@29			Vendere	macchine è il mio lavoro	.	Selling cars is my job.	830111 riccioberto 503055
+v	ottenere		obter, conseguir	to obtain, to achieve, to get	3go|5ieni|5iene|3iamo|2te|3gono|=ha ottenuto|2va|4rrà	@20		È stato piuttosto facile da	ottenere		.	It was easy to obtain.	5008794 Guybrush88 5008760
+v	fidare		confiar, entregar	to have faith, to entrust, to see affidare	3o|3i|2|3iamo|2te|2no|=ha fidato|2va|3erà	@0		Ti devi	fidare	di me su questo	.	You have to trust me on this.	6463982 Guybrush88 3178298
+v	arrabbiare		irritar	to get angry, to lose one's temper, to have rabies	3o|3|2|2mo|2te|2no|=ha arrabbiato|2va|3erà	@6		Io non mi	arrabbio	quasi mai	.	I almost never get angry.	7271888 Guybrush88 5938807
+*	it-a1-v-mudanca-1	A1	v-mudanca	Verbos: mudar
+v	stare		estar, ficar	to stay, to remain, to keep	3o|2i|2|3iamo|2te|2nno|=è stato|2va|1à	2mmo|1ono|2ste|3esti|3ette|3etti|2vamo|2vano|2vate|2vi|2vo|1ai|1anno|0mo|0te|1ò|0bbe|0bbero|0i|0mmo|0ste|0sti|3ia|3iano|3iate|3esse|3essero|3essi|3essimo|3este|2ta|2ti		Ho detto di	stare	indietro	!	I said stay back!	2560905 Guybrush88 2405896
+v	morire		morrer	to die	=muoio|=muori|=muore|2amo|2te|=muoiono|=è morto|2va|1à	2i|2mmo|1ono|2ste|2sti|3ì|2vamo|2vano|2vate|2vi|2vo|1ai|1anno|0mo|0te|1ò|0bbe|0bbero|0i|0mmo|0ste|0sti|2ate|=muoia|=muoiano|2sse|2ssero|2ssi|2ssimo|3ta|3te|3ti		Non vedo l'ora di	morire		.	I can't wait to die.	3796517 Guybrush88 3777844
+v	succedere		suceder, acontecer, substituir	to happen, to occur, to take the place	3o|3i|2|3iamo|2te|3ono|=è successo|2va|1à	2mmo|2ste|2sti|4sse|4ssero|2tti|2vamo|2vano|2vate|2vi|2vo|1ai|1anno|0mo|0te|1ò|0bbe|0bbero|0i|0mmo|0ste|0sti|3a|3ano|3iate|2sse|2ssero|2ssi|2ssimo		Io gli devo il mio	successo		.	I owe my success to him.	1307518 Guybrush88 246857
+v	finire		terminar, acabar	to finish, to end, to end up	2sco|2sci|2sce|2amo|2te|2scono|=ha finito|2va|1à	@5		Io devo	finire	il mio lavoro	.	I must finish my work.	3541416 Guybrush88 2387267
+v	iniziare		iniciar, começar	to begin, to set about, to join	3o|3|2|2mo|2te|2no|=ha iniziato|2va|3erà	@6		A che ora	inizia	la scuola	?	What time does school begin?	1021059 Guybrush88 21531
+v	rimanere		ficar	to remain, to stay, to be left	3go|3i|2|3iamo|2te|3gono|=è rimasto|2va|4rrà	@54			Rimasi	a casa tutto il giorno	.	I stayed home all day.	920319 Guybrush88 256094
+v	diventare		tornar-se	to become, to go	3o|3i|2|3iamo|2te|2no|=è diventato|2va|3erà	@0		A me piacerebbe	diventare	un dottore	.	I'd like to become a doctor.	3269677 Guybrush88 1936522
+v	cambiare		mudar	to change, to exchange	3o|3|2|2mo|2te|2no|=ha cambiato|2va|3erà	@6		La vita è	cambiata	un po'	.	Life has changed a bit.	6675400 Guybrush88 5747356
+v	restare		ficar, permanecer	to stay, to remain, to be left	3o|3i|2|3iamo|2te|2no|=è restato|2va|3erà	@0		Non posso	restare	a casa oggi	.	I can't stay home today.	6464164 Guybrush88 2546220
+v	cominciare		começar, iniciar	to begin, to start	3o|3|2|2mo|2te|2no|=ha cominciato|2va|4erà	@8		Ho	cominciato	a scrivere un libro	.	I started writing a book.	3975917 Guybrush88 3751688
+v	rompere		quebrar	to break	3o|3i|2|3iamo|2te|3ono|=ha rotto|2va|1à	2mmo|2ste|2sti|=ruppe|=ruppero|=ruppi|2vamo|2vano|2vate|2vi|2vo|1ai|1anno|0mo|0te|1ò|0bbe|0bbero|0i|0mmo|0ste|0sti|3a|3ano|3iate|2sse|2ssero|2ssi|2ssimo|5tta|5tte|5tti		Io spero di non	rompere	qualcosa	.	I hope I don't break something.	6913175 Guybrush88 5204187
+v	nascere		nascer	to be born, to bud, to sprout	3o|3i|2|3iamo|2te|3ono|=è nato|2va|1à	@55		Lei è	nata	l'anno scorso	.	She was born last year.	4258818 Guybrush88 313842
+v	preparare		preparar	to prepare, to make ready, to coach	3o|3i|2|3iamo|2te|2no|=ha preparato|2va|3erà	@0		È ora di	preparare	la cena	.	It's time to prepare dinner.	1504509 Guybrush88 2883353
+v	migliorare		melhorar	to improve, to ameliorate, to get better	3o|3i|2|3iamo|2te|2no|=ha migliorato|2va|3erà	@0		Io spero che tu	migliori	presto	.	I hope you get better soon.	2974772 Guybrush88 2974741
+v	crescere		crescer, criar	to grow, to increase, to progress	3o|3i|2|3iamo|2te|3ono|=è cresciuto|2va|1à	@56		Lui è un uomo	cresciuto		.	He's a grown man.	2194206 Guybrush88 2194190
+v	accadere		ocorrer, acontecer	to happen	3o|3i|2|3iamo|2te|3ono|=è accaduto|2va|3rà	@34		Questo è ciò che deve	accadere		.	This is what must happen.	3375578 Guybrush88 3129906
+v	sparire		desaparecer	to disappear, to vanish, to fade	2sco|2sci|2sce|2amo|2te|2scono|=è sparito|2va|1à	3vi|2mmo|3vero|2ste|2sti|3ì|2vamo|2vano|2vate|2vi|2vo|1ai|1anno|0mo|0te|1ò|0bbe|0bbero|0i|0mmo|0ste|0sti|2ate|2sca|2scano|2sse|2ssero|2ssi|2ssimo|2ta|2ti		Suo fratello è	sparito	da un po' ormai	.	His brother has been missing for a while now.	8660922 guro 1254491
+v	pulire		limpar, polir	to clean, to clear, to strip	2sco|2sci|2sce|2amo|2te|2scono|=ha pulito|2va|1à	@5		L'ho vista	pulire	la stanza	.	I saw her clean the room.	3681399 Guybrush88 261072
+*	it-a1-pessoas-1	A1	pessoas	Gente e profissões
+s	uomo	m l'	homem	man, person, mankind	1ini			Io ho visto l'	uomo	saltare	.	I saw the man jump.	2513447 Guybrush88 254543
+s	signora	f la	senhora, dama	lady, madam, Madam	1e			Accettò di aiutare l'anziana	signora		.	He consented to help the old lady.	995745 Guybrush88 291386
+s	ragazzo	m il	rapaz, namorado	boy, young man, boyfriend	1i			Lui non è un cattivo	ragazzo		.	He's not a bad boy.	3549938 Guybrush88 1887028
+s	dio	m il	deus	god, deity, ace	=dèi				Dio	ha un piano per te	.	God has a plan for you.	3615833 Guybrush88 3615832
+s	donna	f la	mulher	woman, wife, queen	1e			Lei dove ha visto la	donna		?	Where did you see the woman?	3636667 Guybrush88 69862
+s	ragazza	f la	moça, namorada	girl, young woman, girlfriend	1e			Non è un nome da	ragazza		?	Isn't that a girl's name?	7585808 Guybrush88 4282325
+s	mamma	f la	mamãe	mom, mum	1e			La	mamma	sta per entrare in bagno	.	Mom is about to enter the bath.	666727 Guybrush88 373262
+s	figlio	m il	filho	son, child	1			Mio	figlio	non sa ancora contare	.	My son can't count yet.	1647185 matsuteo 274428
+s	bambino	m il	criança	child, baby, boy	1i			Lui non è che un	bambino		.	He is but a child.	2742508 Guybrush88 33043
+s	moglie	f la	esposa	wife	1			Vada a casa da sua	moglie		.	Go home to your wife.	6865583 Guybrush88 3403164
+s	capo	m il	líder, cabeça	boss, chief, head	1i			A te piace il tuo	capo		?	Do you like your boss?	2921716 Guybrush88 1098243
+s	signore	m il	senhor, amo	mister, Lord, God	1i			C'è un problema qui,	signori		?	Is there a problem here, gentlemen?	7269880 Guybrush88 6458066
+s	figlia	f la	filha	daughter, girl	1e			Lei è la sua unica	figlia		?	Is she your only daughter?	3896301 Guybrush88 962208
+s	papa	m il	papa	pope	1i			Un nuovo	papa	è stato eletto	.	A new pope has been elected.	2617615 Guybrush88 2303985
+s	agente	mf l'	agente	constable, low rank police officer, agent	1i			Lei è un'	agente	immobiliare	.	She's a real estate agent.	4678862 Guybrush88 1722024
+s	papà	m il	pai, papai	dad, papa	0			Perché non rispondi al tuo	papà		?	Why don't you answer your dad?	6842467 Guybrush88 1707863
+s	marito	m il	marido, esposo	husband	1i			A me manca davvero mio	marito		.	I really miss my husband.	5712682 Guybrush88 2038474
+s	dottore	m il	médico, doutor	doctor, graduate	1i			Non ho bisogno di un	dottore		.	I don't need a doctor.	2943934 Guybrush88 2276127
+s	signorina	f la	senhorita	miss, young lady, Miss	1e			Chi sono queste	signorine		?	Who are these young ladies?	4958155 Guybrush88 3823191
+s	tizio	m il	cara, sujeito	man, someone	1			Come si chiama il nuovo	tizio		?	What's the new guy's name?	8611820 Guybrush88 3264706
+s	genitore	m il	pai ou mãe	parent	1i			Spero di vedere i	genitori	domani	.	I hope to see my parents tomorrow.	5429884 dnnywld 5205837
+s	presidente	mf il/la	presidente, presidenta	president, chairperson, chair	1i			Ho incontrato il	presidente	in persona	.	I met the president himself.	4430583 Guybrush88 255582
+s	re	m il	rei	king, magnate	0			Lei lo trattò come un	re		.	She treated him like a king.	4107762 Guybrush88 887469
+s	vittima	f la	vítima	victim	1e			È strano che nessuno conosca la	vittima		.	It's strange that no one knows the victim.	5012607 Xanatos 5011711
+s	avvocato	m l'	advogado	lawyer, counsel, advocate	1i			Mi faccia chiamare il mio	avvocato		.	Let me call my lawyer.	2041944 Guybrush88 1860637
+s	diavolo	m il	diabo	devil, demon, devilish person	1i			Io non sono il	diavolo		.	I'm not the devil.	5923405 Guybrush88 5757903
+s	cliente	mf il/la	cliente	customer, client, regular	1i			Il	cliente	non ha sempre ragione	.	The customer isn't always right.	5364183 Guybrush88 5364151
+s	bambina	f la	menina	babe	1e			La loro	bambina	sa già camminare	.	Their baby is able to walk already.	611857 Guybrush88 68161
+s	capitano	m il	capitão	captain	1i			A ogni nave serve un	capitano		.	Every ship needs a captain.	3309817 Guybrush88 1349178
+s	poliziotto	m il	policial, polícia	policeman, police officer	1i			Un	poliziotto	è venuto da me	.	A policeman came up to me.	2552795 Guybrush88 238076
+s	guardia	f la	guarda, segurança	guard, watch, guard duty	1e			Ci serve un cane da	guardia		.	We need a watchdog.	4257531 Guybrush88 2647831
+*	it-a1-v-social-1	A1	v-social	Verbos: conviver
+v	fare		fazer	to do, to make, to create	2ccio|2i|2|2cciamo|2te|2nno|=ha fatto|2ceva|1à	2cemmo|2ceste|2cesti|=fece|=fecero|=feci|2cevamo|2cevano|2cevate|2cevi|2cevo|1ai|1anno|0mo|0te|1ò|0bbe|0bbero|0i|0mmo|0ste|0sti|2ccia|2cciano|2cciate|2cesse|2cessero|2cessi|2cessimo|2tta|2tte|2tti		Non	faccio	mai il mio letto	.	I never make my bed.	6712941 Guybrush88 588278
+v	prendere		pegar, agarrar, levar	to take, to hold, to catch	3o|3i|2|3iamo|2te|3ono|=ha preso|2va|1à	@13		Non se lo	prenda	a cuore	.	Don't take it to heart.	2715916 Guybrush88 586720
+v	riuscire		conseguir	to manage, to be able, to end up	6esco|6esci|6esce|2amo|2te|6escono|=è riuscito|2va|1à	@57		Non	riesco	a vedere la fine	.	I can't see the end.	5073365 Guybrush88 366305
+v	provare		experimentar, provar, tentar	to try, to try out, to feel	3o|3i|2|3iamo|2te|2no|=ha provato|2va|3erà	@0		Tutto quello che posso fare è	provare		.	All I can do is try.	5393986 Guybrush88 3405178
+v	sbagliare		errar	to make a mistake, to be wrong	3o|3|2|2mo|2te|2no|=ha sbagliato|2va|3erà	@6		Tutti si possono	sbagliare		.	Everyone makes mistakes.	1451641 Guybrush88 354852
+v	trattare		tratar, negociar	to treat, to handle, to be about	3o|3i|2|3iamo|2te|2no|=ha trattato|2va|3erà	@0		Non mi	trattare	come un bambino	.	Don't treat me like a child.	2215925 Guybrush88 262418
+v	salvare		salvar	to save, to rescue, to guard	3o|3i|2|3iamo|2te|2no|=ha salvato|2va|3erà	@0		Solo la pace può	salvare	il mondo	.	Only peace can save the world.	1774147 antilope 1663390
+v	liberare		libertar, liberar	to free, to set free, to clear	3o|3i|2|3iamo|2te|2no|=ha liberato|2va|3erà	@0		Sentiti	libero	di dire di no	.	Feel free to say no.	7368862 Guybrush88 7277759
+v	permettere		permitir, autorizar	to allow, to let	3o|3i|2|3iamo|2te|3ono|=ha permesso|2va|1à	@18		Non possiamo	permettere	che questo accada	.	We can't let this happen.	3536955 Guybrush88 3129464
+v	occupare		ocupar	to occupy, to take over, to take up	3o|3i|2|3iamo|2te|2no|=ha occupato|2va|3erà	@0		Mi	occuperò	di tutto il resto	.	I'll take care of everything else.	7679708 Guybrush88 7678605
+v	curare		tratar, cuidar de	to treat, to cure, to look after	3o|3i|2|3iamo|2te|2no|=ha curato|2va|3erà	@0		Non c'è	cura	per quello	.	There's no cure for that.	9258125 Guybrush88 3363717
+v	rispettare		respeitar	to respect, to honour, to observe	3o|3i|2|3iamo|2te|2no|=ha rispettato|2va|3erà	@0		Noi dobbiamo	rispettare	i loro desideri	.	We must respect their wishes.	5097176 Guybrush88 5096603
+v	ufficiare		oficiar	to officiate, to perform religious services, to manage	3o|3|2|2mo|2te|2no|=ha ufficiato|2va|4erà	@8		Non ho bisogno di un	ufficio		.	I don't need an office.	3930601 Guybrush88 2276135
+v	unire		unir, juntar	to unite, to put together, to join	2sco|2sci|2sce|2amo|2te|2scono|=ha unito|2va|1à	@5		Si	unirà	a noi più tardi	.	He will join us later.	2972149 Guybrush88 296206
+v	divertire		divertir	to amuse, to entertain, to turn away	3o|2|3e|2amo|2te|3ono|=ha divertito|2va|1à	@12		Perché sei così	divertito		?	Why are you so amused?	8017328 Guybrush88 7113766
+*	it-a1-v-mover-1	A1	v-mover	Verbos: mover-se
+v	venire		vir, custar	to come, to arrive, to manifest itself	3go|=vieni|=viene|2amo|2te|3gono|=è venuto|2va|4rrà	@22		Io mi aspetto che lui	venga		.	I expect him to come.	2960610 Guybrush88 282984
+v	tornare		voltar, regressar	to return, to come back, to reappear	3o|3i|2|3iamo|2te|2no|=è tornato|2va|3erà	@0		Lui è appena	tornato	a casa	.	He has just come home.	1613857 Guybrush88 291727
+v	lasciare		deixar, abandonar	to leave, to let	3o|3|2|2mo|2te|2no|=ha lasciato|2va|4erà	@8		Chi ha	lasciato	entrare il cane	?	Who let the dog in?	6442843 Guybrush88 6440493
+v	partire		partir, ir embora, começar	to depart, to leave, to begin	3o|2|3e|2amo|2te|3ono|=è partito|2va|1à	@12		Non vedo l'ora di	partire		.	I can't wait to leave.	3348787 Guybrush88 1955113
+v	arrivare		chegar	to arrive, to come, to be placed	3o|3i|2|3iamo|2te|2no|=è arrivato|2va|3erà	@0		Io spero che loro	arrivino	presto	.	I hope they arrive soon.	3026493 Guybrush88 436709
+v	passare		passar	to pass, to move on, to go too far	3o|3i|2|3iamo|2te|2no|=ha passato|2va|3erà	@0		Mi	passi	il sale, per favore	?	Could you pass the salt?	1543494 Guybrush88 516617
+v	portare		levar, trazer	to bring, to fetch, to wear	3o|3i|2|3iamo|2te|2no|=ha portato|2va|3erà	@0			Porti	sua sorella la prossima volta	.	Bring your sister next time.	1193426 Guybrush88 242388
+v	uscire		sair	to go out, to leave, to get off	=esco|=esci|=esce|2amo|2te|=escono|=è uscito|2va|1à	2i|2mmo|1ono|2ste|2sti|3ì|2vamo|2vano|2vate|2vi|2vo|1ai|1anno|0mo|0te|1ò|0bbe|0bbero|0i|0mmo|0ste|0sti|=esca|=escano|2ate|2sse|2ssero|2ssi|2ssimo|2ta|2ti		Ho bisogno di	uscire	di qui	.	I need to get out of here.	2524706 Guybrush88 1611172
+v	entrare		entrar	to enter, to go in, to fit	3o|3i|2|3iamo|2te|2no|=è entrato|2va|3erà	@0		L'ho visto	entrare	in casa	.	I saw him enter the house.	749814 Guybrush88 260029
+v	fermare		parar, deter	to stop, to arrest, to hold	3o|3i|2|3iamo|2te|2no|=ha fermato|2va|3erà	@0		Per quanto tempo ci	fermiamo	qui	?	How long do we stop here?	3765752 Guybrush88 61796
+v	girare		girar, filmar, rodar	to turn, to stir, to tour	3o|3i|2|3iamo|2te|2no|=ha girato|2va|3erà	@0		Si	girò	e cominciò a piangere	.	She turned and began to cry.	5582495 dnnywld 1554999
+v	mandare		enviar, mandar, engolir	to send, to forward, to send out	3o|3i|2|3iamo|2te|2no|=ha mandato|2va|3erà	@0		Ti	manderò	il libro per posta	.	I'll send you the book by mail.	7957968 Guybrush88 7956954
+v	incontrare		encontrar, conhecer	to meet, to come across, to play	3o|3i|2|3iamo|2te|2no|=ha incontrato|2va|3erà	@0		Io non lo	incontro	così spesso	.	I don't meet him so often.	1320354 Guybrush88 410177
+v	seguire		seguir	to follow, to pursue, to carry out	3o|2|3e|2amo|2te|3ono|=ha seguito|2va|1à	@12		Io devo	seguire	il mio cuore	.	I need to follow my heart.	5217362 Guybrush88 5217331
+v	correre		correr	to run, to hurry, to rush	3o|3i|2|3iamo|2te|3ono|=ha corso|2va|1à	@9		Perché sei	corso	via da me	?	Why did you run from me?	8029963 Guybrush88 5745852
+v	voltare		virar	to turn, to flip	3o|3i|2|3iamo|2te|2no|=ha voltato|2va|3erà	@0		È tempo di	voltare	pagina	.	It's time to turn the page.	1738307 Shadd 9247613
+v	scappare		escapar	to run away, to flee	3o|3i|2|3iamo|2te|2no|=è scappato|2va|3erà	@0		Perché sei	scappato	a Boston	?	Why did you run off to Boston?	3024984 Guybrush88 3023150
+v	cadere		cair	to fall, to fall over, to tumble	3o|3i|2|3iamo|2te|3ono|=è caduto|2va|3rà	@34		Tutti vogliamo che i prezzi	cadano		.	We all want prices to fall.	669119 Guybrush88 668630
+v	guidare		dirigir, guiar, conduzir	to drive, to guide, to lead	3o|3i|2|3iamo|2te|2no|=ha guidato|2va|3erà	@0		Non riesco a	guidare	di notte	.	I can't drive at night.	8165484 Guybrush88 7538534
+v	salire		subir, escalar	to go up, to come up, to ride	3go|2|3e|2amo|2te|3gono|=è salito|2va|1à	@46		Ci ha invitati a	salire	in macchina	.	He invited us to get in the car.	3227452 Guybrush88 299029
+v	saltare		pular, saltar	to jump, to leap, to explode	3o|3i|2|3iamo|2te|2no|=ha saltato|2va|3erà	@0		Io ho visto l'uomo	saltare		.	I saw the man jump.	2513447 Guybrush88 254543
+v	alzare		levantar, erguer, aumentar	to lift, to raise, to put up	3o|3i|2|3iamo|2te|2no|=ha alzato|2va|3erà	@0		Io non ho	alzato	la voce	.	I didn't raise my voice.	4217839 Guybrush88 3722128
+v	ritornare		retornar	to return, to go back, to give back	3o|3i|2|3iamo|2te|2no|=è ritornato|2va|3erà	@0		Speriamo di	ritornare	l'anno prossimo	.	We hope to return next year.	1645772 Guybrush88 464402
+v	togliere		tirar, remover	to take off, to take away, to take out	6lgo|3|2|3amo|2te|6lgono|=ha tolto|2va|1à	@30		Non mi	tolgo	mai questo anello	.	I never take this ring off.	9193530 Guybrush88 9193524
+v	muovere		mover	to move, to proceed, to move emotionally	3o|3i|2|3iamo|2te|3ono|=ha mosso|2va|1à	=mosse|=mossero|=mossi|2mmo|2ste|2sti|2vamo|2vano|2vate|2vi|2vo|1ai|1anno|0mo|0te|1ò|0bbe|0bbero|0i|0mmo|0ste|0sti|3a|3ano|3iate|2sse|2ssero|2ssi|2ssimo|=mossa		Non riesco a	muovere	la gamba destra	.	I can't move my right leg.	5219173 Guybrush88 5218648
+v	scendere		descer	to descend, to move downward, to go down	3o|3i|2|3iamo|2te|3ono|=è sceso|2va|1à	@13		Quello che sale deve	scendere		.	What goes up must come down.	1613663 Guybrush88 1130098
+v	scorrere		correr, fluir, deslizar	to run, to flow, to pass	3o|3i|2|3iamo|2te|3ono|=ha scorso|2va|1à	@9		Lui ha lasciato	scorrere	l'acqua	.	He left the water running.	1724587 Guybrush88 300199
+v	camminare		caminhar	to walk, to tread, to proceed	3o|3i|2|3iamo|2te|2no|=ha camminato|2va|3erà	@0		Lui non riesce più a	camminare		.	He can't walk any more.	3758996 Guybrush88 289990
+v	cacciare		expulsar, mandar embora, caçar	to drive away, to drive out, to sack	3o|3|2|2mo|2te|2no|=ha cacciato|2va|4erà	@8		Mi ha	cacciato	fuori di casa	.	He threw me out of the house.	5023935 Guybrush88 435010
+v	raggiungere		alcançar	to reach, to arrive at, to catch up	3o|3i|2|3iamo|2te|3ono|=ha raggiunto|2va|1à	@14		Non ci	raggiungeranno	mai in tempo	.	They'll never reach us in time.	7218856 Guybrush88 2892168
+*	it-a1-geral-2	A1	geral	Mistura 2
+s	mezzo	m il	meio, veículo	half, middle, means	1i			Ho provato tutti i	mezzi	possibili	.	I tried all possible means.	7029582 Guybrush88 282678
+s	roba	f la	coisa, coisas, roupa	things, stuff, clothes	1e			Io non voglio la sua	roba		.	I don't want your stuff.	3661887 Guybrush88 2011878
+s	sacco	m il	monte, porção, saco	sack, bag, lot	1hi			Io ho un	sacco	di idee	.	I have lots of ideas.	4485373 Guybrush88 2359931
+s	numero	m il	número	number, numeral, figure	1i			Chiama il	numero	che ti ho dato	.	Call the number I gave you.	8008244 Guybrush88 3151615
+p	altrettanto		igualmente	likewise
+p	parecchio		bastante, vários	quite a lot				Lui ha bevuto	parecchio	ieri	.	He drank a lot yesterday.	3420373 Guybrush88 435643
+p	qualunque		qualquer	any				Venite in	qualunque	momento	.	Come anytime.	7670933 Guybrush88 4928211
+e	a causa di		por causa de	because of				Iniziò tutto	a causa di	questo	.	It all started because of this.	7328904 Guybrush88 2703224
+e	in ritardo		atrasado	late				Noi siamo troppo	in ritardo		.	We're too late.	3806518 Guybrush88 1893607
+e	niente affatto		de jeito nenhum	not at all
+e	invece di		em vez de	instead of				Rimasi a casa	invece di	uscire	.	I stayed at home instead of going out.	1974638 Guybrush88 256636
+e	accanto a		ao lado de	next to				Io ero seduto	accanto a	Tom	.	I sat next to Tom.	7909196 Guybrush88 5418420
+e	tutto bene		tudo bem	all is well				È andato	tutto bene	con lui	.	Everything went well with him.	4857076 Guybrush88 284625
+e	qualche volta		algumas vezes	sometimes				Tom lo farà	qualche volta		.	Tom is going to do that sometime.	6478120 Guybrush88 6437416
+e	a dopo		até mais tarde	see you later
+e	a presto		até breve	see you soon					A presto,	Tom	.	I'll see you soon, Tom.	2701722 Guybrush88 2546659
+e	in bocca al lupo		boa sorte	good luck
+e	buon appetito		bom apetite	enjoy your meal				Ho un	buon appetito	stamattina	.	I have a good appetite this morning.	3954229 Guybrush88 242186
+e	fa freddo		está frio	it's cold				A me piace quando	fa freddo		.	I like it when it's cold.	2377691 Guybrush88 2377453
+e	fa caldo		está quente, faz calor	it's hot				A me piace quando	fa caldo		.	I like it when it's hot.	2377694 Guybrush88 2377454
+e	di solito		geralmente	usually				Io	di solito	gioco a tennis	.	I usually play tennis.	4735038 Guybrush88 34349
+e	per esempio		por exemplo	for example				Prendi questo,	per esempio		.	Take this one, for example.	3535152 Guybrush88 2550028
+e	a volte		às vezes	sometimes					A volte,	le persone mentono	.	Sometimes, people lie.	5367158 Guybrush88 5324947
+e	di nuovo		de novo	again				È	di nuovo	tutto tranquillo	.	All is quiet again.	4315673 Guybrush88 3725577
+*	it-a1-estados-1	A1	estados	Situações
+s	cosa	f la	coisa	thing, matter	1e			Io so un po' di	cose		.	I know a few things.	3348668 Guybrush88 2375825
+s	vita	f la	vida	life, waist, body	1e			La	vita	in prigione è dura	.	Life in jail is tough.	5750987 Guybrush88 5748280
+s	problema	m il	problema	problem, glitch, bug	1i			Quello che faccio è un mio	problema		.	What I do is my problem.	5646732 Guybrush88 1258471
+s	caso	m il	caso, acaso	chance, coincidence, case	1i			In ogni	caso,	è troppo tardi	.	In any case, it's too late.	1128664 Guybrush88 958717
+s	accordo	m l'	acordo	accord, agreement, arrangement	1i			Tu non sei d'	accordo,	vero	?	You don't agree, do you?	2328610 Guybrush88 2288143
+s	situazione	f la	situação	situation, position	1i			La	situazione	non è cambiata per niente	.	The situation hasn't changed at all.	2393620 Guybrush88 263795
+s	fortuna	f la	fortuna	luck, fortune	1e			Io vorrei avere la sua	fortuna		.	I wish I had your luck.	5168674 Guybrush88 5168491
+s	matrimonio	m il	casamento, matrimônio	marriage, wedding	1			Questo è il mio terzo	matrimonio		.	This is my third marriage.	4984358 Guybrush88 4984299
+s	sicurezza	f la	segurança	safety, security, certainty	1e			La	sicurezza	è la cosa più importante	.	Safety is the most important thing.	2485862 Guybrush88 795023
+s	pace	f la	paz	peace	1i			Solo la	pace	può salvare il mondo	.	Only peace can save the world.	1774147 antilope 1663390
+s	onore	m l'	honra	honour, honor, reputation	1i			Devi scegliere tra	onore	e morte	.	You must choose between honor and death.	1510791 Shadd 237603
+s	fretta	f la	pressa	hurry, haste	1e			Allora, che	fretta	c'è adesso	?	So what's the big hurry now?	8693628 IE 3315063
+s	realtà	f la	realidade	reality, situation	0			Il sogno è diventato	realtà		.	The dream has become a reality.	1275110 Guybrush88 43834
+*	it-a1-ligacoes-3	A1	ligacoes	Palavras de ligação 3
+l	mentre		enquanto	while, as, whilst				Ho letto un libro	mentre	mangiavo	.	I read a book while eating.	2776467 Guybrush88 1881
+l	fino		até	till, until, thin				Aspetta qui	fino	a quando non torno	.	Wait here until I get back.	5433581 Guybrush88 3826411
+l	contro		contra	against, counter				So che è	contro	la legge	.	I know it's against the law.	5709517 Guybrush88 2376039
+p	quale		qual	what, which				Non riesco a decidere	quale	macchina comprare	.	I can't decide which car to buy.	2188613 Guybrush88 1951462
+p	vostro		vosso	your, plural and polite forms, yours				A voi piace il	vostro	lavoro	?	Do you like your job?	3946972 Guybrush88 2800768
+p	ciò		isto, o	that, this				Questo è tutto	ciò	che voglio	.	This is all I want.	4367590 Guybrush88 3818751
+p	qualsiasi		tudo	any, whatever, whichever				Posso fare	qualsiasi	cosa per te	?	Can I do anything for you?	1872304 Guybrush88 25266
+l	dietro		atrás	behind, at the back, with oneself				Mi posso sedere	dietro	di te	?	May I sit behind you?	8645261 Guybrush88 8630726
+l	verso		em direção a, para	toward, in the direction of, in relation to				La barca si dirige	verso	il porto	.	The boat is heading toward the harbor.	1549945 Guybrush88 1333440
+n	cinque		cinco	five				Lui è morto	cinque	anni fa	.	He died five years ago.	1252630 Guybrush88 1252602
+n	quattro		quatro	four				Io non mangio da	quattro	giorni	.	I haven't eaten in four days.	1847878 Guybrush88 1847808
+l	però		porém	yet, but				A me piacerebbe,	però	non posso	.	I'd like to, but I can't.	7265606 Guybrush88 5738601
+l	sopra		sobre	above, over, on				Lui vive	sopra	di me	.	He lives above me.	4001886 Guybrush88 530083
+l	durante		durante	during				Nostro figlio è morto	durante	la guerra	.	Our son died during the war.	429366 Pharamp 430476
+p	entrambi		ambos, ambas	both				Voi non potete avere ragione	entrambi		.	You can't both be right.	3555214 Guybrush88 1951361
+l	oltre		além de	beyond, over, more than				È	oltre	il mio potere	.	It is beyond my power.	5172919 Guybrush88 42365
+l	fra		entre, em, dentro de	between, among, in				C'è un problema	fra	voi due	?	Is there a problem between you two?	5350900 Guybrush88 2663145
+p	chiunque		qualquer pessoa, quem quer que	anyone, anybody, whoever				Lui è migliore di	chiunque	altro	.	He is better than anyone else.	951944 riccioberto 301063
+e	oddio		meu Deus	oh God, oh my God, good grief
+e	wow		uau	wow					Wow,	fa abbastanza freddo oggi	.	Wow, it's pretty cold today.	2745641 Guybrush88 455068
+l	oppure		ou	or, otherwise, else				Non so se dovrei andare	oppure	no	.	I don't know if I should go or not.	6026579 Guybrush88 2361243
+*	it-a1-grupos-1	A1	grupos	Grupos e instituições
+s	gente	f la	gente, pessoas	population, people, lineage	1i			È quello che fa la	gente		?	Is that what people do?	4739692 Guybrush88 2891441
+s	mondo	m il	mundo	world, people, society	1i			Il	mondo	è pieno di pazzi	.	The world is full of fools.	850963 Guybrush88 2102
+s	polizia	f la	polícia	police	1e			La	polizia	non si presentò mai	.	The police never showed up.	6875730 Guybrush88 5436780
+s	scuola	f la	escola	school, class, lesson	1e			Lo so che odi la	scuola		.	I know you hate school.	4747611 Guybrush88 2376555
+s	corpo	m il	corpo	body, corps	1i			Mi fa male tutto il	corpo		.	My whole body is sore.	2893568 Guybrush88 273774
+s	paese	m il	país, estado	country, town, village	1i			Noi viviamo in un	paese	libero	.	We live in a free country.	5740338 Guybrush88 5738723
+s	paio	m il	par	pair	1a			Ho comprato un	paio	di scarpe	.	I bought a pair of shoes.	3504891 Guybrush88 18099
+s	squadra	f la	equipe, time	team, squad, set	1e			Io non li voglio in	squadra		.	I don't want them on the team.	4281492 Guybrush88 3283839
+s	appuntamento	m l'	encontro, compromisso, consulta	appointment, meeting, date	1i			Non ho dimenticato il nostro primo	appuntamento		.	I haven't forgotten our first date.	4380489 Guybrush88 2359517
+s	linea	f la	linha	line, dash	1e			La	linea	è occupata ora	.	The line is busy now.	4231899 Guybrush88 40891
+s	compagnia	f la	companhia	company, corporation, companionship	1e			Tu vuoi un po' di	compagnia		?	Do you want some company?	4257418 Guybrush88 2012089
+*	it-a1-atos-1	A1	atos	Atividades
+s	lavoro	m il	trabalho	work, job, task	1i			Ho solo fatto il mio	lavoro		.	I just did my job.	4888192 Guybrush88 4887843
+s	tesoro	m il	tesouro, querido, amor	term of endearment, treasure, valuable things	1i			È dove è sepolto il	tesoro		.	That's where the treasure's buried.	2983185 Guybrush88 2983181
+s	colpa	f la	culpa	fault, blame, guilt	1e			Lui non ammetterà la sua	colpa		.	He won't admit his fault.	3890801 Guybrush88 291958
+s	guerra	f la	guerra	war, warfare	1e			La	guerra	non è ancora finita	.	The war isn't over yet.	6059628 Guybrush88 6043861
+s	affare	m l'	negócio, coisa, assunto	deal, bargain, affair	1i			Ho chiuso l'	affare	un'ora fa	.	I closed the deal an hour ago.	3835502 Guybrush88 2308000
+s	omicidio	m l'	homicídio	murder, homicide	1			Tom è un sospettato in un'indagine per	omicidio		.	Tom is a suspect in a homicide investigation.	1697939 Guybrush88 1040594
+s	servizio	m il	serviço	service, serve, facility	1			Perché non chiami il	servizio	clienti	?	Why don't you call customer service?	2991016 Guybrush88 2990964
+s	sesso	m il	sexo	sex	1i			Nel 1899 i primi cheerleader erano studenti di	sesso	maschile	.	In 1899, the first cheerleaders were male students.	3102681 Guybrush88 680504
+s	colpo	m il	golpe, pancada, tiro	blow, knock, punch	1i			È un	colpo	basso	.	That's a low blow.	2803323 alesimpa 2077773
+s	errore	m l'	erro, defeito	mistake, error	1i			Quello è stato un grosso	errore		.	That was a big mistake.	3583034 Guybrush88 3315093
+s	gioco	m il	jogo, brincadeira	game, backlash	1hi			Io ho trovato il	gioco	facile	.	I found the game easy.	3381700 Guybrush88 50506
+s	viaggio	m il	viagem	journey, trip, travels	1			La vita è come un	viaggio		.	Life is like a journey.	521401 Pharamp 270595
+*	it-a1-v-fala-1	A1	v-fala	Verbos: falar
+v	dire		dizer	to say, to tell, to utter	2co|2ci|2ce|2ciamo|2te|2cono|=ha detto|2ceva|1à	2cemmo|2ceste|2cesti|2sse|2ssero|2ssi|2cevamo|2cevano|2cevate|2cevi|2cevo|1ai|1anno|0mo|0te|1ò|0bbe|0bbero|0i|0mmo|0ste|0sti|2ca|2cano|2ciate|2cesse|2cessero|2cessi|2cessimo|=dì|=detta|=dette|=detti		Fai esattamente come ti ho	detto		.	Do exactly as I say.	3531980 Vallysing 3531925
+v	chiedere		pedir, perguntar	to ask, to request	3o|3i|2|3iamo|2te|3ono|=ha chiesto|2va|1à	@58		Mi è stato	chiesto	di mentire	.	I was asked to lie.	2565932 Guybrush88 2548847
+v	scusare		desculpar, perdoar, pedir desculpas	to excuse, to forgive, to justify	3o|3i|2|3iamo|2te|2no|=ha scusato|2va|3erà	@0		Mi	scusi,	però mi sento male	.	Excuse me, but I feel sick.	1922062 Guybrush88 51488
+v	pregare		rezar, pedir	to pray, to pray to, to beg	3o|3hi|2|3hiamo|2te|2no|=ha pregato|2va|3herà	@4		Tutto quello che possiamo fare è	pregare		.	All we can do is pray.	4669558 Guybrush88 4666956
+v	significare		significar	to mean, to signify, to spell	3o|3hi|2|3hiamo|2te|2no|=ha significato|2va|3herà	@4		Non ho idea di cosa	significhi	ciò	.	I have no idea what this means.	2844194 Guybrush88 2335166
+v	rispondere		responder	to answer, to reply, to be responsible	3o|3i|2|3iamo|2te|3ono|=ha risposto|2va|1à	@44		Non posso ancora	rispondere	a quello	.	I can't answer that yet.	5604927 Guybrush88 2301873
+v	mostrare		mostrar	to show, to indicate, to point	3o|3i|2|3iamo|2te|2no|=ha mostrato|2va|3erà	@0		Mi	mostri	quello che ha comprato	.	Show me what you bought.	3241344 Guybrush88 17764
+v	puntare		apontar	to point, to direct, to bet	3o|3i|2|3iamo|2te|2no|=ha puntato|2va|3erà	@0		Tom	puntava	verso la montagna	.	Tom pointed towards the mountain.	1707337 Guybrush88 1024338
+v	promettere		prometer	to promise, to threaten, to look like	3o|3i|2|3iamo|2te|3ono|=ha promesso|2va|1à	@18		Io non ti posso	promettere	niente	.	I can't promise you anything.	1966457 Guybrush88 1421270
+v	esigere		exigir	to demand, to require, to collect	3o|3i|2|3iamo|2te|3ono|=ha esatto|2va|1à	2tti|2mmo|2ttero|2ste|2sti|3é|2vamo|2vano|2vate|2vi|2vo|1ai|1anno|0mo|0te|0bbe|0bbero|0i|0mmo|0ste|0sti|3a|3ano|3iate|2sse|2ssero|2ssi|2ssimo|5atta|5atte|5atti		Non conoscevo la procedura	esatta		.	I didn't know the exact procedure.	7956890 Guybrush88 2290334
+v	spiegare		explicar	to explain, to elucidate, to unfold	3o|3hi|2|3hiamo|2te|2no|=ha spiegato|2va|3herà	@4		Neanche io lo riesco a	spiegare		.	I can't explain it either.	705872 Guybrush88 1452
+v	giurare		jurar	to swear, to vow	3o|3i|2|3iamo|2te|2no|=ha giurato|2va|3erà	@0			Giuro	che è tutto quello che voglio	.	I swear that's all I want.	3963064 Guybrush88 2407153
+v	contattare		contatar, entrar em contato com	to contact, to get in touch with	3o|3i|2|3iamo|2te|2no|=ha contattato|2va|3erà	@0		Non mi	contattò	nessuno	.	Nobody contacted me.	4667317 Guybrush88 4667117
+v	raccontare		contar, narrar	to tell, to narrate	3o|3i|2|3iamo|2te|2no|=ha raccontato|2va|3erà	@0		Mio nonno ci	racconta	di cose passate	.	My grandfather tells us about old things.	4411747 Guybrush88 273877
+v	ordinare		ordenar, mandar, pedir	to order, to arrange, to prescribe	3o|3i|2|3iamo|2te|2no|=ha ordinato|2va|3erà	@0		Non è quello che ho	ordinato		.	It is not what I ordered.	840491 riccioberto 456131
+v	fingere		fingir	to pretend, to feign, to imagine	3o|3i|2|3iamo|2te|3ono|=ha finto|2va|1à	@21		Non posso	fingere	che mi piaccia	.	I can't pretend to like him.	5158099 Guybrush88 307788
+v	ringraziare		agradecer	to thank	3o|3|2|2mo|2te|2no|=ha ringraziato|2va|3erà	@6		Mi ha	ringraziato	di essere venuto	.	He thanked me for coming.	3860051 Guybrush88 297243
+v	richiedere		pedir, solicitar, exigir	to ask for, to demand, to require	3o|3i|2|3iamo|2te|3ono|=ha richiesto|2va|1à	@58		Io faccio quello che è	richiesto		.	I do what is required.	6892503 Guybrush88 2315149
+*	it-a1-v-sentir-1	A1	v-sentir	Verbos: sentir
+v	dispiacere		sentir muito, lamentar, decepcionar	to upset, to displease, to dislike	3cio|3i|2|3ciamo|2te|3ciono|=è dispiaciuto|2va|1à	@59		Mi	dispiace	di non potere andare	.	I'm sorry I can't go.	1246711 Guybrush88 28662
+v	amare		amar	to love, to like	3o|3i|2|3iamo|2te|2no|=ha amato|2va|3erà	@0		Io	amo	il mio nuovo lavoro	.	I love my new job.	5363291 Guybrush88 2380213
+v	sperare		esperar	to hope, to count on, to trust	3o|3i|2|3iamo|2te|2no|=ha sperato|2va|3erà	@0		Io	spero	che loro lo facciano	.	I hope they do it.	4888199 Guybrush88 4887845
+v	preoccupare		preocupar	to worry, to trouble	3o|3i|2|3iamo|2te|2no|=ha preoccupato|2va|3erà	@0		Anche io mi	preoccupo	per lei	.	I worry about you, too.	8731663 Guybrush88 6532083
+v	odiare		odiar, detestar	to hate, to detest	3o|3|2|2mo|2te|2no|=ha odiato|2va|3erà	@6		Io	odio	i poliziotti come lui	.	I hate cops like him.	2032164 Guybrush88 1887341
+v	calmare		acalmar	to calm, to calm down, to relieve	3o|3i|2|3iamo|2te|2no|=ha calmato|2va|3erà	@0		Ho bisogno di stare	calmo		.	I need to stay calm.	7342163 Guybrush88 5754703
+v	preferire		preferir	to prefer	2sco|2sci|2sce|2amo|2te|2scono|=ha preferito|2va|1à	@5			Preferisco	passare il tempo al chiuso	.	I prefer spending time indoors.	5806556 Guybrush88 5360714
+v	adorare		adorar, venerar	to adore, to worship	3o|3i|2|3iamo|2te|2no|=ha adorato|2va|3erà	@0		Lui	adora	suo nonno	.	He adores his grandfather.	6816497 Guybrush88 300796
+v	temere		temer, ter medo	to fear	3o|3i|2|3iamo|2te|3ono|=ha temuto|2va|1à	@38		Non c'è niente da	temere		.	There is nothing to fear.	1535323 Guybrush88 1185237
+v	invitare		convidar	to invite	3o|3i|2|3iamo|2te|2no|=ha invitato|2va|3erà	@0		Lei mi ha	invitato	a cena	.	She invited me to dinner.	5069047 Guybrush88 314451
+v	spaventare		assustar	to frighten, to scare	3o|3i|2|3iamo|2te|2no|=ha spaventato|2va|3erà	@0		Cosa ti	spaventa	di più	?	What scares you most?	5403150 Guybrush88 5403054
+v	desiderare		desejar	to wish, to want	3o|3i|2|3iamo|2te|2no|=ha desiderato|2va|3erà	@0		Noi dobbiamo rispettare i loro	desideri		.	We must respect their wishes.	5097176 Guybrush88 5096603
+*	it-a1-v-maos-1	A1	v-maos	Verbos: usar as mãos
+v	mettere		pôr, meter	to put, to place, to deposit	3o|3i|2|3iamo|2te|3ono|=ha messo|2va|1à	2mmo|2ste|2sti|=mise|=misero|=misi|2vamo|2vano|2vate|2vi|2vo|1ai|1anno|0mo|0te|1ò|0bbe|0bbero|0i|0mmo|0ste|0sti|3a|3ano|3iate|2sse|2ssero|2ssi|2ssimo|5ssa|5sse|5ssi		Lui è stato	messo	in prigione	.	He was put in prison.	1574415 Guybrush88 295670
+v	cercare		buscar, procurar	to look for, to try	3o|3hi|2|3hiamo|2te|2no|=ha cercato|2va|3herà	@4		Io	cercherò	di essere più gentile	.	I'll try to be nicer.	4756318 Guybrush88 3822062
+v	uccidere		matar	to kill	3o|3i|2|3iamo|2te|3ono|=ha ucciso|2va|1à	@9
+v	aprire		abrir	to open, to unlock, to turn on	3o|2|3e|2amo|2te|3ono|=ha aperto|2va|1à	@25		Lui ha lasciato la porta	aperta		.	He left the door open.	1816502 Guybrush88 370624
+v	chiudere		fechar	to close, to shut, to be done	3o|3i|2|3iamo|2te|3ono|=ha chiuso|2va|1à	@9		Ho dimenticato di	chiudere	la porta	.	I forgot to close the door.	3384142 Guybrush88 2569579
+v	funzionare		funcionar	to function, to work, to perform religious services	3o|3i|2|3iamo|2te|2no|=ha funzionato|2va|3erà	@0		È il modo in cui	funziona		.	That's the way it works.	3501493 Guybrush88 3402580
+v	sedere		sentar	to sit, to sit down, to take a seat	=siedo|=siedi|=siede|=siediamo|=siedete|=siedono|=ha seduto|=siedeva|=siederà	2i|2mmo|2ste|2sti|2tte|2ttero|=siedevamo|=siedevano|=siedevate|=siedevi|=siedevo|=siederai|=siederanno|=siederemo|=siederete|=siederebbe|=siederebbero|=siederei|=siederemmo|=siedereste|=siederesti|=siediate|=sieda|=siedano|2sse|2ssero|2ssi|2ssimo|3uta|3ute|3uti		Mi posso	sedere	dietro di te	?	May I sit behind you?	8645261 Guybrush88 8630726
+v	colpire		atingir, golpear, impressionar	to hit, to strike, to surprise	2sco|2sci|2sce|2amo|2te|2scono|=ha colpito|2va|1à	@5		È stata	colpita	da un'auto	.	She was hit by a car.	711486 Heracleum 388642
+v	tirare		puxar, lançar, atirar	to pull, to draw, to throw	3o|3i|2|3iamo|2te|2no|=ha tirato|2va|3erà	@0		Lui ha	tirato	la corda	.	He pulled the rope.	1297327 Guybrush88 293363
+v	arrestare		prender, parar	to arrest, to apprehend, to halt	3o|3i|2|3iamo|2te|2no|=ha arrestato|2va|3erà	@0		La polizia ha	arrestato	tre uomini	.	The police arrested three men.	6620002 Guybrush88 2853421
+v	porre		pôr	to put, to pose, to set	3ngo|3ni|3ne|3niamo|3nete|3ngono|=ha posto|3neva|1à	@17		Quando	poni	una domanda ti aspetti una risposta	.	When you pose a question, you expect an answer.	809216 Guybrush88 809215
+v	bloccare		bloquear, obstruir, parar	to block, to block up, to stop	3o|3hi|2|3hiamo|2te|2no|=ha bloccato|2va|3herà	@4		L'albero	bloccava	la strada	.	The tree blocked the road.	3102999 Guybrush88 680385
+v	attaccare		atacar, colar, pregar	to stick, to attach, to attack	3o|3hi|2|3hiamo|2te|2no|=ha attaccato|2va|3herà	@4		Sei mai stato	attaccato	da un cane	?	Have you ever been attacked by a dog?	7092286 Guybrush88 7088980
+v	buttare		jogar fora, jogar	to throw, to toss, to throw about	3o|3i|2|3iamo|2te|2no|=ha buttato|2va|3erà	@0		È stato	buttato	fuori di casa	.	He got thrown out of the house.	585871 bruno_b 294388
+v	tagliare		cortar, reduzir, interromper	to cut, to slash, to crop	3o|3|2|2mo|2te|2no|=ha tagliato|2va|3erà	@6		Si è fatto	tagliare	i capelli	.	He had his hair cut.	375793 Pharamp 302453
+v	fregare		enganar, roubar, furtar	to cheat, to pinch, to nick	3o|3hi|2|3hiamo|2te|2no|=ha fregato|2va|3herà	@4		Semplicemente non me ne	frega	abbastanza	.	I just don't care enough.	2118937 Guybrush88 2118887
+v	rovinare		arruinar, estragar	to ruin, to wreck, to collapse	3o|3i|2|3iamo|2te|2no|=ha rovinato|2va|3erà	@0		La sua giornata sta per essere	rovinata		.	Her day is about to be ruined.	1965367 Guybrush88 1965366
+*	it-a1-comunicacao-1	A1	comunicacao	Comunicação
+s	nome	m il	nome	name, first name, reputation	1i			Gli ho chiesto il suo	nome		.	I asked him his name.	6375544 Guybrush88 2291892
+s	storia	f la	história	story, history, relationship	1e			La sua	storia	ci fece ridere	.	His story made us laugh.	4967031 Guybrush88 287898
+s	parola	f la	palavra, vocábulo	word, speech	1e			Mi ha dato la sua	parola		.	You gave me your word.	8926180 Guybrush88 3151114
+s	domanda	f la	questão, pergunta, demanda	question, request, demand	1e			La	domanda	è quanto a lungo	.	The question is how long.	4293037 Guybrush88 3442332
+s	scusa	f la	desculpa	apology, excuse, justification	1e			Non c'è	scusa	che tenga	.	There can be no possible excuse.	1515992 Guybrush88 1515993
+s	traduzione	f la	tradução	translation	1i			Ha davvero talento per la	traduzione		.	You really have a talent for translation.	4955936 Guybrush88 1723241
+s	film	m il	filme	film, movie	0s			A me piacciono molto i	film		.	I like movies a lot.	4682663 Guybrush88 521656
+s	notizia	f la	notícia, informação	item of news, piece of information	1e			Io ho appena visto la	notizia		.	I just saw the news.	2023052 Guybrush88 1887447
+s	voce	f la	voz, entrada	voice, word, term	1i			Io non ho alzato la	voce		.	I didn't raise my voice.	4217839 Guybrush88 3722128
+s	messaggio	m il	mensagem	message	1			Io ho un	messaggio	per te	.	I have a message for you.	4428564 Guybrush88 2358758
+s	segreto	m il	segredo	secret	1i			Io so già il tuo	segreto		.	I already know your secret.	2516243 Guybrush88 2291633
+s	informazione	f l'	informação	information	1i			Io non ho ancora abbastanza	informazioni		.	I don't have enough information yet.	6820661 Guybrush88 2361199
+s	conto	m il	conta	bill, account, calculation	1i			Mi dia il	conto,	per piacere	.	Give me the bill, please.	2995436 Guybrush88 21103
+s	ordine	m l'	ordem, encomenda	order	1i			Metta in	ordine	la sua stanza	.	Put your room in order.	1517851 Guybrush88 264790
+s	musica	f la	música	music	1he			A lui piace molto la	musica		.	He likes music very much.	2696987 Guybrush88 294185
+s	risposta	f la	resposta	answer, reply	1e			La	risposta	più sicura è sì	.	The safest answer is yes.	8312181 Guybrush88 5744492
+s	video	m il	vídeo	video, display, monitor	0			Noi stiamo per fare un	video		.	We're going to make a video.	2790754 Guybrush88 6874231
+s	programma	m il	programa	programme, program, plan	1i			A me non piace questo	programma		.	I don't like this program.	7219341 Guybrush88 3821350
+s	questione	f la	questão	question, issue, argument	1i			È solo	questione	di tempo ora	.	It's only a question of time now.	7002237 Guybrush88 6980567
+s	relazione	f la	relação, relatório	relationship, account, report	1i			Le	relazioni	a distanza possono davvero funzionare	?	Can long distance relationships really work?	6672229 Guybrush88 5131322
+s	lista	f la	lista	list, pile, strip	1e			La	lista	finisce qui	.	The list ends here.	9240555 Guybrush88 9239789
+*	it-a1-geral-3	A1	geral	Mistura 3
+e	ogni tanto		de vez em quando	every now and then				Lo vedo una volta	ogni tanto		.	I see him once in a while.	749893 Guybrush88 284832
+e	d'accordo		de acordo	agreed				Spero che lei sia	d'accordo		.	I hope you agree.	5324477 Guybrush88 3732796
+e	mi dispiace		sinto muito	I'm sorry				Io ho detto che	mi dispiace		.	I said I'm sorry.	3005523 Guybrush88 2405872
+e	va bene		está bem, combinado	all right				Se tutto	va bene,	vinceremo	.	Hopefully, we'll win.	4953408 Guybrush88 4953382
+e	prego		de nada; pois não	you're welcome					Prego	per un futuro migliore	.	I pray for a better future.	5208714 Guybrush88 1399929
+e	buonanotte		boa noite (ao dormir)	good night				Devo dare la	buonanotte	a Tom	.	I have to say goodnight to Tom.	7969988 Guybrush88 3819352
+e	buonasera		boa noite (ao chegar)	good evening					Buonasera,	signore e signori	.	Good evening, ladies and gentlemen.	7837636 supercoolbeas30 1597893
+e	ci sono		há, tem (mais de um)	there are					Ci sono	state delle rivolte	.	There were riots.	4581659 Guybrush88 4495236
+e	c'è		há, tem	there is				Che cosa	c'è	in televisione	?	What's on TV?	3842489 Guybrush88 2549739
+s	telefono	m il	telefone	telephone, phone	1i			Ho sentito il mio	telefono	suonare	.	I heard my phone ring.	4419472 Guybrush88 2360745
+s	pezzo	m il	pedaço, fatia	piece, chunk, track	1i			Le ha dato un	pezzo	di carta	.	He gave her a piece of paper.	4228181 Guybrush88 302704
+s	cavolo	m il	couve, repolho	cabbage, frick, heck	1i			Che cosa	cavolo	è questo	?	What in the world is this?	2137232 hitori37 55953
+s	gruppo	m il	grupo	group, cluster, band	1i			Io voglio essere in questo	gruppo		.	I want to be in this group.	4073864 Guybrush88 2033529
+s	morte	f la	morte	death	1i			Devi scegliere tra onore e	morte		.	You must choose between honor and death.	1510791 Shadd 237603
+s	faro	m il	farol	lighthouse, headlight, headlamp	1i			I	fari	non funzionano	.	The headlights don't work.	3431674 Guybrush88 568406
+s	luce	f la	luz	light, clearance, span	1i			Io riesco a vedere la	luce		.	I can see the light.	4358204 Guybrush88 323700
+s	pistola	f la	pistola	pistol, handgun, pistole	1e			Ho sentito un colpo di	pistola		.	I heard a pistol shot.	7880791 Guybrush88 7878161
+s	campo	m il	campo	field, battlefield, airfield	1i			C'è un sentiero tra i	campi		.	There is a path through the fields.	351075 martin 324108
+s	sistema	m il	sistema	system, method, process	1i			Io so come funziona il	sistema		.	I know how the system works.	4355975 Guybrush88 2375930
+s	diritto	m il	direito	right, law, right side	1i			Io ho il	diritto	di sapere	.	I have the right to know.	7893565 Guybrush88 7872066
+s	grado	m il	grau, nível	degree, level, rank	1i			La temperatura è scesa di tre	gradi		.	The temperature went down three degrees.	7071629 Guybrush88 2268588
+s	chiave	f la	chave	key, spanner, wrench	1i			So dove si trova la	chiave		.	I know where the key is.	5269393 WM3DAS 5269380
+s	cielo	m il	céu, paraíso	sky, heaven	1i			Il	cielo	è pulito quasi ogni giorno	.	The sky is clear almost every day.	2681101 Guybrush88 18286
+s	carta	f la	papel, carta de baralho	paper, card, map	1e			Ho fatto un aereo di	carta		.	I made a paper plane.	4277840 Guybrush88 263359
+s	controllo	m il	controle	check, control, command	1i			Io ho tutto questo sotto	controllo		.	I've got this all under control.	3753927 Guybrush88 2361991
+*	it-a1-v-geral-1	A1	v-geral	Verbos: mistura
+v	usare		usar	to use, to do, to exercise	3o|3i|2|3iamo|2te|2no|=ha usato|2va|3erà	@0		Posso	usare	un po' di carta	?	May I use some paper?	992966 Guybrush88 263356
+v	scrivere		escrever	to write, to write down, to write about	3o|3i|2|3iamo|2te|3ono|=ha scritto|2va|1à	@28		No, io non l'ho	scritto		.	No, I didn't write it.	4467745 Guybrush88 516734
+v	giocare		jogar	to play a game, to for fun, to partake in a sport	3o|3hi|2|3hiamo|2te|2no|=ha giocato|2va|3herà	@4		Ho	giocato	qui la settimana scorsa	.	I played here last week.	4826028 Guybrush88 3818647
+v	dormire		dormir	to sleep, to sleep through something, to lapse of time	3o|2|3e|2amo|2te|3ono|=ha dormito|2va|1à	@12		Io ho bisogno di	dormire	ora	.	I need to sleep now.	3673240 Guybrush88 3290766
+v	sposare		casar com	to cause to get married, to give a spouse to, to embrace	3o|3i|2|3iamo|2te|2no|=ha sposato|2va|3erà	@0		Lei non ha	sposato	l'uomo	.	She didn't marry the man.	3775283 Guybrush88 311326
+v	immaginare		imaginar	to imagine, to picture, to suppose	3o|3i|2|3iamo|2te|2no|=ha immaginato|2va|3erà	@0			Immagino	che potremmo andare a piedi	.	I suppose we could walk.	5833708 Guybrush88 1841660
+v	vincere		ganhar, vencer	to win, to vanquish, to conquer	3o|3i|2|3iamo|2te|3ono|=ha vinto|2va|1à	@14		A me non importa chi	vince		.	I don't care who wins.	4669750 Guybrush88 4666936
+v	sparare		atirar, disparar	to shoot, to fire, to shoot something	3o|3i|2|3iamo|2te|2no|=ha sparato|2va|3erà	@0		Io le posso insegnare come	sparare		.	I can teach you how to shoot.	1739579 Guybrush88 1739462
+v	causare		causar	to cause	3o|3i|2|3iamo|2te|2no|=ha causato|2va|3erà	@0		Non riusciamo a trovare la	causa		.	We can't find the cause.	7026905 Guybrush88 3825835
+v	svegliare		acordar, despertar	to wake up, to awaken, to energize	3o|3|2|2mo|2te|2no|=ha svegliato|2va|3erà	@6		A che ora ti sei	svegliato		?	What time did you wake up?	2514884 Guybrush88 1991007
+v	creare		criar	to create, to appoint, to cause	3o|3i|2|3iamo|2te|2no|=ha creato|2va|3erà	@0		Dio	creò	il mondo in sei giorni	.	God created the world in six days.	817662 rado 269644
+v	distruggere		destruir	to destroy, to wipe out	3o|3i|2|3iamo|2te|3ono|=ha distrutto|2va|1à	@35		Io ho intenzione di	distruggere	tutto	.	I intend to destroy everything.	3048512 Guybrush88 2952297
+v	ferire		ferir, machucar, doer	to wound, to injure	2sco|2sci|2sce|2amo|2te|2scono|=ha ferito|2va|1à	@5		Lui è stato	ferito	in guerra	.	He was wounded in the war.	7817269 Guybrush88 300690
+v	piangere		chorar	to weep, to cry	3o|3i|2|3iamo|2te|3ono|=ha pianto|2va|1à	@21		Lei ha provato a non	piangere		.	She tried not to cry.	1271054 Guybrush88 313200
+v	ridere		rir	to laugh, to laugh at	3o|3i|2|3iamo|2te|3ono|=ha riso|2va|1à	@9		La sua storia ci fece	ridere		.	His story made us laugh.	4967031 Guybrush88 287898
+v	combattere		combater, lutar	to fight, to combat, to agitate	3o|3i|2|3iamo|2te|3ono|=ha combattuto|2va|1à	@24		È ora di smettere di	combattere		.	It's time to stop fighting.	4515528 Guybrush88 4015948
+v	cantare		cantar	to sing, to whistleblow, to spill the beans	3o|3i|2|3iamo|2te|2no|=ha cantato|2va|3erà	@0		Non l'ho mai sentito	cantare		.	I never heard him sing.	529202 Pharamp 283453
+v	proteggere		proteger	to shield, to protect	3o|3i|2|3iamo|2te|3ono|=ha protetto|2va|1à	@26		Mi serve qualcuno che mi	protegga		.	I need someone to protect me.	3561355 Guybrush88 2387537
+v	pubblicare		publicar	to publish	3o|3hi|2|3hiamo|2te|2no|=ha pubblicato|2va|3herà	@4		Dove è stato	pubblicato	questo libro	?	Where was this book published?	5558014 Guybrush88 3821330
+v	indossare		vestir, usar	to put on, to don	3o|3i|2|3iamo|2te|2no|=ha indossato|2va|3erà	@0		Io non ho niente da	indossare		.	I don't have anything to wear.	3151777 Guybrush88 1976118
+*	it-a1-adverbios-2	A1	adverbios	Quando, como e quanto 2
+d	invece		em vez disso, já	instead, but				Io rimasi a casa	invece	di uscire	.	I stayed at home instead of going out.	1974640 Guybrush88 256636
+d	neanche		nem	not even, not … either				Il re non leggerebbe	neanche	il messaggio	.	The king would not even read the message.	3673514 Guybrush88 807428
+d	presto		logo, depressa	soon, early, quickly				Io vado a letto molto	presto		.	I go to bed very early.	5349683 Guybrush88 33484
+d	qua		aqui, cá	here				Io non lo faccio mai	qua		.	I never do that here.	6669887 Guybrush88 6666932
+d	almeno		pelo menos	at least					Almeno	ho provato a fare qualcosa	.	At least I tried to do something.	5551266 Guybrush88 2063014
+d	magari		talvez, quem dera	maybe, perhaps, even					Magari	qualcuno ti può aiutare	.	Perhaps somebody can help you.	9161790 Bethanielle 6912075
+d	stasera		esta noite, hoje à noite	this evening, tonight				Lei non è in servizio	stasera		.	She is off duty tonight.	2353058 Guybrush88 313744
+d	poco		pouco	little, not much, not very				Se n'è andato	poco	fa	.	He left a while ago.	1246375 Guybrush88 299599
+d	ieri		ontem	yesterday				Io ho comprato un libro	ieri		.	I bought a book yesterday.	1892863 Guybrush88 244674
+d	indietro		atrás	back, behind				Non si può più tornare	indietro		.	There's no turning back now.	1073655 leonardo 65879
+d	veramente		realmente, de fato	really, indeed				Io amo	veramente	il mio lavoro	.	I really love my job.	7042455 Guybrush88 5364985
+d	tardi		tarde	late				Si unirà a noi più	tardi		.	He will join us later.	2972149 Guybrush88 296206
+d	pure		também, até	too, also, well					Pure	a me piace questo colore	.	I like this color, too.	2695337 Guybrush88 411242
+d	probabilmente		provavelmente	probably, likely				Io penso che	probabilmente	dovrei andare	.	I think I probably should go.	2947728 Guybrush88 2407823
+d	esattamente		exatamente	exactly, precisely				Fai	esattamente	come ti ho detto	.	Do exactly as I say.	3531980 Vallysing 3531925
+d	là		ali	there				Lui non andava	là	quasi mai	.	He almost never went there.	2001354 hitori37 1287082
+d	davanti		adiante	at the front, in front				Perché non parliamo	davanti	a un caffè	?	Why don't we talk over coffee?	8085412 Guybrush88 62267
+d	piuttosto		bastante, antes, em vez disso	rather, somewhat					Piuttosto	che rubare, morirei di fame	.	I would rather starve than steal.	4531858 vokvovkov 279851
+d	circa		aproximadamente	about, approximately				Ha vissuto lì per	circa	cinque anni	.	She lived there about five years.	2408812 Guybrush88 311073
+d	assolutamente		absolutamente	absolutely, completely				Io non ne ho	assolutamente	idea	.	I have absolutely no idea.	3349288 bailujia 2358853
+d	benissimo		muito bem	very well, superlative degree of bene				Io non sto proprio	benissimo		.	I'm really not very well.	2706767 Guybrush88 2545307
+d	giù		abaixo	down, downstairs, low				Il sole andò	giù	dietro le montagne	.	The sun went down behind the mountains.	5201969 Guybrush88 2679196
+d	finalmente		finalmente, enfim	at last, in the end, lastly				Il dolore è	finalmente	andato via	.	The pain finally went away.	4356739 Guybrush88 1445467
+d	insomma		em suma	in short, in sum, then
+d	spesso		muitas vezes	often				Ti fa male	spesso	la testa	?	Does your head hurt often?	1215852 Guybrush88 703097
+d	ovviamente		obviamente, claro	of course, naturally, obviously				Sei	ovviamente	troppo giovane per bere	.	You're obviously too young to be drinking.	6672234 Guybrush88 5131324
+d	ormai		agora, já	by now, by this time, nearly					Ormai	è tardi	.	It's almost late.	934276 Guybrush88 934277
+d	soltanto		só	only, just				Ci è voluta	soltanto	un'ora	.	It took just an hour.	5766481 Guybrush88 405709
+d	completamente		completamente	completely, fully				Questo quartiere è	completamente	al sicuro ora	.	This neighborhood is completely safe now.	4670033 Guybrush88 3736994
+d	semplicemente		simplesmente, só	simply, plainly, just					Semplicemente	non lo riesco a fare	.	I just can't do it.	5071063 Guybrush88 2361061
+*	it-a1-pensamento-1	A1	pensamento	Ideias
+s	idea	f l'	ideia	idea	1e			Io ho un sacco di	idee		.	I have lots of ideas.	4485373 Guybrush88 2359931
+s	fine	f la	fim	end, aim, purpose	1i			Non riesco a vedere la	fine		.	I can't see the end.	5073365 Guybrush88 366305
+s	cuore	m il	coração	heart, emotion, kindness	1i			Non se lo prenda a	cuore		.	Don't take it to heart.	2715916 Guybrush88 586720
+s	punto	m il	ponto, em ponto	point, jot, full stop	1i			A questo	punto,	lui è arrivato	.	At this point, he arrived.	4978696 Guybrush88 2264713
+s	senso	m il	sentido, significado	sense, feeling, sensation	1i			È vero in un certo	senso		.	It is true in a sense.	3973937 Guybrush88 42796
+s	vista	f la	vista	view, panorama, sight	1e			È stato amore a prima	vista		.	It was love at first sight.	819730 Guybrush88 456157
+s	genere	m il	gênero	kind, genre, gender	1i			Lei che	genere	di persona è	?	What kind of person is she?	1331095 Guybrush88 1188696
+s	motivo	m il	motivo	reason, ground, motive	1i			Il	motivo	di questo è semplice	.	The reason for this is plain.	955953 Guybrush88 847135
+s	resto	m il	resto, restante, troco	rest, remainder, change	1i			Ha dimenticato il suo	resto		.	You forgot your change.	4259878 Guybrush88 2546260
+s	revisione	f la	revisão	review, revision, overhaul	1i			Mi sembrava ovvio che il piano aveva bisogno di qualche	revisione		.	It seemed obvious to me that the plan needed a few revisions.	1176214 Guybrush88 48553
+s	intenzione	f l'	intenção	intention, intent	1i			Io ho	intenzione	di fare così	.	I intend to do so.	4888195 Guybrush88 4887844
+s	verità	f la	verdade	truth	0			Lui mi ha detto la	verità		.	He told me the truth.	3497313 Guybrush88 1436302
+s	rapporto	m il	relação, relatório	connection, relation, report	1i			Lei ha letto il mio	rapporto		?	Have you read my report?	4258144 Guybrush88 3821192
+s	base	f la	base	basis, base, alkaline	1i			Ha lanciato la palla in prima	base		.	He threw the ball to first base.	1945193 Guybrush88 293846
+s	regola	f la	regra	rule, norm, menstruation	1e			Lui mi ha spiegato la	regola		.	He explained the rule to me.	2199952 Guybrush88 297555
+s	sogno	m il	sonho	dream, hope, wish	1i			Lui ha fatto un	sogno	strano	.	He had a strange dream.	3116561 Guybrush88 303557
+s	esempio	m l'	exemplo	example, specimen	1			Lei ha dato un cattivo	esempio		.	You've set a bad example.	6901566 Guybrush88 16329
+*	it-a1-como-e-2	A1	como-e	Descrever 2
+a	carino		bonito, belo, gracioso	cute, nice, pretty	@1			Tu sei un ragazzo così	carino		.	You're such a cute boy.	3368099 Guybrush88 16447
+a	pazzo		louco	crazy, insane	@1			Non faccio mai niente di	pazzo		.	I never do anything crazy.	5219975 Guybrush88 2388068
+a	umano		humano	human, humane, compassionate	@1			Non dimentichiamo i diritti	umani		.	Let's not forget human rights.	2100858 Guybrush88 2100868
+a	facile		fácil	easy, effortless	@2			Io ho trovato il gioco	facile		.	I found the game easy.	3381700 Guybrush88 50506
+a	lontano		distante, longínquo	distant	@1			L'immagine rende meglio da	lontano		.	The picture looks better at a distance.	626875 Guybrush88 22072
+a	bianco		branco	white	@11			I cani vedono in	bianco	e nero	.	Dogs see in black and white.	388542 Pharamp 239194
+a	nero		preto	black	@1			Questo ragazzo ha i capelli	neri		.	That boy has black hair.	375787 Pharamp 68205
+a	grosso		grande, grosso, grave	big, large, fat	@1			Ho bisogno di un	grosso	favore	.	I need a big favor.	2565731 Guybrush88 2387425
+a	chiaro		claro	clear, evident, plain	@1			Questo dovrebbe essere	chiaro	a tutti	.	This should be clear to everyone.	418778 meursault 55526
+a	speciale		especial, extraordinário	special, particular, peculiar	@2			Io non mi sento così	speciale		.	I don't feel so special.	5396690 Guybrush88 2275996
+a	cattivo		mau, malvado	bad, wicked, naughty	@1			Lui non è un	cattivo	ragazzo	.	He's not a bad boy.	3549938 Guybrush88 1887028
+a	tranquillo		tranquilo	calm, sober	@1			Stai	tranquillo		.	Calm down.	756462 Guybrush88 435575
+a	zitto		calado	quiet, silent	@1			Stai	zitto	un momento	.	Be quiet for a moment.	350545 martin 40046
+a	attento		cuidadoso	attentive, intent, careful	@1			Stai più	attento	d'ora in poi	.	Be more careful from now on.	2198448 hitori37 1556843
+a	semplice		simples	simple, easy	@2			A volte non è così	semplice		.	Sometimes it's not so simple.	5536227 Guybrush88 4013293
+a	intero		inteiro, todo	whole, entire, complete	@1			Ha letto il libro per	intero		?	Did you read the whole book?	4614127 Guybrush88 43847
+a	brutto		feio	ugly, bad	@1			Mi dica prima le	brutte	notizie	.	Tell me the bad news first.	5436569 Guybrush88 3200450
+a	rosso		vermelho	red, ginger, incandescent	@1			Il mio vestito nuovo è	rosso		.	My new dress is red.	7681459 Guybrush88 456455
+a	veloce		rápido	fast, quick, cursory	@2			Non riesco a parlare così	veloce		.	I can't speak that fast.	706136 Guybrush88 703351
+a	contento		contente, satisfeito	content, happy, satisfied	@1			Lui sembrava molto	contento		.	He looked very happy.	1546560 Guybrush88 292051
+a	politico		político	political	@3			Non mi piace parlare di	politica		.	I don't like talking about politics.	8448220 Guybrush88 6250072
+a	americano		americano	American, United Statesian	@1			Il pubblico	americano	merita di meglio	.	The American public deserves better.	8423216 Guybrush88 5725614
+a	simile		semelhante, similar	similar, such	@2			Lui è	simile	a suo padre	.	He is similar to his father.	2722852 Guybrush88 1647548
+a	normale		normal	normal	@2			Perché non puoi essere	normale	e basta	?	Why can't you just be normal?	8081787 Guybrush88 4515651
+a	povero		pobre	poor	@1			Lui ha detto di essere	povero		.	He said he was poor.	5558025 Guybrush88 1384393
+a	dolce		doce, doçura	sweet, gentle, mild	@2			Vorrei qualcosa di	dolce	da mangiare	.	I want something sweet to eat.	702884 Heracleum 25179
+a	solito		habitual	usual, habitual, that habitually	@1			È arrivato tardi come al	solito		.	He arrived late as usual.	1418099 Guybrush88 289064
+a	gentile		gentil, simpático	kind, courteous, gentle	@2			È	gentile	da parte sua dire così	.	It is kind of you to do so.	2759227 Guybrush88 51169
+a	necessario		necessário	necessary, indispensable, required	@7			Il sale è	necessario	per cucinare	.	Salt is necessary for cooking.	373858 Pharamp 25747
+a	incredibile		incrível, inacreditável	incredible, unbelievable	@2			Ha fatto un lavoro	incredibile		.	You did an incredible job.	6572416 Guybrush88 3358355
+a	benvenuto		bem-vindo	welcome	@1			Non è più il	benvenuto	qui	.	He is no longer welcome here.	3131262 Guybrush88 1799674
+*	it-a1-geral-4	A1	geral	Mistura 4
+s	prigione	f la	prisão	jail, prison, imprisonment	1i			Lui è stato messo in	prigione		.	He was put in prison.	1574415 Guybrush88 295670
+s	aria	f l'	ar	air, look, appearance	1e			Devo prendere un po' d'	aria		.	I need to get some air.	4340108 Guybrush88 2387626
+s	camera	f la	quarto	bedroom, room, chamber	1e			La sua	camera	è molto piccola	.	Her room is very small.	5694405 Guybrush88 1580056
+s	bagno	m il	banheiro, banho	bathroom, bath, swim	1i			Non c'è nessuno in	bagno		.	No one's in the bath.	4004181 Guybrush88 2733562
+s	effetto	m l'	efeito	effect, impression, sensation	1i			La medicina ha fatto	effetto		.	The medicine took effect.	2396925 Sirio60 43560
+s	vestito	m il	vestido, roupa	suit, dress, clothing	1i			Lui mi ha fatto un	vestito		.	He made me a suit.	1646091 Guybrush88 250175
+s	capello	m il	cabelo, pêlo	head hair, single hair	1i			Ho un amico che si rasa a zero i	capelli		.	I have a friend who shaves his head.	3068330 Guybrush88 2952113
+s	nave	f la	navio	ship	1i			A ogni	nave	serve un capitano	.	Every ship needs a captain.	3309817 Guybrush88 1349178
+s	centro	m il	centro, acertar na mosca, acertar em cheio	centre, center, city centre	1i			Dov'è il	centro	commerciale	?	Where's the shopping center?	644376 Guybrush88 52856
+s	arma	f l'	arma	weapon, arms, arm	1i			Le uova possono essere usate come	armi		.	Eggs can be used as weapons.	1484781 Guybrush88 1484773
+s	palla	f la	bola	ball, bullet, shot	1e			La	palla	è piena d'aria	.	The balloon is filled with air.	3499572 Guybrush88 680137
+s	bocca	f la	boca	mouth	1he			Pensa prima di aprire la	bocca		.	Think before you open your mouth.	7037752 Guybrush88 4138760
+s	gamba	f la	perna	leg, shank	1e			Io non mi sento le	gambe		.	I can't feel my legs.	2222599 Guybrush88 1887127
+s	scena	f la	cena	scene, stage	1e			Proviamo la quarta	scena		.	Let's rehearse the fourth scene.	7210977 Guybrush88 1286396
+s	fuoco	m il	fogo	fire, focus, pothole	1hi			Il	fuoco	si è spento da solo	.	The fire went out by itself.	5662247 Guybrush88 23872
+s	braccio	m il	braço, ala, pavilhão	arm, upper arm, work	1a			Il mio	braccio	sta bene ora	.	My arm is fine now.	7037686 Guybrush88 5953549
+s	posizione	f la	posição	position, whereabouts	1i			Capisco perfettamente la sua	posizione		.	I understand your position perfectly.	6901706 Guybrush88 16863
+s	luogo	m il	lugar	place	1hi			Ho un	luogo	in cui vivere	.	I have a place to live.	9233192 Guybrush88 9233168
+s	zona	f la	zona	zone, area	1e			La	zona	sembrava piuttosto pulita	.	The area looked pretty clean.	6845977 Guybrush88 4665502
+s	spalla	f la	ombro	shoulder, sidekick, second fiddle	1e			Lei gli ha toccato la	spalla		.	She touched him on the shoulder.	3291760 Guybrush88 887468
+s	sala	f la	sala	room, hall, axletree	1e			La	sala	riunioni è di sotto	.	The meeting room is downstairs.	6453178 Guybrush88 22470
+s	pena	f la	pena	sorrow, pity, sentence	1e			La	pena	è la morte	.	The penalty is death.	5558214 Guybrush88 4494721
+s	cibo	m il	comida	food	1i			Diedi loro un po' di	cibo		.	I gave them some food.	6053984 Guybrush88 2726661
+s	livello	m il	nível	level, tier, standard	1i			Non mi abbasserò al suo	livello		.	I won't lower myself to his level.	723244 Guybrush88 2044

@@ -1,0 +1,940 @@
+*	ru-a2-como-e-1	A2	como-e	Descrever 1
+a	ужа́сный		terrível, horrível	terrible, horrible, terrific	@0	@60		Я зна́ю, что случи́тся что́-то	ужа́сное		.	I know something horrible will happen.	7342227 marafon 7240517
+a	бли́зкий		próximo	close, near, dear	@0	@428		Мы станови́лись	бли́же	с ка́ждым днём	.	We grew closer every day.	4332160 elread 2193881
+a	ли́чный		pessoal, privado, privativo	personal	@0	@8			Ли́чно	я ду́маю, что ты прав	.	Personally, I think you're right.	4268398 marafon 4268396
+a	о́бщий		comum, geral	common, total, whole	@187	=общ|=обща́|2е|1		Ско́лько составля́ет	о́бщая	су́мма счёта	?	What's the total amount of the bill?	3071387 sharptoothed 3071386
+a	молодо́й		jovem	young, youthful, new	@101	=мо́лод|3а́|=мо́лодо|=мо́лоды|5о́же		Я не хоте́л бы умере́ть	молоды́м		.	I'd hate to die young.	3980350 odexed 3818004
+a	до́лгий		longo, comprido	long	@0	3ог|5лга́|2о|1|3ьше		У меня́ был о́чень	до́лгий	день	.	I've had a very long day.	4572955 sharptoothed 2359817
+a	рад		feliz, contente	glad		=ра́да|=ра́до|=ра́ды
+a	согла́сный		de acordo, conforme	agreeable, ready, willing	@0	@8		Я уве́рена, что мы все	согла́сны		.	I'm sure we all agree.	4877292 Wezel 2547107
+a	споко́йный		calmo	calm, placid, quiet	@0	@21		Как ты мо́жешь быть таки́м	споко́йным		?	How can you be so calm?	5996306 odexed 38744
+a	обы́чный		usual, habitual	usual, habitual	@0	@8		Я сего́дня пришёл домо́й ра́ньше	обы́чного		.	I came home earlier than usual today.	6287451 marafon 5850975
+a	сей		este (formal)	This	0|1го́|1му́|0|=сим|1м|=сия́|0|0|=сию́|0|0|=сие́|1го́|1му́|=сие́|=сим|1м|=сии́|=сих|=сим|=сии́|=си́ми|=сих			Иди́ сюда́	сию́	же мину́ту	.	Come here this minute.	3071817 sharptoothed 3071816
+a	изве́стный		conhecido, famoso, renomado	well-known, renowned, known	@0	@8		Его́ и́мя	изве́стно	по всей стране́	.	His name is known all over the country.	3608597 sharptoothed 287642
+a	немо́й		mudo	dumb, mute	@101	3|3а́|1|3ы́		Она́ была́ слепа́, глуха́ и	нема́		.	She was blind, deaf, and dumb.	3318968 corvard 478574
+a	подо́бный		similar, semelhante	similar, like, such as	@0	@8		Я никогда́ ничего́	подо́бного	не говори́л	.	I never said any such thing.	2784491 sharptoothed 2388177
+a	больно́й		doente, enfermo	sick, ill, painful	@34	=бо́лен|3а́|1|3ы́|3		Он был о́чень стар и	бо́лен		.	He was very old and ill.	6932136 marafon 302994
+a	свобо́дный		livre	free, vacant, unrestricted	@0	@8		Я сде́лаю э́то в	свобо́дное	вре́мя	.	I'll do that in my free time.	6580589 marafon 6352202
+a	бу́дущий		vindouro, futuro, próximo	future, next, coming	@187			Ду́маю, у меня́ здесь есть	бу́дущее		.	I think I have a future here.	6934368 odexed 5191978
+a	остально́й		restante	remaining, rest of, other	@34			Ты тако́й же, как все	остальны́е		.	You're just like the others.	4939738 odexed 3360241
+a	люби́мый		favorito, amado	favorite	@0	@20		Э́то оди́н из мои́х	люби́мых	фи́льмов	.	It's one of my favorite movies.	2194818 joulin 1985515
+a	небольшо́й		pequeno	small, little	@94			Я хочу́ попроси́ть о	небольшо́й	услу́ге	.	I have a small favor to ask.	6383725 marafon 6383587
+a	огро́мный		enorme, imenso	huge, vast	@0	@8		Она́ живёт в	огро́мном	до́ме	.	She lives in a huge house.	3837719 marafon 311788
+a	интере́сный		interessante	interesting, handsome, attractive	@0	@60		У меня́ сего́дня был	интере́сный	день	.	I had an interesting day today.	4619673 marafon 2331646
+a	прямо́й		reto, direto	straight, direct, perpendicular	@34	3|3а́|5я́мо|5я́мы|3е́е		Я хочу́	прямо́го	отве́та	.	I want a direct answer.	4923653 odexed 2011770
+a	кра́йний		extremo	extreme, utmost, last	@47	@122		Де́лать э́то мо́жет быть	кра́йне	опа́сно	.	Doing that can be extremely dangerous.	7754367 odexed 5848333
+a	знако́мый		familiar, conhecido	familiar, acquainted	@0	@20		Твоё и́мя звучи́т для меня́	знако́мо		.	Your name sounds familiar to me.	1567076 corvard 1559605
+a	ско́рый		rápido, veloz	forthcoming, upcoming, fast	@0	4р|4ра́|2о|1|4ре́е		Она́ в	ско́ром	вре́мени сюда́ придёт	.	She will come here before long.	1580462 Biga 312258
+a	тре́тий		terceiro	third	@316			Моё и́мя идёт	тре́тьим	в спи́ске	.	My name is third on the list.	6913062 odexed 6262172
+*	ru-a2-adverbios-1	A2	adverbios	Quando, como e quanto 1
+d	опя́ть		novamente, de novo	again				Е́сли э́то	опя́ть	произойдёт, зови́ меня́	.	If that happens again, call me.	5695977 marafon 5695964
+d	снача́ла		primeiro, no início, primeiramente	at first				Я сли́шком стар, что́бы начина́ть	снача́ла		.	I'm too old to start over.	7928884 odexed 2544644
+d	бы́стро		depressa, rapidamente, rápido	fast, quickly				Как	бы́стро	вы мо́жете э́то сде́лать	?	How fast can you do it?	4891447 odexed 3636479
+d	вообще́-то		na verdade	a matter of fact, in fact				Я,	вообще́-то,	никогда́ его́ не ви́дел	.	I've actually never seen it.	5696004 marafon 5695986
+d	зате́м		então, depois, em seguida	then, thereupon, for that purpose				Я съел оди́н,	зате́м	съел друго́й	.	I ate one and then I ate the other.	3524968 Lenin_1917 252449
+d	сто́лько		tanto, tantos	so much, this much, this long				Прости́, что э́то за́няло	сто́лько	вре́мени	.	I'm sorry this took so long.	5605256 marafon 5599903
+d	пре́жде		antes, anteriormente	previously, before				Ты никогда́	пре́жде	тако́го не де́лал	.	You've never done that kind of thing before.	7421792 odexed 6237663
+d	здо́рово		ótimo, legal	great, very well, very strongly				Ра́зве э́то бы́ло бы не	здорово		?	Wouldn't that be great?	7442124 odexed 4494398
+d	до́лго		longamente	long time, for a long time				Я не могу́ ждать так	до́лго		.	I can't wait that long.	4720341 sharptoothed 1955106
+d	поня́тно		compreensivelmente	understandably, comprehensibly, clearly				Э́то	поня́тно,	что он бога́т	.	It is clear that he is rich.	2148312 Lenin_1917 283556
+d	ина́че		diferentemente, de outro modo	otherwise, else, differently				Тепе́рь я смотрю́ на жизнь	ина́че		.	I see life differently now.	2309945 marafon 241689
+d	одна́жды		vez	once, one day				Мы зна́ли, что	одна́жды	э́то случи́тся	.	We knew one day it would happen.	4843117 Wezel 2835661
+d	дово́льно		bastante, assaz, um tanto quanto	quite, rather, enough				Мы	дово́льно	хорошо́ друг дру́га зна́ем	.	We know each other quite well.	5539436 marafon 2182012
+d	вон		lá, fora	there, off, out				Посмотри́	вон	на то большо́е зда́ние	.	Look at the large building over there.	7837380 marafon 240631
+d	скоре́е		antes, logo	be quick, more exactly, more likely				Она́	скоре́е	ми́лая, чем краси́вая	.	She is more pretty than beautiful.	7587977 fjay69 310024
+d	кста́ти		aliás, propósito, a propósito	by the way, a matter of fact, for the record				О,	кста́ти,	у меня́ для тебя кое-что́ есть	.	Oh, by the way, I have something for you.	5129528 odexed 1898288
+d	наско́лько		quanto, quão	how much, how, as					Наско́лько	бы́стро ты мо́жешь э́то сде́лать	?	How fast can you do it?	4891449 odexed 3636479
+d	обра́тно		atrás, para trás, inversamente	back, backwards, conversely				Я хочу́ получи́ть свой ключ	обра́тно		.	I want my key back.	3282658 marafon 2011404
+d	по́зже		mais tarde	later, afterwards				Мы мо́жем поговори́ть об э́том	по́зже		.	We can talk about it later.	3652837 Selena777 3181473
+d	наприме́р		por exemplo	for example, for instance, for one				Что,	наприме́р,	вы бы сде́лали на моём ме́сте	?	For instance, what would you have done if you were in my place?	2731521 sharptoothed 2731520
+d	когда́-нибудь		algum dia	sometime, one day, ever				Не ду́маю, что	когда́-нибудь	э́то сде́лаю	.	I don't think I'll ever do that.	7373058 marafon 6257252
+d	соверше́нно		completamente, absolutamente, perfeitamente	absolutely, quite, perfectly				Я	соверше́нно	уве́рен, что поступи́л пра́вильно	.	I'm quite certain I did the right thing.	7362307 odexed 7212854
+d	где́-то		em algum lugar	somewhere, somewhere around, about				Я зна́ю, что э́то	где́-то	здесь	.	I know it's here somewhere.	3588692 marafon 2376057
+d	вдруг		de repente, repentinamente, de chofre	suddenly, all of a sudden, what if				У меня́ компью́тер	вдруг	переста́л рабо́тать	.	My computer suddenly stopped working.	3514586 marafon 3494836
+d	по́лностью		completamente	completely, entirely				Я с э́тим	по́лностью	согла́сен	.	I agree completely with that.	5243477 marafon 5243175
+d	ка́к-то		de alguma forma, de alguma maneira, vez	somehow, one way, once in the past					Ка́к-то	раз они́ помогли́ друг дру́гу	.	They had once helped each other.	3659385 sharptoothed 305581
+*	ru-a2-v-mover-1	A2	v-mover	Verbos: mover-se 1
+v	уе́хать	pf	partir, ir embora	to go away, to drive off	@127	@186	уезжа́ть	Фома сел в води́тельское кре́сло и	уе́хал		.	Tom got into the driver's seat and drove off.	4184219 Lenin_1917 1093957
+v	бежа́ть	ipf	correr	to run, to be running, to flee	@188	@189	побежа́ть	Он не мог	бежа́ть	о́чень бы́стро	.	He couldn't run very fast.	424348 Hellerick 288822
+v	возвраща́ться	ipf	voltar, retornar, regressar	to return, to come back	@18	@14	возврати́ться		Возвраща́йся	наза́д, а меня́ забери́ по́зже	.	Come back and pick me up later.	2627169 Olya 1860749
+v	останови́ть	pf	parar, deter	to stop, to bring to stop, to stop short	@215	2|1е	остана́вливать	Я не в состоя́нии э́то	останови́ть		.	I cannot stop it.	2652725 Lenin_1917 1647900
+v	отпра́вить	pf	enviar, mandar	to send, to dispatch	@55	@32	отправля́ть	Я собира́юсь	отпра́вить	сы́на в ко́лледж	.	I am going to send my son to college.	4658354 odexed 259235
+v	останови́ться	pf	parar	to stop, to put up, to dwell	@317	@22	остана́вливаться	Ря́дом с больни́цей	останови́лась	чёрная маши́на	.	A black car stopped next to the hospital.	2202534 marafon 1572090
+v	привести́	pf	trazer	to bring, to result, to lead	@110	@74	приводи́ть	Могу́ я	привести́	свои́х друзе́й	?	Can I bring my friends?	3565948 odexed 3327799
+v	познако́миться	pf	conhecer	to meet, to make the acquaintance, to familiarize oneself	@81	@37	знако́миться	Я хочу́	познако́миться	с твои́ми роди́телями	.	I want to meet your parents.	7221236 marafon 6264527
+v	снять	pf	tirar	to take off, to take away, to rent	3иму́|3и́мешь|3и́мет|3и́мем|3и́мете|3и́мут|2л|2ла́|3я́ло|3я́ли	3ими́|3ими́те	снима́ть	Мы хоти́м	снять	кварти́ру в го́роде	.	We want to rent an apartment in the city.	2452056 sharptoothed 2452055
+v	проходи́ть	ipf	passar	to pass, to go by, to go	@62	2|1е	пройти́	Дни бы́стро	прохо́дят,	когда́ ты за́нят	.	Days pass by quickly when you're busy.	2820872 sharptoothed 2820871
+v	встре́тить	pf	encontrar	to meet, to encounter, to receive	@111	@318	встреча́ть	Я пришёл туда́, что́бы	встре́тить	его́	.	I went there to meet him.	2589561 Olya 260357
+v	сесть	pf	sentar-se	to sit down, to be imprisoned, to become flat	=ся́ду|=ся́дешь|=ся́дет|=ся́дем|=ся́дете|=ся́дут|3л|=се́ла|=се́ло|=се́ли	=сядь|=ся́дьте	сади́ться	Я могу́	сесть	где уго́дно, так	?	I can sit anywhere, right?	4184781 sharptoothed 3223007
+v	поступи́ть	pf	agir, entrar, proceder	to enter, to join, to act	@216	2|1е	поступа́ть	Когда́ вы	поступи́ли	на вое́нную слу́жбу	?	When did you join the army?	2550015 sharptoothed 8244221
+v	посла́ть	pf	enviar, mandar	to send, to dispatch, to swear	@259	@260	посыла́ть	Ты лу́чше	посла́л	бы за врачо́м	.	You'd better send for a doctor.	2001458 Balamax 27908
+v	зайти́	pf	entrar	to go, to come in, to pick up	@100	@82	заходи́ть	Мо́жно я	зайду́	на па́ру минут	?	Can I come in for a few minutes?	7092367 marafon 3211818
+v	сбежа́ть	pf	fugir, escapar	to run away, to make off, to run down	@188	@189	сбега́ть	У меня́ не бы́ло возмо́жности	сбежа́ть		.	I had no chance to escape.	7523831 odexed 280108
+v	пожа́ловать	pf	conceder, vir, visitar	to visit, to come to see, to grant	@30	@29	жа́ловать	Добро	пожа́ловать	в твой но́вый дом	!	Welcome to your new home.	5196131 marafon 4737363
+v	заходи́ть	ipf	entrar	to go, to come in, to pick up	@62	2|1е	зайти́		Заходи́	в ко́мнату, пожа́луйста	.	Please come into the room.	2893856 marafon 1537769
+v	сади́ться	ipf	sentar, pousar	to sit down, to sit up, to take	@102	@22	сесть	Почему́ ты не	сади́шься	за стол	?	Why don't you go sit down at the table?	3999643 odexed 2210733
+v	войти́	pf	entrar	to enter, to go in, to penetrate into	@100	@82	входи́ть	Я чита́л письмо́, когда́ он	вошёл		.	I was reading a letter when he entered.	1336754 saiko 756081
+v	встать	pf	levantar-se	to stand up, to get up, to rise	@408	@409	встава́ть	Не могли́ бы вы	встать,	пожа́луйста	?	Could you stand up, please?	4906330 odexed 4013714
+v	отпра́виться	pf	partir	to depart, to set off	@81	@37	отправля́ться	Он	отпра́вился	в Токио	.	He set out for Tokyo.	7523153 odexed 288252
+*	ru-a2-v-ser-1	A2	v-ser	Verbos: ser e estar 1
+v	провести́	pf	passar, realizar	to spend, to pass, to carry out	@110	@74	проводи́ть	Он хо́чет	провести́	вре́мя с сы́ном	.	He wants to spend time with his son.	3676725 marafon 1801674
+v	получи́ться	pf	resultar, sair	to prove, to turn out, to result	@429	@22	получа́ться	Я уве́рена, что всё	полу́чится		.	I'm sure things will work out.	5980672 odexed 1920701
+v	явля́ться	ipf	ser	to be, to report, to appear	@18	@14	яви́ться	Он никогда́ не	явля́ется	ра́ньше девяти	.	He never appears before nine o'clock.	3834318 marafon 295786
+v	держа́ться	ipf	suportar, aguentar	to bear, to conduct, to hold on	6у́сь|=де́ржишься|=де́ржится|=де́ржимся|=де́ржитесь|=де́ржатся|4лся|4лась|4лось|4лись	@53	подержа́ться	Мы про́сто	держа́лись	за руки	.	We were just holding hands.	7842527 marafon 2185424
+v	проводи́ть	ipf	realizar, passar, conduzir	to spend, to pass, to conduct	@62	2|1е	провести́	Ты сли́шком мно́го вре́мени	прово́дишь	оди́н	.	You spend too much time alone.	4925356 odexed 2208562
+v	уме́ть	ipf	ser capaz de, saber	to be able to, to can, to know how to	@6	@5	суме́ть	Я про́сто не	уме́ю	э́то де́лать	.	I just can't do it.	5556096 marafon 2361061
+v	погоди́ть	pf	esperar um pouco	to wait a little, to hang on	@63	2|1е	годи́ть		Погоди́,	не стреля́й	!	Wait, don't shoot!	6573456 marafon 574212
+v	заткну́ться	pf	calar a boca	to shut up, to be stopped, to be corked	@83	@53	затыка́ться	Не мог бы ты	заткну́ться,	пожа́луйста	?	Can you please shut up?	2834695 odexed 1224528
+v	заня́ться	pf	ocupar-se de	to be occupied with, to engage in	7йму́сь|7ймёшься|7ймётся|7ймёмся|7ймётесь|7йму́тся|=за́нялся|5ла́сь|5ло́сь|5ли́сь	7йми́сь|7йми́тесь	занима́ться	После оконча́ния ко́лледжа я рассчи́тываю	заня́ться	э́кспортным би́знесом	.	I hope to be engaged in the export business after graduating from college.	6020178 odexed 275612
+v	пона́добиться	pf	ser necessário	to need, to be needed, to come in handy	@81	@37		Я здесь, е́сли	пона́доблюсь		.	I'm here if you need me.	3792607 marafon 2545987
+v	существова́ть	ipf	existir	to exist, to be	@51	@50	просуществова́ть	Я не знал, что э́то	существу́ет		.	I didn't know it existed.	2970352 odexed 2970124
+v	приду́мать	pf	inventar	to make up, to think out	@6	@5	приду́мывать	Я не могу́	приду́мать	друго́й план	.	I can't think of any other plan.	6548862 astru 254538
+v	хвата́ть	ipf	agarrar, bastar, pegar	to suffice, to be enough, to grasp	@6	@5	хвати́ть		Хвата́й	меня́ за ру́ку	.	Grab my hand.	3291268 marafon 1844207
+v	подойти́	pf	aproximar-se, convir	to approach, to come to, to fit	@100	@82	подходи́ть	Ты не мог бы сюда́	подойти́		?	Could you come up here?	4696713 sharptoothed 3096333
+v	повезти́	pf	levar, ter sorte (повезло)	to be lucky, to have luck, to convey	@190	@69	везти́	Мне	повезло́,	что ты мой друг	.	I'm lucky to have you as a friend.	5635592 marafon 4499579
+v	лежа́ть	ipf	estar deitado, jazer	to lie, to be situated, to rest	@112	@25	лечь	На его́ плеча́х	лежи́т	огро́мная отве́тственность	.	A great responsibility lies on his shoulders.	3896439 marafon 286007
+v	называ́ться	ipf	chamar-se	to be called, to be named, to identify oneself	@18	@14	назва́ться	Я не зна́ю, как э́то	называ́ется		.	I don't know what it's called.	4652670 sharptoothed 2361259
+v	доказа́ть	pf	provar, demonstrar	to prove, to demonstrate	@126	@89	дока́зывать	Я ду́маю, что могу́ э́то	доказа́ть		.	I think I can prove it.	2422211 odexed 1932048
+v	принадлежа́ть	ipf	pertencer	to belong, to pertain	@112	@25		Э́то золото́е кольцо́	принадлежа́ло	мое́й матери	.	That gold ring belonged to my mother.	3845833 marafon 3259605
+v	пережива́ть	ipf	vivenciar, sobreviver, passar por	to be upset, to worry, to experience	@6	@5	пережи́ть	Хва́тит	пережива́ть	по э́тому по́воду	!	Stop worrying about it.	3036578 marafon 1860589
+*	ru-a2-pessoas-1	A2	pessoas	Gente e profissões 1
+s	же́ртва	f	vítima, sacrifício	victim, sacrifice, casualty	@9	1ы|5ртв|0м|0ми|0х		Стра́нно, что никто́ не зна́ет	же́ртву		.	It's strange that no one knows the victim.	5012447 dimitris 5011711
+s	чува́к	m	cara (gíria)	dude, guy	@71	@42		Он чёткий	чува́к		.	He's a good lad.	3243074 shanghainese 2675712
+s	уби́йца	m	assassino, homicida	murderer, assassin	@41	@12
+s	аге́нт	m	agente	agent, envoy	@15	@1		Я то́лько что поговори́л по телефо́ну с мои́м	аге́нтом		.	I just got off the phone with my agent.	3944004 odexed 3922224
+s	адвока́т	m	advogado	lawyer, attorney	@15	@1		Вы могли́ бы быть отли́чным	адвока́том		.	You could be a great lawyer.	4734586 odexed 3726697
+s	клие́нт	m	cliente, freguês	client, customer	@15	@1		Он зна́ет имена́ всех свои́х	клие́нтов		.	He knows the names of all his customers.	4248032 odexed 4238196
+s	роди́тель	m	pai ou mãe	parent, father	@36	@10		Я никогда́ не знал свои́х	роди́телей		.	I never knew my parents.	4520539 Selena777 2388136
+s	коро́ль	m	rei	king	0|3ля́|3лю́|3ля́|3лём|3ле́|3ли́	@261		Я хочу́ стать	королём,	когда́ вы́расту	.	When I grow up, I want to be a king.	2034641 everlasting 1337
+s	прия́тель	m	amigo, colega	friend, chum, buddy	@36	@10		Мы уже мно́го лет	прия́тели		.	We've been pals for years.	2796897 sharptoothed 2796896
+s	душа́	f	alma	soul, spirit, darling	0|2и́|2е́|=ду́шу|2о́й|2е́|=ду́ши	=ду́ши|2|=ду́шам|=ду́шами|=ду́шах		В го́роде не бы́ло ни	души		.	Not a soul was to be seen in the town.	2041013 OlgaElwen 276684
+s	мужи́к	m	homem, cara	man, macho man, husband	@71	@42		Интере́сно, что э́то был за	мужи́к		.	I wonder who that man was.	6098038 marafon 5850136
+s	подру́га	f	amiga	female friend, friendess, girlfriend	@7	@28		Я хочу́, что́бы мы бы́ли	подру́гами		.	I want us to be friends.	5052333 marafon 2033128
+s	босс	m	chefe	boss	0|=бо́сса|=бо́ссу|=бо́сса|=бо́ссом|=бо́ссе|=бо́ссы	=бо́ссы|=бо́ссов|=бо́ссам|=бо́ссами|=бо́ссах		Ты ви́делся с но́вым	бо́ссом		?	Have you met the new boss?	3275124 odexed 3264711
+s	малы́ш	m	bebê, pequeno	little kid, baby	0|2ша́|2шу́|2ша́|2шо́м|2ше́|2ши́	@430		Я не зна́ю, почему́	малы́ш	пла́чет	.	I don't know why the baby is crying.	8000901 marafon 4134981
+s	дух	m	espírito	spirit, ghost, mind	0|=ду́ха|=ду́ху|0|=ду́хом|=ду́хе|=ду́хи	=ду́хи|=ду́хов|=ду́хам|=ду́хами|=ду́хах		Она́ верну́лась домо́й не в	ду́хе		.	She came home in low spirits.	1570626 Biga 310659
+s	дя́дя		tio	uncle, man, boss	0|1и|1е|1ю|1ей|1е|3дья́	3дья́|1ей|3дья́м|3дья́ми|3дья́х		Я живу́ в до́ме у	дя́ди		.	I live in my uncle's house.	7807465 marafon 7803002
+s	идио́т	m	idiota	idiot	@15	@1		Вы, наве́рное, ду́маете, что я	идио́т		.	You probably think I'm an idiot.	6010439 odexed 3178304
+s	де́тка	f	bebê, querida	baby, honey, child	@7	@17
+s	офице́р	m	oficial	officer	@15	@1			Офице́р	поли́ции спроси́л у меня́ моё и́мя	.	The police officer asked me what my name was.	2999067 odexed 2953364
+s	ле́ди	f	dama, senhora	lady				Пожа́луйста, вы́зовите такси́ для э́той	ле́ди		.	Please call a taxi for this lady.	1619056 Biga 974197
+s	коп	m	policial, tira	cop	0|=ко́па|=ко́пу|0|=ко́пом|=ко́пе|=ко́пы	=ко́пы|=ко́пов|=ко́пам|=ко́пами|=ко́пах		Я не могу́ пойти́ к	ко́пам		.	I can't go to the cops.	5188735 odexed 1951733
+s	да́ма	f	dama, senhora	lady, queen, dance partner	@9	@191		Он помо́г	да́ме	сесть в маши́ну	.	He helped the lady into the car.	3525802 Ooneykcall 303261
+s	свиде́тель	m	testemunha	eyewitness, witness	@36	@10		Я могу́ вы́звать своего́ пе́рвого	свиде́теля		?	May I call my first witness?	3163276 odexed 2247186
+s	дире́ктор	m	diretor	manager, director	@416	@253		Я хочу́ ви́деть	директора	компа́нии	.	I want to see the director of the company.	3840415 marafon 258383
+s	пацие́нт	m	paciente	patient	@15	@1		Я хочу́ быть	пацие́нтом	э́того врача́	.	I want to be that doctor's patient.	2586815 Olya 252934
+s	геро́й	m	herói	hero, character	@36	@59		В э́той исто́рии два гла́вных	геро́я		.	There are two main characters in this story.	808432 afyodor 706871
+s	враг	m	inimigo	enemy, foe	@262	@97		Я не хочу́ быть твои́м	враго́м		.	I don't want to be your enemy.	2405117 marafon 1841286
+s	перево́дчик	m	tradutor, intérprete	translator, interpreter	@23	@16		Она́ взяла́ его́ на рабо́ту	перево́дчиком		.	She hired him as an interpreter.	5436056 marafon 887210
+s	молоде́ц	m	muito bem!, parabéns	fine fellow, fine girl, brave man	@120	@84		Вы о́ба	молодцы́		.	You both did fine.	3443992 sigavax 3331078
+s	учи́тель	m	professor	teacher, instructor	@431	@432		Ты не мо́жешь быть мои́м	учи́телем		.	You can't be my teacher.	4627484 marafon 3820353
+*	ru-a2-v-fala-1	A2	v-fala	Verbos: falar 1
+v	спра́шивать	ipf	perguntar	to ask, to ask for, to request	@6	@5	спроси́ть	Почему́ ты меня́ об э́том	спра́шиваешь		?	Why do you ask me that?	2491744 marafon 3738625
+v	отве́тить	pf	responder	to answer, to reply, to be responsible for	@111	@32	отвеча́ть	Я не могу́	отве́тить	на э́то	.	I can't answer that.	2456606 Lenin_1917 1887112
+v	разгова́ривать	ipf	conversar, falar	to speak, to talk, to be on speaking terms	@6	@5	разговори́ть	Я не могу́	разгова́ривать	с де́вочками	.	I can't talk to girls.	3644287 sharptoothed 1954972
+v	объясни́ть	pf	explicar	to explain	@45	2|1е	объясня́ть	Я не могу́	объясни́ть	э́то сейча́с	.	I can't explain it now.	6036154 odexed 1951585
+v	назва́ть	pf	nomear, chamar	to name, to specify, to call	@319	@217	называ́ть	Как ты меня́ то́лько что	назва́л		?	What did you just call me?	5202506 marafon 4014540
+v	расска́зывать	ipf	contar, relatar, narrar	to tell, to relate, to narrate	@6	@5	рассказа́ть	Мы всегда́ всё друг дру́гу	расска́зываем		.	We always tell each other everything.	6368705 marafon 5937051
+v	отвеча́ть	ipf	responder	to answer, to reply, to be responsible for	@6	@5	отве́тить	Я не ста́ну	отвеча́ть	на вопро́сы	.	I won't answer questions.	2625482 Lenin_1917 2545536
+v	шути́ть	ipf	gracejar	to joke, to jest, to trifle	5чу́|=шу́тишь|=шу́тит|=шу́тим|=шу́тите|=шу́тят|2л|2ла|2ло|2ли	2|1е	пошути́ть	Мы весь ве́чер смея́лись и	шути́ли		.	We spent the evening laughing and telling jokes.	5794244 odexed 681260
+v	вы́яснить	pf	esclarecer	to clear up, to elucidate	@40	2|1е	выясня́ть	Я рад, что мы э́то	вы́яснили		.	I'm glad we cleared that up.	5361832 marafon 5361820
+v	сообщи́ть	pf	comunicar	to communicate, to report, to impart	@77	2|1е	сообща́ть	Ты	сообщи́л	об э́том в поли́цию	?	Did you report that to the police?	6682842 marafon 6348253
+v	согласи́ться	pf	concordar, consentir, aprovar	to agree, to consent, to concur	7шу́сь|4шься|3ся|4мся|3есь|6я́тся|4лся|4лась|4лось|4лись	@22	соглаша́ться	Я никогда́ с э́тим не	соглашу́сь		.	I'll never agree to that.	4283987 sharptoothed 2645062
+v	означа́ть	ipf	significar, querer dizer	to mean, to signify, to stand for	@6	@5		Я не зна́ю, что э́то	означа́ет		.	I don't know what it means.	2616281 Olya 2361257
+v	пла́кать	ipf	chorar	to cry, to weep, to mourn	@263	@320	запла́кать	Он то́лько и де́лал, что	пла́кал		.	He did nothing but cry.	4086135 marafon 47492
+v	благодари́ть	ipf	agradecer	to thank	@45	2|1е	поблагодари́ть	За что ты меня́	благодари́шь		?	Why are you thanking me?	4045132 marafon 3822569
+v	кля́сться	ipf	jurar	to vow, to swear	@433	@321	покля́сться		Кляну́сь,	что меня́ там не бы́ло	.	I swear I wasn't there.	6996903 odexed 5158791
+v	призна́ть	pf	reconhecer, admitir	to acknowledge, to see, to recognize	@6	@5	признава́ть	Вы ду́маете, они́	признают	его́ вино́вным	?	Do you think they'll find him guilty?	3552809 odexed 2265789
+v	защища́ть	ipf	defender, proteger	to defend, to guard, to speak in support	@6	@5	защити́ть	У меня́ есть пра́во	защища́ть	себя́	.	I have a right to defend myself.	3983500 sharptoothed 2358800
+v	защити́ть	pf	defender, proteger	to defend, to guard, to speak in support	@144	2|1е	защища́ть	Мы не в состоя́нии себя́	защити́ть		.	We aren't able to defend ourselves.	5989113 marafon 5848654
+v	договори́ться	pf	acordar	to agree, to arrange, to come	@66	@22	догова́риваться	Я рад, что мы	договори́лись		.	I'm glad we agree.	4241748 odexed 1890979
+v	крича́ть	ipf	gritar	to cry, to shout	@112	@25	кри́кнуть	Ты не слы́шал, что я	кричу́		?	Didn't you hear me shouting?	4319252 sharptoothed 2275780
+v	связа́ться	pf	entrar em contato	to communicate, to get in contact, to get involved	@434	@167	свя́зываться	Я пыта́юсь	связа́ться	с сестро́й	.	I'm trying to get in touch with my sister.	6393982 marafon 6384399
+v	обсуди́ть	pf	discutir	to discuss, to consider	@322	2|1е	обсужда́ть	Дава́й	обсу́дим	э́то в друго́е вре́мя	.	Let's discuss this at another time.	3831076 odexed 2641733
+*	ru-a2-como-e-2	A2	como-e	Descrever 2
+a	бы́вший		antigo	former, late	@31			Она́ была́	бы́вшей	пе́рвой ле́ди	.	She was a former first lady.	4739504 odexed 802996
+a	за́нятый		ocupado	busy, occupied, taken	@0	2|6нята́|2о|1		Я был	за́нят	на э́той неде́ле	.	I was busy this week.	529264 ae5s 531177
+a	глу́пый		tolo, estúpido	silly, stupid, inane	@0	4п|4па́|2о|1глупы́|4пе́е		Как я мог быть таки́м	глу́пым		?	How could I be so stupid?	4889036 venticello 2711967
+a	вся́кий		todo tipo de, qualquer	every type of, every sort of, any type of	@0			Не	вся́кая	ло́шадь мо́жет бы́стро бежа́ть	.	Not every horse can run fast.	1599849 corvard 282362
+a	ра́зный		diferente, diverso	different, diverse, various	@0	@8		Я зна́ю, что мы	ра́зные		.	I know we're different.	2874511 marafon 2376257
+a	у́мный		inteligente, esperto	clever, smart	@0	=умён|=умна́|=умно́|=умны́|=умне́е		Я не тако́й	у́мный,	как ты	.	I'm not as smart as you.	3500616 corvard 3500611
+a	вое́нный		militar	war, military, martial	@0	@8		Тут ря́дом есть	вое́нная	ба́за	.	There is a military base near here.	3695790 sharptoothed 59631
+a	опа́сный		perigoso	dangerous, perilous	@0	@8		Мы зна́ем, что э́та рабо́та	опа́сна		.	We know the work is dangerous.	5530797 marafon 5530229
+a	злой		mau, malvado, bravo	angry, enraged, wicked	0|2о́го|2о́му|0|2ым|1м|2а́я|0|0|2у́ю|0|0|2о́е|2о́го|2о́му|2о́е|2ым|1м|2ы́е|2ых|2ым|2ы́е|2ы́ми|2ых	=зол|2а|1|2ы|2е́е		Я был	зол	на самого себя́	.	I was angry at myself.	5461369 odexed 2311379
+a	лёгкий		leve, fácil, ligeiro	light, easy, slight	@0	3ок|=легка́|=легко́|=легки́|=ле́гче		Я хоте́л бы съесть что́-нибудь	лёгкое		.	I'd like to eat something light.	3708738 odexed 1830568
+a	норма́льный		normal	normal, proper, sane	@0	@123		Я всего́ лишь хочу́ быть	норма́льным		.	I just want to be normal.	2596623 Lenin_1917 2182838
+a	круто́й		íngreme, legal, bacana	steep, tough, strong	@34	3|3а́|5у́то|5у́ты|5у́че		Э́то о́чень	круто́й	склон	.	It's a very steep slope.	7781447 odexed 7779724
+a	откры́тый		aberto	open, public	@0	@20		Я уве́рен, что оста́вил дверь	откры́той		.	I'm sure I left the door open.	5451822 marafon 5448769
+a	мёртвый		morto	dead, lifeless	@46	2|=мертва́|2о|1		Я рад, что ты не	мёртв		.	I'm glad you're not dead.	2639294 Olya 2545417
+a	стра́шный		terrível	terrible, scary, ugly	@0	3ен|5шна́|2о|5шны́		Са́мый	стра́шный	враг -- бы́вший друг	.	The most terrible enemy is a former friend.	659146 salikh 1670200
+a	основно́й		básico, principal, fundamental	basic, fundamental	@34			Э́то была́	основная	иде́я	.	That was the basic idea.	4898197 odexed 3732181
+a	возмо́жный		possível	possible, probable	@0	@8		Кто сде́лал э́то	возмо́жным		?	Who made this possible?	4928813 Balamax 4500935
+a	винова́тый		culpado	guilty	@0	@129		Из-за э́того я чу́вствовал себя́	винова́тым		.	I felt guilty about it.	2584513 paul_lingvo 2304843
+a	замеча́тельный		notável, maravilhoso	remarkable, outstanding, notable	@0	@21		Э́то был	замеча́тельный	о́пыт	.	It was a remarkable experience.	7971220 odexed 4016003
+a	полице́йский		policial	police	@0			Я рассказа́л	полице́йскому	то, что знал	.	I told the policeman what I knew.	1397169 Wayawa 257162
+a	осо́бый		especial	special	@0	@20		У меня́ есть	осо́бая	причи́на	.	I have a special reason.	3045808 sharptoothed 3045807
+a	прия́тный		agradável	pleasant, pleasing	@0	@60		Э́то был о́чень	прия́тный	день	.	It was a very pleasant afternoon.	4011330 odexed 37835
+a	че́стный		honesto, honrado	honest, upright	@0	@323		Он не мо́жет быть	че́стным	челове́ком	.	He can't be an honest man.	3450453 Lenin_1917 283948
+a	бо́льший		maior	bigger, greater	@31			Чем бо́льше я ем, тем	бо́льший	у меня́ аппетит	.	The more I eat the bigger my appetite gets.	3985918 odexed 533950
+a	спосо́бный		capaz	capable, able, able to	@0	@8		Мы зна́ем, что	спосо́бны	на э́то	.	We know we're capable of that.	5530800 marafon 5530231
+a	реа́льный		real	real, realistic	@0	@21		Ты	реа́льно	ду́маешь, что э́то невозмо́жно	?	Do you really think it's impossible?	4023764 odexed 4015165
+a	пра́вильный		correto, certo	right, correct, regular	@0	@123		Я де́лал то, что бы́ло	пра́вильным		.	I did what was right.	2494358 odexed 2314871
+*	ru-a2-geral-1	A2	geral	Mistura 1
+s	ты́сяча	f	mil	one thousand ruble banknote, set of thousand	@56	@28		Там бы́ло о́коло	ты́сячи	челове́к	.	There were about one thousand people.	1802434 marafon 949153
+s	тюрьма́	f	prisão, cadeia, cárcere	prison, jail	0|2ы́|2е́|2у́|2о́й|2е́|=тю́рьмы	=тю́рьмы|=тю́рем|=тю́рьмам|=тю́рьмами|=тю́рьмах		Я могла́ бы попа́сть в	тюрьму́		.	I could go to jail.	4986551 Balamax 2308095
+s	пар	m	vapor	steam, vapor, fallow	0|=па́ра|=па́ру|0|=па́ром|=па́ре|0ы́	@35		Когда́ после́дний	паром		?	When's the last ferry?	7426245 Wezel 4098153
+s	кора́бль	m	navio	ship, liner, warship	0|4бля́|4блю́|0|4блём|4бле́|4бли́	4бли́|4бле́й|4бля́м|4бля́ми|4бля́х		Я никогда́ не быва́л на	корабле́		.	I've never been on a ship.	6360845 marafon 5938665
+s	ка́мера	f	câmara, cela	camera, prison cell, ward	@9	@12		Моя́	ка́мера	не похо́жа на твою́	.	My camera is different from yours.	3611200 sharptoothed 250290
+s	миллио́н	m	milhão	million	@2	@1		У меня́ есть три	миллио́на	до́лларов	.	I have three million dollars.	3081822 marafon 2360416
+s	курс	m	curso	exchange rate, course, year	0|=ку́рса|=ку́рсу|0|=ку́рсом|=ку́рсе|=ку́рсы	=ку́рсы|=ку́рсов|=ку́рсам|=ку́рсами|=ку́рсах		Капита́н корабля́ реши́л измени́ть	курс		.	The captain of the ship decided to change course.	4440899 odexed 3533853
+s	пол	m	chão, piso	floor, sex, gender	0|=по́ла|=по́лу|0|=по́лом|0у́|0ы́	@35		Я не про́тив спать на	полу		.	I don't mind sleeping on the floor.	4532464 Selena777 2571296
+s	до́ллар	m	dólar	dollar	@2	@1		Я хочу́ получи́ть обра́тно свои́ 20	до́лларов		.	I want my 20 dollars back.	5280127 odexed 2012449
+s	у́жин	m	jantar, janta, ceia	supper, late dinner	@2	@1		Ра́зве ты не оста́нешься на	у́жин		?	Won't you stay for supper?	5078082 Wezel 5076054
+s	еда́	f	comida, refeição, alimento	food, meal, eating	@85			У меня́ в до́ме нет	еды́		.	I have no food in my house.	5216026 marafon 5214667
+s	стена́	f	parede, muro	wall	0|2ы́|2е́|4е́ну|2о́й|2е́|4е́ны	4е́ны|2|4е́нам|4е́нами|4е́нах		Кто́-то написа́л на	стене	моё и́мя	.	Somebody wrote my name on the wall.	1570563 Biga 1570560
+s	проще́ние	n	perdão	forgiveness, pardon	@3	@4		Прошу́	проще́ния,	что не написа́л ра́ньше	.	Please forgive me for not having written sooner.	7532048 marafon 30413
+s	зда́ние	n	edifício, prédio	building, edifice	@3	@4		Что э́то за большо́е но́вое	зда́ние		?	What is that big new building?	3758174 odexed 45516
+s	пистоле́т	m	pistola	pistol, handgun, spraying pistol	@2	@1		Она́ застрели́ла его́ из	пистоле́та		.	She shot him with a pistol.	3599663 mrtaistoi 887383
+s	вы́ход	m	saída	exit, way out, going out	@2	@1		Я собира́юсь немно́го отдохну́ть пе́ред	вы́ходом		.	I'm going to rest before I go out.	4347936 odexed 681926
+s	оде́жда	f	roupa	clothes, clothing, surfacing	@9	@12		Я был в свое́й лу́чшей	оде́жде		.	I was wearing my best clothes.	6933270 marafon 256106
+s	полови́на	f	metade	half	@9	@12		Хоро́ший вопро́с - э́то уже	полови́на	отве́та	.	A good question is already half of the answer.	8149322 marafon 6095457
+s	обе́д	m	almoço	lunch, dinner, noon	@2	@1		Я заплачу сего́дня за твой	обе́д		.	I'll pay for your lunch today.	2660857 Lenin_1917 1224663
+s	жела́ние	n	desejo	wish, desire, wanting	@3	@4		У меня́ нет	жела́ния	туда́ идти́	.	I have no desire to go there.	5242388 marafon 5240973
+s	оте́ль	m	hotel	hotel	@43	@10		Я не собира́юсь идти́ в	оте́ль		.	I'm not going to go to a hotel.	8015599 odexed 3619154
+s	удово́льствие	n	prazer	pleasure	@3	@4		Мы получа́ем ма́ссу	удово́льствия	от книг	.	We derive a lot of pleasure from books.	4367165 odexed 263279
+s	костю́м	m	terno, traje, fantasia	suit, costume	@2	@1		Э́тот	костю́м	сли́шком хоро́ш для меня́	.	This suit is too good for me.	3390517 odexed 57276
+s	блин	m	panqueca, droga!	pancake, crepe, disc	@68	@35		Я бы сейча́с пое́л	блино́в		.	I would like to have some pancakes now.	5653365 Selena777 852604
+s	наде́жда	f	esperança	hope, expectation	@9	@12		Я пра́вда ду́маю, что	наде́жда	есть	.	I do think there's hope.	5243365 Selena777 4889727
+s	собы́тие	n	acontecimento, evento, ocorrência	event, occurrence	@3	@4		Ты зна́ешь, когда́ произошло́ э́то	собы́тие		?	Do you know when the event took place?	675592 shanghainese 69973
+s	вариа́нт	m	opção, variante	option, version, revision	@2	@1		Вы должны́ научи́ться испо́льзовать все	вариа́нты		.	You should learn not to limit your options.	7245476 odexed 3727385
+s	уча́сток	m	lote, seção, área	lot, plot, part	@192	@49		Том купи́л	уча́сток	земли на окра́ине города	.	Tom bought a lot at the edge of town.	2761585 sharptoothed 2761584
+s	бар	m	bar	saloon, bar, jib	0|=ба́ра|=ба́ру|0|=ба́ром|=ба́ре|=ба́ры	=ба́ры|=ба́ров|=ба́рам|=ба́рами|=ба́рах		Я не хожу́ в	ба́ры		.	I don't go to bars.	7077228 marafon 6274421
+s	бума́га	f	papel	paper, document, hundred-ruble banknote	@7	@28		Мы де́лаем мно́го вещей из	бума́ги		.	We make lots of things out of paper.	4805437 odexed 263055
+s	пла́тье	n	vestido	dress, gown	@79	@324		Э́то	пла́тье	для меня́ сли́шком большо́е	.	This dress is too big for me.	3708324 odexed 60775
+*	ru-a2-atos-1	A2	atos	Atividades 1
+s	свида́ние	n	encontro, consulta, compromisso	appointment, date, visit	@3	@4		Кто сказа́л, что у меня́	свида́ние		?	Who said I had a date?	6533565 marafon 6533558
+s	оши́бка	f	erro, engano	mistake, error	@7	@17		Я зна́ю, что э́то была́	оши́бка		.	I know that was a mistake.	3588942 marafon 2376121
+s	ме́ра	f	medida	measure, step, degree	@9	@109		Нам придётся приня́ть стро́гие	ме́ры		.	We'll have to take strong measures.	2771468 sharptoothed 2771467
+s	секс	m	sexo	sex	0|=се́кса|=се́ксу|0|=се́ксом|=се́ксе|=се́ксы	=се́ксы|=се́ксов|=се́ксам|=се́ксами|=се́ксах
+s	преступле́ние	n	crime	crime, criminal act, specifically felony	@3	@4		Я пошёл на ме́сто	преступле́ния		.	I went to the scene of the crime.	443261 Hellerick 257283
+s	шо́у	m	espetáculo, show	show				Э́то бы́ло о́чень хоро́шее	шо́у		.	It was a very nice show.	5311227 odexed 3820845
+s	роль	f	papel	role, part	0|=ро́ли|=ро́ли|0|=ро́лью|=ро́ли|=ро́ли	=ро́ли|1е́й|1я́м|1я́ми|1я́х		Уда́ча игра́ет ва́жную	роль	в жи́зни	.	Luck plays an important part in life.	4754159 odexed 1077579
+s	слу́жба	f	serviço	service, employment, job	@9	@435		Я проходи́л вое́нную	слу́жбу	в Анкаре	.	I did my military service in Ankara.	4427712 caponych 1537975
+s	де́йствие	n	ação	action, activity, act	@3	@4		Нам нужны́	де́йствия,	а не слова	.	We need action, not words.	2354009 odexed 23011
+s	уда́р	m	golpe	hit, blow, bombardment	@2	@1		Бой на́чался с бы́строго обме́на	уда́рами		.	The fight began with the rapid exchange of blows.	2571458 sharptoothed 2571457
+s	защи́та	f	defesa, proteção	defense, protection, guard	@9	@12		Я не нужда́юсь в твое́й	защи́те		.	I don't need your protection.	2498093 marafon 2276154
+s	шаг		passo	step, move, pace	0|=ша́га|=ша́гу|0|=ша́гом|=ша́ге|0и́	@97		Он следи́т за ка́ждым мои́м	ша́гом		.	He is watching my every move.	7942930 AntonKhorev 68083
+s	сде́лка	f	acordo, transação, negócio	deal, bargain, transaction	@7	@17		Я ду́маю, что э́то была́ хоро́шая	сде́лка		.	I thought that was a good deal.	2627722 Olya 2542080
+s	по́иск	m	busca	search, quest, raid	@27	@16		Мы все отпра́вились на	по́иски	зо́лота	.	We all went in search of gold.	2776427 Lenin_1917 23126
+s	прое́кт	m	projeto	project, design, draft	@2	@1		Я ду́маю, что э́то хоро́ший	прое́кт		.	I think it's a good project.	5248157 astru 5247038
+s	управле́ние	n	administração, gestão, gerenciamento	administration, direction, management	@3	@4		Они́ бы́ли недово́льны городски́м	управле́нием		.	They complained about the city administration.	2264421 sharptoothed 2264420
+s	движе́ние	n	movimento	movement, motion, traffic	@3	@4		Он игра́л ва́жную роль в	движе́нии		.	He played a major part in the movement.	444204 Hellerick 290580
+s	взгляд	m	olhadela, opinião, olhada	glance, look, view	0|2я́да|2я́ду|0|2я́дом|2я́де|2я́ды	2я́ды|2я́дов|2я́дам|2я́дами|2я́дах		На мой	взгляд,	ты не прав	.	In my opinion, you're wrong.	1864929 marafon 1057886
+s	ход	m	movimento, jogada, andamento	motion, movement, course	0|=хо́да|=хо́ду|0|=хо́дом|=хо́де|0ы́	0ы́|0о́в|0а́м|0а́|0а́ми|0а́х		Боле́знь идёт свои́м	хо́дом		.	The sickness is taking its course.	3708204 odexed 2268519
+*	ru-a2-grupos-1	A2	grupos	Grupos e instituições
+s	пра́во		direito	law, right, claim	@411	@412		Дава́йте не забыва́ть о	права́х	челове́ка	.	Let's not forget human rights.	2171742 Tretiz 2100868
+s	суд	m	tribunal, julgamento	court, trial, judgment	@68	@35		Я не хочу́ пойти́ под	суд		.	I don't want to end up in court.	4629982 sharptoothed 2014647
+s	вечери́нка	f	festa	soirée, evening party	@7	@17		Дава́йте устро́им сего́дня	вечери́нку		.	Let's give a party this evening.	438167 Hellerick 243224
+s	сове́т	m	conselho	advice, council, board	@2	@1		Я никогда́ не проси́л твоего́	сове́та		.	I never asked your advice.	2906514 odexed 1346637
+s	зако́н	m	lei	law, rule	@2	@1		Мо́жет быть, э́тот	зако́н	ну́жно измени́ть	.	Maybe that law needs to be changed.	6287574 marafon 5851049
+s	класс	m	classe, turma, sala de aula	class, grade, form	0|3а́сса|3а́ссу|0|3а́ссом|3а́ссе|3а́ссы	3а́ссы|3а́ссов|3а́ссам|3а́ссами|3а́ссах		Все де́вочки в моем	кла́ссе	до́брые	.	All the girls in my class are kind.	1152094 mpffll 250299
+s	наро́д	m	povo, gente	people, nation	@2	@1		Я хочу́, что́бы	наро́д	знал пра́вду	.	I want people to know the truth.	6592892 marafon 2014678
+s	клуб	m	clube	club, nightclub, clubhouse	0|2у́ба|2у́бу|0|2у́бом|2у́бе|0ы́	@35		Я иногда́ ви́жу его́ в	клу́бе		.	Sometimes I see him at the club.	3673302 sharptoothed 852327
+s	род	m	gênero, linhagem, tipo	generation, birth, sort	0|=ро́да|=ро́ду|0|=ро́дом|=ро́де|0ы́	@35		Тако́го	ро́да	ве́щи происхо́дят ка́ждый день	.	That kind of thing happens every day.	4955665 Balamax 4937820
+s	би́знес	m	negócio, negócios	business	@67			Он о́чень хорошо́ ведёт свой	би́знес		.	He conducts his business very well.	4486841 Selena777 2266117
+s	ряд	m	fileira, fila	row, line, series	0|=ря́да|=ря́ду|0|=ря́дом|0у́|0ы́	@35		Дава́йте ся́дем в пе́рвом	ряду		.	Let's sit in the front row.	3409528 odexed 3223023
+s	а́рмия	f	exército	army, armed forces, field army	@13	@11		Почему́ он переста́л говори́ть об	а́рмии		?	Why did he stop talking about the army?	8002565 odexed 2059690
+s	ку́ча	f	monte, pilha, montão	heap, pile, lot	@56	@325		У меня́ есть це́лая	ку́ча	иде́й	.	I have a whole lot of ideas.	3231749 anutakay 2266992
+s	о́чередь	f	fila	queue, line, turn	@19	1и|=очереде́й|=очередя́м|=очередя́ми|=очередя́х		Мы мо́жем де́лать э́то по	о́череди		.	We could take turns.	4861934 venticello 3819034
+s	прави́тельство	n	governo	government, administration	@24	@26			Прави́тельство	стара́ется верну́ть всё в но́рму	.	The government is trying to bring things back to normal.	447831 Hellerick 271478
+s	це́рковь	f	igreja	church	0|3ви|3ви|0|0ю|3ви|3ви	3ви|6ркве́й|6рква́м|6рква́ми|6рква́х		Я хожу́ в	це́рковь	ка́ждый день	.	I go to church every day.	1936055 marafon 507914
+s	отде́л	m	departamento	department, division	@2	@1		В како́м	отде́ле	компа́нии вы рабо́таете	?	What division of the company do you work in?	2549885 sharptoothed 2549884
+s	ли́ния	f	linha	line, type of street	@13	@11		Пожа́луйста, остава́йтесь на	ли́нии		.	Please stay in line.	4923782 odexed 3184910
+s	о́бщество	n	sociedade	society, public, association	@24	@26		Права ли́чности ва́жны в свобо́дном	о́бществе		.	The rights of the individual are important in a free society.	446625 Hellerick 264877
+s	ко́лледж	m	faculdade	college	@92	@93		Его́ сын сейча́с у́чится в	ко́лледже		.	His son is in college now.	4881500 odexed 287057
+s	организа́ция	f	organização	organization, arrangement, setup	@13	@11		Како́го ро́да иссле́дованиями занима́ется э́та	организа́ция		?	What kind of research does the organization do?	2945277 Lenin_1917 681912
+s	па́ртия	f	partido	party, lot, batch	@13	@11		Кака́я	па́ртия	победи́ла на про́шлых вы́борах	?	Which party won the last election?	2820920 sharptoothed 2820919
+s	сеть	f	rede	network, system, net	0|=се́ти|=се́ти|0|=се́тью|=се́ти|=се́ти	=се́ти|1е́й|1я́м|1я́ми|1я́х			Се́ти	бы́ли полны́ ры́бы	.	The nets were loaded with fish.	2784465 sharptoothed 2784464
+s	дере́вня	f	aldeia	village, hamlet, countryside	@38	1и|4ве́нь|4вня́м|4вня́ми|4вня́х		Он уе́хал из	дере́вни,	что́бы у́чится	.	He left the country to study.	1745290 soweli_Elepanto 755272
+*	ru-a2-v-social-1	A2	v-social	Verbos: conviver 1
+v	брать	ipf	pegar, tomar	to take	=беру́|=берёшь|=берёт|=берём|=берёте|=беру́т|2л|2ла́|3а́ло|3а́ли	=бери́|=бери́те	взять	Про́сто не	бери́	в го́лову, ла́дно	?	Just take it easy, OK?	4293233 sharptoothed 2891673
+v	помога́ть	ipf	auxiliar, ajudar, socorrer	to help, to aid, to assist materially	@6	@5	помо́чь	У меня́ сейча́с нет вре́мени	помога́ть		.	I don't have time to help now.	5801864 marafon 5800307
+v	спра́виться	pf	aguentar, dar conta, dar conta de	to cope, to deal, to enquire	@81	@37	справля́ться	Он мо́жет	спра́виться	с пробле́мами	.	He can cope with the problems.	4788000 odexed 291316
+v	доста́ть	pf	tirar, extrair, obter	to take, to go fetch, to get	@107	@108	достава́ть	Я могу́	доста́ть	всё, что захочу́	.	I can get anything I want.	2523428 paul_lingvo 2523426
+v	попыта́ться	pf	tentar	to attempt, to try	@18	@14	пыта́ться	Любо́й смо́жет э́то сде́лать, е́сли	попыта́ется		.	Anyone can do it if they try.	3659513 sharptoothed 276417
+v	стара́ться	ipf	esforçar, tentar	to try, to attempt, to endeavour	@18	@14	постара́ться	Я	стара́юсь	об э́том не ду́мать	.	I try not to think about it.	3267264 marafon 1159938
+v	позабо́титься	pf	cuidar	to care, to take care	@254	@37	забо́титься		Позабо́ться	об э́том ра́ди меня́, хорошо́	?	Take care of that for me, will you?	4319021 soniamiku 1860581
+v	де́йствовать	ipf	atuar, agir	to do an action, to activity, to affect	@30	@29	поде́йствовать	Мы должны́	де́йствовать	бы́стро	.	We have to act fast.	2195386 marafon 3312382
+v	заставля́ть	ipf	forçar, obrigar	to compel, to force, to fill	@6	@5	заста́вить	Меня́ никто́ не	заставля́л	э́то де́лать	.	No one forced me to do that.	6682585 marafon 6682115
+v	жени́ться		casar, casar-se	to get married, to take as a wife, to marry	6ю́сь|=же́нишься|=же́нится|=же́нимся|=же́нитесь|=же́нятся|4лся|4лась|4лось|4лись	@22		Он хо́чет	жени́ться	на мое́й до́чери	.	He wants to marry my daughter.	2283709 marafon 2020907
+v	срабо́тать	pf	funcionar	to succeed, to work, to function	@6	@5	рабо́тать	Я зна́ю, что э́то не	срабо́тает		.	I know that won't work.	6379488 marafon 6271740
+v	успе́ть	pf	conseguir	to manage, to succeed, to make it	@6	@5	успева́ть	Я наде́юсь	успе́ть	на после́дний по́езд	.	I hope I make the last train.	5220980 odexed 2952277
+v	вы́тащить	pf	tirar, puxar para fora	to take out, to pull out, to drag	@65	@32	выта́скивать	Он	вы́тащил	что́-то из своего́ карма́на	.	He pulled something out of his pocket.	3539327 Lenin_1917 3537934
+v	относи́ться	ipf	tratar	to treat, to concern, to relate	7шу́сь|8о́сишься|8о́сится|8о́симся|8о́ситесь|8о́сятся|4лся|4лась|4лось|4лись	@22	отнести́сь	Э́то всё	отно́сится	к рабо́те	.	It's all work-related.	4312844 odexed 2891558
+v	позволя́ть	ipf	permitir, deixar	to allow, to permit	@6	@5	позво́лить	Мы не должны́ э́того	позволя́ть		.	We must not allow this.	5790132 marafon 5788310
+v	заня́ть	pf	ocupar	to occupy, to take up, to borrow	5йму́|5ймёшь|5ймёт|5ймём|5ймёте|5йму́т|=за́нял|3ла́|=за́няло|=за́няли	@307	занима́ть	Э́то не	займёт	о́чень мно́го вре́мени	.	It won't take very long.	5483938 odexed 3733959
+v	убеди́ться	pf	certificar-se, convencer-se	to make sure, to make certain, to be convinced	@102	@22	убежда́ться	Я хоте́л	убеди́ться,	что ты здесь	.	I wanted to make sure you were here.	2521981 paul_lingvo 2018827
+v	ошиба́ться	ipf	errar	to make a mistake, to err	@18	@14	ошиби́ться	Все	ошиба́ются,	не так ли	?	Everybody makes mistakes, don't they?	3302012 Balamax 2396043
+v	сметь	ipf	ousar	to dare, to make bold	@326	@327	посме́ть	Как ты	сме́ешь	называ́ть меня́ дурако́м	!	How dare you call me a fool!	5802331 marafon 5800848
+*	ru-a2-estados-1	A2	estados	Situações
+s	возмо́жность	f	possibilidade, oportunidade	opportunity, chance, possibility	@19	@10		Э́та была́ после́дняя для меня́	возмо́жность		.	It was my last chance.	3851811 Ooneykcall 3422230
+s	безопа́сность	f	segurança	security, safety	@52			Я чу́вствую себя́ в по́лной	безопа́сности		.	I feel safe and secure.	6383012 odexed 4904911
+s	сон	m	sono, sonho	sleep, dream	0|=сна|=сну|0|=сном|=сне|=сны	=сны|=снов|=снам|=сна́ми|=снах		Э́то был всего́ лишь плохо́й	сон		.	It was only a bad dream.	3030902 marafon 3600708
+s	ситуа́ция	f	situação	situation	@13	@11		Э́та	ситуа́ция	мо́жет стать о́чень опа́сной	.	The situation could get ugly.	4676598 Vit 4497031
+s	опера́ция	f	operação	operation	@13	@11		Врач сказа́л, что придётся де́лать	опера́цию		.	The doctor said it'll be necessary to operate.	4478271 Wezel 2268096
+s	боль	f	dor	pain, ache, pang	0|=бо́ли|=бо́ли|0|=бо́лью|=бо́ли|=бо́ли	=бо́ли|=бо́лей|=бо́лям|=бо́лями|=бо́лях			Боль	до сих пор не прошла́	.	The pain still hasn't gone away.	4759462 marafon 4498978
+s	шту́ка	f	coisa, troço	thing, piece, each	@7	@193		Э́та	шту́ка	в самом де́ле рабо́тает	?	Does this thing actually work?	3406108 odexed 3401940
+s	уда́ча	f	sorte	good luck, success	@56	@28		До свида́ния и	уда́чи		.	Goodbye and good luck.	1621366 Biga 434818
+s	свобо́да	f	liberdade	freedom, liberty	@9	@12		Мы должны́ защища́ть	свобо́ду	любо́й цено́й	.	We must defend our freedom at all cost.	443776 Hellerick 28867
+s	сла́ва	f	glória, fama	glory, fame, renown	@9	@218			Сла́ва	и успе́х не всегда́ иду́т рука́ об ру́ку	.	Fame and success don't always walk hand in hand.	2205128 Lenin_1917 2103752
+s	сча́стье	n	felicidade, sorte	happiness, good luck, luck	@79	@86		Твоё	сча́стье,	что ты нашёл его́	.	It was lucky for you that you found it.	4943283 Karok 43130
+s	вина́	f	culpa	guilt, fault	0|2ы́|2е́|2у́|2о́й|2е́|=ви́ны	=ви́ны|2|=ви́нам|=ви́нами|=ви́нах		Я уве́рен, что в э́том нет твое́й	вины		.	I'm sure that's no fault of yours.	7809166 marafon 21708
+s	положе́ние	n	situação, posição	situation, position, location	@3	@4			Положе́ние	с ка́ждым днём стано́вится ху́же	.	The situation is getting worse every day.	6163989 marafon 6141816
+s	брак	m	casamento, matrimônio	marriage, matrimony, flaw	@328	@329		Ско́лько лет вы уже в	бра́ке		?	How many years have you been married?	3711590 odexed 2911961
+s	опа́сность	f	perigo	danger, peril, dangerousness	@19	@10		Я ду́маю, что ты в	опа́сности		.	I think you're in danger.	2455180 Lenin_1917 2408643
+s	охра́на	f	proteção, segurança, guarda	security, guards, guarding	@9	@12		Мо́жет кто́-то вы́звать	охра́ну		?	Can someone call security?	5982411 odexed 2995493
+s	угро́за	f	ameaça	threat, danger	@9	@12		Жизнь его́ ребёнка под	угро́зой		.	His child's life is in danger.	424314 Hellerick 286455
+s	долг	m	dívida, débito	debt, duty, obligation	0|=до́лга|=до́лгу|0|=до́лгом|=до́лге|0и́	@97		Они́ всегда́ по у́ши в	долга́х		.	They're always deep in debt.	2512853 sharptoothed 2512852
+s	боле́знь	f	doença	disease, sickness, abnormality	@19	@10		Морска́я	боле́знь	была́ не еди́нственной пробле́мой	.	Sea-sickness wasn't the only problem.	7030131 yatomoya 5725536
+s	здоро́вье	n	saúde	health	@79	@86		Я серьёзно отношу́сь к своему́	здоро́вью		.	I take my health seriously.	2207831 odexed 257225
+s	ра́на	f	ferida	wound, injury, suffering	@9	@113		Она́ позабо́тилась о его́	ра́не		.	She took care of his wound.	3683645 sharptoothed 316410
+*	ru-a2-v-ter-1	A2	v-ter	Verbos: dar e ter
+v	переда́ть	pf	entregar, transmitir	to hand over, to deliver, to broadcast	@145	@5	передава́ть	Он	переда́л	сы́ну все свои́ зна́ния	.	He has transferred all his knowledge to his son.	2942563 marafon 300949
+v	станови́ться	ipf	ficar, tornar-se	to get, to become, to stand	@317	@22	стать	Она́	стано́вится	краси́вее день за днём	.	She gets prettier day by day.	2187305 Lenin_1917 561093
+v	заплати́ть	pf	pagar	to pay	@136	2|1е	плати́ть	Я не могу́	заплати́ть	за кварти́ру	.	I can't pay the rent.	5083222 Karok 1991946
+v	получа́ть	ipf	receber, obter	to receive, to get	@6	@5	получи́ть	Ты всегда́	получа́ешь	то, что хо́чешь	?	Do you always get what you want?	7036312 odexed 4012059
+v	вы́играть	pf	ganhar, vencer	to win, to benefit, to gain	@6	@5	выи́грывать	Я зна́ла, что я могу́	вы́играть		.	I knew I could win.	2611292 Olya 2374759
+v	предложи́ть	pf	propor, oferecer, sugerir	to offer, to proffer, to propose	@114	2|1е	предлага́ть	Я бы никогда́ не	предложи́л	э́того	.	I'd never suggest that.	2633029 Olya 2546733
+v	отказа́ться	pf	recusar	to refuse, to abandon, to forgo	@256	@167	отка́зываться	Мы должны́	отказа́ться	от э́того пла́на	.	We have to abandon the plan.	610832 shanghainese 610834
+v	укра́сть	pf	roubar, furtar	to steal	@171	@74	красть	Наде́юсь, никто́ не	украдёт	мои́ ве́щи	.	I hope no one steals my stuff.	5966857 marafon 5942159
+v	прода́ть	pf	vender	to sell, to sell out, to betray	@145	@5	продава́ть	Почему́ вы его́ про́сто не	продади́те		?	Why don't you just sell it?	5146467 marafon 2210790
+v	предлага́ть	ipf	oferecer, propor	to offer, to proffer, to propose	@6	@5	предложи́ть	Э́то и́менно то, что я	предлага́ю		.	That's exactly what I'm suggesting.	4897681 odexed 3127874
+v	добра́ться	pf	chegar, alcançar	to get, to reach	@436	@157	добира́ться	Мы	доберёмся	туда́ че́рез три ча́са	.	We'll get there in three hours.	6845265 odexed 6845024
+v	теря́ть	ipf	perder	to lose, to waste, to shed	@6	@5	потеря́ть	Мы бо́льше не мо́жем	теря́ть	вре́мя	.	We can't waste any more time.	5308442 odexed 1955127
+v	изба́виться	pf	livrar-se de	to get rid of, to rid oneself	@81	@37	избавля́ться	Я не могу́ от э́того	изба́виться		.	I can't get rid of it.	2894121 Ooneykcall 1491470
+v	покупа́ть	ipf	comprar	to buy, to purchase	@6	@5	купи́ть	Я бы не стал э́то	покупа́ть		.	I wouldn't buy that.	6403281 marafon 6357504
+v	уста́ть	pf	cansar-se	to get tired	@107	@108	устава́ть	Я ду́маю, что ты, должно́ быть,	уста́л		.	I think you must be getting tired.	2455913 Lenin_1917 2408622
+v	пода́ть	pf	servir, dar, bastar	to give, to proffer, to serve	@145	@5	подава́ть	Я до́лжен	подать	сигна́л	?	Should I give the signal?	4957554 odexed 3151307
+v	продава́ть	ipf	vender	to sell, to sell out, to betray	@73	@5	прода́ть	Я про́сто	продаю́	газе́ты, ничего́ бо́льше	.	I just sell newspapers, nothing else.	4089594 odexed 2373961
+v	подари́ть	pf	presentear, dar	to give, to present, to favour	@437	2|1е	дари́ть	Э́то кни́га, кото́рую я хочу́	подари́ть	свое́й матери	.	This is the book I want to give my mother.	3654632 sharptoothed 1140050
+*	ru-a2-ligacoes-1	A2	ligacoes	Palavras de ligação
+e	ох		oh, poxa	oh, ah					Ох,	прекрати́ э́тот шум, пожа́луйста	!	Oh, please, stop that noise!	4416749 odexed 681568
+p	кто́-нибудь		alguém	anybody, anyone				Дава́йте посмо́трим, есть ли	кто́-нибудь	дома	.	Let's see if anybody's home.	3130926 odexed 3130332
+n	о́ба		ambos, os dois	both				Вы не мо́жете быть	о́ба	пра́вы	.	You can't both be right.	3555205 marafon 1951361
+e	ой		ai, ops	oh, ouch, oops					Ой,	я сно́ва э́то сде́лала	.	Oops, I did it again.	4976172 Karok 2475757
+l	о́коло		perto de, ao lado de, ao pé de	near, around				Дава́йте прекрати́м ходи́ть вокру́г да	о́коло		.	Let's stop beating around the bush.	7772689 odexed 5179266
+e	алло́		alô	hello					Алло́,	э́то отде́л ка́дров	?	Hello, is this the personnel department?	2241760 sharptoothed 30974
+p	како́й-то		algum, um certo	some, a, kind of				По	како́й-то	причи́не э́то не рабо́тает	.	For some reason, it's not working.	2694908 odexed 2694014
+l	вокру́г		ao redor de, em torno de, em volta de	round, around				Дава́йте прекрати́м ходи́ть	вокру́г	да о́коло	.	Let's stop beating around the bush.	7772689 odexed 5179266
+l	внутри́		dentro	in, inside				Мы мо́жем поговори́ть об э́том	внутри́		?	Can we talk about this inside?	4223734 sharptoothed 3181745
+l	ли́бо		ou	either ... or, or, either that or					Ли́бо	он не прав, ли́бо я	.	Either he is wrong or I am.	2344743 marafon 1258680
+l	уго́дно		(что угодно) o que quiser	with pronoun, adverb				Я могу́ рабо́тать с кем	уго́дно		.	I can work with anyone.	6949035 odexed 4979557
+n	дво́е		dois, duas	two, two of them				Вы	дво́е,	похо́же, друг дру́га ненави́дите	.	You two seem to hate each other.	4794179 odexed 2642236
+l	неуже́ли		será possível	really, is it possible					Неуже́ли	пра́вда три го́да прошло́	?	Has it really been three years?	5956905 Wezel 5956871
+l	вме́сто		em vez de, ao invés de	instead of				Он пое́дет на встре́чу	вме́сто	меня́	.	He will go to the meeting instead of me.	4753374 odexed 251408
+l	среди́		entre, em meio a	among, in the midst of				Я ви́жу	среди́	дере́вьев дом	.	I see a house among the trees.	7704338 marafon 323593
+e	оке́й		ok, certo, okay	OK, okay				Я наде́юсь, что всё	оке́й		.	I hope everything's OK.	2632357 Olya 2360854
+l	ввиду́		em vista de, diante de, por causa de	in view of
+l	благодаря́		graças a	thanks to, owing to				Он стал изве́стным	благодаря́	свое́й матери	.	He became famous thanks to his mother.	4899575 odexed 303635
+e	ух		nossa, uau	ooh, gosh					Ух	ты, посмотри́ на э́то	.	Wow, look at this.	5597600 marafon 3563611
+e	нева́жно		não importa	it doesn't matter, it's OK					Нева́жно,	что ты говори́шь, ва́жно как	.	It's not what you say that counts, but how you say it.	5444401 marafon 1493931
+l	поско́льку		já que, porquanto, posto que	inasmuch as, as, since					Поско́льку	бы́ло воскресе́нье, магази́н не рабо́тал	.	Since it was Sunday, the store was closed.	5114714 marafon 1499803
+p	не́что		algo	something				Э́то	не́что,	что я до́лжен сде́лать	.	This is something I have to do.	7896566 fjay69 2064860
+e	ха		ha, ah	ha
+e	ого́		uau	whoa, oh					Ого́,	глубоко	.	Wow, that's deep.	3431815 odexed 3431237
+e	стоп		pare	stop, that'll do, enough				Том сде́лал Мэри масса́ж	стоп		.	Tom gave Mary a foot massage.	5483910 odexed 3171486
+l	спустя́		depois de, após	after, later				Его́ мать умерла́ четы́ре го́да	спустя́		.	His mother died four years later.	4420790 odexed 807139
+p	ничто́		nada	nothing					Ничто́	не могло́ бы его́ останови́ть	.	Nothing could stop him.	4462690 marafon 1915926
+*	ru-a2-adverbios-2	A2	adverbios	Quando, como e quanto 2
+d	обы́чно		normalmente, habitualmente	usually, habitually					Обы́чно	я получа́ю то, что хочу́	.	I usually get what I want.	3526369 soweli_Elepanto 2544973
+d	чуть		um pouco, quase	little, slightly, almost				Я	чуть	не забы́л про э́то	.	I nearly forgot it.	2611333 Olya 2387418
+d	одна́ко		porém	however, yet, probably					Одна́ко	э́того не случи́лось	.	However, that didn't happen.	5722347 Wezel 4497781
+d	наконе́ц		finalmente, enfim	at last, finally, in conclusion				Я	наконе́ц	понима́ю, что вы говори́те	.	I finally understand what you're saying.	8026360 marafon 2326528
+d	невозмо́жно		impossivelmente	impossibly				Я зна́ю, что э́то не	невозмо́жно		.	I know it's not impossible.	3360757 Wezzel 2376070
+d	насто́лько		tão	so, so much				Всё не мо́жет быть	насто́лько	пло́хо	.	Things can't be all that bad.	2049290 marafon 1950193
+d	си́льно		fortemente	to a significant degree, very much, strongly				Я о́чень	си́льно	хочу́ его́ уви́деть	.	I want to see him very much.	2586874 Olya 255232
+d	че́стно		honestamente	honestly, fair, fairly				Ты действи́тельно ду́маешь, что э́то	че́стно		?	Do you really think that's fair?	1911116 Balamax 1911114
+d	постоя́нно		constantemente	constantly, always				Он	постоя́нно	беспоко́ится о свое́й до́чери	.	He's always worrying about his daughter.	2255859 sharptoothed 289220
+d	обяза́тельно		necessariamente, obrigatoriamente	necessarily, without fail				Я	обяза́тельно	приду́ за́втра у́тром	.	I'll come without fail tomorrow morning.	2316867 marafon 323040
+d	очеви́дно		obviamente, evidentemente	apparently, obviously				Возмо́жно, э́то бы́ло не так	очеви́дно		.	Maybe it wasn't so obvious.	7097266 wess 3362173
+d	прекра́сно		belamente, lindamente, perfeitamente	beautifully, great				Ты	прекра́сно	вы́глядишь сего́дня ве́чером	.	You look beautiful tonight.	4460281 sharptoothed 2045792
+d	стра́нно		estranhamente	strangely, strange				Я зна́ю, что э́то бы́ло	стра́нно		.	I know it was strange.	2679042 odexed 2376032
+d	осо́бенно		especialmente, sobretudo	especially				Э́то	осо́бенно	ве́рно в да́нный моме́нт	.	That's especially true right now.	5132280 Karok 5132188
+d	неме́дленно		imediatamente	immediately, at once				Он	неме́дленно	позвони́л в Бе́лый дом	.	He immediately called the White House.	3959522 marafon 803131
+d	впервы́е		pela primeira vez	for the first time				Вчера́ я	впервы́е	услы́шал об ава́рии	.	I heard about the accident for the first time yesterday.	4658530 odexed 244480
+d	серьёзно		seriamente, sério	seriously, earnestly, in earnest				Э́то и в самом де́ле	серьёзно		.	This is serious indeed.	4966044 odexed 3721462
+d	непло́хо		nada mal	not badly				Они́ живу́т о́чень да́же	непло́хо		.	Their life's really not so bad.	418505 Hellerick 537412
+d	сло́вно		como se	if, like				Вы дво́е вы́глядите так,	сло́вно	влюблены́	.	You two look like you're in love.	5044657 odexed 2641994
+d	абсолю́тно		absolutamente	absolutely				Я	абсолю́тно	ничего́ не зна́ю	.	I know absolutely nothing.	2579753 odexed 2579582
+d	намно́го		muito (mais), de longe	by far, much				Сейча́с я чу́вствую себя́	намно́го	лу́чше	.	I feel so much better now.	4299737 whatnot 4014134
+d	ме́нее		menos	less				Я э́то понима́ю бо́лее и́ли	ме́нее		.	I understand it more or less.	3497028 Inego 781496
+d	вероя́тно		provavelmente	possibly, perhaps					Вероя́тно,	Том не говори́т пра́вды	.	It's possible that Tom isn't telling the truth.	3654628 sharptoothed 1141242
+d	кру́то		legal, demais	cool, smart, steeply				Я ду́маю, что э́то бы́ло бы	кру́то		.	I think that would be cool.	5216046 astru 5213828
+d	гора́здо		muito (mais)	much, far				Тепе́рь я чу́вствую себя́	гора́здо	лу́чше	.	I feel much better now.	2356754 marafon 1140177
+d	по-мо́ему		na minha opinião	in my opinion, methinks, my way				Попро́буй взгляну́ть на э́то	по-мо́ему		.	Try to see it my way.	7919737 Fructo 7900180
+d	не́чего		não há nada	nothing				Ты уве́рен, что есть бо́льше	не́чего		?	Are you sure there's nothing left to eat?	5762801 odexed 3287363
+*	ru-a2-v-sentir-1	A2	v-sentir	Verbos: sentir
+v	понра́виться	pf	agradar	to please	@81	@37	нра́виться	Ей	понра́вился	пода́рок	.	She was pleased with the gift.	2945122 Lenin_1917 311318
+v	беспоко́иться	ipf	preocupar-se	to worry, to be anxious, to bother with	@80	@168	побеспоко́иться	Я не хочу́, что́бы вы	беспоко́ились		.	I don't want you to worry.	2710749 odexed 2012439
+v	успоко́иться	pf	acalmar-se	to calm down, to quiet down, to abate	@80	@168	успока́иваться		Успоко́йся	и начни́ с начала	.	Calm down and begin at the beginning.	1772914 marafon 325189
+v	вы́звать	pf	chamar, provocar, causar	to arouse, to cause, to call	4ову|4овешь|4овет|4овем|4овете|4овут|2л|2ла|2ло|2ли	4ови|4овите	вызыва́ть	Почему́ бы про́сто не	вы́звать	поли́цию	?	Why not just call the police?	4983985 marafon 4013695
+v	скуча́ть	ipf	sentir falta de	to long for, to miss, to be bored	@6	@5		Я	скуча́ю	по свое́й ста́рой рабо́те	.	I miss my old job.	4732268 marafon 3635805
+v	жела́ть	ipf	desejar, querer	to wish, to desire, to covet	@6	@5	пожела́ть	Мы мо́жем пойти́ вме́сте, е́сли	жела́ете		.	We can go together if you wish.	2999207 odexed 2953578
+v	хоте́ться	ipf	apetecer, querer	to want, to desire		4лось	захоте́ться	Всем	хоте́лось	э́то сде́лать	.	Everyone wanted to do that.	8000873 marafon 7521369
+v	забо́титься	ipf	cuidar	to care, to take care, to worry	@254	@37	позабо́титься	Он не	забо́тится	о свои́х де́тях	.	He doesn't take care of his children.	1591177 corvard 297132
+v	почу́вствовать	pf	sentir, perceber	to feel	@30	@29	чу́вствовать	Наде́юсь, ты ско́ро	почу́вствуешь	себя́ лу́чше	.	I hope you feel better soon.	7145817 marafon 5250540
+v	вызыва́ть	ipf	causar, provocar, chamar	to arouse, to cause, to call	@6	@5	вы́звать	Мы как раз собира́лись	вызыва́ть	поли́цию	.	We were just about to call the police.	5351875 marafon 5350325
+v	сожале́ть	ipf	lamentar, deplorar	to regret, to deplore, to pity	@6	@5		Он	сожале́ет,	что он сде́лал э́то	.	He regrets what he did.	2588129 Olya 572913
+v	обожа́ть	ipf	adorar	to adore, to love	@6	@5		В де́тстве я	обожа́л	э́тот фильм	.	I loved that movie when I was a kid.	6908812 marafon 2380256
+v	помеша́ть	pf	perturbar, impedir, estorvar	to disturb, to hinder, to stir	@6	@5	меша́ть	Прости́, е́сли	помеша́л		.	I'm sorry if I disturbed you.	6572152 marafon 2542914
+v	цени́ть	ipf	apreciar, valorizar, estimar	to appreciate	4ю́|=це́нишь|=це́нит|=це́ним|=це́ните|=це́нят|2л|2ла|2ло|2ли	2|1е	оцени́ть	Я	ценю́	всё, что вы сде́лали	.	I appreciate everything you've done.	3132226 odexed 1933628
+*	ru-a2-comunicacao-1	A2	comunicacao	Comunicação
+s	отве́т	m	resposta	answer, reply, responsibility	@2	@1		У меня́ нет на э́то	отве́та		.	I have no answer for that.	3878003 marafon 5218006
+s	информа́ция	f	informação	information	@13	@11		У меня́ появи́лась не́которая но́вая	информа́ция		.	I've got some new information.	4350727 Balamax 2359700
+s	сообще́ние	n	mensagem, comunicado	report, communication, statement	@3	@4		Спаси́бо за	сообще́ние	о пробле́ме	.	Thanks for reporting the issue.	4901928 venticello 2575654
+s	спи́сок	m	lista	list, register, handwritten	@57	@49		Я уви́дел своё и́мя в	спи́ске		.	I saw my name on the list.	2616509 Olya 2406079
+s	разгово́р	m	conversa, conversação	talk, conversation, rumours	@2	@1		У меня́ нет вре́мени на	разгово́ры		.	I don't have time to talk.	4287065 marafon 3593308
+s	перево́д	m	tradução, transferência	translation, transfer, transference	@2	@1		Ты хо́чешь, что́бы я сде́лал	перево́д		?	Do you want me to translate?	5999229 odexed 5737457
+s	детекти́в		detetive	detective story, whodunit, detective	@15	@1		Он часа́ми мог чита́ть	детекти́вы		.	He would sit for hours reading detective stories.	4739929 odexed 293296
+s	за́пись	f	gravação, registro	record, recording, entry	@19	@10		Его́ но́вая	за́пись	хорошо́ продаётся	.	His new record sells well.	2674543 odexed 286818
+s	речь	f	discurso	speech, language, discourse	0|=ре́чи|=ре́чи|0|=ре́чью|=ре́чи|=ре́чи	=ре́чи|1е́й|1а́м|1а́ми|1а́х		Я уста́л слу́шать его́ до́лгую	речь		.	I am tired of listening to his long speech.	1614306 corvard 403359
+s	предложе́ние	n	proposta, oferta, frase	sentence, clause, suggestion	@3	@4		Он не согласи́лся на моё	предложе́ние		.	He didn't agree to my proposal.	2254849 Selena777 297958
+s	фо́рма	f	forma, uniforme	form, shape, uniform	@9	@219		Мы нахо́димся в о́чень плохо́й	фо́рме		.	We're in really bad shape.	5783852 Meka 5783330
+s	докуме́нт	m	documento	document, paper	@2	@1		Оста́вь	докуме́нты	у меня́ в о́фисе	.	Leave the documents in my office.	5946858 marafon 5828395
+s	секре́т	m	segredo	secret, ambush, secretion	@2	@1		Ты до́лжен держа́ть э́то в	секре́те		.	You should keep it secret.	1518273 zalaim 6877053
+s	шу́тка	f	piada, brincadeira	joke	@7	@17		Я зна́ю, что э́то не	шу́тка		.	I know it's not a joke.	2412490 odexed 2376066
+s	те́ма	f	tema	theme, subject	@9	@191		Твой вопро́с не отно́сится к	те́ме		.	Your question is not relevant to the subject.	2605507 Olya 17091
+s	прика́з	m	ordem	order, command, board	@2	@1		Я хочу́, что́бы вы выполня́ли	прика́зы		.	I want you to follow orders.	4782708 odexed 2013010
+s	усло́вие	n	condição	condition, term, stipulation	@3	@4		Я согла́сен с твои́ми	усло́виями		.	I agree to your terms.	3091953 marafon 2291597
+s	обвине́ние	n	acusação	accusation, charge	@3	@4		Я отка́зываюсь отвеча́ть на э́ти	обвине́ния		.	I refuse to reply to these charges.	2959348 sharptoothed 2959347
+s	знак	m	sinal, placa, signo	sign, mark, symbol	@328	@329		Мы не ви́дели никаки́х	зна́ков		.	We didn't see any signs.	4762913 odexed 2281758
+s	сигна́л	m	sinal	signal	@2	@1		Я подниму́ ру́ку в ка́честве	сигна́ла		.	I'll raise my hand as a signal.	5426183 odexed 241337
+s	назва́ние	n	nome, título	name, appellation	@3	@4		Како́е	назва́ние	у э́того рестора́на	?	What's that restaurant's name?	4987584 Karok 4987200
+s	ложь	f	mentira	lie, false	0|=лжи|=лжи|0|=ло́жью|=лжи|=лжи	=лжи|=лжей|=лжам|=лжа́ми|=лжах		Всё, что ты сказа́л, бы́ло	ло́жью		.	Everything you said was false.	3648607 odexed 1528062
+s	рома́н	m	romance	novel, romance, love affair	@2	@1		Вы зна́ете, кто написа́л э́тот	рома́н		?	Do you know who wrote this novel?	853096 afyodor 276208
+s	статья́	f	artigo	article, section, item	@172	@330		Он чита́л	статью	сно́ва и сно́ва	.	He read the article over and over again.	4156425 odexed 446012
+s	показа́ние	n	testemunho, depoimento, declaração	testimony, evidence, indication	@3	@4		Наш еди́нственный свиде́тель отка́зывается дава́ть	показа́ния		.	Our only witness is refusing to testify.	5123883 odexed 954228
+s	журна́л	m	revista	magazine, periodical, diary	@2	@1		У меня́ в ко́мнате есть	журна́л		.	I have a magazine in my room.	2758595 marafon 251762
+s	ви́део		vídeo	video				Я не хочу́ смотре́ть э́то	ви́део		.	I don't want to watch this video.	4228196 marafon 4134179
+s	сайт	m	site	website, site	0|=са́йта|=са́йту|0|=са́йтом|=са́йте|=са́йты	=са́йты|=са́йтов|=са́йтам|=са́йтами|=са́йтах		Я ходи́л на твой	сайт		.	I went to your website.	2632895 Olya 2546769
+s	та́нец	m	dança, baile	dance	@331	@64		Никто́ не пригласи́л меня́ на	та́нец		.	Nobody asked me to dance.	4660186 Wezel 4529961
+s	заявле́ние	n	declaração	declaration, statement, petition	@3	@4		Он пода́л своё	заявле́ние	в о́фис	.	He sent in his application to the office.	4177446 Lenin_1917 298355
+s	разреше́ние	n	permissão, autorização, resolução	permission, authorization, resolution	@3	@4		Никто́ не до́лжен уходи́ть без	разреше́ния		.	No one is to leave without permission.	2294250 soweli_Elepanto 276619
+s	слух	m	rumor, boato, ouvido	rumor, hearsay, hearing	0|2у́ха|2у́ху|0|2у́хом|2у́хе|2у́хи	2у́хи|2у́хов|2у́хам|2у́хами|2у́хах		Хо́дит	слух,	что она́ вы́шла за́муж	.	There is a rumor that she got married.	6014015 odexed 308251
+s	возвраще́ние		retorno, regresso, volta	return, restitution	@3	@4		Я зако́нчу рабо́ту до твоего́	возвраще́ния		.	I will have finished the work before you return.	3698827 sharptoothed 17892
+s	ве́рсия	f	versão	version, account, story	@13	@11		Вы не хоти́те послу́шать мою	ве́рсию		?	Don't you want to hear my side of the story?	7870422 marafon 2030009
+*	ru-a2-v-mudanca-1	A2	v-mudanca	Verbos: mudar
+v	захоте́ть	pf	querer	to begin to want, to begin to desire	5чу́|6о́чешь|6о́чет|4и́м|4и́те|4я́т|2л|2ла|2ло|2ли	@25	хоте́ть	Я могу́ де́лать всё, что	захочу́		.	I can do anything I want.	4744910 marafon 2300654
+v	быва́ть	ipf	ocorrer, acontecer	to occur, to happen, to be at	@6	@5	побыва́ть	Э́то	быва́ет	то́лько раз в жи́зни	.	It happens only once in a lifetime.	7819680 marafon 3542256
+v	измени́ть	pf	mudar, alterar, modificar	to change, to alter, to betray	@194	2|1е	изменя́ть	Я как раз собира́юсь э́то	измени́ть		.	I'm just about to change that.	7964579 marafon 7964989
+v	зако́нчиться	pf	terminar, acabar	to finish, to end	@115	@22	зака́нчиваться	Э́то не должно́ вот так	зако́нчиться		.	It doesn't have to end like this.	3878343 marafon 3878336
+v	умира́ть	ipf	morrer, falecer	to die of natural causes, to disappear, to cease	@6	@5	умере́ть	Я не хочу́, что́бы ты	умира́л		.	I don't want you to die.	4388474 marafon 2011876
+v	измени́ться	pf	mudar	to change	@332	@22	изменя́ться	Я не хочу́, что́бы ты	измени́лся		.	I don't want you to change.	2325555 soweli_Elepanto 1887289
+v	нача́ться	pf	começar, iniciar	to begin, to start	6ну́сь|6нёшься|6нётся|6нёмся|6нётесь|6ну́тся|=на́чался|5ла́сь|5ло́сь|5ли́сь	@321	начина́ться	Я не зна́ю, как э́то	начало́сь		.	I don't know how it started.	7128996 marafon 2361237
+v	убра́ть	pf	arrumar, limpar, retirar	to clean up, to tidy, to remove	@170	@155	убира́ть	Почему́ ты не	убра́л	свою́ ко́мнату	?	Why haven't you cleaned your room?	4185757 marafon 3738211
+v	исче́знуть	pf	desaparecer	to disappear, to vanish	@158	@61	исчеза́ть	Его́ сын	исче́з	семь лет наза́д	.	His son disappeared seven years ago.	1591266 corvard 1201571
+v	поги́бнуть	pf	perecer	to perish, to die of unnatural causes	@158	@61	погиба́ть	Я рад, что никто́ не	поги́б		.	I'm glad no one died.	4895156 marafon 4879965
+v	подня́ть	pf	elevar	to raise, to elevate	4иму́|4и́мешь|4и́мет|4и́мем|4и́мете|4и́мут|=по́днял|3ла́|=по́дняло|=по́дняли	@264	поднима́ть	Кто хо́чет биле́т, пусть	подни́мет	ру́ку	.	If you want a ticket, please raise your hand.	2959302 sharptoothed 2959301
+v	пропа́сть	pf	desaparecer	to disappear, to vanish, to get lost	@171	@74	пропада́ть	Его́ сын	пропа́л	семь лет наза́д	.	His son disappeared seven years ago.	4578748 marafon 1201571
+v	убира́ться	ipf	limpar, dar o fora	to clean up, to tidy up, to beat it	@18	@14	убра́ться	Я	убира́юсь	у себя́ в ко́мнате	.	I'm cleaning my room.	5587228 marafon 5587198
+v	роди́ться	pf	nascer	to be born, to arise, to come into being	7жу́сь|4шься|3ся|4мся|3есь|6я́тся|4лся|5ла́сь|4лось|5ли́сь	@22	рожда́ться	Я не зна́ю, где я	родила́сь		.	I don't know where I was born.	6848141 marafon 6665028
+v	вы́расти	pf	crescer	to grow, to increase, to grow up	1у|1ешь|1ет|1ем|1ете|1ут|4ос|4осла|4осло|4осли	0те	расти́	Я плани́рую стать врачо́м, когда́	вы́расту		.	I aim to be a doctor when I grow up.	5641171 odexed 275756
+v	испра́вить	pf	corrigir, consertar, retificar	to correct, to improve	@55	@32	исправля́ть		Испра́вь	меня́, е́сли я ошиба́юсь	.	Correct me if I'm wrong.	2573885 odexed 1396183
+v	начина́ться	ipf	começar, iniciar	to begin, to start	@18	@14	нача́ться	Я не зна́ю, когда́	начина́ется	вечери́нка	.	I don't know when the party begins.	4778447 Balamax 3419914
+v	меня́ть	ipf	mudar, trocar, alterar	to modify, to change, to replace	@6	@5	поменя́ть	Я бы ничего́ не стал	меня́ть		.	I wouldn't change a thing.	3716137 odexed 2544908
+v	поко́нчить	pf	dar cabo	to finish off, to do away with something	@65	2|1е		Дава́й	поко́нчим	с э́тим бы́стро	.	Let's end this fast.	4477798 odexed 2007762
+v	расти́	ipf	crescer	to grow, to increase	2у́|2ёшь|2ёт|2ём|2ёте|2у́т|=рос|=росла́|=росло́|=росли́	0те	вы́расти	Разгово́ры не помога́ют цвета́м	расти́	быстре́е	.	Talking to your plants doesn't help them grow faster.	4976175 Karok 2474824
+v	доба́вить	pf	acrescentar	to add	@55	@32	добавля́ть	Я	доба́вила	его́ и́мя в спи́сок	.	I added his name to the list.	2034714 Balamax 29696
+v	случа́ться	ipf	acontecer, ocorrer, suceder	to happen, to occur	@18	@14	случи́ться	Тако́е уже	случа́лось	на мои́х глаза́х	.	I've seen it happen before.	4949085 Karok 4937909
+*	ru-a2-v-perceber-1	A2	v-perceber	Verbos: perceber
+v	появи́ться	pf	aparecer, surgir	to appear, to show up	@265	@22	появля́ться	Я так рад, что ты	появи́лся		.	I'm so glad you showed up.	6164682 odexed 2544679
+v	уви́деться	pf	encontrar-se, ver-se	to see each other, to meet	@333	@37	ви́деться	Когда́ мы	уви́димся	в сле́дующий раз	?	When can I see you next time?	1451146 Biga 58894
+v	услы́шать	pf	ouvir	to hear, to smell, to feel	@252	@32	слы́шать	Я	услы́шал	то, что ты сказа́л	.	I heard what you said.	4859480 venticello 2360799
+v	заме́тить	pf	notar, perceber	to notice, to remark	@111	@32	замеча́ть	Я не	заме́тил,	как он вы́шел	.	I didn't notice him go out.	5500625 marafon 260084
+v	следи́ть	ipf	observar, seguir	to watch, to follow, to look after	@63	2|1е	проследи́ть		Следи́те	за тем, что вы де́лаете	!	Watch what you're doing!	5296784 Svetislava 682373
+v	звуча́ть	ipf	soar	to sound	4у́|4и́шь|4и́т|4и́м|4и́те|1|-|-|-|-		прозвуча́ть	Твоё и́мя	звучи́т	для меня́ знако́мо	.	Your name sounds familiar to me.	1567076 corvard 1559605
+v	взгляну́ть	pf	dar uma olhada	to glance at, to look at, to take a look	@173	@25	взгля́дывать	Могу́ ли я	взгляну́ть	на э́тот	?	Could I look at that one?	2636779 Olya 2545628
+v	пропусти́ть	pf	deixar passar, perder	to miss, to skip, to omit	@174	2|1е	пропуска́ть	Ты совсе́м ничего́ не	пропусти́ла		.	You haven't missed a thing.	8090387 Wezel 8063844
+v	пока́зывать	ipf	mostrar, exibir	to show, to display, to reveal	@6	@5	показа́ть	Он не	пока́зывает	свои́х настоя́щих чувств	.	He doesn't show his true feelings.	2788603 marafon 1740879
+v	обнару́жить	pf	descobrir	to discover, to find out, to disclose	@65	@32	обнару́живать	Он	обнару́жил,	что сде́лал оши́бку	.	He discovered that he had made a mistake.	894628 corvard 294956
+v	показа́ться	pf	parecer, aparecer, aparentar	to seem, to appear, to come into view	@256	@167	каза́ться	Я не хочу́	показа́ться	сла́бым	.	I don't want to appear weak.	7981175 marafon 7112985
+v	наблюда́ть	ipf	observar	to watch, to observe, to study	@6	@5	понаблюда́ть	Ма́льчик весь день	наблюда́л	за пти́цами	.	The boy observed the birds all day.	438034 Hellerick 45407
+v	скрыва́ть	ipf	esconder, ocultar	to hide, to conceal, to keep secret	@6	@5	скрыть	Он	скрыва́л	э́тот факт от меня́	.	He concealed the fact from me.	1420866 Snark 290926
+v	перезвони́ть	pf	ligar de volta	to call back, to ring back, to ring again	@45	2|1е	перезва́нивать	Не могли́ бы вы	перезвони́ть	по́зже	?	Could you call again later, please?	2500004 paul_lingvo 1824
+v	страда́ть	ipf	sofrer, padecer	to suffer, to be subject to	@6	@5	пострада́ть	Я хочу́ уви́деть, как ты	страда́ешь		.	I want to watch you suffer.	4973330 Karok 2349346
+v	появля́ться	ipf	aparecer, surgir	to appear, to show up	@18	@14	появи́ться	На небе на́чали	появля́ться	звёзды	.	Stars began to appear in the sky.	6557392 Selena777 271521
+v	ви́деться	ipf	ver-se	to see each other, to meet, to see	@333	@37	уви́деться	С тех пор мы не	ви́делись		.	We haven't seen each other since then.	5619813 marafon 5619601
+v	пря́таться	ipf	esconder-se	to hide, to conceal oneself	@438	@439	спря́таться	Я не могу́	пря́таться	ве́чно	.	I can't hide forever.	3668142 sharptoothed 1951866
+*	ru-a2-acontecimentos-1	A2	acontecimentos	Acontecimentos
+s	нача́ло	n	começo, início, princípio	beginning, commencement, source	@24	@26		Наско́лько сло́жно э́то бы́ло в	нача́ле		?	How difficult was it at the beginning?	6323937 marafon 5851921
+s	по́вод	m	motivo, pretexto, causa	cause, ground, rein	@2	@1		По	по́воду	причи́ны пожа́ра нет больших сомне́ний	.	There is not much doubt about the cause of the fire.	419731 Hellerick 23826
+s	сва́дьба	f	casamento, boda	wedding	@9	@440		Я зна́ю, что ты ненави́дишь	сва́дьбы		.	I know you hate weddings.	3478010 marafon 2376556
+s	ого́нь	m	fogo	fire, light	@441	@442		Подожди́те, пока́ они́ не откро́ют	ого́нь		.	Wait until they open fire.	7769414 marafon 2253050
+s	се́рия	f	episódio, série	episode, series	@13	@11		Ско́лько	се́рий	ты уже посмотре́ла	?	How many episodes have you seen so far?	8090386 Wezel 8064001
+s	судьба́	f	destino	destiny, fate	0|2ы́|2е́|2у́|2о́й|2е́|=су́дьбы	=су́дьбы|=су́деб|=су́дьбам|=су́дьбами|=су́дьбах		Лю́ди должны́ быть хозя́евами свое́й	судьбы		.	People should be the masters of their own destinies.	4775756 odexed 2030467
+s	побе́да	f	vitória	victory	@9	@12		Я уве́рен в его́	побе́де		.	I am sure of his victory.	2355940 marafon 260671
+s	чу́до	n	milagre	miracle, marvel, wonder	0|1а|1у|0|0м|1е|3деса́	3деса́|3де́с|3деса́м|3деса́ми|3деса́х		Э́то	чу́до,	что ты смог вы́жить	.	It's a miracle that you were able to survive.	3332673 marafon 1140091
+s	разви́тие	n	desenvolvimento	development, growth, maturity	@3	@4		Держите меня́ в ку́рсе дальне́йшего	разви́тия	собы́тий	.	Keep me apprised of any further developments.	4758053 odexed 695164
+s	взрыв	m	explosão	explosion, blast, detonation	@443	@444		Где вы бы́ли, когда́ произошёл	взрыв		?	Where were you when the explosion occurred?	1476051 Biga 954644
+s	беда́	f	desgraça, problema	misfortune, trouble	0|2ы́|2е́|2у́|2о́й|2е́|=бе́ды	=бе́ды|2|=бе́дам|=бе́дами|=бе́дах		Я ду́маю, что мы в	беде́		.	I think we're in trouble.	2529173 paul_lingvo 2408503
+*	ru-a2-v-maos-1	A2	v-maos	Verbos: usar as mãos
+v	мыть	ipf	lavar	to wash	=мо́ю|=мо́ешь|=мо́ет|=мо́ем|=мо́ете|=мо́ют|2л|=мы́ла|=мы́ло|=мы́ли	=мой|=мо́йте	помы́ть	Я ви́дел, как она́	мо́ет	маши́ну	.	I saw her wash the car.	4805904 odexed 2167969
+v	убива́ть	ipf	matar	to kill, to murder, to beat	@6	@5	уби́ть
+v	отпусти́ть	pf	soltar	to let go, to let off, to release	@174	2|1е	отпуска́ть	Вы должны́	отпусти́ть	меня́ домо́й	.	You've got to let me go home.	5657874 odexed 2542697
+v	поста́вить	pf	pôr, colocar	to put, to place, to put on stage	@55	@32	поставля́ть	Я	поста́вил	его́ в твою́ ко́мнату	.	I put it in your room.	3574228 marafon 2389904
+v	устро́ить	pf	organizar, arranjar	to arrange, to organize, to settle	@40	@116	устра́ивать	Ду́маю, я могу́ э́то	устро́ить		.	I think I can arrange that.	4897719 odexed 2407732
+v	положи́ть	pf	pôr, colocar	to put, to lay, to apply	@114	2|1е	класть	Я	положи́л	его́ в твое́й ко́мнате	.	I put it in your room.	3574227 marafon 2389904
+v	закры́ть	pf	fechar, cerrar	to close, to shut, to shut down	@175	@176	закрыва́ть	Я хочу́, что́бы ты	закры́л	глаза	.	I want you to close your eyes.	5276487 marafon 3564115
+v	собра́ться	pf	juntar	to gather, to assemble mutually reflexive, to be about	@436	@157	собира́ться	Все	собра́лись	вокру́г меня́	.	Everyone gathered around me.	5202175 odexed 3822739
+v	уда́рить	pf	bater	to strike, to knock, to kick	@40	@32	ударя́ть	Его́ отве́том бы́ло	уда́рить	меня́ по голове́	.	His answer was to strike me on the head.	446852 Hellerick 296260
+v	тро́гать	ipf	tocar	to touch, to move, to bother	@6	@5	тро́нуть	Я бы лу́чше не	тро́гал	э́то	.	I'd rather not touch it.	2636595 Olya 2546113
+v	собра́ть	pf	reunir, colecionar, juntar	to gather, to collect, to assemble	@170	@155	собира́ть	Он	собра́л	свои́ ве́щи и ушёл	.	He gathered up his things and left.	3554376 marafon 2253637
+v	постоя́ть	pf	ficar em pé, defender	to stand, to stand up, to stop moving	@154	@159	стоя́ть	Я попро́бовал	постоя́ть	на голове́	.	I tried standing on my head.	6389157 fjay69 258069
+v	поцелова́ть	pf	beijar	to kiss, to give a kiss	@51	@50	целова́ть	Я хочу́, что́бы ты меня́	поцелова́л		.	I want you to kiss me.	1974123 marafon 1300148
+v	арестова́ть	pf	prender	to arrest	@51	@50	аресто́вывать	Я не хочу́, что́бы меня́	арестова́ли		.	I don't want to be arrested.	7217274 marafon 6264887
+v	ста́вить	ipf	pôr, colocar	to put, to place, to put on stage	@55	@334	поста́вить	Пожа́луйста, не	ста́вьте	э́то на стол	.	Please don't put that on the table.	5530501 marafon 5515465
+v	отвезти́	pf	levar, levar embora, tirar	to take away, to drive away	@190	@69	отвози́ть	Я попроси́л его́	отвезти́	меня́ домо́й	.	I asked him to drive me home.	4155821 odexed 260419
+v	установить	pf	instalar	to install, to place, to establish	3лю́|5о́вишь|5о́вит|5о́вим|5о́вите|5о́вят|3и́л|3и́ла|3и́ло|3и́ли	@69	устана́вливать	Мы	установи́ли	не́сколько ка́мер наблюде́ния	.	We've installed several security cameras.	5373325 marafon 3422106
+v	забира́ть	ipf	retirar, recolher	to take away, to seize, to collect	@6	@5	забра́ть	Я	забира́ю	всё наза́д	.	I take everything back.	3669906 sharptoothed 1369189
+v	собира́ть	ipf	reunir, juntar, colecionar	to gather, to collect, to assemble	@6	@5	собра́ть	Э́то бы́ло его́ рабо́той,	собира́ть	яйца	.	It was his job to gather eggs.	2140278 Lenin_1917 325243
+v	устра́ивать	ipf	organizar, arranjar	to arrange, to organize, to suit	@6	@5	устро́ить	В 6 часо́в меня́ по́лностью	устра́ивает		.	Six o'clock will suit me very well.	2179271 Tretiz 72438
+v	посади́ть	pf	plantar, sentar	to plant, to seat, to set	@445	2|1е	сажа́ть	Э́то хоро́шее ме́сто, что́бы	посади́ть	де́рево	?	Is this a good place to plant a tree?	1570623 Biga 1570618
+v	включи́ть	pf	acender, incluir, ligar	to switch on, to power up, to include	@77	2|1е	включа́ть		Включи́	свет, я ничего́ не ви́жу	.	Switch on the light. I can't see anything.	407622 Hellerick 279232
+*	ru-a2-qualidades-1	A2	qualidades	Qualidades
+s	о́браз	m	figura, imagem, maneira	appearance, look, mode	@2	@1		На самом де́ле, я не смотрю́ на э́то таки́м	о́бразом		.	I don't really look at it that way.	2419386 odexed 261768
+s	пе́сня	f	canção	song, something very good, very cool	@38	@177		У меня́ есть иде́я для	пе́сни		.	I have an idea for a song.	4901162 odexed 2358990
+s	го́лос	m	voz, voto	voice, vote, word	0|0а|0у|0|0ом|0е|4лоса́	4лоса́|4лосо́в|4лоса́м|4лоса́ми|4лоса́х		Я слы́шу	голоса	в мое́й голове́	.	I hear voices in my head.	2223923 Lenin_1917 1357455
+s	у́ровень	m	nível	level, standard, rate	@195	@266		Наско́лько мы высоко́ над	у́ровнем	моря	?	How high above sea level are we?	5708808 Wezel 2727372
+s	власть	f	poder, autoridade	authority, authorities, rule	@446	@447		Я сообщу́ о тебе	властя́м		.	I'm going to report you to the authorities.	6960986 corvard 6931174
+s	звоно́к	m	campainha, ligação	ring, call, bell	@54	@48		Я до́лжен отве́тить на э́тот	звонок		.	I have to take this call.	4292817 odexed 2360592
+s	ка́чество	n	qualidade	quality	@24	@26		Я не дово́лен	ка́чеством	твое́й рабо́ты	.	I'm not pleased with the quality of your work.	7963003 Esto 7952345
+s	число́	n	número, data	number, date	0|2а́|2у́|0|0м|2е́|=чи́сла	=чи́сла|=чи́сел|=чи́слам|=чи́слами|=чи́слах		Мно́гие счита́ют, что семь - счастли́вое	число́		.	Many consider seven to be a lucky number.	1670793 marafon 1670990
+s	цена́	f	preço	price, cost, worth	0|2ы́|2е́|=це́ну|2о́й|2е́|=це́ны	=це́ны|2|=це́нам|=це́нами|=це́нах		Э́то на самом де́ле хоро́шая	цена́		.	It really is a good price.	4185642 sharptoothed 3147972
+s	поко́й	m	calma, repouso	calm, rest, quiet	@43	@59		Я хочу́ тишины́ и	поко́я		.	I would like some peace and quiet.	4638647 marafon 4638655
+s	большинство́	n	maioria	majority, most	@267			Я не тако́й, как	большинство́	люде́й	.	I'm not like most people.	3508328 marafon 2545333
+s	ра́зница	f	diferença	difference	@41	@12		Не ду́маю, что могу́ объясни́ть	ра́зницу		.	I don't think I can explain the difference.	7356445 marafon 6658544
+s	во́зраст	m	idade	age	@2	@1		Он не вы́глядит на свой	во́зраст		.	He doesn't look his age.	2238144 sharptoothed 2309
+s	значе́ние	n	significado, sentido	significance, meaning, importance	@3	@4		У э́того слова есть два	значе́ния		.	This word has two meanings.	466837 Aqn 57975
+s	кольцо́	n	anel	ring, annulus, hoop	0|2а́|2у́|0|0м|2е́|=ко́льца	=ко́льца|4е́ц|=ко́льцам|=ко́льцами|=ко́льцах		Э́то	кольцо́,	кото́рое носи́ла моя́ ба́бушка	.	This is a ring my grandmother wore.	3954443 marafon 3171780
+s	звук	m	som	sound	@448	@335		Я уже слы́шал э́тот	звук	ра́ньше	.	I've heard that sound before.	3334397 Biga 2359870
+s	контро́ль	m	controle	control, checkup, checking	@336	@261		Э́то уже вы́шло из под	контроля́		.	It's already out of control.	4675609 marafon 4665766
+s	эне́ргия	f	energia	energy, power, vitality	@13	@11		Молодые лю́ди, как пра́вило, полны́	эне́ргии		.	Young people are usually full of energy.	2848249 odexed 265810
+s	вели́чество	n	majestade	majesty	@24	@26
+s	до́ступ	m	acesso	access, admittance	@2	@1		У меня́ нет	до́ступа	в Интерне́т	.	I don't have Internet access.	3836605 odexed 3826971
+s	спосо́бность	f	capacidade, habilidade	ability, capability, talent	@19	@10		Я не сомнева́лся в свои́х	способностях		.	I didn't doubt my abilities.	7790536 odexed 7367692
+s	стиль	m	estilo	style, fashion, calendar	@449	@450		Э́то не в моём	сти́ле		.	It's not my style.	2792478 marafon 1664102
+s	приро́да	f	natureza	nature	@9	@12		Он хо́чет жить бли́же к	приро́де		.	He wants to live closer to nature.	2783112 marafon 1815741
+s	ли́чность	f	personalidade, pessoa	personality, person, individual	@19	@10		Права	ли́чности	ва́жны в свобо́дном о́бществе	.	The rights of the individual are important in a free society.	446625 Hellerick 264877
+*	ru-a2-como-e-3	A2	como-e	Descrever 3
+a	ме́стный		local	local, locative	@46	@8		Ты	ме́стный,	не так ли	?	You're local, right?	2984436 odexed 2218191
+a	осо́бенный		especial	special	@0	@8		Э́то	осо́бенный	день, не так ли	?	This is a special day, isn't it?	5077849 odexed 3738725
+a	идеа́льный		ideal, perfeito	ideal, perfect	@0	@21		Я зна́ю, что я не	идеа́лен		.	I know I'm not perfect.	7787099 marafon 5823436
+a	свято́й		santo, sagrado	holy, sacred	@34	3|3а́|5я́то|5я́ты		Говоря́т, э́то	свято́е	ме́сто	.	This is said to be a sacred place.	6373007 marafon 6372958
+a	сло́жный		complicado, difícil, complexo	complicated, intricate, complex	@0	@337		Мы живём в о́чень	сло́жном	ми́ре	.	We live in a very complicated world.	5243447 marafon 5243072
+a	здоро́вый		saudável, são	healthy, sound, strong	@0	2|4ва́|4во́|4вы́		Ты вы́глядишь	здоро́вым,	как и всегда́	.	You look as healthy as ever.	4728780 odexed 15933
+a	америка́нский		americano, estadunidense	American	@0			Я чита́ю кни́гу об	америка́нской	исто́рии	.	I'm reading a book on American history.	4684151 odexed 1155811
+a	сексуа́льный		sexual, sexy	sexual, sexy	@0	@21
+a	уби́тый		assassinado	depressed, crushed, padded	@0	@20		Он был	уби́т	в бо́ю	.	He was slain in battle.	3766988 Selena777 300683
+a	ста́рший		sênior, superior	elder, older, eldest	@31			Ты похо́ж на твоего́	ста́ршего	бра́та	.	You look just like your older brother.	2140014 Lenin_1917 1396428
+a	ве́рный		leal, fiel, certo	true, faithful, right	@0	@338		В большинстве́ слу́чаев его́ отве́ты	ве́рны		.	In most cases, his answers are right.	3938972 odexed 41231
+a	бе́дный		pobre	poor, scanty, miserable	@0	@451		Она́ так же	бедна́,	как всегда́	.	She is as poor as ever.	441499 Hellerick 315528
+a	сумасше́дший		louco, doido, maluco	mad, crazy	@31			Я знал, что я не	сумасше́дший		.	I knew I wasn't crazy.	6010621 odexed 1887464
+a	ма́лый		pequeno	small, little, short	@0	4л|4ла́|4ло́|4лы́|=ме́ньше		Существу́ет о́чень	ма́лая	вероя́тность прийти́ к соглаше́нию	.	There is very little probability of an agreement being reached.	1449276 Balamax 19244
+a	пусто́й		vazio	empty, void, idle	@101	3|3а́|=пу́сто|3ы́		Ко́мната была́	пуста́,	когда́ я вошёл	.	I found the room empty.	495128 elsteris 44209
+a	коро́ткий		curto, breve	short, brief, intimate	@0	3ок|5тка́|2о|1|4че		Они́ ча́сто говоря́т, что жизнь	коротка́		.	They often say that life is short.	4341922 odexed 270576
+a	специа́льный		especial	special, custom	@0	@21		Э́та рабо́та не тре́бует	специа́льной	подгото́вки	.	This job doesn't require special training.	5675019 nina99nv 5694006
+a	холо́дный		frio	cold	@46	=хо́лоден|5дна́|=хо́лодно|=хо́лодны|5дне́е		Сего́дня не так уж и	хо́лодно		.	It's not so cold today.	3626857 marafon 2713551
+a	рабо́чий		trabalhador, de trabalho	work, working, functioning	@31			Как прошёл твой пе́рвый	рабо́чий	день	?	How was your first day at work?	7359472 marafon 7356936
+a	обя́занный		obrigado, comprometido	obliged, obligated, must	@0	@58		Ду́маю, мы про́сто	обя́заны	э́то сде́лать	.	I think we have an obligation to do that.	5357016 marafon 5342034
+a	официа́льный		oficial	official, formal	@0	@21		Мы	официа́льно	не встреча́емся	.	We're not officially dating.	5412104 marafon 5411914
+a	росси́йский		russo	Russian	@46
+a	ти́хий		silencioso, quieto	quiet, still, calm	@0	4х|4ха́|2о|1|3ше		Мы провели́	ти́хий	день за го́родом	.	We spent a quiet day in the country.	418347 Hellerick 263162
+a	необходи́мый		necessário, indispensável, imprescindível	necessary, required, indispensable	@0	@129		Наде́юсь, ты при́мешь все	необходи́мые	ме́ры	.	I expect you to make all the necessary arrangements.	8089837 odexed 3109408
+a	глубо́кий		profundo, fundo	deep, profound	@0	2|4ка́|2о|1|7у́бже		Как вы ду́маете, наско́лько вода	глубо́кая		?	How deep do you think the water is?	4766545 odexed 680649
+a	де́тский		infantil	child, child's, childish	@0			Я всегда́ хоте́л написа́ть	де́тскую	кни́гу	.	I've always wanted to write a children's book.	5012373 dimitris 5012028
+a	чей		de quem	whose	0|=чьего́|=чьему́|0|=чьим|=чьём|=чья|=чьей|=чьей|=чью|=чьей|=чьей|=чьё|=чьего́|=чьему́|=чьё|=чьим|=чьём|=чьи|=чьих|=чьим|=чьи|=чьи́ми|=чьих			Я не зна́ю,	чья	э́то вина	.	I don't know whose fault this is.	5806746 marafon 5805945
+a	осторо́жный		cuidadoso	cautious, careful	@0	@8		Ты не мо́жешь быть сли́шком	осторо́жным		.	You can never be too careful.	1464467 Biga 662630
+*	ru-a2-v-geral-1	A2	v-geral	Verbos: mistura
+v	написа́ть	pf	escrever	to write	@178	@146	писа́ть	Я вообще́ ничего́ не могу́	написа́ть		.	I can't write anything at all.	6744616 marafon 2303646
+v	представля́ть	ipf	imaginar, apresentar, representar	to imagine, to picture, to introduce	@6	@5	предста́вить	Да́же не	представля́ю	почему́	.	I can't imagine why.	5515940 marafon 1951974
+v	предста́вить	pf	imaginar, apresentar	to imagine, to picture, to introduce	@55	@32	представля́ть	Могу́	предста́вить,	как ты себя́ чу́вствовал	.	I can imagine how you felt.	3623384 sharptoothed 17971
+v	стреля́ть	ipf	atirar	to shoot, to fire, to shoot feel acute pains	@6	@5	вы́стрелить	Не	стреля́й,	пока́ я не скажу́	.	Don't shoot till I tell you to.	7002830 odexed 6976437
+v	носи́ть	ipf	vestir, trajar, carregar	to wear, to carry, to bear	5шу́|=но́сишь|=но́сит|=но́сим|=но́сите|=но́сят|2л|2ла|2ло|2ли	2|1е	износи́ть	Я э́то не́сколько лет не	носи́л		.	I haven't worn this in years.	5351546 marafon 5351459
+v	подходи́ть	ipf	convir	to come up, to approach, to do	@62	2|1е	подойти́	Он	подхо́дит	для рабо́ты в поли́ции	.	He is suited for police work.	4661353 odexed 295752
+v	победи́ть	pf	vencer	to win, to be victorious over, to overcome	@63	2|1е	побежда́ть	Я зна́ю, что мы мо́жем	победи́ть		.	I know we can win.	5004180 soweli_Elepanto 5004165
+v	уничто́жить	pf	destruir, aniquilar	to destroy, to annihilate, to abolish	@65	@32	уничтожа́ть	Е́сли хо́чешь быть свобо́дным,	уничто́жь	свой телеви́зор	.	If you want to be free, destroy your television set.	2204804 Lenin_1917 1030659
+v	созда́ть	pf	criar	to create, to set up, to establish	2м|2шь|2ст|3ди́м|3ди́те|3ду́т|=со́здал|3ла́|=со́здало|=со́здали	@5	создава́ть	Бог	со́здал	э́тот мир за шесть дней	.	God created the world in six days.	513298 Airy 269644
+v	съесть	pf	comer	to eat, to eat up, to take	3м|3шь|1|3ди́м|3ди́те|3дя́т|3л|4е́ла|4е́ло|4е́ли	3шь|4е́шьте	есть	Я не могу́ всё э́то	съесть		.	I can't eat all this.	3285809 marafon 2301958
+v	боро́ться	ipf	lutar	to fight, to wrestle	6ю́сь|=бо́решься|=бо́рется|=бо́ремся|=бо́ретесь|=бо́рются|4лся|4лась|4лось|4лись	@53	поборо́ться	Мы не мо́жем	боро́ться	с э́тим	.	We can't fight this.	3928735 odexed 3312735
+v	пригото́вить	pf	preparar, cozinhar	to cook, to prepare, to make ready	@55	@32	гото́вить	Я не	пригото́вил	ничего́, что́бы пое́сть	.	I didn't make anything to eat.	3142349 odexed 1887194
+v	бить	ipf	bater, golpear	to beat, to chime, to churn	=бью|=бьёшь|=бьёт|=бьём|=бьёте|=бьют|2л|=би́ла|=би́ло|=би́ли	=бей|=бе́йте	поби́ть	Моя́ жена́ меня́	бьёт		.	My wife beats me.	3588723 sharptoothed 1127469
+v	наде́ть	pf	vestir, pôr	to put on, to get on	@107	@108	надева́ть	Он	наде́л	очки́ и начал чита́ть	.	He put on his glasses and began to read.	3468898 odexed 294983
+v	дыша́ть	ipf	respirar	to breathe, to respire	4у́|=ды́шишь|=ды́шит|=ды́шим|=ды́шите|=ды́шат|2л|2ла|2ло|2ли	@25	подыша́ть	Я не могу́	дыша́ть	че́рез нос	.	I can't breathe through my nose.	467006 katjka 318196
+v	соверши́ть	pf	cometer, realizar	to accomplish, to perform	@77	2|1е	соверша́ть	Я зна́ю, что	соверши́л	ужа́сную вещь	.	I know I did an awful thing.	3588422 marafon 2375986
+v	рассла́биться	pf	relaxar	to relax	@81	@37	расслабля́ться	Я хочу́, что́бы ты	рассла́бился		.	I want you to relax.	5084440 odexed 2011505
+v	просну́ться	pf	despertar	to awake, to wake up	@83	@53	просыпа́ться	Я не знал, что ты	просну́лся		.	I didn't know you were awake.	6010556 odexed 3651434
+v	по́льзоваться	ipf	usar	to use, to utilize, to enjoy	@87	@88	воспо́льзоваться	Вы мо́жете	по́льзоваться	мое́й но́вой маши́ной	.	You may use my new car.	2752541 marafon 16082
+v	мечта́ть	ipf	sonhar	to dream	@6	@5	помечта́ть	Я мно́го лет	мечта́л	об э́том	.	I've dreamed about this for years.	3112885 marafon 2359484
+v	плева́ть	ipf	cuspir, não ligar	to spit upon, to not care for, to spit	6юю́|6юёшь|6юёт|6юём|6юёте|6юю́т|2л|2ла|2ло|2ли	6юй|6ю́йте	плю́нуть	Не	плева́ть		!	Spitting is prohibited.	4965157 Karok 2267745
+v	напа́сть	pf	atacar	to attack, to fall on, to come across	@171	@74	напада́ть	По-мо́ему, э́то тот па́рень, кото́рый на меня́	напа́л		.	I think that's the guy who attacked me.	5615044 marafon 5613785
+v	проигра́ть	pf	perder	to lose, to play, to play through	@6	@5	прои́грывать	Я не хочу́, что́бы ты	проигра́л		.	I don't want you to lose.	3144850 Selena777 2012122
+v	пое́сть	pf	comer	to eat, to have a bite, to devour	@452	@453	есть	Мы пойдём, после того́ как	поеди́м		.	We'll go after we eat.	2878823 marafon 2595659
+v	воспо́льзоваться	pf	usar	to use, to utilize, to enjoy	@87	@88	по́льзоваться	Могу́ я	воспо́льзоваться	твое́й маши́ной сего́дня	?	May I use your car today?	1642191 Biga 242416
+v	сража́ться	ipf	lutar	to fight, to battle	@18	@14	срази́ться	Я зна́ю, за что	сража́юсь		.	I know what I'm fighting for.	2600120 sharptoothed 2600119
+*	ru-a2-natureza-1	A2	natureza	Mundo natural
+s	результа́т	m	resultado	effect, result	@2	@1		Мно́го люде́й поги́бло в	результа́те	войны	.	As a result of the war, many people died.	4405530 odexed 45737
+s	след	m	vestígio, rastro, pegada	track, trail, trace	0|2е́да|2е́ду|0|2е́дом|2е́де|0ы́	@35		Поли́ция не нашла́ в кварти́ре	следо́в	преступле́ния	.	The police found no signs of foul play in the apartment.	1629374 shanghainese 657170
+s	тече́ние	n	corrente	current, flow, tendency	@3	@4		Бы́ло о́чень тру́дно плыть про́тив	тече́ния		.	It was very difficult to swim against the current.	4341557 odexed 4341097
+s	звезда́	f	estrela	star	0|2ы́|2е́|2у́|2о́й|2е́|5ёзды	5ёзды|5ёзд|5ёздам|5ёздами|5ёздах		Но́чью мы мо́жем уви́деть мно́го	звёзд		.	We can see many stars tonight.	2795317 odexed 243249
+s	плане́та	f	planeta	planet	@9	@12		Все мы живём на	плане́те	Земля́	.	We all live on planet Earth.	1398278 Biga 681737
+s	ка́мень	m	pedra	stone, rock, calculus	@195	3ни|5мне́й|5мня́м|5мня́ми|5мня́х		Я не могу́ подня́ть э́тот	ка́мень		.	I cannot lift this stone.	3805495 marafon 249789
+s	о́стров	m	ilha	island, isle	0|0а|0у|0|0ом|0е|=острова́	=острова́|=острово́в|=острова́м|=острова́ми|=острова́х		Лю́ди на э́том	о́строве	о́чень бе́дны	.	People on that island are very poor.	5960340 marafon 4501231
+s	давле́ние	n	pressão	pressure	@3	@4		Я не чу́вствую никако́го	давле́ния		.	I don't feel any pressure.	7364892 marafon 7232728
+s	ито́г	m	resultado, balanço	result, sum, total	@27	@16		Ско́лько в коне́чном	ито́ге	ты потра́тила	?	How much money did you spend in total?	1993442 mrtaistoi 17841
+s	ве́тер		vento	wind, wind of change, flatus	0|2ра|2ру|0|2ром|2ре|				Ве́тра	в ту ночь не бы́ло	.	There was no wind that night.	7858957 marafon 6957677
+*	ru-a2-lugares-1	A2	lugares	Lugares
+s	состоя́ние	n	estado, condição, fortuna	state, status, fortune	@3	@4		Э́то, должно́ быть, сто́ило це́лое	состоя́ние		.	It must've cost a fortune.	3932429 marafon 6681193
+s	о́бласть	f	área, região, província	region, oblast, domain	@19	1и|=областе́й|=областя́м|=областя́ми|=областя́х		Он иссле́довал	о́бласть	вокру́г Ю́жного по́люса	.	He explored the region around the South Pole.	4622070 odexed 302138
+s	райо́н	m	distrito	district, region, area	@2	@1		Я ду́мал, ты зна́ешь э́тот	райо́н		.	I thought you knew this area.	7148672 marafon 2543223
+s	штат	m	estado	state, staff	0|2а́та|2а́ту|0|2а́том|2а́те|2а́ты	2а́ты|2а́тов|2а́там|2а́тами|2а́тах		Я слы́шал, ты в	Шта́ты	е́здил	.	I hear you went to the United States.	5137963 marafon 241320
+s	по́ле	n	campo	field, ground, margins	0|1я|1ю|0|0м|0|3ля́	3ля́|3ле́й|3ля́м|3ля́ми|3ля́х		Его́ семья́ рабо́тает в	поле		.	His family works in the fields.	1455796 Pikkolo 285733
+s	грани́ца	f	fronteira	border, boundary	@41	@12		Мы должны́ защища́ть свою́	грани́цу		.	We have to protect our border.	7872840 marafon 5529402
+s	исто́чник	m	fonte	source, spring	@27	@16		Мы пошли за водо́й к	исто́чнику		.	We went to the spring for water.	3045602 sharptoothed 3045601
+s	террито́рия	f	território	territory	@13	@11		Э́та	террито́рия	не отмечена на ка́рте	.	This territory is uncharted.	1507352 Biga 1453437
+s	у́гол	m	esquina, ângulo, canto	corner, angle, dwelling	0|=угла́|=углу́|0|=угло́м|=угле́|=углы́	=углы́|=угло́в|=угла́м|=угла́ми|=угла́х		Взгля́нем на э́то под други́м	угло́м		.	Let's take a look at this from another angle.	6984531 odexed 5181156
+s	зо́на	f	zona	zone, prison	@9	@113		Похо́же, там	зо́на	боевы́х де́йствий	.	It's like a war zone there.	3977611 odexed 3635926
+s	пози́ция	f	posição	position, item	@13	@11		Все игроки́ бы́ли на свои́х	пози́циях		.	All the players were in position.	2722622 odexed 273558
+*	ru-a2-v-mente-1	A2	v-mente	Verbos: pensar
+v	полага́ть	ipf	achar, supor, crer	to infer, to suppose, to apply	@6	@5	положи́ть	Я	полага́ю,	вы хоти́те пойти́ домо́й	.	I suppose you want to go home.	3292683 odexed 2542671
+v	вы́брать	pf	escolher, selecionar	to choose, to select, to elect	4еру|4ерешь|4ерет|4ерем|4ерете|4ерут|2л|2ла|2ло|2ли	4ери|4ерите	выбира́ть	Я не могу́ реши́ть, каку́ю	вы́брать		.	I can't decide which to choose.	6014461 odexed 255231
+v	пойма́ть	pf	apanhar, pegar, capturar	to catch, to take	@6	@5	лови́ть	Ду́маешь, ты мо́жешь меня́	пойма́ть		?	Do you think you can catch me?	5495145 marafon 5495118
+v	доверя́ть	ipf	confiar	to trust, to have confidence in, to entrust	@6	@5	дове́рить	Я не могу́	доверя́ть	тако́му челове́ку	.	I can't trust such a man.	2481357 Lenin_1917 789525
+v	разобра́ться	pf	entender, esclarecer, resolver	to figure out, to work out, to deal with	9беру́сь|9берёшься|9берётся|9берёмся|9берётесь|9беру́тся|4лся|5ла́сь|4лось|4лись	@454	разбира́ться	Никто́ не мо́жет в э́том	разобра́ться		.	No one can figure it out.	2738525 afyodor 2091169
+v	вспо́мнить	pf	lembrar	to remember, to recall	@40	2|1е	вспомина́ть	Я то́лько что об э́том	вспо́мнил		.	I just remembered.	3575301 marafon 2245924
+v	ожида́ть	ipf	esperar	to expect, to anticipate	@6	@5		Я не	ожида́ю,	что они́ вы́играют	.	I don't expect them to win.	2992987 odexed 2990251
+v	сомнева́ться	ipf	duvidar	to doubt	@18	@14	усомни́ться	Я никогда́ в э́том не	сомнева́лся		.	I never doubted it.	5555187 marafon 2388074
+v	реша́ть	ipf	decidir	to decide, to resolve, to solve	@6	@5	реши́ть	Ты не до́лжен	реша́ть	пря́мо сейча́с	.	You don't have to decide right now.	2854359 odexed 2047157
+v	научи́ться	pf	aprender	to learn	@429	@22	учи́ться	Я зна́ю, что ты мно́гому	нау́чишься		.	I know you'll learn a lot.	5209711 marafon 7240381
+v	выбира́ть	ipf	escolher, selecionar	to choose, to select, to elect	@6	@5	вы́брать	Ва́жно, что́бы мы	выбира́ли	хоро́ших друзе́й	.	It is important for us to choose good friends.	3163396 odexed 30052
+v	плани́ровать	ipf	planejar	to plan, to project, to glide	@30	@29	сплани́ровать	Э́то не то, что мы	плани́ровали		.	This isn't what we planned.	3017465 marafon 2892272
+v	забыва́ть	ipf	esquecer	to forget, to leave behind	@6	@5	забы́ть	Ты всё вре́мя	забыва́ешь	моё и́мя	.	You always forget my name.	6360789 marafon 5938627
+v	находи́ть	ipf	encontrar, achar	to find, to think, to consider	@62	2|1е	найти́	Как ты на всё	нахо́дишь	вре́мя	?	How do you find time for everything?	6289631 marafon 5851202
+v	запо́мнить	pf	lembrar, memorizar	to remember, to keep in mind, to memorize	@40	2|1е	по́мнить	Я уже	запо́мнил	твой но́мер телефо́на	.	I've already memorized your phone number.	3627357 marafon 2396197
+v	проверя́ть	ipf	revisar, verificar, checar	to examine, to check	@6	@5	прове́рить	Когда́ ты в после́дний раз	проверя́л		?	When was the last time you checked?	6624725 odexed 4016730
+v	прочита́ть	pf	ler	to read, to read through, to recite	@6	@5	чита́ть	Я то́лько что	прочита́л	э́ту кни́гу	.	I've just read this book.	2187819 Selena777 6269042
+v	напомина́ть	ipf	lembrar	to remind, to resemble, to look like	@6	@5	напо́мнить	Он си́льно	напомина́ет	своего́ отца́	.	He closely resembles his father.	2743747 afyodor 303329
+v	угада́ть	pf	adivinhar	to guess	@6	@5	уга́дывать	Мо́жешь	угада́ть,	что у меня́ есть	?	Can you guess what I have?	2316974 marafon 246634
+*	ru-a2-corpo-1	A2	corpo	Corpo e saúde
+s	мозг	m	cérebro	brain, marrow, brains	0|=мо́зга|=мо́згу|0|=мо́згом|=мо́зге|0и́	@97		Я не понима́ю, как рабо́тает	мозг	челове́ка	.	I don't understand how the human brain works.	4583683 Selena777 3109521
+s	во́лос	m	cabelo	hair	@2	0ы|4ло́с|4лоса́м|4лоса́ми|4лоса́х		У меня́ нет	волос	на голове́	.	I have no hair on my head.	6915822 marafon 869564
+s	па́лец	m	dedo	finger, toe, pin	0|2ьца|2ьцу|0|2ьцем|2ьце|2ьцы	@268		Я совсе́м не чу́вствую	па́льцев	ног	.	There is no feeling in my toes at all.	4311304 soniamiku 274477
+s	нарко́тик	m	droga	drug, dope, narcotic	@27	@16		Я никогда́ не принима́л	нарко́тики		.	I never took drugs.	4755050 marafon 4500024
+s	глава́	f	cabeça, capítulo, chefe	head, chief, chapter	@455	@456		Я чита́л то́лько пе́рвые три	главы		.	I only read the first three chapters.	2724927 odexed 2389534
+s	нос	m	nariz, proa	nose, bow, prow	0|=но́са|=но́су|0|=но́сом|=но́се|0ы́	@35		У меня́ идёт кровь из	но́са		.	My nose is bleeding.	5025125 marafon 950186
+s	у́хо	n	ouvido, orelha	ear	0|1а|1у|0|0м|1е|2ши	2ши|=уше́й|=уша́м|=уша́ми|=уша́х		Я не могу́ пове́рить свои́м	уша́м		.	I can't believe my ears.	3118935 odexed 2216573
+s	рот	m	boca	mouth	0|=рта|=рту|0|=ртом|=рте|=рты	=рты|=ртов|=ртам|=рта́ми|=ртах		Я держа́л свой	рот	на за́мке́	.	I kept my mouth shut.	2583217 Selena777 2309303
+s	зуб		dente	tooth, cog	0|=зу́ба|=зу́бу|0|=зу́бом|=зу́бе|=зу́бы	=зу́бы|0о́в|0а́м|0а́ми|0а́х		У меня́ боли́т э́тот	зуб		.	This tooth hurts.	3071481 sharptoothed 3071480
+s	труп	m	cadáver	corpse, dead body	0|2у́па|2у́пу|0|2у́пом|2у́пе|2у́пы	2у́пы|2у́пов|2у́пам|2у́пами|2у́пах		Я вы́звала поли́цию, как то́лько уви́дела на полу его́	труп		.	I called the police as soon as I saw his dead body on the floor.	1531856 Biga 1020346
+s	ко́жа	f	pele, couro	skin, leather	@56	@179		У меня́ серьёзная пробле́ма с	ко́жей		.	I have a serious skin problem.	3977025 odexed 282660
+s	грудь	f	peito, seio, tórax	chest, breast, bosom		3у́ди|1е́й		У меня́ боль в	гру́ди		.	I have a pain in my chest.	2080821 Balamax 436637
+s	ше́я	f	pescoço	neck	@38	@339		Он поцелова́л меня́ в	ше́ю		.	He kissed my neck.	4004839 odexed 2260273
+s	кость	f	osso	bone, dice, die	0|=ко́сти|=ко́сти|0|=ко́стью|=ко́сти|=ко́сти	=ко́сти|1е́й|1я́м|1я́ми|1я́х		В э́той ры́бе мно́жество ме́лких	костей		.	This fish has a lot of small bones in it.	3562391 Ooneykcall 59697
+*	ru-a2-tempo-1	A2	tempo	Tempo
+s	секу́нда	f	segundo	second, short amount of time, A second	@9	@12		За ско́лько	секу́нд	ты э́то сде́лал	?	How many seconds did it take you to do that?	7328577 marafon 6238509
+s	рожде́ние	n	nascimento	birth	@3	@4		Ты забы́л про мой день	рожде́ния		.	You forgot my birthday.	3626213 marafon 2713517
+s	сезо́н	m	temporada	season	@2	@1		Когда́ зако́нчится	сезо́н	дожде́й	?	When will the rainy season be over?	2821885 Netka 282492
+s	сце́на	f	cena, palco, cenário	stage, scene	@9	@113		Пря́мо как	сце́на	из фи́льма, да	?	It's like a scene from a movie, isn't it?	3662622 sharptoothed 2737407
+s	рождество́		Natal	Christmas, birth, nativity	@130	@220			Рождество́	быва́ет лишь раз в году	.	Christmas comes but once a year.	2439684 Fainda 2143534
+s	срок	m	prazo	date, term, period	@340	@341		Президе́нт Грант вы́нужден был оста́вить вся́кую наде́жду на тре́тий	срок		.	President Grant had to give up any hope of a third term.	1794254 soweli_Elepanto 804040
+s	ско́рость	f	velocidade	speed, velocity, rate	@19	@10			Ско́рость	све́та гора́здо бо́льше ско́рости зву́ка	.	The speed of light is much greater than that of sound.	1012572 saiko 240383
+s	ле́то	n	verão	summer, pl: years, age	0|1а|1у|0|0м|1е|3та́	3та́|3т|3та́м|3та́ми|3та́х		Мы е́здим за грани́цу ка́ждое	ле́то		.	We go abroad every summer.	1569732 Biga 249395
+s	март	m	março	March	0|=ма́рта|=ма́рту|0|=ма́ртом|=ма́рте|=ма́рты	=ма́рты|=ма́ртов|=ма́ртам|=ма́ртами|=ма́ртах		Мой день рожде́ния два́дцать второ́го	ма́рта		.	My birthday is on March 22.	2176990 Lenin_1917 251418
+s	де́тство	n	infância	childhood	@147			У меня́ бы́ло дово́льно счастли́вое	де́тство		.	I had a pretty happy childhood.	5644193 marafon 5643979
+s	пери́од	m	período	period	@2	@1		Э́то был тяжёлый	пери́од	в исто́рии Аме́рики	.	That was a difficult period in American history.	2890185 sharptoothed 2890184
+*	ru-a2-pensamento-1	A2	pensamento	Ideias
+s	спо́соб	m	maneira, modo, jeito	method, means	@2	@1		Э́то лу́чший	спо́соб	реши́ть э́ту пробле́му	.	This is the best method to solve that problem.	4068854 odexed 56310
+s	цель	f	objetivo, alvo	goal, target, purpose	0|=це́ли|=це́ли|0|=це́лью|=це́ли|=це́ли	=це́ли|=це́лей|=це́лям|=це́лями|=це́лях		С како́й	це́лью	он пришёл сюда́	?	For what purpose did he come here?	851055 Arkadeko 24842
+s	мысль	f	pensamento, ideia	thought, idea	0|=мы́сли|=мы́сли|0|=мы́слью|=мы́сли|=мы́сли	=мы́сли|=мы́слей|=мы́слям|=мы́слями|=мы́слях		Ты всегда́ был в мои́х	мы́слях		.	You were always in my thoughts.	4324043 odexed 3750493
+s	програ́мма	f	programa	program, programme, broadcast	@9	@12		Мы смотре́ли но́вую	програ́мму	по телеви́зору	.	We watched a new program on television.	3611285 sharptoothed 248209
+s	пра́вило		regra	rule, regulations, method	@24	@26		Я ду́маю, мы все зна́ем	пра́вила		.	I think we all know the rules.	5146542 marafon 2408401
+s	поня́тие	n	conceito, noção	idea, concept, comprehension	@3	@4		Без	поня́тия,	что зна́чит э́то предложе́ние	.	I have no idea what this sentence means.	5924392 AHuMELLIHuK 5923990
+s	честь	f	honra	honor, regard, respect	0|=че́сти|=че́сти|0|=че́стью|=че́сти|			Для меня́ э́то большая	честь		.	I feel very honored.	7198023 odexed 4498569
+s	факт	m	fato	fact	0|=фа́кта|=фа́кту|0|=фа́ктом|=фа́кте|=фа́кты	=фа́кты|=фа́ктов|=фа́ктам|=фа́ктами|=фа́ктах		Мы должны́ смотре́ть	фа́ктам	в лицо́	.	We've got to face facts.	5235261 odexed 3426430
+s	то́чка	f	ponto	point, period, dot	@7	@33		В конце́ предложе́ния не хвата́ет	то́чки		.	The period is missing at the end of the sentence.	1496304 Biga 1523586
+s	доказа́тельство	n	prova, evidência	evidence, proof	@24	@26		У меня́ не бы́ло доста́точно	доказа́тельств		.	I didn't have enough proof.	4416423 odexed 2275858
+s	па́мять	f	memória	memory	@19	@10		У меня́ плоха́я	па́мять	на имена́	.	I've got a bad memory for names.	3000188 Ooneykcall 3386317
+s	рассле́дование	n	investigação	investigation	@3	@4		Поли́ция сра́зу начала	рассле́дование		.	Police immediately began investigating.	5129004 odexed 4495993
+s	мечта́	f	sonho	dream, fantasy, daydream	@124	2ы́|0ний|0м|0ми|0х		Э́то бы́ло похо́же на рабо́ту	мечты́		.	It sounded like a dream job.	7030236 marafon 2953058
+s	остально́е	n	resto	rest	@457	@269
+s	о́пыт	m	experiência	experience, experiment	@2	@1		Для меня́ э́то был но́вый	о́пыт		.	It was a new experience for me.	7551565 marafon 6115316
+s	интере́с	m	interesse	interest	@2	@1		Она́ потеря́ла	интере́с	к свое́й рабо́те	.	She lost interest in her work.	4661419 odexed 313890
+s	вкус	m	gosto, sabor	taste, flavour, flavor	0|2у́са|2у́су|0|2у́сом|2у́се|2у́сы	@458		Э́то не в моём	вку́се		.	That's not my style.	3063811 Selena777 2400048
+s	иску́сство	n	arte	art, skill, craftsmanship	@24	@26		Я ничего́ не понима́ю в	иску́сстве		.	I don't understand art.	5267184 marafon 5265481
+s	ули́ка	f	prova, indício, evidência	evidence, corpus delicti	@7	@28		У меня́ есть	ули́ки		.	I have evidence.	2785490 marafon 2245880
+s	тест	m	teste	test	0|=те́ста|=те́сту|0|=те́стом|=те́сте|=те́сты	=те́сты|=те́стов|=те́стам|=те́стами|=те́стах		На сле́дующей неде́ле у меня́	тест		.	I have a test next week.	2636176 Olya 2358834
+s	ве́ра	f	fé, crença	faith, creed, belief	@9	@109			Ве́ра	в себя́ - ключ к успе́ху	.	Trusting yourself is the key to success.	2422215 Lenin_1917 1993915
+s	моде́ль	f	modelo	model, mold, mould	@19	@10		Он сде́лал для своего́ сы́на	моде́ль	самолёта	.	He made a model airplane for his son.	418336 Hellerick 300973
+s	уваже́ние	n	respeito	respect, esteem	@3	@4		К таки́м лю́дям я испы́тываю	уваже́ние		.	I respect people like that.	4987618 Karok 4987289
+s	воспомина́ние	n	lembrança, recordação, memória	memory, remembrance, memoirs	@3	@4		Како́е твоё са́мое ра́ннее де́тское	воспомина́ние		?	What is your earliest memory from childhood?	5246578 Wezel 5198859
+s	нау́ка	f	ciência	science, studies, academic discipline	@7	@28		Му́зыка - э́то иску́сство, а не	нау́ка		.	Music is an art, not a science.	8219064 marafon 8219004
+s	суть	f	essência	essence, core	0|=су́ти|=су́ти|0|=су́тью|=су́ти|=су́ти	=су́ти|=су́тей|=су́тям|=су́тями|=су́тях		Э́то	суть	пробле́мы	.	This is the core of the problem.	553053 stariy 56311
+s	тео́рия	f	teoria	theory	@13	@11		Что вы ду́маете о мое́й	тео́рии		?	What do you think of my theory?	8144026 fjay69 6976440
+s	очко́	n	ponto	point, spot, pip	0|2а́|2у́|0|0м|2е́|2и́	2и́|0в|2а́м|2а́ми|2а́х		Наша кома́нда на два	очка́	впереди́	.	Our team is two points ahead.	7954657 AntonKhorev 23466
+s	отпеча́ток	m	marca, impressão	imprint, impress	@57	@49		Я возьму́	отпеча́ток	ваших зубо́в	.	I'll take an impression of your teeth.	419316 Hellerick 263618
+s	приме́р	m	exemplo	example, instance, sample math problem	@2	@1		Ты не мог бы привести́	приме́р		?	Could you give an example?	5317025 marafon 3824856
+s	неприя́тность	f	problema, contratempo, encrenca	trouble	@19	@10		У меня́ и так мно́го	неприя́тностей		.	I'm already in a lot of trouble.	7292098 marafon 2541416
+s	во́ля	f	vontade	will, willpower, freedom	@38	@342		Я сде́лал э́то про́тив свое́й	во́ли		.	I did it against my will.	2099872 Balamax 258257
+s	но́рма	f	norma	norm, standard, rate	@9	@219		Прави́тельство стара́ется верну́ть всё в	но́рму		.	The government is trying to bring things back to normal.	447831 Hellerick 271478
+s	за́пах	m	odor, cheiro	smell, odor, wrap over	@27	@16		Я зна́ю, что э́то за	запах		.	I know what that smell is.	4950913 odexed 2376310
+*	ru-a2-v-mover-2	A2	v-mover	Verbos: mover-se 2
+v	упа́сть	pf	cair	to fall, to drop, to sink	@171	@74	па́дать	Мы наде́емся, что цены	упаду́т		.	We hope prices are going to drop.	7581831 odexed 2167948
+v	входи́ть	ipf	entrar	to enter, to go in, to be a part of	@62	2|1е	войти́	Вы не должны́	входи́ть	в ко́мнату	.	You must not enter the room.	6020174 odexed 44235
+v	уезжа́ть	ipf	partir, ir embora	to go away, to drive off	@6	@5	уе́хать	Я не хочу́, что́бы ты	уезжа́л		.	I don't want you to leave.	3554344 marafon 2012437
+v	поки́нуть	pf	abandonar	to leave, to quit, to abandon	@72	@32	покида́ть	Ты не мо́жешь	поки́нуть	э́ту ко́мнату	.	You can't leave this room.	2748739 afyodor 1954517
+v	присла́ть	pf	enviar, mandar	to send	@259	@260	присыла́ть		Пришли́те	фотогра́фии, пожа́луйста	.	Please send photographs.	6464841 marafon 6355643
+v	оставля́ть	ipf	deixar, abandonar	to leave, to leave alone, to keep	@6	@5	оста́вить	Не	оставля́йте	всего́ на после́днюю мину́ту	.	Don't leave everything to the last minute.	2771442 sharptoothed 2771441
+v	дви́гаться	ipf	movimentar, mover, trafegar	to move	@459	6жься|6жьтесь	дви́нуться	Ты не мо́жешь	дви́гаться	быстре́е	?	Can't you move faster?	4920572 odexed 1062330
+v	броса́ть	ipf	jogar, atirar, lançar	to throw, to drop, to give up	@6	@5	бро́сить		Броса́й	кури́ть, е́сли хо́чешь жить до́лго	.	Give up smoking if you want to live long.	2466100 marafon 71349
+v	отойти́	pf	sair, ir embora, partir	to go away, to go aside, to withdraw	@100	@82	отходи́ть	Извини́те, я	отойду́	на секу́нду	.	Excuse me one second.	5464882 marafon 3168268
+v	сойти́	pf	descer	to go down, to come down, to come off	@100	@82	сходи́ть	Я	сошёл	не на той ста́нции	.	I got off at the wrong station.	1118461 mrtaistoi 256279
+v	сходи́ть		ir (e voltar), descer	to go down, to come down, to go and get		2|1е|2л|2ла|2ло|2ли	ходи́ть	Я до́лжен сего́дня	сходи́ть	в банк	.	I have to go to the bank today.	4670267 odexed 1910976
+v	поступа́ть	ipf	atuar, chegar, agir	to arrive, to come in, to act	@6	@5	поступи́ть		Поступа́йте	как взро́слые лю́ди	.	Act like adults.	5424970 marafon 5418380
+v	прибы́ть	pf	chegar	to arrive, to increase, to rise	4у́ду|4у́дешь|4у́дет|4у́дем|4у́дете|4у́дут|6и́был|3ла́|2ло|2ли	@221	прибыва́ть	Мы	прибу́дем	туда́ в тече́ние ча́са	.	We'll arrive there within an hour.	1398179 Biga 73157
+v	перее́хать	pf	mudar-se, atropelar	to move, to cross, to run over	@127	@186	переезжа́ть	Я то́лько что	перее́хал	в го́род	.	I just moved to town.	5974797 odexed 5939649
+v	е́здить	ipf	ir, viajar	to go, to ride, to travel	@103	2|1е	пое́здить	Я никогда́ не	е́здил	на по́езде	.	I've never traveled by train.	5002574 marafon 3819108
+v	вы́браться	pf	sair	to get out	6ерусь|6ерешься|6ерется|6еремся|6еретесь|6ерутся|4лся|4лась|4лось|4лись	6ерись|6еритесь	выбира́ться	Я хочу́	вы́браться	из э́того города	.	I want to get out of this town.	5194448 marafon 5193514
+v	тону́ть	ipf	afundar	to sink, to go down, to drown	2|=то́нешь|=то́нет|=то́нем|=то́нете|=то́нут|2л|2ла|2ло|2ли	@25	потону́ть	Я ви́дел, как ло́дка	то́нет		.	I saw the boat sink.	2557450 paul_lingvo 2406096
+v	лете́ть	ipf	voar	to fly, to be flying	@180	@25	полете́ть	Высоко́ в небе	лете́ла	пти́ца	.	A bird was flying high up in the sky.	2996896 Ooneykcall 278164
+v	подня́ться	pf	subir	to rise, to go up, to ascend	6иму́сь|6и́мешься|6и́мется|6и́мемся|6и́метесь|6и́мутся|4лся|5ла́сь|4лось|4лись	@460	поднима́ться	Я до́лжен	подня́ться	на э́ту го́ру	.	I have to climb this mountain.	7872271 marafon 1744802
+v	привезти́	pf	trazer	to bring, to fetch	@190	@69	привози́ть	Я хочу́	привезти́	сюда́ свою́ семью	.	I want to bring my family here.	5314424 marafon 5193520
+v	встреча́ть	ipf	encontrar, receber	to meet, to encounter, to receive	@6	@5	встре́тить	Мы их	встреча́ем	вре́мя от вре́мени	.	We sometimes meet them.	8139825 marafon 400280
+*	ru-a2-v-ser-2	A2	v-ser	Verbos: ser e estar 2
+v	каса́ться	ipf	tocar, concernir	to touch, to concern, to have to do with	@18	@14	косну́ться	Э́то	каса́ется	всех, кто здесь живёт	.	It concerns all the people living there.	1670676 marafon 50944
+v	получа́ться	ipf	resultar	to prove, to turn out, to work out well	@18	@14	получи́ться	Как э́то у тебя	получа́ется		?	How do you manage to do this?	5304880 Wezel 2266860
+v	врать	ipf	mentir	to lie, to tell tales, to be inaccurate	@255	@212	совра́ть	Никогда́ не слы́шал, что́бы он	врал		.	I never heard him lie.	3675794 sharptoothed 457298
+v	приходи́ться	ipf	ter de	to be necessary, to be required, to fall	@137	@22	прийти́сь	Мой день рожде́ния	прихо́дится	на воскресе́нье	.	My birthday falls on Sunday.	1826728 Balamax 251422
+v	продо́лжить	pf	continuar, seguir	to continue, to proceed, to keep on	@65	2|1е	продолжа́ть	Дава́йте про́сто	продо́лжим	дви́гаться да́льше	.	Let's just keep moving.	4901911 venticello 2007619
+v	горди́ться	ipf	orgulhar-se	to be proud	@102	@22		Я	горжу́сь	тем, что я здесь	.	I'm proud to be here.	6359499 marafon 5753286
+v	вы́жить	pf	sobreviver	to survive, to inconvenient, to squeeze out	2ву|2вешь|2вет|2вем|2вете|2вут|2л|2ла|2ло|2ли	2ви|2вите	выжива́ть	Я не могу́	вы́жить	здесь оди́н	.	I can't survive here alone.	7676491 odexed 6665939
+v	сохрани́ть	pf	conservar	to preserve, to conserve, to retain	@45	2|1е	храни́ть		Сохрани́	э́то на потом	.	Save it till later.	3625301 odexed 3241647
+v	опозда́ть	pf	atrasar-se	to be late	@6	@5	опа́здывать	Я чуть не	опозда́ла	на по́езд	.	I almost missed the train.	4706371 Wezel 20712
+v	зли́ться	ipf	ficar com raiva	to be angry	@343	@344	обозли́ться	За что ты на меня́	зли́шься		?	Why are you mad at me?	5119047 marafon 1850488
+v	заслу́живать	ipf	merecer	to deserve, to merit, to earn	@6	@5	заслужи́ть	Мы	заслу́живаем	того́, что́бы быть счастли́выми	.	We deserve to be happy.	5349042 odexed 2044533
+v	разуме́ться	ipf	entender-se (разумеется: claro)	to be meant, to understood	@18	@14		Но,	разуме́ется,	э́то бы́ло о́чень давно́	.	But of course that was a long time ago.	2498450 paul_lingvo 39326
+v	лгать	ipf	mentir	to lie, to tell lies	3у|=лжёшь|=лжёт|=лжём|=лжёте|3ут|2л|2ла́|3а́ло|3а́ли	@212	солга́ть	Мы никогда́ друг дру́гу не	лга́ли		.	We've never lied to each other.	7675131 odexed 2642539
+v	храни́ть	ipf	guardar	to keep, to preserve, to guard	@45	2|1е	сохрани́ть	Вы никогда́ не уме́ли	храни́ть	секре́ты	.	You never could keep a secret.	5378212 marafon 2722355
+v	нести́	ipf	carregar	to bear, to bring, to carry	3у́|3ёшь|3ёт|3ём|3ёте|3у́т|=нёс|3ла́|3ло́|3ли́	@69	понести́	Она́	несла́	своего́ ребёнка на рука́х	.	She was carrying her baby in her arms.	1826085 Balamax 462402
+v	служи́ть	ipf	servir	to serve, to act, to be	@270	2|1е	послужи́ть	Мой дя́дя заста́вил меня́	служи́ть	перево́дчиком	.	My uncle made me serve as interpreter.	5955200 astru 266653
+v	молча́ть	ipf	calar, calar-se	to keep silent, to be silent	@112	@25	замолча́ть	Па́па сказа́л мне	молча́ть		.	My father told me to keep silent.	2835272 marafon 2840114
+v	нужда́ться	ipf	precisar, necessitar, precisar de	to need, to be hard up, to be needy	@18	@14		Я бо́льше в э́том не	нужда́юсь		.	I no longer need it.	3375975 odexed 3375774
+v	зави́сеть	ipf	depender	to depend, to rely	4шу|3ишь|3ит|3им|3ите|3ят|2л|2ла|2ло|2ли	@32		Он бо́льше не	зави́сел	от роди́телей	.	He was no longer dependent on his parents.	3607750 sharptoothed 293163
+v	тра́тить	ipf	gastar	to spend, to expend, to waste	@111	@318	истра́тить	Не	трать	на э́то своё вре́мя	.	Don't waste your time doing that.	3706772 odexed 1860393
+*	ru-a2-geral-2	A2	geral	Mistura 2
+s	коли́чество	n	quantidade	quantity, number	@24	@26		В э́том го́роде огро́мное	коли́чество	школ	.	There are a great number of schools in this city.	6467740 marafon 279896
+s	ба́за	f	base	base, something, mostly opinion	@9	@138		Он вчера́ не верну́лся на	ба́зу		.	He didn't come back to the base yesterday.	806039 afyodor 244347
+s	круг	m	círculo	circle, ring, sphere	0|2у́га|2у́гу|0|2у́гом|2у́ге|0и́	@97		Ка́жется, мы хо́дим	круга́ми		.	I think we've been going in circles.	7249975 Wezel 7204975
+s	страх	m	medo, temor	fear, risk, peril	@345	@346		Я уви́дел в его́ глаза́х	страх		.	I saw fear in his eyes.	3569981 marafon 2199034
+s	фо́то	n	foto	photo, photograph				Не забу́дьте приложи́ть к заявле́нию своё	фо́то		.	Don't forget to attach your photo to the application form.	1848230 soweli_Elepanto 482650
+s	карти́на	f	pintura, quadro, foto	picture, painting, canvas	@9	@12		Я зна́ю, кто написа́л э́ту	карти́ну		.	I know who painted this picture.	3383858 Selena777 2376491
+s	короле́ва	f	rainha	queen, female equivalent of король	@9	@12		В э́том журна́ле есть фотогра́фия	короле́вы		.	This magazine has a picture of the Queen.	2959052 sharptoothed 2959051
+s	сожале́ние	n	arrependimento, pesar, pena	regret, pity	@3	@4		У меня́ нет никаки́х	сожале́ний		.	I have no regrets.	2362715 marafon 1793767
+s	кабине́т	m	escritório, gabinete	office, private office, study	@2	@1		Я до́лжен верну́ться в свой	кабине́т		.	I must get back to my office.	5988554 odexed 2387268
+s	пу́ля	f	bala	bullet	@38	@342		У меня́ оста́лось всего́ не́сколько	пуль		.	I have just a few bullets left.	5650703 marafon 5644975
+s	душ	m	chuveiro, ducha	shower	0|=ду́ша|=ду́шу|0|=ду́шем|=ду́ше|=ду́ши	=ду́ши|=ду́шей|=ду́шам|=ду́шами|=ду́шах		Я хочу́ но́мер с	ду́шем		.	I want a room with a shower.	3448075 odexed 1598082
+s	бо́мба	f	bomba	bomb	@9	1ы|4мб|0м|0ми|0х		Я сказа́л, что у меня́	бо́мба		.	I said I had a bomb.	5510817 marafon 2405830
+s	ра́дость	f	alegria	joy, delight	@19	@10		Он был вне себя́ от	ра́дости		.	He was beside himself with joy.	6156886 marafon 289376
+s	туале́т	m	banheiro, toalete, vaso sanitário	toilet, WC, grooming	@2	@1		Он лю́бит кури́ть в	туале́те		.	He likes smoking in the toilet.	3440585 odexed 1756616
+s	за́мок		castelo, cadeado	lock, castle, clasp	@57	@49		Ты до́лжен закры́ть дверь на	за́мок		.	You should lock your door.	4861907 venticello 2985985
+s	рестора́н	m	restaurante	restaurant	@2	@1		Тепе́рь у меня́ есть со́бственный	рестора́н		.	I have my own restaurant now.	4159428 sharptoothed 2359976
+s	сюрпри́з	m	surpresa	surprise	@2	@1		Я хочу́, что́бы э́то был	сюрпри́з		.	I want it to be a surprise.	4617764 marafon 2724700
+s	со́тня	f	centena	hundred, sotnia, company	@38	@177		Пока́ я прочита́л о́коло	со́тни	книг	.	I've read about a hundred books so far.	5461388 odexed 5043065
+s	су́мка	f	bolsa	bag, handbag, pouch	@7	@17		Я не могу́ найти́ свою́	су́мку		.	I can't find my bag.	806291 Arkadeko 250379
+s	посте́ль	f	cama, leito	bed, bedding	@19	@10		Я никогда́ не чита́ю в	постели		.	I never read in bed.	7912131 marafon 6532304
+s	ста́нция	f	estação	station, power plant, office	@13	@11		Мы добра́лись до	ста́нции	в шесть	.	We got to the station at six.	2922295 Lenin_1917 23295
+s	кусо́к	m	pedaço	piece, bit, grand	@54	@48		Я дал ма́льчикам по	куску́	то́рта	.	I gave each boy a piece of cake.	6627395 marafon 6349772
+s	кры́ша	f	telhado, teto	roof, someone who provides protection, cover	@56	@196		Я ви́дел дом с кра́сной	кры́шей		.	I saw a house with a red roof.	3596970 sharptoothed 502827
+s	лаборато́рия	f	laboratório	laboratory	@13	@11			Лаборато́рия	сейча́с занята́ но́вым нау́чным экспериме́нтом	.	The laboratory is busy now on a new scientific experiment.	2985486 sharptoothed 2985485
+s	материа́л	m	material, tecido	material, fabric	@2	@1		Я хочу́ костю́м из э́того	материа́ла		.	I want a suit made of this material.	2012271 Balamax 58236
+s	ла́герь	m	acampamento, campo	camp, camp-out, party	0|1я|1ю|0|1ем|1е|5геря́	5геря́|5гере́й|5геря́м|5геря́ми|5геря́х		Сего́дня у́тром де́ти отпра́вились в	ла́герь		.	The children left for camp this morning.	2480028 sharptoothed 2480027
+s	тру́бка	f	tubo, telefone, cachimbo	telephone receiver, tobacco pipe, tube	@7	@17		Возьми́	тру́бку,	пожа́луйста	.	Answer the telephone, will you?	1510952 Biga 279286
+s	автомоби́ль	m	automóvel, carro	car, automobile, vehicle	@43	@10		Она́ не смо́жет без своего́	автомоби́ля		.	She cannot do without her car.	417743 Hellerick 314812
+s	ми́ля	f	milha	mile	@38	@342		Мой дом всего́ в	ми́ле	отсю́да	.	My house is only a mile from here.	519831 Tonari 29068
+s	матч	m	partida, jogo	match	0|=ма́тча|=ма́тчу|0|=ма́тчем|=ма́тче|=ма́тчи	=ма́тчи|=ма́тчей|=ма́тчам|=ма́тчами|=ма́тчах		Я не хочу́ проигра́ть э́тот	матч		.	I don't want to lose this match.	2918274 sharptoothed 59027
+s	двор	m	pátio	yard, courtyard, court	@68	@35		Ребя́та игра́ют в мяч на за́днем	дворе́		.	The boys are throwing a ball in the back yard.	755965 Selena777 682184
+*	ru-a2-como-e-4	A2	como-e	Descrever 4
+a	закры́тый		fechado	closed, secret, boarding	@0	@20		Я сде́лал э́то с	закры́тыми	глаза́ми	.	I did it with my eyes closed.	7979154 marafon 7112844
+a	великоле́пный		magnífico	magnificent, splendid, gorgeous	@0	@8		Ты вы́глядишь соверше́нно	великоле́пно		.	You look absolutely gorgeous.	3798668 odexed 2960897
+a	гря́зный		sujo	dirty, soiled, low	@0	3ен|5зна́|2о|1|5зне́е		Окно́ у меня́ в ко́мнате	гря́зное		.	The window in my room is dirty.	7314984 marafon 6258284
+a	взро́слый		adulto	grown, grown-up	0|2ого|2ому|0|1м|2ом|2ая|2ой|2ой|2ую|2ой|2ой|2ое|2ого|2ому|2ое|1м|2ом|1е|1х|1м|1х|1ми|1х	3ел|2а|2о|1		У меня́ три	взро́слых	сы́на	.	I have three grown sons.	2636196 Olya 2360413
+a	сре́дний		médio, mediano	average, middle, medium	0|2его|2ему|2его|1м|2ем|2яя|2ей|2ей|2юю|2ей|2ей|2ее|2его|2ему|2ее|1м|2ем|1е|1х|1м|1х|1ми|1х			Мои́ оце́нки в шко́ле бы́ли	сре́дние		.	My school marks were average.	1623562 corvard 1626136
+a	тяжёлый		pesado, penoso, árduo	heavy, hard, difficult	@0	2|4ела́|4ело́|4елы́|4еле́е		Ты в два ра́за	тяжеле́е	меня́	.	You're twice as heavy as me.	6365040 marafon 5938117
+a	несча́стный		infeliz	unhappy, unlucky, paltry	@0	@60		Я никогда́ не был таки́м	несча́стным		.	I've never been so unhappy.	6364885 marafon 5938155
+a	бога́тый		rico	rich, wealthy	@46	2|2а|2о|1|3че		Я слы́шал, что ты о́чень	бога́т		.	I hear you're very rich.	5983938 Balamax 69118
+a	челове́ческий		humano	human, humane, sympathetic	@0			Я не понима́ю, как рабо́тает	челове́ческий	мозг	.	I don't understand how the human brain works.	4583681 Selena777 3109521
+a	национа́льный		nacional	national, ethnic	@0	@21		Како́й твой люби́мый	национа́льный	парк	?	What's your favorite national park?	4606627 odexed 906823
+a	одино́кий		sozinho, só, isolado	lonely, lonesome, solitary	@0	@20		Она́ остава́лась	одино́кой	всю свою́ жизнь	.	She remained single all her life.	2141372 Lenin_1917 312585
+a	серьёзный		sério, grave, sisudo	serious, earnest, grave	@0	@8		Не ду́май, что мы всегда́	серьёзны		.	Don't think we're always serious.	2617575 Olya 2275340
+a	кру́пный		grande, importante	big, massive, important	@0	3ен|5пна́|2о|2ы́|5пне́е		Я рабо́таю над	кру́пным	прое́ктом	.	I'm working on a big project.	3141561 Selena777 2799707
+a	ле́вый		esquerdo	left, left-hand, left-wing	@46	4в|2а|2о|1		У меня́	ле́вый	глаз пло́хо ви́дит	.	My left eye is bad.	6400753 marafon 6357721
+a	тупо́й		estúpido, obtuso	dull, stupid, blunt	@101	3|3а́|=ту́по|=ту́пы		Как ты мо́жешь быть таки́м	тупы́м		?	How can you be so stupid?	5499083 odexed 5077159
+a	та́йный		secreto	secret, stealthy, surreptitious	@0	@21		У меня́ есть	та́йная	мечта́	.	I have a secret dream.	4696750 sharptoothed 2358810
+a	постоя́нный		constante, permanente	constant, permanent, continual	@0	@8		Они́ живу́т в	постоя́нном	стра́хе	.	They live in constant fear.	2498527 marafon 1792427
+a	госуда́рственный		estatal, público	state, national, public	@0			У ка́ждой страны есть	госуда́рственный	флаг	.	Every country has its national flag.	1102076 ae5s 37521
+a	чуде́сный		maravilhoso	wonderful, lovely, miraculous	@0	@8		Бы́ло бы	чуде́сно,	не так ли	?	That would be lovely, wouldn't it?	2965503 afyodor 2891961
+a	пья́ный		embriagado, bêbado	drunk	@0	4н|4на́|2о|1		Не так уж я и	пьян		.	I'm not all that drunk.	1501913 Biga 1096428
+a	сла́бый		fraco	weak, feeble, faint	@0	4б|4ба́|2о|1|4бе́е		У ка́ждого челове́ка есть	сла́бые	места	.	Every man has his weak points.	7830002 marafon 276611
+a	золото́й		dourado, áureo	gold, golden, dear	@101			Э́то	золото́е	кольцо́ принадлежа́ло мое́й матери	.	That gold ring belonged to my mother.	3845833 marafon 3259605
+a	тру́дный		difícil	hard, difficult	@0	@451		Зачем э́то де́лать таки́м	тру́дным	спо́собом	?	Why do it the hard way?	3988423 odexed 3738889
+a	ди́кий		selvagem	wild, savage, odd	@0	4к|4ка́|2о|1		Он мно́го зна́ет о	ди́ких	живо́тных	.	He knows a lot about wild animals.	3604967 sharptoothed 302038
+a	смешно́й		engraçado, ridículo, divertido	funny, comic, laughable	@34	4о́н|3а́|1|3ы́		Не нахожу́ в э́том ничего́	смешно́го		.	I don't think this is funny.	2325376 marafon 1887270
+a	медици́нский		médico	medical, medicinal	@0			Врачи́ испо́льзуют	медици́нское	обору́дование	.	Doctors use medical equipment.	4413606 odexed 680835
+a	сего́дняшний		de hoje	today's, of this day, present	@47	@122		Мы не о	сего́дняшнем	дне говори́м	.	We're not talking about today.	5776597 Ooneykcall 5774510
+*	ru-a2-atos-2	A2	atos	Atividades 2
+s	сре́дство	n	meio	means, facility, tool	@24	@461		Ты до́лжен жить по	сре́дствам		.	You should live within your means.	408139 Hellerick 266279
+s	проце́сс	m	processo	process, trial, legal proceedings	@2	@1		Э́то о́чень просто́й	проце́сс		.	It's a very simple process.	3689105 odexed 1552324
+s	бой	m	combate, batalha	battle, combat, fight	0|=бо́я|=бо́ю|0|=бо́ем|=бо́е|1и́	@271		Кора́бль не был готов к	бо́ю		.	The ship wasn't ready for battle.	1963628 soweli_Elepanto 1963172
+s	иссле́дование	n	pesquisa, estudo, investigação	research, study, exploration	@3	@4		Како́го ро́да	иссле́дованиями	занима́ется э́та организа́ция	?	What kind of research does the organization do?	2945277 Lenin_1917 681912
+s	успе́х	m	sucesso, êxito	success, progress	@27	@16		Свои́м	успе́хом	я обя́зан его́ по́мощи	.	I owe my success to his help.	1725062 marafon 251286
+s	попы́тка	f	tentativa	attempt, try	@7	@17		Э́то была́ о́чень хоро́шая	попы́тка		.	That was a very good try.	7044469 odexed 3737541
+s	подде́ржка	f	apoio	support	@7	@33		Вы мо́жете рассчи́тывать на мою	подде́ржку		.	You can count on my support.	4533366 marafon 3500846
+s	борьба́	f	luta, combate	struggle, fight, wrestling	@85			После коро́ткой	борьбы́	они́ победи́ли	.	After a brief fight, they won.	914399 joulin 802210
+s	уча́стие	n	participação	participation, collaboration, share	@3	@4		Я убеди́л своего́ бра́та приня́ть	уча́стие		.	I persuaded my brother to participate.	5461359 odexed 5222594
+s	услу́га	f	serviço, favor	service, favour, plural services	@7	@28		Я бы хоте́л предложи́ть мои́	услу́ги		.	I'd like to volunteer my services.	4851921 venticello 1936300
+s	зада́ние	n	tarefa	task, mission, assignment	@3	@4		На э́то	зада́ние	ушло́ три ча́са	.	This task took three hours.	7526740 Wezel 59133
+s	ана́лиз	m	análise	analysis	@2	@1		На	ана́лиз	да́нных ушло́ мно́го вре́мени	.	It took a long time to analyze the data.	5802435 marafon 5800612
+s	пое́здка	f	viagem, excursão	tour, journey	@7	@17		Он соверши́л	пое́здку	в Париж	.	He made a journey to Paris.	415888 Hellerick 292439
+s	заня́тие	n	ocupação, aula, atividade	occupation, work, lesson	@3	@4		У меня́ нет	заня́тий	после шко́лы	.	I don't study after school.	1446225 Biga 261709
+s	труд	m	trabalho	work, labor, effort	@68	@35		Я о́чень уста́л от тяжёлого	труда́		.	I am very tired from the hard work.	2651931 Olya 255048
+s	отве́тственность	f	responsabilidade	responsibility	@19	@10		Никто́ не взял на себя́	отве́тственность		.	Nobody claimed responsibility.	4773453 marafon 4496559
+s	созда́ние	n	criação	creation, creature	@3	@4		Морски́е черепа́хи - замеча́тельные	созда́ния		.	Sea turtles are magnificent creatures.	3579086 marafon 3578734
+s	зада́ча	f	tarefa	task, problem, object	@56	@28		Я не могу́ реши́ть э́ту	зада́чу		.	I can't solve this problem.	3695895 sharptoothed 56690
+s	путеше́ствие	n	viagem	travels, journey	@3	@4		Все	путеше́ствия	начина́ются с пе́рвого ша́га	.	All journeys begin with a first step.	7460353 marafon 2720855
+*	ru-a2-adverbios-3	A2	adverbios	Quando, como e quanto 3
+d	вниз		para baixo	downwards, downstairs				Я сбежа́л	вниз	по ле́стнице	.	I ran downstairs.	4028481 marafon 2199060
+d	наверняка́		com certeza	certainly, for sure, safely				Э́то всё, что я зна́ю	наверняка́		.	That's all I know for sure.	7924013 odexed 3591676
+d	вполне́		perfeitamente	quite, fully				Сестры	вполне́	похо́жи друг на дру́га	.	The sisters are quite alike.	2207158 Lenin_1917 47564
+d	ника́к		de jeito nenhum	by no means, not at all, it appears				Я	ника́к	не могу́ э́то измени́ть	.	There is nothing I can do to change that.	5420579 marafon 1898182
+d	неда́вно		recentemente	recently, not long ago					Неда́вно	я перее́хала на но́вую кварти́ру	.	Recently, I moved to a new apartment.	2184880 shanghainese 4800174
+d	ужа́сно		terrivelmente, horrivelmente	very, awfully, terribly				Э́то в самом де́ле бы́ло	ужа́сно		.	It was really horrible.	5297248 odexed 619870
+d	смешно́		comicamente	in a funny manner, way				Э́то бы́ло не так уж	смешно́		.	It wasn't that funny.	3105856 marafon 2647137
+d	никуда́		a lugar nenhum	to nowhere, nowhither				Никогда́ и	никуда́	не ходи́ оди́н	.	Never go anywhere alone.	4209869 soweli_Elepanto 2208450
+d	отту́да		daí, dali	thence, from there				Я то́лько что	отту́да	пришёл	.	I just came from there.	5958701 Selena777 1619705
+d	навсегда́		para sempre	forever, once and for all				Я не могу́ оста́ться здесь	навсегда́		.	I can't stay here forever.	2512900 Lenin_1917 373287
+d	за́муж		(выйти замуж) casar-se (mulher)	married				Я так и не вы́шла	за́муж		.	I never got married.	7079285 marafon 6274013
+d	во́все		de modo algum	at all				Я	во́все	так не ду́маю	.	I don't think that at all.	3016402 marafon 7810267
+d	ви́димо		aparentemente, pelo visto	apparently, evidently					Ви́димо,	э́то срабо́тало	.	Apparently it worked.	3055571 marafon 2244904
+d	приме́рно		aproximadamente, cerca de	about, approximately				Я зна́ю ма́льчика	приме́рно	твоего́ во́зраста	.	I know a boy about your age.	4777597 odexed 2375824
+d	ра́нее		anteriormente, antes	earlier, already				Тебя здесь	ра́нее	иска́ла же́нщина	.	There was a woman here earlier looking for you.	4471407 caponych 2640223
+d	несмотря́		(несмотря на) apesar de	despite				Люблю́ его́,	несмотря́	на его́ оши́бки	.	I love him despite his faults.	1576469 corvard 238511
+d	весьма́		muito, altamente, grandemente	very, highly, quite				Э́то	весьма́	сло́жный для меня́ вопро́с	.	It's a very difficult question for me.	3528344 Ooneykcall 3527296
+d	сло́жно		é difícil	in a complicated manner				Э́то бы́ло сли́шком	сло́жно	для меня́	.	It was too difficult for me.	1535297 Biga 42106
+d	наве́рно		provavelmente	probably, most likely, for sure				У вас,	наве́рно,	всего́ лишь просту́да	.	You probably just have a cold.	839153 Arkadeko 40873
+d	случа́йно		acidentalmente, por acaso, aleatoriamente	accidentally, by accident, by chance				Вы специа́льно разби́ли окно́ и́ли	случа́йно		?	Did you break the window on purpose or by accident?	904643 joulin 16330
+d	невероя́тно		incrivelmente, inacreditavelmente	unbelievably, incredibly				О́чередь за биле́тами была́	невероя́тно	дли́нной	.	The queue for buying tickets was unbelievably long.	5745429 Wezel 775614
+d	снару́жи		fora	on the outside, from the outside				Сад не ви́дно	снару́жи		.	The garden can't be seen from the outside.	4240605 odexed 2268152
+d	тяжело́		pesadamente, arduamente, gravemente	difficultly, hard, heavily				Я зна́ю, наско́лько э́то бы́ло	тяжело́		.	I know how hard it's been.	3588266 marafon 2375905
+d	замеча́тельно		notavelmente	remarkably				Я	замеча́тельно	провёл вре́мя вчера́ ве́чером	.	I had a wonderful time last night.	3987996 odexed 2331639
+d	когда́-либо		alguma vez	ever, some time, other				Не ду́маю, что э́то	когда́-либо	срабо́тает	.	I don't think it ever works.	7371155 marafon 2361443
+d	внизу́		abaixo, debaixo	below, underneath, downstairs				Меня́ там	внизу́	друг ждёт	.	I have a friend waiting downstairs.	4185118 marafon 2358718
+*	ru-a2-pessoas-2	A2	pessoas	Gente e profissões 2
+s	мада́м	f	madame, senhora, madama	madam
+s	девчо́нка	f	menina, garota	girl, gal	4нка|4нки|4нке|4нку|4нкой|4нке|4нки	4нки|2ок|4нкам|4нками|4нках		Те	девчонки	вы́глядят как па́рни	.	Those girls look like guys.	5121977 corvard 4500645
+s	судья́	m	juiz	judge, arbitrator, referee	0|2и́|2е́|2ю́|2ёй|2е́|=су́дьи	=су́дьи|3е́й|=су́дьям|=су́дьями|=су́дьях		Я бы не хоте́л быть	судьёй		.	I wouldn't like being a judge.	4962577 odexed 962048
+s	шеф	m	chefe	boss, chief, patron	0|=ше́фа|=ше́фу|=ше́фа|=ше́фом|=ше́фе|=ше́фы	=ше́фы|=ше́фов|=ше́фам|=ше́фами|=ше́фах			Шеф	попроси́л меня́ сде́лать э́то сего́дня	.	The boss asked me to do that today.	6689938 marafon 6346978
+s	родители	pl	pais	parents	5и́тели|5и́телей|5и́телям|5и́телей|5и́телями|5и́телях|
+s	стари́к	m	velho, idoso	old man, old-timer, chap	@71	@42			Стари́к	спроси́л у меня́, ско́лько вре́мени	.	The old man asked me the time.	8170246 marafon 43367
+s	профе́ссор	m	professor universitário	professor	0|0а|0у|0а|0ом|0е|5ссора́	5ссора́|5ссоро́в|5ссора́м|5ссора́ми|5ссора́х		Но э́то невозмо́жно,	профе́ссор		.	But that's impossible, professor.	3500857 marafon 2240442
+s	генера́л	m	general	general	@15	@1		Америка́нские	генера́лы	счита́ли, что мо́гут одержа́ть лёгкую побе́ду	.	American generals believed they could win an easy victory.	6581259 odexed 802811
+s	лейтена́нт	m	tenente	lieutenant	@15	@1		Том был	лейтена́нтом		.	Tom was a lieutenant.	4571068 odexed 4494685
+s	сержа́нт	m	sargento	sergeant	@15	@1		Капита́н вы́ше	сержа́нта		.	A captain is above a sergeant.	1591368 corvard 275549
+s	сосе́д	m	vizinho	neighbour	@23	0и|0ей|0ям|0ями|0ях		У меня́ есть оди́н стра́нный	сосе́д		.	I have a weird neighbor.	5038048 odexed 1901717
+s	престу́пник	m	criminoso	criminal, delinquent	@23	@16			Престу́пника	арестова́ли и посади́ли в тюрьму́	.	The criminal was arrested and put into prison.	7342636 odexed 282806
+s	дура́к	m	bobo, idiota	fool, simpleton, durak	@71	@42		Он кто уго́дно, то́лько не	дура́к		.	He is anything but a fool.	443772 Hellerick 283261
+s	де́душка	m	avô	grandfather, old man, top of the house	@7	@33		Мой	де́душка	у́мер пять лет наза́д	.	My grandfather died five years ago.	1889455 marafon 273855
+s	хозя́ин	m	dono, proprietário, anfitrião	owner, proprietor, host	0|0а|0у|0а|0ом|0е|2ева	2ева|2ев|2евам|2евами|2евах		Лю́ди должны́ быть	хозя́евами	свое́й судьбы	.	People should be the masters of their own destinies.	4775756 odexed 2030467
+s	госпожа́	f	senhora	madam, ma'am, lady	@197	2и́|4о́ж|0м|0ми|0х		Ско́лько слуг хо́чет наня́ть та	госпожа́		?	How many maids does that lady want to employ?	3674396 Lenin_1917 67837
+s	месье́	m	senhor	monsieur, sir
+s	а́нгел	m	anjo	angel, innocent, dear	@15	@1		Сего́дня у́тром я ви́дел	а́нгела		.	This morning, I saw an angel.	2496618 marafon 400305
+s	жи́тель	m	habitante, morador, residente	inhabitant, resident	@36	@10		Большая часть	жи́телей	города спала	.	Most of the town was sleeping.	6915131 odexed 807061
+s	полко́вник	m	coronel	colonel	@23	@16		Два го́да наза́д он был повы́шен до зва́ния	полко́вника		.	He was promoted to colonel two years ago.	3476962 alik_farber 430019
+s	подру́жка	f	namorada, amiga	girlfriend	@7	@33		Я купи́л э́то для	подру́жки		.	I bought this for my girlfriend.	4976489 Karok 2485141
+s	мини́стр	m	ministro	minister	@15	@1		Они́ встре́тились вчера́ с	мини́стром	иностра́нных дел	.	They met with the Minister of Foreign Affairs yesterday.	3279984 odexed 306602
+s	тре́нер	m	treinador	coach, trainer	@15	@1		У меня́ был хоро́ший	тре́нер		.	I had a good coach.	5297296 odexed 2331582
+s	помо́щник	m	assistente, ajudante	associate, assistant, helper	@23	@16		Я бо́льше не твой	помо́щник		.	I'm not your assistant anymore.	5541570 odexed 2541821
+s	игро́к	m	jogador	player, gambler	@71	@42		Все	игроки́	бы́ли на свои́х пози́циях	.	All the players were in position.	2722622 odexed 273558
+s	сотру́дник	m	colaborador, empregado, funcionário	employee, associate, collaborator	@23	@16		Они́ счита́ют его́ свои́м лу́чшим	сотру́дником		.	They consider him their best employee.	886332 afyodor 680575
+s	а́втор	m	autor, autora	author	@15	@1		Кто	а́втор	э́той кни́ги	?	Who is the author of this book?	668888 shanghainese 57068
+s	принц	m	príncipe	prince	0|3и́нца|3и́нцу|3и́нца|3и́нцем|3и́нце|3и́нцы	3и́нцы|3и́нцев|3и́нцам|3и́нцами|3и́нцах		Быть	при́нцем	не так уж легко́	!	Being a prince is not that easy.	2930710 Ooneykcall 2930731
+s	мэр	m	prefeito	mayor	0|=мэ́ра|=мэ́ру|=мэ́ра|=мэ́ром|=мэ́ре|=мэ́ры	=мэ́ры|=мэ́ров|=мэ́рам|=мэ́рами|=мэ́рах		Он собира́ется идти́ в	мэ́ры		.	He is going to run for mayor.	1537276 corvard 297177
+*	ru-a2-v-fala-2	A2	v-fala	Verbos: falar 2
+v	поздравля́ть	ipf	parabenizar, felicitar, congratular	to congratulate, to felicitate	@6	@5	поздра́вить		Поздравля́ю	с побе́дой	.	Congratulations on your victory.	4157566 Wezel 3818801
+v	подписа́ть	pf	assinar	to sign, to subscribe, to add to	@178	@146	подпи́сывать	Где я до́лжен	подписа́ть	своё и́мя	?	Where should I sign my name?	4342038 odexed 3822125
+v	тре́бовать	ipf	exigir, reivindicar	to demand, to request, to need	@30	@29	потре́бовать	Успе́х в жи́зни	тре́бует	постоя́нных уси́лий	.	Success in life calls for constant efforts.	1383467 Biga 270539
+v	призна́ться	pf	confessar, admitir	to confess, to admit, to reveal	@18	@14	признава́ться	Он	призна́лся	в свое́й вине́	.	He confessed that he was guilty.	4671838 odexed 298536
+v	позва́ть	pf	chamar, ligar	to call, to ask, to invite	@462	@217	звать	Мо́жешь	позва́ть	меня́ в любо́е вре́мя	.	You can call me at any time.	3526376 soweli_Elepanto 3358228
+v	научи́ть	pf	ensinar	to teach	@209	2|1е	учи́ть	Ты не мог бы меня́	научи́ть		?	Would you teach me?	3743591 marafon 1229332
+v	проща́ть	ipf	perdoar	to forgive, to pardon, to condone	@6	@5	прости́ть	Мы его́	проща́ем		.	We forgive him.	3860486 marafon 1635287
+v	обраща́ться	ipf	tratar, recorrer, manejar	to address, to apply, to treat	@18	@14	обрати́ться	Я зна́ю, как	обраща́ться	с да́мой	.	I know how to treat a lady.	3040215 marafon 2375951
+v	вы́пустить	pf	soltar, deixar sair, lançar	to let out, to let go, to issue	@222	2|1е	выпуска́ть	Они́	вы́пустили	пти́цу из кле́тки	.	They let the bird out of the cage.	2474263 sharptoothed 2474262
+v	разреши́ть	pf	permitir, resolver	to permit, to allow, to solve	@77	2|1е	разреша́ть	Я бы никогда́ э́того не	разреши́л		.	I'd never allow that.	6404986 marafon 6357156
+v	убеди́ть	pf	convencer	to convince, to persuade, to prevail	@463	2|1е	убежда́ть	Я	убеди́ла	его́, что он ошиба́ется	.	I convinced him that he was wrong.	2012804 Balamax 260033
+v	зада́ть	pf	colocar, atribuir	to ask, to set, to assign	@145	@5	задава́ть	Я сно́ва	зада́л	тот же вопро́с	.	I asked the same question again.	5999525 odexed 5852799
+v	обсужда́ть	ipf	discutir, debater	to discuss, to consider, to talk over	@6	@5	обсуди́ть	Сейча́с мы не мо́жем э́то	обсужда́ть		.	We can't discuss this now.	7767985 soweli_Elepanto 7767982
+v	заказа́ть	pf	encomendar, pedir, reservar	to order, to place an order, to order the murder of	@126	@89	зака́зывать	Э́то не то, что я	заказа́л		.	This isn't what I ordered.	2749107 odexed 55508
+v	обща́ться	ipf	comunicar	to communicate, to converse	@18	@14	пообща́ться	Мы ка́ждый день	обща́емся	по телефо́ну	.	We communicate with each other by telephone every day.	738329 GranD 249392
+v	доста́вить	pf	entregar, fornecer	to deliver, to convey, to procure	@55	@32	доставля́ть	Мы мо́жем	доста́вить	э́то сего́дня ве́чером	.	We can deliver it this evening.	1643248 Hayabusa 242637
+v	сдать	pf	entregar	to deliver, to hand in, to take	2м|2шь|2ст|2ди́м|2ди́те|2ду́т|2л|2ла́|3а́ло|3а́ли	2й|3а́йте	сдава́ть		Сда́йте	дома́шнее зада́ние к сле́дующему понеде́льнику	.	Hand in your homework by next Monday.	5989384 odexed 266723
+v	повторя́ть	ipf	repetir	to repeat, to reiterate, to review	@6	@5	повтори́ть	Я бы не стал э́то	повторя́ть		.	I wouldn't repeat that.	2632980 Olya 2546746
+v	записа́ть	pf	anotar, gravar	to write down, to enter, to record	@178	@146	запи́сывать	Почему́ ты не	записа́л	его́ и́мя	?	Who didn't write his name?	7904989 marafon 1798828
+v	извини́ться	pf	pedir desculpas	to apologize	@66	@22	извиня́ться	Я хочу́ пе́ред все́ми здесь	извини́ться		.	I want to apologize to everyone here.	5194773 marafon 5193454
+v	возража́ть	ipf	objetar, contradizer	to object, to mind	@6	@5	возрази́ть	Вы не	возража́ете,	е́сли я ся́ду	?	Do you mind if I sit?	5463205 marafon 3222956
+v	предупреди́ть	pf	avisar, advertir	to warn, to let know beforehand, to avert	@63	2|1е	предупрежда́ть	Что же ты меня́ не	предупреди́л		?	Why didn't you warn me?	7832276 marafon 2281862
+v	извиня́ться	ipf	pedir desculpas	to apologize	@18	@14	извини́ться	Я не хочу́, что́бы ты	извиня́лся		.	I don't want you to apologize.	2616774 Olya 2013923
+*	ru-a2-v-social-2	A2	v-social	Verbos: conviver 2
+v	поддержива́ть	ipf	apoiar	to support, to back, to maintain	9е́рживаю|9е́рживаешь|9е́рживает|9е́рживаем|9е́рживаете|9е́рживают|9е́рживал|9е́рживала|9е́рживало|9е́рживали	9е́рживай|9е́рживайте	поддержа́ть	Он	подде́рживает	в свое́й ко́мнате поря́док	.	He keeps his room clean.	7144781 marafon 303414
+v	сыгра́ть	pf	brincar, jogar, tocar	to play, to act, to perform	@6	@5	игра́ть	Дава́йте сно́ва	сыгра́ем	в э́ту игру́	.	Let's play this game again.	4761104 odexed 2007463
+v	постара́ться	pf	tentar	to try, to attempt, to endeavour	@18	@14	стара́ться	Я	постара́юсь	сде́лать то же са́мое	.	I'll try to do the same.	5049852 odexed 3377120
+v	уча́ствовать	ipf	participar	to take part, to participate, to have a share	@30	@29	поуча́ствовать	Они́ хотя́т	уча́ствовать	в Олимпи́йских и́грах	.	They want to take part in the Olympic Games.	970102 afyodor 305546
+v	беспоко́ить	ipf	perturbar, preocupar, incomodar	to bother, to disturb	@40	9зпоко́й|9зпоко́йте	побеспоко́ить	Я его́ попроси́л не	беспоко́ить	меня́	.	I asked him not to bother me.	8039672 AntonKhorev 1365693
+v	присоедини́ться	pf	aderir	to join, to endorse, to go along with	@66	@22	присоединя́ться	К како́й гру́ппе ты хо́чешь	присоедини́ться		?	Which group do you want to join?	2743732 afyodor 69853
+v	уво́лить	pf	despedir, demitir	to discharge, to dismiss	@40	@32	увольня́ть	Работодатель вчера́ его́	уво́лил		.	His employer dismissed him yesterday.	8053781 AntonKhorev 244588
+v	волнова́ть	ipf	emocionar, excitar, conturbar	to agitate, to trouble, to ruffle	@51	@50	взволнова́ть	По пра́вде, меня́ э́то не	волну́ет		.	I don't really care.	3189916 averoes 2271903
+v	меша́ть	ipf	impedir, incomodar	to hinder, to impede, to stir	@6	@5	размеша́ть	Не	меша́йте	энергети́ческие напи́тки с алкого́лем	.	Don't mix energy drinks with alcohol.	3585466 marafon 2718460
+v	испо́ртить	pf	estragar	to spoil, to ruin, to corrupt	@111	2испо́рть|1еиспо́ртьте	по́ртить	Тепе́рь вы ушли́ и всё	испо́ртили		.	Now you've gone and ruined everything.	3232754 odexed 3231269
+v	управля́ть	ipf	governar, dirigir, gerenciar	to control, to manage, to operate	@6	@5		Э́той компа́нией	управля́ет	мой ста́рший брат	.	That company is managed by my older brother.	8205739 AntonKhorev 1186481
+v	наня́ть	pf	contratar	to hire, to engage, to rent	5йму́|5ймёшь|5ймёт|5ймём|5ймёте|5йму́т|=на́нял|3ла́|=на́няло|=на́няли	@307	нанима́ть	Я зна́ю, что вы	на́няли	адвока́та	.	I know you hired a lawyer.	2779852 marafon 2376569
+v	освободи́ть	pf	liberar, libertar, desocupar	to free, to liberate, to exempt	@63	2|1е	освобожда́ть	Он откры́л кле́тку и	освободи́л	птиц	.	He opened the cage and set the birds free.	4865881 odexed 301655
+v	контроли́ровать	ipf	controlar	to control, to check, to monitor	@30	@29		Ты не в состоя́нии всё	контроли́ровать		.	You can't control everything.	2529486 Lenin_1917 1951433
+v	пра́вить	ipf	governar, corrigir, reinar	to correct, to govern, to rule	@55	@334	вы́править	Президе́нт	пра́вит	четы́ре го́да	.	The president governs for four years.	2880778 odexed 681088
+v	пресле́довать	ipf	perseguir	to pursue, to chase, to strive	@30	@29		Они́	пресле́довали	челове́ка, что́бы арестова́ть его́	.	They chased the man to arrest him.	445613 Hellerick 307125
+v	пусти́ть	pf	deixar entrar, soltar	to let, to allow, to let in	6щу́|=пу́стишь|=пу́стит|=пу́стим|=пу́стите|=пу́стят|2л|2ла|2ло|2ли	2|1е	пуска́ть	Лу́чше	пусти́	меня́ за руль	.	You'd better let me drive.	6459077 marafon 6439553
+v	доби́ться	pf	conseguir, alcançar	to achieve, to attain	@464	@223	добива́ться	Без уси́лий ты ничего́ не	добьёшься		.	You cannot achieve anything without effort.	423037 Hellerick 279483
+v	побра́ть	pf	tirar	to take	@170	@155	брать
+*	ru-a2-como-e-5	A2	como-e	Descrever 5
+a	потряса́ющий		impressionante, sensacional, fantástico	awesome, stunning	@31	@44		Э́то бы́ло	потряса́ющим	достиже́нием	.	It was an awesome accomplishment.	4773214 odexed 4529505
+a	поле́зный		útil	useful, helpful, wholesome	@0	@8		Не все из э́тих книг	поле́зны		.	Not all of those books are useful.	692543 shanghainese 515621
+a	семе́йный		familiar	family, domestic	@0	@21		Я люблю́ рассма́тривать ста́рые	семе́йные	фотогра́фии	.	I enjoy looking at old family pictures.	2761559 sharptoothed 2761558
+a	дово́льный		contente, satisfeito	content, satisfied	@0	@21		Что до меня́, так я	дово́лен		.	As for me, I am satisfied.	3611259 sharptoothed 249711
+a	дли́нный		longo, comprido	long, lengthy, tall	@0	3ен|5нна́|5нно́|5нны́|5нне́е		У меня́ был о́чень	дли́нный	день	.	I've had a very long day.	6949587 marafon 2359817
+a	вну́тренний		interno, interior	inner, interior, domestic	@47	@122		Желу́док - оди́н из	вну́тренних	о́рганов	.	The stomach is one of the internal organs.	4492905 Selena777 28152
+a	безопа́сный		seguro	safe, secure	@0	@60		Отку́да ты зна́ешь, что э́то	безопа́сно		?	How do I know it's safe?	6377162 marafon 5823544
+a	дома́шний		doméstico, caseiro	home, household, private	@47	@98		Я не сде́лал своё	дома́шнее	зада́ние	.	I didn't do my homework.	2490117 heccele 627258
+a	кла́ссный		legal, bacana, ótimo	awesome, super, class	@0			В	кла́ссной	ко́мнате нахо́дится высо́кий челове́к	.	There is a tall man in the classroom.	2603703 Lenin_1917 19032
+a	жена́тый		casado	married, having a wife, having a spouse	@0	@20		Я до сих пор не	жена́т		.	I'm still not married.	6362673 marafon 5939007
+a	бере́менный		grávida	pregnant, filled	@0	@8		Моя́ жена́ была́ тогда́	бере́менна		.	My wife was pregnant at the time.	5436467 marafon 5436430
+a	жесто́кий		cruel, brutal	cruel, brutal, savage	@0	@20		Как ты мо́жешь быть таки́м	жесто́ким		?	How can you be so cruel?	2283813 odexed 2275626
+a	ча́стный		privado, particular	private, particular, individual	@0	@8		Ты хо́дишь в	ча́стную	шко́лу	?	Do you go to a private school?	4102527 sharptoothed 2847829
+a	свя́занный		relacionado, conectado, atado	connected, constrained, combined	@0	@39		Он с э́тим ника́к не	свя́зан		.	He has nothing to do with it.	1621463 Biga 291429
+a	англи́йский		inglês	English	@0			Он хорошо́ говори́т на	англи́йском	языке́	.	She speaks good English.	2940430 odexed 312693
+a	голо́дный		faminto, esfomeado	hungry, starving, meagre	@46	=го́лоден|5дна́|2о|1		Я не так уж и	го́лоден		.	I'm not that hungry.	3793574 marafon 4015220
+a	ю́ный		jovem	young, youthful, juvenile	@0	=юн|=юна́|2о|1		Кто э́ти	ю́ные	ле́ди	?	Who are these young ladies?	5367828 odexed 3823191
+a	междунаро́дный		internacional	international	@0	@8		Англи́йский ча́сто счита́ют	междунаро́дным	языко́м	.	English is often considered an international language.	3546170 odexed 943529
+a	же́нский		feminino	female, woman's, women's	@46				Же́нская	оде́жда - на тре́тьем этаже́	.	Women's clothes are on the third floor.	6936535 marafon 6528393
+a	полити́ческий		político	political	@0			Они́ люби́ли спо́рить на	полити́ческие	те́мы	.	They liked to argue about political issues.	7072252 odexed 306961
+a	ю́жный		do sul, meridional	south, southern, southerly	@0	3ен|=южна́|2о|1|=южне́е		Он живёт в	ю́жной	части города	.	He lives in the southern part of the city.	1398128 Biga 297165
+a	за́дний		posterior	rear, back	@47	=бо́лее за́дний		Мы вошли́ в ко́мнату че́рез	за́днюю	дверь	.	We entered the room by the back door.	5379117 odexed 22636
+a	неплохо́й		nada mau	good, not bad	@94	3|3а́|5о́хо|5о́хи		У меня́ есть весьма́	неплоха́я	иде́я	.	I've got a pretty good idea.	6020170 odexed 2359611
+a	живо́тный		animalesco, bestial	animal, brutal, bestial	@0	@8		Он та́кже был добр к	живо́тным		.	He was also kind to animals.	4614931 odexed 292875
+a	родно́й		nativo, natal, biológico	native, childhood, biological	@34			Мо́жно ли забы́ть свой	родно́й	язы́к	?	Can you forget your native language?	4532466 Selena777 2156272
+a	обще́ственный		público, social	public, social, common	@46	@8		Он оста́лся в стороне́ от	обще́ственной	жи́зни	.	He stayed out of public life.	4632572 caponych 1884231
+a	морско́й		marítimo	sea, nautical, maritime	@94			У меня́ не бы́ло	морско́й	боле́зни	.	I wasn't seasick.	6785455 marafon 6730893

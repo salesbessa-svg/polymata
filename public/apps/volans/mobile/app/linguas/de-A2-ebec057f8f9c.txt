@@ -1,0 +1,942 @@
+*	de-a2-como-e-1	A2	como-e	Descrever 1
+a	ziemlich		bastante	considerable, sizable		@0		Er scheint	ziemlich	glücklich zu sein	.	He seems quite happy.	1344132 al_ex_an_der 292097
+a	hübsch		bonito	pretty, handsome, lovely		@0		Findest du, dass ich	hübsch	bin	?	Do you think I'm pretty?	1786339 Pfirsichbaeumchen 953221
+a	perfekt		perfeito	perfect		@0		Ich will, dass alles	perfekt	ist	.	I want everything to be perfect.	3479992 Pfirsichbaeumchen 2014677
+a	froh		feliz, grato	glad, happy, merry		@0		Ich werde	froh	sein, zu gehen	.	I'll be happy to go.	6643591 Felixjp 3675094
+a	dumm		estúpido, tolo	dumb, stupid		@0		Ich denke, dass du	dumm	bist	.	I think you're dumb.	2799082 al_ex_an_der 2799083
+a	halb		meio, metade	half, halfway		@0		Sie war nur	halb	am Leben	.	She was only half alive.	1438004 Espi 316194
+a	böse		mau, zangado	evil, malicious, bad		@80		Böse Menschen werden nicht	böse	geboren	.	Bad people aren't born bad.	1821789 Manfredo 2574422
+a	eben		justamente, plano	flat, smooth		@0		Ist es nicht	eben		?	Isn't it flat?	1810473 Tamy 1807089
+a	direkt		direto	direct, straight, candid		@0		Er trank	direkt	aus der Flasche	.	He drank straight from the bottle.	1768890 Pfirsichbaeumchen 1768846
+a	normal		normal	ordinary, normal		@0		Ich will einfach nur	normal	sein	.	I just want to be normal.	2185407 Pfirsichbaeumchen 2182838
+a	cool		legal, bacana, calmo	cool, calm		@0		Wie	cool	ist das denn	?	How cool is that?	3758758 Jens_Odo 3738660
+a	großartig		ótimo	terrific, superb		@0		Ich fühle mich	großartig		.	I feel terrific.	2981145 pne 2245755
+a	geschafft		conseguido, exausto	exhausted		@0		Ich denke, wir haben es	geschafft		.	I think we made it.	6644496 Felixjp 3736527
+a	gefährlich		perigoso	dangerous, hazardous		@0		Ich sehe, wie	gefährlich	es ist	.	I see how dangerous it is.	2465720 Zaghawa 875847
+a	tief		fundo, profundo	deep, profound, low		@0		Er schlief	tief	und fest ein	.	He fell into a deep sleep.	2270961 Pfirsichbaeumchen 299961
+a	offen		aberto, franco, sincero	open, frank, candid		@0		Ich war nur	offen	und ehrlich	.	I was just being honest.	7459063 Pfirsichbaeumchen 1512361
+a	endlich		finalmente	finite, limited		@0		Das Warten hat	endlich	ein Ende	.	The wait is finally over.	4908751 Pfirsichbaeumchen 4904998
+a	komisch		estranho, engraçado	weird, strange, funny		@0		Du warst schon immer etwas	komisch		.	You were always a little strange.	2815239 Pfirsichbaeumchen 2641993
+a	nah		próximo, recente	near, close		@0		Sie wohnen	nahe	bei der Schule	.	They live near the school.	621564 kolonjano 306315
+a	persönlich		pessoal, pessoalmente	personal, friendly		@0		Ich werde mich	persönlich	darum kümmern	.	I'll take care of it personally.	6822327 Pfirsichbaeumchen 2541435
+a	total		total	total, absolute		@0		Du bist ein	totaler	Idiot	.	You're an absolute idiot.	5686207 halfdan 5429982
+a	schrecklich		medonho, horrível	awful, terrible		@0		Es ist ein	schrecklicher	Fehler passiert	.	There's been a terrible mistake.	5293439 Pfirsichbaeumchen 2262871
+a	wunderbar		maravilhoso	wonderful		@0		Sie gab mir ein	wunderbares	Geschenk	.	She gave me a wonderful present.	786655 Hans_Adler 314231
+a	stolz		orgulhoso	proud, haughty		@0		Ich bin	stolz	auf meinen Sohn	.	I'm proud of my son.	369643 xtofu80 259233
+a	reich		rico	rich, wealthy		@0		Ich weiß, dass du	reich	bist	.	I know you are rich.	344944 MUIRIEL 17881
+*	de-a2-adverbios-1	A2	adverbios	Quando, como e quanto 1
+d	danach		depois disso	after it, after that, accordingly				Er führte	danach	ein schweres Leben	.	He led a hard life after that.	2029694 Tamy 41740
+d	hierher		para cá	to here, here				Kommen Sie nie wieder	hierher	zurück	!	Never come back here.	3383493 Pfirsichbaeumchen 8173029
+d	trotzdem		de qualquer forma, apesar disso	anyhow, nevertheless				Ich war todmüde, konnte aber	trotzdem	nicht einschlafen	.	I was very tired, but I was nevertheless unable to sleep.	907791 Sudajaengi 261396
+d	überall		em todo lugar, por toda a parte	everywhere, anywhere				Ich habe schon	überall	danach gesucht	.	I've been looking for it everywhere.	1500504 Pfirsichbaeumchen 1239184
+d	damals		naquela época	at that time, at the time				Das Leben war	damals	viel einfacher	.	Life was a lot simpler back then.	7271516 raggione 7030767
+d	eher		antes, mais para	sooner, earlier, fairly				Warum kommst du nicht	eher		?	Why don't you come earlier?	4739492 raggione 1481998
+d	besonders		especialmente	especially, particularly, very				Das hält nicht	besonders	viel aus	.	It's not very durable.	5064267 dispy 5064144
+d	genauso		igualmente, tão	just as, just the same				Du siehst	genauso	aus wie er	.	You look just like him.	4898426 raggione 1110477
+d	irgendwo		em algum lugar, algures	somewhere, anywhere				Mir wurde	irgendwo	mein Geld gestohlen	.	I had my money stolen somewhere.	767211 dima555 38244
+d	deswegen		por isso	therefore, because of that				Ich bin	deswegen	nicht hier	.	I'm not here because of that.	6644755 Felixjp 5102009
+d	nochmal		mais uma vez, de novo	again, one more time, once again				Vielleicht darf ich es	nochmal	machen	.	Maybe I can do it again.	4044141 pullnosemans 3826883
+d	wenigstens		pelo menos	at least				Wir können es	wenigstens	versuchen	.	We can at least try.	5474014 Pfirsichbaeumchen 5471580
+d	drüben		do outro lado	over there, over, beyond				Wer ist der Typ da	drüben		?	Who's the guy over there?	4144475 Pfirsichbaeumchen 3737911
+d	wovon		de que	about what, what ... about				Das ist es,	wovon	ich rede	.	That's what I'm talking about.	1757854 Pfirsichbaeumchen 1750225
+d	vorher		previamente	beforehand, previously				Das hast du	vorher	nicht gesagt	.	You didn't say that before.	2441618 karstenenh 2283630
+d	heraus		para fora	out of, out over here				Ich bekomme	heraus,	wer er ist	.	I'll find out who he is.	7329509 raggione 2546085
+d	dagegen		contra isso, contra, contrário	against it, against that				Es müsste ein Gesetz	dagegen	geben	.	There should be a law against it.	6974704 Pfirsichbaeumchen 6974676
+d	hinten		atrás, no fundo	behind, in the back, over				Dein Hund ist da	hinten		.	Your dog is over there.	1765680 Zaghawa 1765685
+d	außerdem		além disso	in addition, furthermore				Was hast du	außerdem	dort getan	?	What else did you do there?	3383503 Pfirsichbaeumchen 3378696
+d	unterwegs		a caminho	on one’s way, underway, out				Ich bin gerne mit meinen Freunden	unterwegs		.	I love hanging out with my friends.	4121455 Pfirsichbaeumchen 4121176
+d	jemals		alguma vez	ever				Hast du	jemals	ein Auto verkauft	?	Have you ever sold a car?	1797049 Tamy 1723019
+d	bisher		até agora	so far, until now				Mir gefällt, was ich	bisher	gesehen habe	.	I like what I've seen so far.	2717573 Pfirsichbaeumchen 2717570
+d	fort		embora, longe	away, going on, continuing				Für wie lange gehst du	fort		?	How long are you going for?	6644934 Felixjp 436135
+d	herum		ao redor	about, around				Sie sangen Lieder um das Feuer	herum		.	They sang songs around the fire.	2343084 Espi 2342554
+d	irgendwann		algum dia	at some point, someday, sometime				Wir werden euch	irgendwann	einmal besuchen	.	We'll visit you sometime.	5008611 al_ex_an_der 5007747
+d	darin		nisso, dentro disso	in it, in that				Ich bin nicht besonders gut	darin		.	I'm not very good at it.	2239299 Pfirsichbaeumchen 2234865
+d	dahin		para lá	there, over, gone				Wir sind auf dem Weg	dahin		.	We're getting there.	6641197 Felixjp 2240782
+d	wozu		para quê	for what reason, to what purpose, to what					Wozu	willst du das denn haben	?	What do you want that for?	2686746 raggione 2012545
+d	jedenfalls		em todo caso, de todo modo, pelo menos	in any case				Du irrst dich	jedenfalls		.	Anyway, you're wrong.	4109493 Pfirsichbaeumchen 2571763
+*	de-a2-ligacoes-1	A2	ligacoes	Palavras de ligação 1
+l	außer		exceto, além de, fora de	except, besides, out of				Jeder	außer	mir war am Singen	.	Everybody was singing except me.	4007266 Trinkschokolade 250404
+e	willkommen		bem-vindo	welcome				Er ist hier nicht mehr	willkommen		.	He is no longer welcome here.	1799689 Pfirsichbaeumchen 1799674
+e	hi		oi	hi					Hi,	ich bin Tom	.	Hi, my name is Tom.	6466125 wolfgangth 4500043
+l	nachdem		depois que	after, given that, being that				Wir gehen,	nachdem	wir gegessen haben	.	We'll go after we eat.	2289361 Pfirsichbaeumchen 2595659
+p	wem		a quem	whom, dative of wer				Mit	wem	sind Sie dort gewesen	?	Who were you there with?	3235138 Zaghawa 2892879
+l	sobald		logo que, assim que	soon as, by the time				Lasst uns beginnen,	sobald	er kommt	.	Let's start as soon as he comes.	1551155 Espi 284263
+e	na		e aí, ora	well, so, hey					Na	gut, wo fange ich an	?	Well, where do I start?	3847148 nGerman 3738751
+e	weh		dolorido, ai	alas! woe				Mein Arm tut mir noch	weh		.	My arm still hurts.	1736877 Espi 252109
+e	he		ei	hey, Expresses protest, reprimand					He,	guckt mal, was ich kann	!	Hey, look what I can do!	3059447 Pfirsichbaeumchen 3059362
+l	solange		enquanto, enquanto isso	provided that, assuming, while				Solange man lebt,	solange	besteht Hoffnung	.	While there is life, there is hope.	1058547 Esperantostern 271725
+l	obwohl		ainda que	although, though				Ich ging aus,	obwohl	es regnete	.	I went out even though it was raining.	1775260 Pfirsichbaeumchen 1455481
+p	welcher		qual, que	which, what				Zu	welcher	Zeit steht sie auf	?	What time does she get up?	6128117 Espi 862994
+e	ach		oh	oh, alas					Ach	ja, ich erinnere mich daran	.	Oh yeah, I remember that.	6790164 Pfirsichbaeumchen 3820189
+e	äh		é, hã	uh, er, exclamation of disgust
+l	statt		em vez de	instead of, in one's stead				Könnten Sie das an meiner	statt	tun	?	Could you do this instead of me?	1830685 Tamy 251403
+p	selber		mesmo, próprio	self, by oneself, on one's own				Sie haben das	selber	oft gesagt	.	You've often said so yourself.	2987469 Zaghawa 2542109
+p	irgendetwas		qualquer coisa, algo	anything, something				Dir macht doch	irgendetwas	Sorgen, oder	?	Something's on your mind, isn't it?	2793413 Pfirsichbaeumchen 2641730
+l	pro		por	per, each				Das kostet 1,50 Euro	pro	Kilogramm	.	That costs 1.5 euros per kilogram.	4884061 Pfirsichbaeumchen 4538727
+l	weder		nem	neither				Es ist	weder	gut noch schlecht	.	It's neither good nor bad.	657131 al_ex_an_der 42202
+e	tja		pois é, bem	well, hmm, oh well
+l	indem		ao, por meio de	by				Er verriet uns,	indem	er dem Feind erzählte, wo wir waren	.	He betrayed us by telling the enemy where we were.	728795 Esperantostern 294534
+*	de-a2-geral-1	A2	geral	Mistura 1
+s	Dollar	m	dólar	dollar	@4	0		Ich habe ihr fünf	Dollar	gezahlt	.	I paid her five dollars.	3874523 Giulio 952916
+s	Stück	n	pedaço, parte	piece, one, item	@5	0en		Kann ich ein	Stück	davon haben	?	May I have a piece of it?	6051825 raggione 1745537
+s	Geschäft	n	negócio, loja	shop, store, business	@6	0en		Das ist schlecht für das	Geschäft		.	It's bad for business.	1697393 Pfirsichbaeumchen 1656042
+s	Stelle	f	local, lugar, vaga	location, spot, place	@2	0n		Du bist an der richtigen	Stelle		.	You're in the right place.	4203423 Esperantostern 3035041
+s	Bein	n	perna	leg of a person, animal	@5	0en		Ich habe mir das	Bein	gebrochen	.	I broke my leg.	978179 Sudajaengi 259242
+s	Gefängnis	n	prisão, cárcere	prison, jail, prison sentence	@23	0sen		Früher gab es hier ein	Gefängnis		.	There used to be a prison here.	365633 lilygilder 61792
+s	Tier	n	animal	animal, such as ferocity, strength	@5	0en		Was ist das für ein	Tier		?	What animal is it?	969058 Sudajaengi 42662
+s	Boden	m	chão, piso, fundo	floor, ground, soil	0|0|0|0s|=Böden	=Böden		Das ist ein sehr guter	Boden		.	This is very good soil.	7500231 Yorwba 5196360
+s	Mund	m	boca	mouth of a person, legal protection	0|0|0|0es|=Münder	=Mündern		Wieso ist dein	Mund	so groß	?	Why is your mouth so big?	343444 MUIRIEL 36498
+s	Preis	m	preço, prêmio	price, prize, award	@6	0en		Der	Preis	hier ist zu hoch	.	This price is too high.	4259904 Pfirsichbaeumchen 2731690
+s	Raum	m	espaço, sala	room, chamber, space	0|0|0|0s|=Räume	=Räumen		Ist das immer noch mein	Raum		?	Is that still my room?	8218374 MisterTrouser 3731175
+s	Verzeihung	f	perdão	forgiveness	@9			Ich bitte dich um	Verzeihung		.	I ask your forgiveness.	2292035 Pfirsichbaeumchen 2291888
+s	Tasche	f	bolso, bolsa	pocket, bag	@2	0n		Ich kann meine	Tasche	nicht finden	.	I can't find my bag.	476107 Ullalia 250379
+s	Kleid	n	vestido	dress, gown, clothes	@25	0ern		Sie hatte ein rotes	Kleid	an	.	She wore a red dress.	6909053 raggione 315402
+s	Spur	f	vestígio, faixa, pista	trace, trail, track	@1	0en		Im Schnee sind frische	Spuren		.	There are fresh tracks in the snow.	7458805 Pfirsichbaeumchen 5220093
+s	Gruppe	f	grupo	group	@2	0n		Ich muss bei der	Gruppe	bleiben	.	I have to stay with the group.	5656474 Vortarulo 3735426
+s	Hoffnung	f	esperança	hope, belief, actual thing wished for	@1	0en		Ein neues Jahr bringt immer	Hoffnung		.	A new year always brings hope.	5701895 dasbeispielholz 1143110
+s	Schwein	n	porco	swine, pig, luck	@5	0en		Du bist so ein	Schwein		!	You're such a pig.	3552401 al_ex_an_der 1895562
+s	Überraschung	f	surpresa	surprise	@1	0en		Zu meiner	Überraschung	sang er gut	.	To my surprise, he was good at singing.	3304058 Pfirsichbaeumchen 902797
+s	Gebäude	n	prédio, edifício	building, edifice	@4	0n		Was ist das für ein	Gebäude		?	What's that building?	362809 Wolf 68433
+s	Glas	n	vidro, copo	glass, jar	@241	@242		Ich hätte gern ein	Glas	Bier	.	I'd like a glass of beer.	755924 Pfirsichbaeumchen 34854
+s	Gold	n	ouro	gold	@10			Ist dieser Ring aus echtem	Gold		?	Is that ring made of real gold?	808927 Manfredo 681083
+*	de-a2-pessoas-1	A2	pessoas	Gente e profissões 1
+s	Dame	f	senhora, dama	lady, madam, queen	@2	0n		Diese	Dame	scheint reich zu sein	.	That lady appears to be rich.	2120771 Tamy 1452993
+s	Doktor	m	doutor	doctor, physician	@17	0en		Ich muss nach dem	Doktor	schicken	.	I must send for the doctor.	2671988 Pfirsichbaeumchen 256033
+s	Opfer	n	vítima, sacrifício	victim, sacrifice, loser	@4	0n		Niemand wusste sein	Opfer	zu schätzen	.	Nobody appreciated his sacrifice.	1765544 al_ex_an_der 979658
+s	Idiot	m	idiota	idiot, moron	@13	0en		Was bin ich für ein	Idiot		!	What an idiot I am!	500430 Espi 410599
+s	Onkel	m	tio	uncle	@4	0n		Mein	Onkel	gab mir ein Buch	.	My uncle gave me a book.	874680 Espi 65060
+s	Kumpel	m	amigo, colega	buddy, mate, miner	@4	0n		Tom war mein	Kumpel		.	Tom was my buddy.	8072515 Pfirsichbaeumchen 5144950
+s	Miss	f	miss	Miss	0|0|0|0|0es	0es			Miss	zweimal nach, bevor du schneidest	!	Measure twice, cut once!	3895649 Pfirsichbaeumchen 2123449
+s	Geist	m	espírito, fantasma	spirit, ghost, spook	@25	0ern		Mein Freund glaubt nicht an	Geister		.	My friend doesn't believe in ghosts.	784306 Chris 1506974
+s	Anwalt	m	advogado	attorney, lawyer	0|0|0|0s|3älte	@187		Was für ein	Anwalt	sind Sie	?	What kind of lawyer are you?	3407487 Pfirsichbaeumchen 3395933
+s	Soldat	m	soldado	soldier	@13	0en		Der	Soldat	hat mir Wasser gegeben	.	The soldier gave water to me.	1557147 jxan 44107
+s	Boss	m	chefe	boss	@6	0en		Hast du den neuen	Boss	getroffen	?	Have you met the new boss?	3265368 dinkel_girl 3264711
+s	General	m	general	general	@5	0en		Ein	General	ist ein hochrangiger Militäroffizier	.	A general is a high-ranking military officer.	764998 al_ex_an_der 681626
+s	Seele	f	alma	soul, mind, spirit	@2	0n		Ich werde meine	Seele	nicht verkaufen	.	I won't sell my soul.	1537573 nemoli 1230144
+s	Meister	m	mestre, campeão	master, champion	@4	0n		Er hat seinen	Meister	gefunden	.	He found his master.	3884432 raggione 1077736
+s	Liebling	m	querido, querida	darling, dear, favorite	@5	0en		Was hast du,	Liebling		?	What's wrong, honey?	5857046 raggione 4144786
+s	Klappe	f	tampa, portinhola, aba	gob, mouth, flap	@2	0n		Ich werde meine	Klappe	halten	.	I'll keep my mouth shut.	1336483 Vortarulo 1111582
+s	Professor	m	professor	professor	@17	0en		Aber das ist unmöglich, Herr	Professor		.	But that's impossible, professor.	3502252 Pfirsichbaeumchen 2240442
+s	Tante	f	tia	aunt, woman, broad	@2	0n		Meine	Tante	hatte ein glückliches Leben	.	My aunt lived a happy life.	8173112 Pfirsichbaeumchen 266658
+s	Held	m	herói	hero, protagonist	@13	0en		Versuche nicht, ein	Held	zu sein	.	Don't try to be a hero.	2289104 Esperantostern 2289001
+s	Kunde	m	cliente, freguês	customer, patron, guy	@12	0n		Der	Kunde	hat nicht immer recht	.	The customer isn't always right.	6141184 raggione 5364151
+s	Richter	m	juiz	judge	@4	0n		Beide sind sie sehr fähige	Richter		.	They are both very competent judges.	2743203 Zaghawa 803488
+s	Bulle	m	touro, policial (gíria)	police officer, cop, bull	@12	0n		Ich war mal ein	Bulle		.	I used to be a cop.	7478376 Yorwba 2548858
+s	Deutsche	n	alemã, alemão	German, female equivalent of Deutscher	@21	0n		Nicht jeder	Deutsche	trinkt gern Bier	.	Not all Germans like to drink beer.	4836338 al_ex_an_der 4836686
+s	Ehemann	m	marido, esposo	married man, husband	@152	@83		Er wird ein guter	Ehemann	sein	.	He'll be a good husband.	464144 Espi 241918
+*	de-a2-como-e-2	A2	como-e	Descrever 2
+a	bloß		só, apenas	mere, sole, bare		@0		Das kann ich mit	bloßen	Händen	.	I can do that with my bare hands.	7360715 Pfirsichbaeumchen 6255815
+a	nötig		necessário	necessary		@0		Ich werde kommen, falls	nötig		.	I'll come if necessary.	342989 MUIRIEL 318267
+a	seltsam		bizarro, estranho	strange, weird		@0		Wie	seltsam	ist doch das Leben	!	How strange life is!	811102 Manfredo 270574
+a	absolut		absoluto	absolute		@0		Ich weiß	absolut	gar nichts darüber	.	I know absolutely nothing about that.	1509607 riotlake 505999
+a	ständig		o tempo todo, constante	persistent, incessant, permanent		@0		Ich rede	ständig	mit mir selbst	.	I constantly talk to myself.	1510381 Pfirsichbaeumchen 2879018
+a	völlig		completamente	complete, total		@0		Ich war	völlig	am Boden zerstört	.	I was completely devastated.	5275067 Pfirsichbaeumchen 5274061
+a	gemeinsam		juntos, conjunto, comum	common, mutual		@0		Ich habe viel mit ihm	gemeinsam		.	I have a lot in common with him.	944660 Sudajaengi 1455216
+a	unglaublich		incrível	unbelievable, incredible		@0		Das war ein	unglaubliches	Gefühl	.	That was an incredible feeling.	4914142 Pfirsichbaeumchen 4904961
+a	still		silencioso, quieto	quiet, silent, without carbonation		@0		Auf den Straßen war es	still		.	The streets were quiet.	6849428 Pfirsichbaeumchen 5806494
+a	wunderschön		maravilhoso	gorgeous, very beautiful		@0		Sie ist groß und	wunderschön		.	She's tall and gorgeous.	1757739 Pfirsichbaeumchen 1754767
+a	traurig		triste	sad		@0		Dieser Sache wegen bin ich	traurig		.	It makes me sad.	1528139 Pfirsichbaeumchen 2820106
+a	schwierig		difícil	difficult, hard, prickly		@0		Wie	schwierig	kann das schon sein	?	How hard can this be?	7141493 Luiaard 5649042
+a	leer		vazio, em branco	empty		@44		Ich fand das Zimmer	leer	vor	.	I found the room empty.	2446248 Tamy 44209
+a	dunkel		escuro	dark, deep, vague		@46		Es ist	dunkel	in dem Raum	.	It is dark in that room.	7328445 Yorwba 67833
+a	verschieden		diferente, variado	different, several, various		@0		Bin ich von dir so	verschieden		?	Am I so different from you?	3403016 Pfirsichbaeumchen 3402361
+a	ewig		eterno	eternal, everlasting, constant		@0		Manche Leute glauben an ein	ewiges	Leben nach dem Tod	.	Some people believe in eternal life after death.	978631 Sudajaengi 246365
+a	vorsichtig		cuidadoso, prudente	deliberate, careful		@0		Man kann nicht	vorsichtig	genug sein	.	You can't be too careful.	2227012 Pfirsichbaeumchen 1950762
+a	tatsächlich		de fato, realmente	actual, real		@0		Ja, er hat das	tatsächlich	gesagt	.	Yes, he actually said that.	1777692 Pfirsichbaeumchen 1777454
+a	gesund		são, sã	healthy		@0		Es ist	gesund	und ganz normal	.	It's healthy and normal.	1697626 Pfirsichbaeumchen 1663257
+a	furchtbar		terrível, horrível	terrible		@0		Es war ein	furchtbarer	Tag	.	It was a terrible day.	441977 xtofu80 441955
+a	plötzlich		repentinamente, de repente	sudden, abrupt		@0		Mir wurde	plötzlich	schwarz vor Augen	.	Suddenly, I blacked out.	1482988 Zaghawa 1482994
+a	sauer		zangado, brabo, azedo	upset, annoyed, sour		2ren|2re|2res|2rem|2rer		Schmeckt es süß oder	sauer		?	Is it sweet or sour?	2166497 Tamy 42531
+a	kaputt		quebrado, exausto, esgotado	destroyed, broken, tired		@0		Meine Uhr scheint	kaputt	zu sein	.	My clock seems to be broken.	4448382 Pfirsichbaeumchen 1226179
+a	wild		selvagem, bravo, furioso	wild, unrestrained, crazy		@0		Er weiß viel über	wilde	Tiere	.	He knows a lot about wild animals.	587783 MUIRIEL 302038
+a	dick		grosso, espesso, gordo	thick, fat, swollen		@0		Ab wann ist man zu	dick		?	How fat is too fat?	7441633 Pfirsichbaeumchen 5821739
+*	de-a2-comunicacao-1	A2	comunicacao	Comunicação 1
+s	Rede	f	discurso, fala	speech, address	@2	0n		Ich halte nicht gerne	Reden		.	I don't enjoy giving speeches.	7554951 Purinho 6665064
+s	Antwort	f	resposta	answer	@1	0en		Ich will	Antworten	auf meine Fragen	.	I want answers to my questions.	5332420 raggione 3987470
+s	Witz	m	piada, humor	joke, point, purpose	@6	0en		Ich habe den	Witz	nicht verstanden	.	I don't get the joke.	677014 Pfirsichbaeumchen 792246
+s	Klasse	f	turma, sala de aula, classe	form, grade, class	@2	0n		Ich war allein in der	Klasse		.	I was alone in the classroom.	1512846 Esperantostern 256937
+s	Ehre	f	honra	honour, credit, kudos	@2	0n		Ehre, wem	Ehre	gebührt	.	Give credit where credit is due.	524513 samueldora 28569
+s	Information	f	informação	piece of information, information, information desk	@1	0en		Ich wünschte, wir hätten mehr	Informationen		.	I wish we had more information.	5068634 raggione 5068376
+s	Befehl	m	ordem, instrução	command, order	@6	0en		Der Kapitän hat den	Befehl	gegeben	.	The captain gave the order.	3062718 Pfirsichbaeumchen 2784316
+s	Geheimnis	n	mistério, segredo	secret, mystery	@23	0sen		Behalten Sie das	Geheimnis	für sich	.	Keep the secret.	6777352 raggione 317868
+s	Anruf	m	ligação, telefonema	call, holler	@6	0en		Gab es	Anrufe	für mich	?	Have there been any phone calls for me?	362730 Wolf 250167
+s	Ruf	m	reputação, fama, chamado	call, shout, reputation	@6	0en		Mein	Ruf	steht auf dem Spiel	.	My reputation is at stake.	3948962 Kuraimegami 3831266
+s	Liste	f	lista	list	@2	0n		Ich sehe auf der	Liste	nach	.	I'll check the list.	3207329 Pfirsichbaeumchen 2548339
+s	Bericht	m	relatório	report, account	@6	0en		Ich erledigte den	Bericht	ganz schnell	.	I dashed off the report.	2422385 Tamy 44032
+s	Thema	n	tema	topic, subject, theme	@112	1en		Er ist mit dem	Thema	vertraut	.	He is familiar with the subject.	1266834 Espi 291330
+s	Sprache	f	língua, idioma, linguagem	language, speech	@2	0n		Nur wenige Menschen kennen meine	Sprache		.	Few people speak my language.	3521536 Esperantostern 810614
+s	Lied	n	canção	song	@25	0ern		Das	Lied	war ein großer Erfolg	.	The song was a big hit.	2393930 Pfirsichbaeumchen 49278
+s	Gespräch	n	conversa	conversation, chat	@6	0en		Ich hatte ein nettes	Gespräch	mit ihr	.	I had a nice chat with her.	1928533 UrbanPioneer 261109
+s	Zeichen	n	sinal, caractere, símbolo	sign, token, mark	@4	0		Das ist ein	Zeichen	der Zeit	.	It's a sign of the times.	1702718 al_ex_an_der 1702713
+s	Angebot	n	proposta, oferta	offer, proposition, sale	@5	0en		Haben Sie über unser	Angebot	nachgedacht	?	Did you think about our offer?	4059319 Pfirsichbaeumchen 2891072
+s	Video	n	vídeo	video	@7	0s		Ich habe das	Video		.	I have the video.	675428 Pfirsichbaeumchen 255472
+s	Akte	f	dossiê	file	@2	0n		Was ist in der	Akte		?	What's in the file?	7481920 Yorwba 2647797
+*	de-a2-v-perceber-1	A2	v-perceber	Verbos: perceber
+v	wiedersehen		rever	to see again, to meet again	=sehe wieder|=siehst wieder|=sieht wieder|=sehen wieder|=seht wieder|=sehen wieder|=hat wiedergesehen|=sah wieder	@63		Ich freue mich so, dich	wiederzusehen		!	I'm so happy to see you again.	7856104 Pfirsichbaeumchen 2044729
+v	verstecken		esconder, ocultar	to hide, to conceal	1|2st|2t|0|2t|0|=hat versteckt|2te	@3		Hier drin können wir uns	verstecken		.	We can hide in here.	6078334 Pfirsichbaeumchen 4463167
+v	ansehen		olhar	to watch, to look at, to have a look at	=sehe an|=siehst an|=sieht an|=sehen an|=seht an|=sehen an|=hat angesehen|=sah an	@63		Ich habe es mir nicht	angesehen		.	I didn't look at it.	3851131 Pfirsichbaeumchen 2275880
+v	vermissen		sentir falta de, dar por falta de	to miss, to have something missing	1|2t|2t|0|2t|0|=hat vermisst|2te	@14		Ich wusste, du würdest mich	vermissen		.	I knew you'd miss me.	6643419 Felixjp 2375810
+v	verletzen		ferir, violar	to hurt, to injure, to hurt oneself	1|2t|2t|0|2t|0|=hat verletzt|2te	@14		Ich habe mich am Fuß	verletzt		.	I hurt my foot.	2301675 Pfirsichbaeumchen 2267018
+v	aussehen		parecer	to look, to seem, to look good	=sehe aus|=siehst aus|=sieht aus|=sehen aus|=seht aus|=sehen aus|=hat ausgesehen|=sah aus	@63		Bei dir hat es leicht	ausgesehen		.	You made it look easy.	4079748 Pfirsichbaeumchen 4076842
+v	merken		perceber, notar, memorizar	to notice, to sense, to realize	1|2st|2t|0|2t|0|=hat gemerkt|2te	@3		Ich	merkte,	dass ich beobachtet wurde	.	I noticed I was being observed.	1549103 Zaghawa 1395703
+v	schaden		prejudicar, fazer mal	to hurt, to be harmful, to damage	1|1st|1t|0|1t|0|=hat geschadet|1te	@8		Es	schadet	nichts, es zu versuchen	.	There's no harm in trying.	6218436 Pfirsichbaeumchen 6216605
+v	wirken		atuar, fazer efeito, parecer	to appear, to seem, to function	1|2st|2t|0|2t|0|=hat gewirkt|2te	@3		Er	wirkt	reich, ist es aber nicht	.	He is wealthy in appearance but not in reality.	783179 Hans_Adler 294727
+v	riechen		cheirar, feder	to smell, to sniff, to detect a smell	1|2st|2t|0|2t|0|=hat gerochen|=roch	1|2st|2t|0|=roch|=rochst|=rochen|=rocht|=röche|=röchest|=röchen|=röchet		Ich mag es, wie das	riecht		.	I like the way that smells.	3803489 Tickler 3795237
+v	leiden		sofrer	to suffer, to experience pain, to like	1|1st|1t|0|1t|0|=hat gelitten|=litt	1|1st|1t|0|=litt|=littest|=litten|=littet|=litte		Vielleicht kann er Sie gut	leiden		.	Maybe he likes you.	2463339 Zaghawa 2214334
+v	verpassen		perder	to miss, to provide	1|2t|2t|0|2t|0|=hat verpasst|2te	@14		Ich glaube, ich habe etwas	verpasst		.	I think I missed something.	4988540 brauchinet 4987284
+v	spüren		sentir	to sense, to detect	1|2st|2t|0|2t|0|=hat gespürt|2te	@3		Ich habe sofort	gespürt,	dass irgendetwas nicht stimmte	.	I sensed immediately that something was wrong.	2188337 Vortarulo 2053823
+v	beobachten		observar	to watch, to observe	1|1st|1t|0|1t|0|=hat beobachtet|1te	@8		Ich merkte, dass ich	beobachtet	wurde	.	I noticed I was being observed.	1549103 Zaghawa 1395703
+v	erleben		experimentar	to experience, to see, to live to see	1|2st|2t|0|2t|0|=hat erlebt|2te	@3		Wir haben drei Kriege	erlebt		.	We've seen three wars.	971051 Esperantostern 7815354
+v	erscheinen		aparecer, surgir, sair	to appear, to seem, to come out	1|2st|2t|0|2t|0|=ist erschienen|5ien	1|2st|2t|0|5ien|5ienst|5ienen|5ient|5iene|5ienest|5ienet		Ein Mann	erschien	an der Tür	.	A man appeared at the door.	5866978 raggione 73113
+v	schmecken		ser gostoso, agradar ao paladar, ter gosto	to taste good, to taste, to enjoy	1|2st|2t|0|2t|0|=hat geschmeckt|2te	@3		Es hat uns sehr gut	geschmeckt		.	We really enjoyed our meal.	7306751 Pfirsichbaeumchen 7306617
+v	klingeln		tocar	to ring	3le|1st|1t|0|1t|0|=hat geklingelt|1te	@16		Das Telefon hörte auf zu	klingeln		.	The phone stopped ringing.	1902316 Pfirsichbaeumchen 1898203
+v	gucken		olhar	to look, to watch	1|2st|2t|0|2t|0|=hat geguckt|2te	@3		He,	guckt	mal, was ich kann	!	Hey, look what I can do!	3059447 Pfirsichbaeumchen 3059362
+v	entdecken		descobrir	to discover, to spot	1|2st|2t|0|2t|0|=hat entdeckt|2te	@3		Wir	entdeckten,	dass alles gelogen war	.	We discovered that it was all a lie.	5583285 Pfirsichbaeumchen 2269062
+v	bemerken		notar, perceber, comentar	to notice, to perceive, to remark	1|2st|2t|0|2t|0|=hat bemerkt|2te	@3		Ich habe es gerade erst	bemerkt		.	I only just noticed it.	1956650 Pfirsichbaeumchen 1956060
+v	zuhören		escutar	to listen	=höre zu|=hörst zu|=hört zu|=hören zu|=hört zu|=hören zu|=hat zugehört|=hörte zu	@128		Ich möchte bloß, dass du	zuhörst		.	I just want you to listen.	2435888 brauchinet 2012444
+v	wachen		velar	to watch, to guard, to be awake	1|2st|2t|0|2t|0|=hat gewacht|2te	@3		Gott	wacht	immer über uns	.	God is always watching over us.	7233465 Pfirsichbaeumchen 7221609
+*	de-a2-atos-1	A2	atos	Atividades 1
+s	Wahl	f	eleição, escolha	election, choice, selection	@1	0en		Welche	Wahl	hatte ich denn	?	What choice did I have?	3610326 Jan_Schreiber 3434215
+s	Feuer	n	fogo, incêndio	fire, act of firing	@4	0n		Wie kam es zu dem	Feuer		?	What caused the fire?	1731440 Pfirsichbaeumchen 4496353
+s	Entscheidung	f	decisão	decision	@1	0en		Es hängt von Ihrer	Entscheidung	ab	.	It hangs on your decision.	2207937 Tamy 42811
+s	Kampf	m	combate	struggle, battle	0|0|0|0s|=Kämpfe	=Kämpfen		Sie haben den	Kampf	verloren	.	They lost the battle.	367405 Wolf 307021
+s	Mord	m	assassinato	murder	@5	0en			Mord	kann mit dem Tode bestraft werden	.	Homicide is punishable by death.	3082301 Pfirsichbaeumchen 1042314
+s	Versuch	m	tentativa, ensaio	attempt, experiment, test	@6	0en		Es war ja nur ein	Versuch		.	It was just an experiment.	4714037 Manfredo 4712996
+s	Rolle	f	papel, polia, roldana	role, part, roll	@2	0n		Du hast die	Rolle	bekommen	.	You got the part.	8098690 Pfirsichbaeumchen 3330977
+s	Bewegung	f	movimento	movement, motion, move	@1	0en		Der Zug setzte sich in	Bewegung		.	The train began to move.	2351855 Pfirsichbaeumchen 2259461
+s	Bescheid	m	aviso, informação, notificação	notification, information	@6	0en		Warum hast du mir nicht	Bescheid	gesagt	?	Why didn't you inform me?	1541147 Pfirsichbaeumchen 1541155
+s	Regierung	f	governo	government, administration, act of governing	@1	0en		Die	Regierung	hatte Millionen Dollar Schulden	.	The government owed millions of dollars.	1865191 Zaghawa 807395
+s	Schritt	m	passo, entreperna	step, footstep, walk	@5	0en		Es ist ein sehr wichtiger	Schritt		.	It's a very important step.	5691874 dasbeispielholz 5069440
+s	Blick	m	olhar	glance, look, view	@5	0en		Ich habe ihn auf den ersten	Blick	erkannt	.	I recognized him at first glance.	407454 MUIRIEL 256116
+s	Aufgabe	f	tarefa	duty, responsibility, assignment	@2	0n		Das ist	Aufgabe	der Polizei	.	That is the duty of the police.	2902038 al_ex_an_der 2942522
+s	Kontakt	m	contato	contact, junction	@5	0en		Danke, dass Sie mich Ihren	Kontakten	hinzugefügt haben	!	Thank you for adding me to your contacts.	3388235 Pfirsichbaeumchen 2218705
+s	Schuss	m	tiro	shot, ammunition, schuss	@45	@37		Mein Freund wurde durch	Schüsse	verletzt	.	My friend was shot.	1414791 PeterR 1334618
+s	Besuch	m	visita	visit, call, visitor	@5	0en		Unser	Besuch	ist an der Tür	.	Our visitors are at the door.	1401134 samueldora 456579
+s	Show	f	espetáculo	show, spectacle	@15	0s		Der Star der	Show	war Tom	.	The star of the show was Tom.	3284126 freddy1 3216134
+s	Dienst	m	serviço	service, work, duty	@5	0en		Ich stehe Ihnen zu	Diensten		.	I'm at your service.	2298974 Pfirsichbaeumchen 2267196
+s	Sex	m	sexo, transa	sex, sexuality, sex appeal	@9
+s	Verbrechen	n	crime, delito	crime, any criminal offence, felony	@4	0		Es ist kein	Verbrechen	zu tanzen	.	Dancing is not a crime.	1944064 Tamy 1943952
+s	Schwierigkeit	f	dificuldade, apuro	difficulty, problem, trouble	@1	0en		Hast du	Schwierigkeiten	mit dem Gesetz	?	Are you in trouble with the law?	2121609 Pfirsichbaeumchen 1994495
+s	Schlag	m	golpe	blow, hit, beat	@52	@26		Das war ein	Schlag	für uns	.	It was a blow to us.	2166522 Tamy 42548
+s	Lauf	m	corrida	run, race, course	0|0|0|0s|=Läufe	=Läufen		Wir folgten dem	Lauf	des Flusses	.	We followed the course of the river.	2289402 Pfirsichbaeumchen 2269076
+s	Hut	m	chapéu	hat, protection, supervision	0|0|0|0es|=Hüte	=Hüten		Ich ziehe meinen	Hut	vor dir	.	I take my hat off to you.	1117188 Vortarulo 17505
+*	de-a2-v-fala-1	A2	v-fala	Verbos: falar 1
+v	vorstellen		imaginar, apresentar	to introduce, to present, to introduce oneself	=stelle vor|=stellst vor|=stellt vor|=stellen vor|=stellt vor|=stellen vor|=hat vorgestellt|=stellte vor	@32		Sie hat mich ihrem Bruder	vorgestellt		.	She introduced me to her brother.	431485 MUIRIEL 314415
+v	schreien		gritar	to shout, to yell	1|2st|2t|0|2t|0|=hat geschrien|4ie	1|2st|2t|0|4ie|4iest|4ien|4iet|4iee|4ieest|4ieen|4ieet		Meine Mutter	schreit	mich immer an	.	My mother's always yelling at me.	6680877 Pfirsichbaeumchen 4297146
+v	melden		avisar, apresentar-se	to report, to inform, to come forward	1|1st|1t|0|1t|0|=hat gemeldet|1te	@8		Warum hast du das nicht	gemeldet		?	Why didn't you report it?	5499597 Pfirsichbaeumchen 2281845
+v	schwören		jurar	to swear, to take an oath, to swear by	1|2st|2t|0|2t|0|=hat geschworen|4or	@243		Ich musste	schwören,	nichts zu sagen	.	They made me swear not to say anything.	7725690 Pfirsichbaeumchen 3538223
+v	verraten		revelar, trair	to betray, to be disloyal to, to reveal	1|4ätst|4ät|0|1t|0|=hat verraten|4iet	@129		Anders gesagt, er hat uns	verraten		.	In other words, he betrayed us.	1428716 Manfredo 239664
+v	verzeihen		perdoar	to forgive, to pardon	1|2st|2t|0|2t|0|=hat verziehen|5ieh	1|2st|2t|0|5ieh|2test|5iehen|2tet|5iehe|5iehest|5iehet		Ich habe dir noch nicht	verziehen		.	I haven't forgiven you.	3405603 Pfirsichbaeumchen 3396802
+v	wetten		apostar	to bet, to guess	1|1st|1t|0|1t|0|=hat gewettet|1te	@8		Ich	wette,	du hast recht	.	I bet you're right.	5552343 raggione 2294115
+v	aufnehmen		gravar, acolher, receber	to record, to take, to take up	=nehme auf|=nimmst auf|=nimmt auf|=nehmen auf|=nehmt auf|=nehmen auf|=hat aufgenommen|=nahm auf	@47		Ich habe unser Gespräch	aufgenommen		.	I recorded our conversation.	7466836 Yorwba 2392555
+v	raten		aconselhar, adivinhar	to guess, to advise, to recommend	1|=rätst|=rät|0|1t|0|=hat geraten|=riet	1|=rätst|=rät|0|1t|=riet|=rietest|=rieten|=rietet|=riete		Sie	riet	ihm, nicht zu gehen	.	She advised him not to go.	7335240 Yorwba 886861
+v	warnen		advertir	to warn, to caution	1|2st|2t|0|2t|0|=hat gewarnt|2te	@3		Warum hast du mich nicht	gewarnt		?	Why didn't you warn me?	3536858 Pfirsichbaeumchen 2281862
+v	stöhnen		gemer	to moan, to groan	1|2st|2t|0|2t|0|=hat gestöhnt|2te	@3		Der Mann	stöhnte	vor Schmerzen	.	The man groaned in pain.	1936066 Tamy 45330
+v	behaupten		afirmar, afirmar-se, impor-se	to claim, to maintain, to stand one's ground	1|1st|1t|0|1t|0|=hat behauptet|1te	@8		Sie	behauptete,	dass ihr das Land gehöre	.	She claimed to be the owner of the land.	2232558 Pfirsichbaeumchen 311375
+v	unterhalten		conversar, entreter, divertir	to converse, to entertain, to maintain	=halte unter|=hältst unter|=hält unter|=halten unter|=haltet unter|=halten unter|=hat unterhalten|=hielt unter	@130		Sie genoss es, sich mit ihm zu	unterhalten		.	She enjoyed conversing with him.	1390712 Pfirsichbaeumchen 1390715
+v	streiten		discutir, brigar	to argue, to fight	1|1st|1t|0|1t|0|=hat gestritten|5itt	@93		Ich habe mit ihm darüber	gestritten		.	I argued with him about it.	1008470 jakov 260179
+v	richten		dirigir, apontar, arrumar	to direct, to point, to address	1|1st|1t|0|1t|0|=hat gerichtet|1te	@8		Alle Augen waren auf sie	gerichtet		.	Everyone's eyes were fixed upon her.	3174506 Pfirsichbaeumchen 32244
+v	wiederholen		repetir	to repeat, to recapitulate, to revise	=hole wieder|=holst wieder|=holt wieder|=holen wieder|=holt wieder|=holen wieder|=hat wiederholt|=holte wieder	@3		Ich habe dich	wiederholt	darum gebeten	.	I've asked you repeatedly to do that.	3406719 Pfirsichbaeumchen 3396567
+v	beten		orar, rezar	to pray	1|1st|1t|0|1t|0|=hat gebetet|1te	@8		Ich kann jetzt nicht	beten		.	I cannot pray now.	1709651 Pfirsichbaeumchen 1686821
+v	bekennen		declarar-se, assumir, confessar	to confess, to avow, to pledge oneself	1|2st|2t|0|2t|0|=hat bekannt|5annte	@113		Ich	bekenne	mich schuldig	.	I plead guilty.	452269 al_ex_an_der 452268
+v	unterschreiben		assinar, subscrever	to sign, to write under, to below something	=schreibe unter|=schreibst unter|=schreibt unter|=schreiben unter|=schreibt unter|=schreiben unter|=hat unterschrieben|=schrieb unter	@78		Ich habe den Vertrag bereits	unterschrieben		.	I've already signed the contract.	5313369 Pfirsichbaeumchen 3736362
+v	besprechen		discutir	to discuss	1|5ichst|5icht|0|2t|0|=hat besprochen|5ach	@79		Wir haben es nicht einmal	besprochen		.	We didn't even discuss it.	4881789 raggione 4881186
+*	de-a2-v-ter-1	A2	v-ter	Verbos: dar e ter
+v	zahlen		pagar	to pay, to pay out, to atone	1|2st|2t|0|2t|0|=hat gezahlt|2te	@3		Ich werde für dich	zahlen		.	I'll pay for you.	3557079 Trinkschokolade 2900743
+v	stehlen		roubar	to steal, to skulk, to move secretly	1|5iehlst|5iehlt|0|2t|0|=hat gestohlen|5ahl	@153		Ich kann nicht für dich	stehlen		.	I can't steal for you.	1973711 Pfirsichbaeumchen 1954923
+v	besorgen		arranjar, providenciar	to find and obtain, to procure with some effort, to get	1|2st|2t|0|2t|0|=hat besorgt|2te	@3		Wir müssen uns ein neues	besorgen		.	We have to get a new one.	6669706 raggione 3168096
+v	erhalten		receber, manter, conservar	to receive	1|5ältst|5ält|0|1t|0|=hat erhalten|5ielt	@130		Jeder von ihnen	erhielt	ein Geschenk	.	They each received a present.	628483 kolonjano 306002
+v	übernehmen		assumir	to take over, to assume, to accept	=nehme über|=nimmst über|=nimmt über|=nehmen über|=nehmt über|=nehmen über|=hat übernommen|=nahm über	@131		Niemand will Verantwortung	übernehmen		.	Nobody wants to take responsibility.	7428051 Pfirsichbaeumchen 6249379
+v	kennenlernen		conhecer	to get to know, to become acquainted with, to meet	1|2st|2t|0|2t|0|=hat kennengelernt|2te	1|2st|2t|0|2te|2test|2ten|2tet|6zulernen		Ich würde ihn sehr gerne	kennenlernen		.	I'd love to meet him.	2185386 Pfirsichbaeumchen 2182840
+v	bieten		oferecer, proporcionar	to offer, to present, to bid	1|1st|1t|0|1t|0|=hat geboten|=bot	1|1st|1t|0|=bot|=botest|=boten|=botet|=böte|=bötest|=böten|=bötet		Wie viel	bieten	sie	?	How much are they offering?	3730835 brauchinet 3730739
+v	aufgeben		desistir, despachar, enviar	to give up on, to abandon, to forsake	=gebe auf|=gibst auf|=gibt auf|=geben auf|=gebt auf|=geben auf|=hat aufgegeben|=gab auf	@38		Wir können nicht einfach so	aufgeben		.	We can't just give up.	1893981 Pfirsichbaeumchen 1893917
+v	gebären		dar à luz	to give birth to, to bear, to give birth	1|2st|2t|0|2t|0|=hat geboren|4ar	1|2st|2t|0|4ar|4arst|4aren|4art|1st|1t		Böse Menschen werden nicht böse	geboren		.	Bad people aren't born bad.	1821789 Manfredo 2574422
+v	besitzen		ter, possuir	to own, to possess, to have	1|2t|2t|0|2t|0|=hat besessen|5aß	1|2t|0|5aß|5aßt|5aßen|5äße|5äßest|5äßen|5äßet		Er verkaufte alles, was er	besaß		.	He sold all that he owned.	1525552 Manfredo 1525427
+v	abholen		pegar	to collect, to pick up, to engage with	=hole ab|=holst ab|=holt ab|=holen ab|=holt ab|=holen ab|=hat abgeholt|=holte ab	@114		Ich werde ihn um fünf	abholen		.	I'll pick him up at 5.	797830 Hans_Adler 252592
+v	klauen		roubar	to steal	1|2st|2t|0|2t|0|=hat geklaut|2te	@3		Was versichert mir, dass du es nicht	klaust		?	How do I know you won't steal it?	4878329 Pfirsichbaeumchen 3731830
+v	anbieten		oferecer, sugerir	to offer, to provide, to offer for sale	=biete an|=bietest an|=bietet an|=bieten an|=bietet an|=bieten an|=hat angeboten|=bot an	1|1st|1t|0|5ot|5otest|5oten|5otet|5öte|5ötest|5öten|5ötet|6zubieten		Wir können Ihnen kein Geld	anbieten		.	We can't offer you any money.	1966191 Pfirsichbaeumchen 1954660
+v	aufregen		irritar, emocionar	to get upset, to excite, to upset	=rege auf|=regst auf|=regt auf|=regen auf|=regt auf|=regen auf|=hat aufgeregt|=regte auf	@244		Es bringt nichts, sich darüber	aufzuregen		.	There's no point in getting upset over this.	7954953 Pfirsichbaeumchen 7954022
+v	verschwenden		desperdiçar	to waste, to squander	1|1st|1t|0|1t|0|=hat verschwendet|1te	@8		Ich will mein Geld nicht	verschwenden		.	I don't want to waste my money.	5787326 dasbeispielholz 5643724
+v	abgeben		entregar, ceder, dar	to give up, to relinquish, to hand in	=gebe ab|=gibst ab|=gibt ab|=geben ab|=gebt ab|=geben ab|=hat abgegeben|=gab ab	@38		Wann muss ich den Bericht	abgeben		?	When must I turn in the report?	2728097 Pfirsichbaeumchen 29498
+v	übergeben		entregar, vomitar	to hand over, to vomit, to throw up	=gebe über|=gibst über|=gibt über|=geben über|=gebt über|=geben über|=hat übergeben|=gab über	@132		Ich glaube, ich muss mich	übergeben		.	I think I may vomit.	839009 samueldora 2996640
+*	de-a2-corpo-1	A2	corpo	Corpo e saúde
+s	Arm	m	braço	arm, sleeve, machine	@5	0en		Ich habe mir den	Arm	gebrochen	.	I fractured my arm.	731776 Pfirsichbaeumchen 326604
+s	Körper	m	corpo	body, solid	@4	0n		Ihr tat der ganze	Körper	weh	.	Her whole body hurt.	7000068 Pfirsichbaeumchen 1293132
+s	Haar	n	cabelo, pelo	hair	@5	0en		Meine	Haare	sind zu lang geworden	.	My hair has grown too long.	7571158 driini 321534
+s	Fuß	m	pé	foot, footing	0|0|0|0es|=Füße	=Füßen		Ich habe mich am	Fuß	verletzt	.	I hurt my foot.	2301675 Pfirsichbaeumchen 2267018
+s	Leiche	f	cadáver	dead body, corpse	@2	0n		Ein Bär berührt keine	Leiche		.	A bear will not touch a dead body.	761206 Esperantostern 18078
+s	Finger	m	dedo	finger	@4	0n		Ich habe mir den	Finger	gebrochen	.	I broke my finger.	8230358 Luiaard 6767527
+s	Ohr	n	ouvido, orelha	ear	@17	0en		Das ist Musik in meinen	Ohren		.	That's music to my ears.	1231167 Esperantostern 4968241
+s	Droge	f	droga	drug	@2	0n		Ich habe noch nie	Drogen	genommen	.	I've never taken drugs.	5183169 Manfredo 5183157
+s	Nase	f	nariz	nose, snout, dummy	@2	0n		Du blutest an der	Nase		.	Your nose is bleeding.	362231 Wolf 68973
+s	Haut	f	pele	skin, hide of a person, creature	0|0|0|0|=Häute	=Häuten		Du hast schöne	Haut		.	You have nice skin.	754752 Pfirsichbaeumchen 754751
+s	Zahn	m	dente	tooth, fang, tusk	0|0|0|0s|=Zähne	=Zähnen		Auge um Auge,	Zahn	um Zahn	.	An eye for an eye, a tooth for a tooth.	6155 MUIRIEL 6136
+s	Gehirn	n	cérebro	brain	@5	0en		Ich verstehe nicht, wie das menschliche	Gehirn	funktioniert	.	I don't understand how the human brain works.	3109797 raggione 3109521
+s	Knie	n	joelho	knee	@4	0n		Mir tut das	Knie	weh	.	My knee hurts.	3256914 Pfirsichbaeumchen 2751027
+s	Zigarette	f	cigarro	cigarette	@2	0n		Wo habt ihr meine	Zigaretten	versteckt	?	Where did you hide my cigarettes?	2744515 raggione 3738458
+s	Brust	f	peito	chest, breast, side of the chest	0|0|0|0|3üste	3üsten		Meine	Brust	tut weh	.	My chest hurts.	8243119 MisterTrouser 5774441
+s	Schulter	f	ombro	shoulder	@2	0n		Ich habe mir meine	Schulter	verletzt	.	I hurt my shoulder.	4847120 freddy1 4846748
+*	de-a2-v-mente-1	A2	v-mente	Verbos: pensar
+v	erkennen		reconhecer, perceber	to recognize, to perceive, to realize	1|2st|2t|0|2t|0|=hat erkannt|5annte	@113		Ich	erkannte,	dass ich Hilfe brauchte	.	I realized I needed help.	2392660 brauchinet 2389935
+v	erfahren		ficar sabendo, experimentar	to find out, to learn, to experience	1|5ährst|5ährt|0|2t|0|=hat erfahren|5uhr	@154		Ich habe es von ihm	erfahren		.	I learned it from him.	2744815 raggione 715756
+v	nachdenken		refletir	to think, to reflect	=denke nach|=denkst nach|=denkt nach|=denken nach|=denkt nach|=denken nach|=hat nachgedacht|=dachte nach	@188		Ich sagte, ich würde darüber	nachdenken		.	I said I'd think about it.	6643963 Felixjp 2405861
+v	erwischen		agarrar	to catch, to board	1|2st|2t|0|2t|0|=hat erwischt|2te	@3		Hast du den Zug	erwischt		?	Did you catch the train?	4704204 germantranslator 4704197
+v	wählen		escolher, selecionar, votar	to choose, to select, to vote	1|2st|2t|0|2t|0|=hat gewählt|2te	@3		Vergessen Sie nicht zu	wählen		!	Don't forget to vote.	7912463 Pfirsichbaeumchen 2270379
+v	irren		errar	to err, to be wrong, to wander	1|2st|2t|0|2t|0|=hat geirrt|2te	@3			Irren	ist menschlich, Vergeben göttlich	.	To err is human, to forgive divine.	576391 samueldora 20868
+v	überlegen		refletir, pensar	to think about, to think over, to lay something over something	=lege über|=legst über|=legt über|=legen über|=legt über|=legen über|=hat überlegt|=legte über	@3		Ich	überlege	es mir noch mal	.	I'll think it over.	396159 xtofu80 241025
+v	annehmen		aceitar, supor, presumir	to assume, to suppose, to accept	=nehme an|=nimmst an|=nimmt an|=nehmen an|=nehmt an|=nehmen an|=hat angenommen|=nahm an	@47		Das kann ich wirklich nicht	annehmen		.	I really can't accept this.	2682472 raggione 2390788
+v	lösen		resolver, dissolver	to solve, to resolve, to loose	1|2t|2t|0|2t|0|=hat gelöst|2te	@14		Wie hast du das Problem	gelöst		?	How did you solve the problem?	913430 Esperantostern 69830
+v	überprüfen		revisar, comprovar	to check, to verify	=prüfe über|=prüfst über|=prüft über|=prüfen über|=prüft über|=prüfen über|=hat überprüft|=prüfte über	@3		Ich bin gerade etwas	überprüfen	gegangen	.	I just went to check something.	7478470 Yorwba 2590886
+v	überraschen		surpreender	to surprise	1|2st|2t|0|2t|0|=hat überrascht|2te	@3		Ich bin von mir selbst	überrascht		.	I'm surprised at myself.	6401879 Pfirsichbaeumchen 3822145
+v	planen		planejar	to plan	1|2st|2t|0|2t|0|=hat geplant|2te	@3		Was haben Sie für heute	geplant		?	What's your plan for the day?	4681527 Manfredo 4016494
+v	bestätigen		confirmar, certificar, atestar	to confirm, to corroborate	1|2st|2t|0|2t|0|=hat bestätigt|2te	@3		Der Bericht muss noch	bestätigt	werden	.	The report has yet to be confirmed.	2628295 Tamy 57162
+v	untersuchen		examinar	to examine, to investigate	=suche unter|=suchst unter|=sucht unter|=suchen unter|=sucht unter|=suchen unter|=hat untersucht|=suchte unter	@3		Der Arzt	untersuchte	das Baby	.	The doctor examined the baby.	758122 Pfirsichbaeumchen 680867
+v	akzeptieren		aceitar, admitir	to accept, to approve	1|2st|2t|0|2t|0|=hat akzeptiert|2te	@3		Warum wirst du es nicht	akzeptieren		?	Why won't you accept it?	5773743 dasbeispielholz 2282012
+v	betrachten		considerar	to look at, to consider, to regard	1|1st|1t|0|1t|0|=hat betrachtet|1te	@8		Du musst das Problem als Ganzes	betrachten		.	You must consider this problem as a whole.	365034 Wolf 70310
+v	kapieren		entender, sacar	to understand intellectually, to get	1|2st|2t|0|2t|0|=hat kapiert|2te	@3		Warum	kapierst	du das nicht	?	Why don't you understand?	7196241 Luiaard 1233613
+v	reagieren		reagir	to react, to respond	1|2st|2t|0|2t|0|=hat reagiert|2te	@3		Ich hätte nicht so	reagieren	dürfen	.	I shouldn't have reacted that way.	6790158 Pfirsichbaeumchen 6253234
+v	begreifen		compreender	to understand intellectually, to grasp fully, to comprehend	1|2st|2t|0|2t|0|=hat begriffen|5iff	@115		Ich	begreife	nicht, wie das funktioniert	.	I don't understand how this works.	2535033 raggione 503528
+v	vermuten		supor, presumir	to assume, to suppose, to suppose someone to be	1|1st|1t|0|1t|0|=hat vermutet|1te	@8		Ich	vermute,	er wird zu spät sein	.	I suppose he will be late.	1537640 nemoli 301513
+v	rechnen		calcular, contar	to count, to reckon, to count on	1|1st|1t|0|1t|0|=hat gerechnet|1te	@8		Ich	rechne	damit, dass er kommt	.	I expect him to come.	1315716 al_ex_an_der 282984
+v	versichern		assegurar, garantir, segurar	to insure	1e|1st|1t|0|1t|0|=hat versichert|1te	@11		Das Haus ist gegen Feuer	versichert		.	The house is insured against fire.	2869415 Dani6187 49377
+v	anschauen		olhar, assistir a, examinar	to look at, to behold	=schaue an|=schaust an|=schaut an|=schauen an|=schaut an|=schauen an|=hat angeschaut|=schaute an	@155		Ich sah, wie er mich	anschaute		.	I saw him looking at me.	5826508 dasbeispielholz 283746
+*	de-a2-grupos-1	A2	grupos	Grupos e instituições
+s	Team	n	equipe	team, staff, personnel	@7	0s		Unser	Team	führt mit zwei Punkten	.	Our team is two points ahead.	406574 xtofu80 23466
+s	Firma	f	empresa, firma	A company, business, A firm	@33	1en		Wer ist der Chef dieser	Firma		?	Who's the boss of this company?	3351783 Esperantostern 7856241
+s	Gesetz	n	lei	law, legal act, law of nature	@6	0en		Es ist nicht gegen das	Gesetz		.	It's not against the law.	6611448 Felixjp 4014825
+s	Gesellschaft	f	sociedade, companhia	society, public, company	@1	0en		Willst du etwas	Gesellschaft	haben	?	Do you want some company?	2636907 Pfirsichbaeumchen 2012089
+s	Gericht	n	tribunal, prato	court, dish, judgement	@5	0en		Sie brachte den Fall vor	Gericht		.	She took the case into court.	1864883 Zaghawa 311104
+s	Staat	m	estado	country, state, government	@17	0en		Ich bin niemals in den	Staaten	gewesen	.	I have never been to the States.	691682 samueldora 253009
+s	Volk	n	povo	people, nation, population	0|0|0|0s|=Völker	=Völkern		Das	Volk	lehnte sich gegen den König auf	.	The people rebelled against the king.	365521 Wolf 270393
+s	Armee	f	exército	army, military, e.g. France	@2	0n		Warst du in der	Armee		?	Were you in the army?	3022103 Esperantostern 2646768
+s	Rat	m	conselho, câmara	council, advice, counsel	0|0|0|0es|=Räte	=Räten		Ich bat meinen Freund um	Rat		.	I asked my friend for advice.	6028458 Pfirsichbaeumchen 2980115
+s	Dorf	n	aldeia	village, backwater	0|0|0|0s|=Dörfer	=Dörfern		In das	Dorf	fährt kein Bus	.	There is no bus service to the village.	1059098 Esperantostern 45554
+s	Bord	n	bordo	board, shelf, embankment	@5	0en		Es waren zwei Frauen an	Bord		.	There were two women on board.	1405546 Manfredo 72830
+s	Reihe	f	fileira, fila, série	row, rank, succession	@2	0n		Sie standen in einer	Reihe		.	They were standing in a row.	1500356 Esperantostern 306171
+s	Club	m	clube	club	@7	0s		Um wie viel Uhr öffnet der	Club		?	What time does the club open?	1399724 al_ex_an_der 281939
+s	Einsatz	m	uso, utilização, missão	mission, campaign, use	@29	@30		Dieser	Einsatz	bringt sehr hohe Risiken mit sich	.	This mission entails huge risks.	1843493 Tamy 463344
+s	Flug	m	voo	flight, airfare	@66	@28		Mein	Flug	ist um 14.30 Uhr angekommen	.	My flight arrived at 2:30 p.m.	4007100 Zaghawa 2643015
+s	Haufen	m	pilha, monte	heap, hive, crowd	@4	0		Ein	Haufen	lästiger Insekten flog herum	.	There were a lot of annoying insects flying around.	1929703 Manfredo 1929696
+s	College	n	faculdade	college	@7	0s		Tom konnte nicht das	College	besuchen	.	Tom couldn't go to college.	7592138 wolfgangth 5620225
+*	de-a2-natureza-1	A2	natureza	Mundo natural
+s	Licht	n	luz	light, candle	@35	0ern		Auf einmal ging das	Licht	aus	.	Suddenly, the light went out.	6837692 raggione 280658
+s	Erde	f	terra	earth, soil, ground	@2	0n		Das ist das Beste auf	Erden		.	This is the best thing on earth.	2116096 Pfirsichbaeumchen 1345559
+s	Reis	m	arroz	rice, shoot, little twig	@6	0en		Der Preis für	Reis	ist gefallen	.	The price of rice has come down.	370466 Wolf 320200
+s	Planet	m	planeta	planet	@13	0en		Können wir den	Planeten	retten	?	Can we save the planet?	7369666 Yorwba 1808129
+s	Stein	m	pedra	stone, rock, concrete	@5	0en		Ich sammle gerne	Steine	am Strand	.	I love collecting stones at the beach.	747916 Zaghawa 682079
+s	Insel	f	ilha	island, isle	@2	0n		Nur wenige Menschen leben auf der	Insel		.	Few people live on the island.	1838637 Tamy 44750
+s	Loch	n	buraco, furo	hole, perforation, hole in the ground	0|0|0|0s|=Löcher	=Löchern		Ich bin in ein	Loch	gefallen	.	I fell into a hole.	3117931 Pfirsichbaeumchen 2335890
+s	Stern	m	estrela, astro	star, actual celestial body, mullet	@5	0en		Wir haben unter den	Sternen	geschlafen	.	We slept under the stars.	2819487 Pfirsichbaeumchen 2819470
+s	Energie	f	energia	energy	@2	0n		Er ist immer noch voller	Energie		.	He is still full of energy.	341412 MUIRIEL 292849
+s	Ergebnis	n	resultado	result, outcome, score	@23	0sen		Ich bin mit dem	Ergebnis	zufrieden	.	I'm pleased with the result.	769156 Manfredo 5850935
+s	Druck	m	pressão, impressão	pressure, print, printing	@156	@100		Wir wollen dich nicht unter	Druck	setzen	.	We don't want to pressure you.	2491039 raggione 2014033
+s	Mond	m	lua	moon, month, especially a lunar month	@6	0en		In dieser Nacht schien der	Mond		.	There was a moon that night.	1895432 Tamy 44408
+s	Rauch	m	fumaça	smoke, fume	@5	0en		Mein Traum ging in	Rauch	auf	.	My dream went up in smoke.	406909 MUIRIEL 252051
+*	de-a2-v-ser-1	A2	v-ser	Verbos: ser e estar
+v	interessieren		interessar-se, interessar	to be interested in, to interest	1|2st|2t|0|2t|0|=hat interessiert|2te	@3		Sie schien nicht	interessiert	zu sein	.	She didn't seem interested.	368566 MUIRIEL 313074
+v	fehlen		faltar	to be absent, to be missing, to be missed	1|2st|2t|0|2t|0|=hat gefehlt|2te	@3		Du wirst mir so sehr	fehlen		.	I'll miss you so much.	2677475 raggione 63377
+v	behalten		manter, ficar com	to keep, to retain, to remember	1|5ältst|5ält|0|1t|0|=hat behalten|5ielt	@130		Ich kann Namen nicht gut	behalten		.	I'm not good with names.	7819438 driini 2545954
+v	bestehen		existir, passar	to consist, to succeed, to pass	1|2st|2t|0|2t|0|=hat bestanden|4and	@127		Es	bestehen	wenig Chancen auf Erfolg	.	There is little chance of success.	894854 Pfirsichbaeumchen 1578299
+v	beweisen		provar	to prove, to display, to show	1|2t|2t|0|2t|0|=hat bewiesen|5ies	@133		Ich glaube, ich kann es	beweisen		.	I think I can prove it.	1932957 Pfirsichbaeumchen 1932048
+v	zählen		contar, valer, pertencer	to count, to have, to comprise	1|2st|2t|0|2t|0|=hat gezählt|2te	@3		Mein Sohn kann noch nicht	zählen		.	My son can't count yet.	963623 Sudajaengi 274428
+v	überleben		sobreviver	to survive, to outlive, to be outdated	=lebe über|=lebst über|=lebt über|=leben über|=lebt über|=leben über|=hat überlebt|=lebte über	@3		Ich denke, dass du	überleben	wirst	.	I think you're going to survive.	1848779 Pfirsichbaeumchen 1839510
+v	gelten		valer	to be valid, to count, to be effective	1|=giltst|=gilt|0|1t|0|=hat gegolten|=galt	1|=giltst|=gilt|0|1t|=galt|=galtest|=galten|=galtet|=gälte|=gältest|=gälten|=gältet		Das	gilt	auch für ihn	.	That applies to him too.	345012 lilygilder 42177
+v	befinden		encontrar-se, estar, considerar	to occupy a place, to be located, to find	1|1st|1t|0|1t|0|=hat befunden|5and	@90		Glaubst du, dass er für schuldig	befunden	wird	?	Do you think they'll find him guilty?	2331504 Pfirsichbaeumchen 2265789
+v	überzeugen		convencer	to convince, to be convincing, to be impressive	=zeuge über|=zeugst über|=zeugt über|=zeugen über|=zeugt über|=zeugen über|=hat überzeugt|=zeugte über	@3		Viel Glück dabei, ihn zu	überzeugen		!	Good luck convincing him.	1743597 Pfirsichbaeumchen 1740679
+v	enden		terminar, acabar	to end	1|1st|1t|0|1t|0|=hat geendet|1te	@8		Es muss nicht so	enden		.	It doesn't have to end like that.	5245269 christian42 4012926
+v	beschäftigen		empregar, ocupar, ocupar-se	to keep oneself busy, to keep oneself occupied, to concern oneself	1|2st|2t|0|2t|0|=hat beschäftigt|2te	@3		Ich muss mich irgendwie	beschäftigen,	sonst drehe ich noch durch	.	I need to keep myself busy or else I'll end up going crazy.	7972271 Pfirsichbaeumchen 7972265
+v	ergeben		resultar em, dar como resultado, render-se	to arise, to result, to yield	1|4ibst|4ibt|0|2t|0|=hat ergeben|4ab	@132		Es	ergibt	nicht viel Sinn, oder	?	It doesn't make much sense, does it?	5390372 Yakuwari 5389660
+v	aufpassen		prestar atenção, seguir, cuidar	to watch out, to be alert, to be attentive	=passe auf|=passt auf|=passt auf|=passen auf|=passt auf|=passen auf|=hat aufgepasst|=passte auf	@245		Ich kann selbst auf mich	aufpassen		.	I can look after myself.	2400384 Zaghawa 2301263
+v	schulden		dever	to owe, to be due to	1|1st|1t|0|1t|0|=hat geschuldet|1te	@8		Wie viel Geld	schulde	ich dir	?	How much money do I owe you?	4697435 raggione 1103243
+v	begleiten		acompanhar	to accompany, to conduct, to escort	1|1st|1t|0|1t|0|=hat begleitet|1te	@8		Ich	begleitete	ihn auf der Reise	.	I accompanied him on the trip.	632439 Pfirsichbaeumchen 260177
+v	dienen		servir	to serve, to be a servant, to assist	1|2st|2t|0|2t|0|=hat gedient|2te	@3		Niemand kann zwei Herren	dienen		.	No man can serve two masters.	801835 Manfredo 270116
+v	existieren		existir	to exist	1|2st|2t|0|2t|0|=hat existiert|2te	@3		Ich denke, dass Liebe nicht	existiert		.	I think love doesn't exist.	2392702 Vortarulo 1977843
+v	angehen		enfrentar, abordar, concernir	to concern, to regard, to tackle	=gehe an|=gehst an|=geht an|=gehen an|=geht an|=gehen an|=ist angegangen|=ging an	@34		Was mich	angeht,	so habe ich nichts dagegen	.	As far as I am concerned, I have no objection.	2927100 Pfirsichbaeumchen 250082
+v	betreffen		afetar	to concern, to have to do with, to encounter	1|5iffst|5ifft|0|2t|0|=hat betroffen|5af	@186		Soweit es mich	betrifft,	läuft es gut	.	As far as I'm concerned, things are going well.	6611655 Felixjp 250066
+v	berühren		tocar, comover, emocionar	to touch, to be tangent to, to border on	1|2st|2t|0|2t|0|=hat berührt|2te	@3		Er	berührte	mich an der Schulter	.	He touched my shoulder.	1923365 Pfirsichbaeumchen 1923245
+v	ertragen		suportar	to bear, to stand	1|4ägst|4ägt|0|2t|0|=hat ertragen|4ug	@82		Ich kann den Schmerz nicht	ertragen		.	I can't stand this pain.	372869 xtofu80 278311
+v	anhalten		deter, parar	to stop, to continue, to last	=halte an|=hältst an|=hält an|=halten an|=haltet an|=halten an|=hat angehalten|=hielt an	@55		Wie lange wird der Sturm	anhalten		?	How long will the storm last?	473611 Ullalia 325298
+v	weitermachen		continuar	to go on, to keep going	=mache weiter|=machst weiter|=macht weiter|=machen weiter|=macht weiter|=machen weiter|=hat weitergemacht|=machte weiter	@64		Ich kann nicht so	weitermachen		.	I can't keep this up.	4206045 raggione 1952037
+v	erschrecken		assustar, assustar-se, levar um susto	to be frightened, to be startled, to frighten	1|5ickst|5ickt|0|2t|0|=ist erschreckt|2te	@246		Du hast mich zu Tode	erschreckt		.	You scared me to death.	3357429 freddy1 3356429
+v	benötigen		precisar de, necessitar	to need, to require	1|2st|2t|0|2t|0|=hat benötigt|2te	@3		Ich	benötige	ein bisschen blaue Farbe	.	I need some blue paint.	6185308 Anth0rx 6177853
+v	bewahren		conservar, manter, proteger	to keep, to preserve	1|2st|2t|0|2t|0|=hat bewahrt|2te	@3		Ich kann ein Geheimnis	bewahren		.	I can keep a secret.	2179642 Pfirsichbaeumchen 2130898
+v	schämen		ter vergonha, envergonhar-se	to be ashamed, to embarrassed	1|2st|2t|0|2t|0|=hat geschämt|2te	@3		Tom	schämt	sich dessen, was er tat	.	Tom is embarrassed by what he did.	1941030 Pfirsichbaeumchen 1025049
+*	de-a2-v-criar-1	A2	v-criar	Verbos: criar
+v	bauen		construir	to build, to construct, to rely	1|2st|2t|0|2t|0|=hat gebaut|2te	@3		Es wird ein neuer Platz	gebaut		.	They're building a new square.	947238 Pfirsichbaeumchen 756720
+v	zerstören		destruir	to destroy, to demolish, to dispel	1|2st|2t|0|2t|0|=hat zerstört|2te	@3		Das Feuer	zerstörte	das hohe Gebäude	.	The fire destroyed the tall building.	782141 Hans_Adler 49232
+v	leisten		permitir-se, dar-se ao luxo de, realizar	to perform, to accomplish, to provide	1|1st|1t|0|1t|0|=hat geleistet|1te	@8		Ich kann es mir nicht	leisten		.	I can't afford it.	1836259 Pfirsichbaeumchen 1832199
+v	träumen		sonhar	to dream	1|2st|2t|0|2t|0|=hat geträumt|2te	@3		Mir war, als ob ich	träumte		.	I thought I was dreaming.	2121658 Pfirsichbaeumchen 1961297
+v	entwickeln		desenvolver, desenvolver-se	to develop, to gain, to shape up	3le|1st|1t|0|1t|0|=hat entwickelt|1te	@16		Politisches Bewusstsein zu	entwickeln,	braucht Zeit	.	Developing political awareness takes time.	139163 MUIRIEL 271373
+v	unternehmen		empreender, fazer	to undertake	=nehme unter|=nimmst unter|=nimmt unter|=nehmen unter|=nehmt unter|=nehmen unter|=hat unternommen|=nahm unter	@131		Wir versuchten, etwas dagegen zu	unternehmen		.	We tried to do something about it.	1894361 Pfirsichbaeumchen 1893709
+v	erfüllen		cumprir, realizar, preencher	to fulfill, to fulfil, to fill	1|2st|2t|0|2t|0|=hat erfüllt|2te	@3		Mein Herz war von Freude	erfüllt		.	My heart was filled with joy.	4947636 Ikedatbike 4945663
+v	vernichten		aniquilar	to destroy, to ruin, to annihilate	1|1st|1t|0|1t|0|=hat vernichtet|1te	@8		Schade, dass du alles	vernichtet	hast	.	It's a pity you destroyed everything.	3799926 raggione 3723882
+v	verursachen		causar	to cause, to induce	1|2st|2t|0|2t|0|=hat verursacht|2te	@3		Ich habe den Unfall nicht	verursacht		.	I didn't cause the accident.	3754414 freddy1 2314887
+v	erfinden		inventar	to invent, to fabricate, to make up	1|1st|1t|0|1t|0|=hat erfunden|5and	@90		Ich frage mich, wer es	erfunden	hat	.	I wonder who invented it.	912403 Sudajaengi 276247
+*	de-a2-acontecimentos-1	A2	acontecimentos	Acontecimentos
+s	Anfang	m	início, começo	start, beginning	@39	@19		Lasst uns von	Anfang	an beginnen	.	Let's start at the beginning.	753599 Esperantostern 703347
+s	Unfall	m	acidente	accident	@94	@24		Er wurde bei dem	Unfall	verletzt	.	He was hurt in the accident.	344480 MUIRIEL 298318
+s	Hochzeit	f	casamento	wedding, marriage, heyday	@1	0en		Ich war zu ihrer	Hochzeit	eingeladen	.	I was invited to their wedding.	343656 MUIRIEL 305181
+s	Wunder	n	milagre	miracle, wonder	@4	0n		Kein	Wunder,	dass er verhaftet wurde	.	No wonder he was arrested.	446916 al_ex_an_der 283986
+s	Erfolg	m	sucesso, êxito	success	@6	0en		Der Film war ein großer	Erfolg		.	The film was a great success.	671483 Manfredo 49528
+s	Folge	f	consequência, episódio	episode, consequence, sequence	@2	0n		Es hat kaum	Folgen	für mich	.	It is of little consequence to me.	2145608 Tamy 42385
+s	Schicksal	n	destino	destiny, fate, someone's destiny	@6	0en		Ihr	Schicksal	war, jung zu sterben	.	It was her fate to die young.	349959 MUIRIEL 273995
+s	Pause	f	pausa	break, pause, tracing	@2	0n		Lasst uns zehn Minuten	Pause	machen	!	Let's take a 10-minute break.	3349041 Pfirsichbaeumchen 61583
+s	Feier	f	festa, celebração	celebration, party, ceremony	@2	0n		Ich wusste nichts von der	Feier		.	I didn't know about the party.	7530615 Luiaard 6261356
+s	Sieg	m	vitória	victory	@5	0en		Es ist ein leichter	Sieg		.	It's an easy victory.	7277076 Yorwba 435761
+s	Geräusch	n	som, barulho	noise, sound	@6	0en		Was ist das für ein	Geräusch		?	What's that sound?	767563 dima555 502823
+*	de-a2-v-mover-1	A2	v-mover	Verbos: mover-se
+v	erreichen		alcançar	to reach, to get to	1|2st|2t|0|2t|0|=hat erreicht|2te	@3		Endlich haben wir unser Ziel	erreicht		.	At last, we reached our destination.	342035 lilygilder 39901
+v	sorgen		cuidar, providenciar, preocupar	to bring about, to ensure, to take care of	1|2st|2t|0|2t|0|=hat gesorgt|2te	@3		Er kann nicht für sich selbst	sorgen		.	He can't take care of himself.	1902175 Esperantostern 1471380
+v	treten		pisar, chutar	to step, to tread, to kick	1|4ittst|4itt|0|1t|0|=ist getreten|4at	@189		Passen Sie auf, wohin Sie	treten		!	Watch your step.	1314695 Pfirsichbaeumchen 274491
+v	drehen		girar, rodar, virar-se	to turn, to roll, to twist	1|2st|2t|0|2t|0|=hat gedreht|2te	@3		Sie	drehte	sich um und lächelte	.	She turned around and smiled.	8059317 Pfirsichbaeumchen 315127
+v	bewegen		movimentar, mexer, mover-se	to move, to stir, to exercise	1|2st|2t|0|2t|0|=hat bewegt|4og	@157		Ich kann mein Bein nicht	bewegen		.	I can't move my leg.	3831935 futuro 3831749
+v	steigen		subir, escalar	to ascend, to climb, to rise	1|2st|2t|0|2t|0|=ist gestiegen|5ieg	@158		Das Flugzeug	stieg	auf 4.000 Fuß	.	The plane climbed to 4,000 feet.	1498673 Zaghawa 318071
+v	verbringen		passar	to spend, to pass, to move	1|2st|2t|0|2t|0|=hat verbracht|5achte	@98		Wir haben da immer Stunden	verbracht		.	We used to spend hours there.	4109178 Pfirsichbaeumchen 4104446
+v	aufhalten		deter, impedir	to halt, to stop, to stay	=halte auf|=hältst auf|=hält auf|=halten auf|=haltet auf|=halten auf|=hat aufgehalten|=hielt auf	@55		Ich werde nicht versuchen dich	aufzuhalten		.	I won't try and stop you.	8220721 MisterTrouser 8216377
+v	verfolgen		seguir, perseguir	to pursue, to follow, to chase	1|2st|2t|0|2t|0|=hat verfolgt|2te	@3		Es	verfolgt	uns ein Hund	.	A dog is following us.	4695942 tarsier 5222028
+v	zurückkommen		voltar	to return	=komme zurück|=kommst zurück|=kommt zurück|=kommen zurück|=kommt zurück|=kommen zurück|=ist zurückgekommen|=kam zurück	@27		Bleiben Sie hier, bis ich	zurückkomme		!	Wait here till I return.	1844760 Tamy 247110
+v	herkommen		vir, vir cá	to come over, to come here, to come from	=komme her|=kommst her|=kommt her|=kommen her|=kommt her|=kommen her|=ist hergekommen|=kam her	@27		Könntest du	herkommen	und mir helfen	?	Can you come over here and help me?	3298466 Pfirsichbaeumchen 2986078
+v	springen		saltar, pular	to spring, to leap, to dive	1|2st|2t|0|2t|0|=ist gesprungen|5ang	@62		Ich werde dich nicht	springen	lassen	.	I won't let you jump.	3557108 Pfirsichbaeumchen 2276467
+v	ankommen		chegar	to arrive, to depend, to be important	=komme an|=kommst an|=kommt an|=kommen an|=kommt an|=kommen an|=ist angekommen|=kam an	@27		Ich bin gerade erst hier	angekommen		.	I arrived here just now.	6728988 Pfirsichbaeumchen 39834
+v	jagen		caçar, perseguir, correr atrás	to chase, to chase after, to hunt	1|2st|2t|0|2t|0|=hat gejagt|2te	@3		Es ist jetzt verboten zu	jagen		.	Hunting is forbidden now.	2369649 Pfirsichbaeumchen 2258695
+v	rennen		correr	to run, to race	1|2st|2t|0|2t|0|=ist gerannt|=rannte	1|2st|2t|0|=rannte|=ranntest|=rannten|=ranntet		Ein Pferd kann sehr schnell	rennen		.	A horse can run very fast.	352787 MUIRIEL 282380
+v	ausgehen		sair, acabar, esgotar-se	to go out, to run out	=gehe aus|=gehst aus|=geht aus|=gehen aus|=geht aus|=gehen aus|=ist ausgegangen|=ging aus	@34		Mir ist das Geld	ausgegangen		.	I've run out of money.	1358840 Pfirsichbaeumchen 433612
+v	mitbringen		trazer	to bring, to accompany, to continue to have	=bringe mit|=bringst mit|=bringt mit|=bringen mit|=bringt mit|=bringen mit|=hat mitgebracht|=brachte mit	@51		Du darfst	mitbringen,	wen du willst	.	You may bring whoever you like.	1833402 Pfirsichbaeumchen 1454587
+v	hinterlassen		deixar	to leave, to leave behind, to bequeath	1|5ässt|5ässt|0|2t|0|=hat hinterlassen|5ieß	@111		Kann ich meine Telefonnummer	hinterlassen		?	May I leave my phone number?	638854 al_ex_an_der 456361
+v	gelingen		conseguir	to turn out well, to work out	1|2st|2t|0|2t|0|=ist gelungen|5ang	@62		Es	gelang	ihm nicht, Arbeit zu finden	.	He had no luck in finding work.	588443 cost 65404
+v	beeilen		apressar-se	to hurry, to hasten	1|2st|2t|0|2t|0|=hat beeilt|2te	@3		Wir brauchen uns nicht zu	beeilen		.	We don't need to hurry.	4039496 Esperantostern 4042127
+v	hingehen		ir até lá, ir	to go, to pass	=gehe hin|=gehst hin|=geht hin|=gehen hin|=geht hin|=gehen hin|=ist hingegangen|=ging hin	@34		Du musst	hingehen	und es holen	.	You have to go get it.	1907409 Pfirsichbaeumchen 1895737
+v	entkommen		escapar	to escape	1|2st|2t|0|2t|0|=ist entkommen|5am	@235		Ich werde dir helfen, zu	entkommen		.	I'll help you escape.	7769465 Yorwba 2547826
+v	zurückkehren		retornar	to return	=kehre zurück|=kehrst zurück|=kehrt zurück|=kehren zurück|=kehrt zurück|=kehren zurück|=ist zurückgekehrt|=kehrte zurück	@247		Man sagt, er werde nie	zurückkehren		.	They say that he will never return.	1181833 BraveSentry 293118
+v	fliehen		fugir	to flee, to escape, to flee from	1|2st|2t|0|2t|0|=ist geflohen|5oh	@248		Ich versuchte zu	fliehen		.	I tried to escape.	3275421 Trinkschokolade 259696
+v	reiten		cavalgar, andar a cavalo	to ride, to do horseriding	1|1st|1t|0|1t|0|=ist geritten|=ritt	1|1st|1t|0|=ritt|=rittest|=ritten|=rittet|=ritte		Auch ich kann ein Pferd	reiten		.	I can ride a horse, too.	786901 Esperantostern 262361
+v	aufstehen		levantar-se	to get up, to be open, to rest	=stehe auf|=stehst auf|=steht auf|=stehen auf|=steht auf|=stehen auf|=ist aufgestanden|=stand auf	@67		Es ist zu früh, um	aufzustehen		.	It's too early to get up.	898506 Pfirsichbaeumchen 680758
+v	abhauen		escapar, ir embora, cortar fora	to leave abruptly, to do a runner, to cut off	=haue ab|=haust ab|=haut ab|=hauen ab|=haut ab|=hauen ab|=ist abgehauen|=haute ab	@249		Pass auf, dass der Hund nicht	abhaut		.	Make sure that the dog does not escape.	1538209 al_ex_an_der 48292
+v	stammen		vir de, ser originário de	to descend, to originate	1|2st|2t|0|2t|0|=hat gestammt|2te	@3		Die meisten Amerikaner	stammen	von Einwanderern ab	.	Most Americans are descended from immigrants.	479031 Ullalia 33333
+v	stoppen		parar	to stop, to stuff, to plug	1|2st|2t|0|2t|0|=hat gestoppt|2te	@3		Wie können wir das	stoppen		?	How do we stop it?	6641424 Felixjp 3393004
+v	begegnen		encontrar	to meet, to encounter, to face	1|1st|1t|0|1t|0|=ist begegnet|1te	@8		Wir sind uns rein zufällig	begegnet		.	Our meeting was purely accidental.	3860490 Tickler 247262
+v	geraten		cair em, ir parar em, sair	to get, to fall, to come	1|4ätst|4ät|0|1t|0|=hat geraten|4iet	@129		Das	gerät	außer Kontrolle	.	This is getting out of hand.	2580784 Pfirsichbaeumchen 2577661
+v	überlassen		deixar, ceder	to leave up to	=lasse über|=lässt über|=lässt über|=lassen über|=lasst über|=lassen über|=hat überlassen|=ließ über	@111		Das kannst du mir	überlassen		.	You can leave that to me.	3491746 Manfredo 3358602
+v	heben		elevar	to lift, to raise, to heave	1|2st|2t|0|2t|0|=hat gehoben|=hob	1|2st|2t|0|=hob|=hobst|=hoben|=hobt|=höbe|=höbest|=höben|=höbet		Können Sie mir helfen, das zu	heben		?	Can you help me lift this?	1105581 jast 681355
+v	kehren		varrer	to sweep, to turn, to care about	1|2st|2t|0|2t|0|=hat gekehrt|2te	@3		Er	kehrte	den alten Traditionen den Rücken zu	.	He turned his back on the old tradition.	5675194 dasbeispielholz 296131
+v	tauchen		mergulhar	to dive, to immerse, to bathe	1|2st|2t|0|2t|0|=ist getaucht|2te	@3		Ich möchte in den Fluss	tauchen		.	I want to dive into the river.	3760532 Jens_Odo 726329
+v	wenden		virar, dirigir-se, recorrer	to turn something, to make a u-turn, to turn around one’s car	1|1st|1t|0|1t|0|=hat gewandt|1te	@8		Sie	wendete	sich von mir ab	.	She turned away from me.	621471 sigfrido 663863
+v	ausziehen		tirar (roupa), mudar-se	to take off, to move out, to vacate	=ziehe aus|=ziehst aus|=zieht aus|=ziehen aus|=zieht aus|=ziehen aus|=ist ausgezogen|=zog aus	@48		Darf ich meinen Mantel	ausziehen		?	May I take off my coat?	1312763 al_ex_an_der 268357
+*	de-a2-como-e-3	A2	como-e	Descrever 3
+a	menschlich		humano	human, manlike, humane		@0		Fehler zu machen, macht uns	menschlich		.	Making mistakes is what makes us human.	3767303 Tamy 3734762
+a	witzig		engraçado, estranho	funny, humorous		@0		Versuchst du gerade,	witzig	zu sein	?	Are you trying to be funny?	3234027 Pfirsichbaeumchen 2644153
+a	übrig		restante	left, left over, rest of		@0		Ich habe kaum noch Geld	übrig		.	I have hardly any money left.	960265 Esperantostern 64595
+a	ähnlich		similar, semelhante	similar, alike		@0		Wir sind uns sehr	ähnlich		.	We are very similar.	1343611 Pfirsichbaeumchen 991998
+a	heilig		sagrado	holy, sacred		@0		Das hier ist	heiliger	Boden	.	This is holy ground.	1561203 Pfirsichbaeumchen 61630
+a	bekannt		conhecido, sabido, familiar	known, familiar		@0		Ihr Name kommt mir	bekannt	vor	.	Her name sounds familiar.	7917058 Luiaard 7878820
+a	verantwortlich		responsável	responsible, answerable		@0		Du kannst mich nicht	verantwortlich	machen	.	You can't hold me responsible.	1952630 Pfirsichbaeumchen 1951872
+a	schuldig		culpado	guilty, culpable, owing		@0		Soweit ich weiß, ist er	schuldig		.	As far as I know, he's guilty.	475737 Espi 471363
+a	nervös		nervoso, anxioso	nervous, jumpy		@0		Ich bin	nervös	und habe Angst	.	I'm nervous and scared.	2833294 Pfirsichbaeumchen 5186985
+a	leise		baixo (som), silencioso	quiet, soft, slight		@80		Ich sprach so	leise,	wie ich konnte	.	I spoke as quietly as I could.	6322998 Pfirsichbaeumchen 5851689
+a	gesamt		inteiro, geral	total, whole		@0		Wir überprüfen das	gesamte	Gebiet	.	We're checking the whole area.	2839937 brauchinet 2835683
+a	wütend		furioso	furious, angry		@0		Ich nehme an, du bist	wütend		.	I assume you're angry.	1848822 Pfirsichbaeumchen 1839476
+a	übel		ruim, enjoado	bad, evil, unwell		@46		Wenn ich Blut sehe, wird mir	übel		.	I feel sick whenever I see blood.	1866232 al_ex_an_der 238762
+a	erwähnt		mencionado	mentioned		@0		Ach, habe ich das nicht	erwähnt		?	Oh, didn't I mention it?	7560019 Pfirsichbaeumchen 2396307
+a	zufrieden		satisfeito, contente	satisfied, content		@0		Ich bin mit meiner Arbeit	zufrieden		.	I am content with my job.	1560988 Pfirsichbaeumchen 258286
+a	unmöglich		impossível	impossible, ridiculous, improper		@0		Ich weiß, dass es	unmöglich	ist	.	I know it's impossible.	4006402 Pfirsichbaeumchen 2376061
+a	geheim		secreto	secret, clandestine		@0		Das war ganz und gar	geheim		.	It was totally secret.	3587269 al_ex_an_der 3164486
+a	schick		chique, elegante	elegant, dressy		@0		Ich muss mich	schick	machen	.	I have to dress up.	767055 dima555 271639
+a	schwanger		grávida, gestante	pregnant, gravid		@44		Meine Frau war damals	schwanger		.	My wife was pregnant at the time.	6154345 Pfirsichbaeumchen 5436430
+a	komplett		completo, completamente	complete, entire		@0		Ich habe es	komplett	vergessen	.	I completely forgot.	7481950 Yorwba 2782456
+a	lächerlich		ridículo	ridiculous, risible		@0		Machen Sie sich nicht	lächerlich		!	Don't be ridiculous!	579100 Pfirsichbaeumchen 579098
+a	fantastisch		fantástico, incrível	fantastic		@0		Dein Haus ist	fantastisch		.	Your house is fantastic.	1191014 Sudajaengi 36073
+a	öffentlich		público	public		@0		Wo ist ein	öffentliches	Telefon	?	Where is a public telephone?	1754115 al_ex_an_der 240476
+a	amerikanisch		americano, norte-americano	American		@0		Ich habe ein	amerikanisches	Mädchen getroffen	.	I met an American girl.	875927 Esperantostern 497740
+a	riesig		enorme	gigantic, huge		@0		Was für ein	riesiger	Hund	!	What a huge dog!	442194 MUIRIEL 572577
+*	de-a2-adverbios-2	A2	adverbios	Quando, como e quanto 2
+d	zumindest		ao menos, pelo menos	at least				Ich muss es	zumindest	versuchen	.	I have to at least try.	3438743 pne 2360434
+d	wofür		para quê	for what, wherefore				Das ist,	wofür	ich hier bin	.	That's what I'm here for.	6645516 Felixjp 3591649
+d	rüber		para o outro lado, para cá	over there, over here				Komm hier	rüber,	aber ein bisschen plötzlich	!	Get over here and be quick about it!	2169929 Vortarulo 61461
+d	hoffentlich		oxalá, tomara	hopefully					Hoffentlich	wirst du jetzt nicht sauer	.	Hopefully, you will not be mad now.	2140829 freddy1 2143503
+d	sowieso		de qualquer forma	anyway, anyhow				Ich habe den	sowieso	nicht gemocht	.	I never liked that one anyway.	3704539 Tamy 1140164
+d	übrigens		aliás, a propósito	by the way				Wie alt bist du	übrigens		?	How old are you, anyway?	3925780 Tamy 3826583
+d	miteinander		um com o outro, juntos	with each other, together				Wir drei verbrachten viel Zeit	miteinander		.	The three of us spend a lot of time together.	4124872 Pfirsichbaeumchen 4124505
+d	jedoch		entretanto	however, yet				Tom war	jedoch	noch nie dort	.	Tom, however, has never been there.	7452652 Pfirsichbaeumchen 6254945
+d	diesmal		desta vez	this time				Ich meine es	diesmal	ernst	.	I mean it this time.	2908932 Pfirsichbaeumchen 2908740
+d	allerdings		no entanto, mas	but, however, indeed				Ich würde es kaufen,	allerdings	ist es zu teuer	.	I would buy it, except that it costs too much.	1972416 Tamy 41376
+d	zuvor		antes	before, previously				Ich bin so stark wie	zuvor		.	I'm as strong as before.	2980061 pne 259117
+d	ran		para perto, vamos lá	near, close to				Das Telefon läutete, aber keiner ging	ran		.	The phone rang, but nobody answered it.	3246948 Manfredo 2093056
+d	daher		por isso, daí, de lá	therefore, because of that, from there				Seine Krankheit rührte	daher,	dass er zu viel trinkt	.	His illness resulted from drinking too much.	890544 jakov 287389
+d	nämlich		é que, a saber	because, after all, namely				Eines wird sich nicht verändern,	nämlich,	wie sehr ich dich liebe	!	One thing that won't change is how much I love you.	1902160 Pfirsichbaeumchen 1898283
+d	vorne		na frente	at the front, in front, ahead				Schauen Sie nach	vorne		.	Look ahead.	4942738 Hans_Adler 2111613
+d	worauf		em quê, sobre o quê	whereupon, upon which				Verstehst du,	worauf	ich hinaus will	?	Do you see my point?	3925130 pne 3333923
+d	davor		antes disso, diante disso	before that, beforehand, in front of that				Ich hatte es einen Tag	davor	gemietet	.	I had rented it the day before.	2195659 Tamy 42725
+d	herein		para dentro, entre!	in				Holen Sie sie jetzt gleich	herein		!	Have them come in right now.	2322315 Pfirsichbaeumchen 2266005
+d	hinaus		para fora, além	out				Papa, darf ich	hinaus	gehen und spielen	?	Daddy, may I go out and play?	838136 jakov 789773
+d	drinnen		dentro, lá dentro	inside				Sie ist nach	drinnen	gegangen	.	She went inside.	1341251 Zaghawa 316046
+d	mitten		no meio	In the middle				Das Auto stand	mitten	auf der Straße	.	The auto was in the middle of the road.	2291542 Pfirsichbaeumchen 2267955
+d	entlang		ao longo	along				Ich ging am Fluss	entlang		.	I walked along the river.	4294094 Esperantostern 259103
+d	offenbar		aparentemente, pelo visto	apparently, evidently				Du hast	offenbar	recht	.	Apparently you're right.	4935941 al_ex_an_der 4938160
+d	mindestens		no mínimo, pelo menos	at least				Dem Aussehen nach ist sie	mindestens	60	.	She looks at least sixty.	8091188 Pfirsichbaeumchen 315037
+d	ebenfalls		igualmente, também	also, likewise				Dieses Wörterbuch kann dir	ebenfalls	von Nutzen sein	.	This dictionary can also help you.	1713054 Pfirsichbaeumchen 1645427
+d	worüber		sobre o quê	over what, about what				Das ist nichts,	worüber	man lacht	.	It is not a matter to laugh about.	768640 Bellinger 42314
+d	schließlich		finalmente, afinal, afinal de contas	in the end, finally, after all				Sie ist	schließlich	gar nicht aufgetaucht	.	She did not turn up after all.	1777514 Vortarulo 313413
+d	daraus		disso, daí	out of it, out of that, hence				Was schließt du	daraus		?	What do you conclude from that?	2916407 Pfirsichbaeumchen 69934
+*	de-a2-pensamento-1	A2	pensamento	Ideias
+s	Traum	m	sonho	dream	@101	@49		Ich habe oft den gleichen	Traum		.	I often have the same dream.	1459879 Vortarulo 674488
+s	Sinn	m	sentido, significado	meaning, sense, point	@5	0en		Ich denke, dass es	Sinn	macht	.	I think it makes sense.	4733996 bonny37 3706153
+s	Beweis	m	evidência	proof, evidence	@6	0en		Der	Beweis	war gegen mich	.	The evidence was against me.	1407969 Esperantostern 268224
+s	Rest	m	resto, remanescente	rest, remainder, radical	@5	0en		Ich kümmere mich um den	Rest		.	I'll handle the rest.	2650207 Pfirsichbaeumchen 2650196
+s	Regel	f	regra, regulamento	rule, usual, default	@2	0n		Sie ist gut darin,	Regeln	zu umgehen	.	She's good at getting around rules.	1566209 Zaghawa 313145
+s	Ziel	n	objetivo, alvo	goal, target, aim	@6	0en		Ich stecke mir immer hohe	Ziele		.	I always set my goals high.	7779575 Pfirsichbaeumchen 7775631
+s	Gedanke	m	pensamento, ideia	thought ’], idea, plan	@116	0n		Ich kann meine	Gedanken	nicht sammeln	.	I can't collect my thoughts.	1724110 Pfirsichbaeumchen 1723929
+s	Punkt	m	ponto	point, full stop, period	@6	0en		Unser Team führt mit zwei	Punkten		.	Our team is two points ahead.	406574 xtofu80 23466
+s	Möglichkeit	f	possibilidade	option, choice, possibility	@1	0en		Es gibt nur zwei	Möglichkeiten		.	There are only two possibilities.	2676903 Pfirsichbaeumchen 2676747
+s	Beziehung	f	relação, relacionamento	romantic relationship, interpersonal relationship, terms	@1	0en		Ich schreibe gerne Lieder über	Beziehungen		.	I like writing songs about relationships.	4199374 Pfirsichbaeumchen 4198325
+s	Beispiel	n	exemplo	example	@6	0en		Geben Sie mir ein	Beispiel	an	.	Give me an example.	457026 Espi 594602
+s	Verbindung	f	conexão	connection, relationship, partnership	@1	0en		Setze dich mit mir in	Verbindung		!	Get in touch with me.	2393774 Pfirsichbaeumchen 2254086
+s	Erinnerung	f	memória, lembrança, recordação	memory, remembrance, reminder	@1	0en		So habe ich das nicht in	Erinnerung		.	I don't remember it that way.	3523935 Pfirsichbaeumchen 2361401
+s	Interesse	n	interesse	interest	@91	0n		Ich habe das	Interesse	daran verloren	.	I have lost interest in it.	2235014 Tamy 42904
+s	Erfahrung	f	experiência	experience	@1	0en		Sie hat nie schlechte	Erfahrungen	gemacht	.	She has never had a bad experience.	1634018 al_ex_an_der 1055409
+s	Test	m	teste	test	@159	0s		Ich muss den	Test	nochmal machen	.	I have to take the test again.	406922 MUIRIEL 278295
+s	Tor	n	portão, gol	goal, net, gate	@5	0en		Sie gingen auf das	Tor	zu	.	They walked toward the gate.	730681 Pfirsichbaeumchen 682209
+s	Achtung	f	atenção, respeito	attention, respect, esteem	@9			Keiner hatte	Achtung	vor Männern wie ihm	.	No one respected men like him.	3104368 Pfirsichbaeumchen 276687
+s	Wille	m	vontade	will	@116	0n		Ich habe das gegen meinen	Willen	getan	.	I did it against my will.	5437655 Pfirsichbaeumchen 258257
+s	Respekt	m	respeito	respect, regard	@10			Ich habe vor ihm großen	Respekt		.	I have great respect for him.	2365549 Pfirsichbaeumchen 2258776
+s	Programm	n	programa	program, show, schedule	@5	0en		Wo kann ich ein	Programm	kaufen	?	Where can I buy a program?	753526 Esperantostern 687624
+s	Prozent	n	por cento	percent	@5	0en		Reis wurde um drei	Prozent	teurer	.	The price of rice rose by three percent.	1493923 Pfirsichbaeumchen 320199
+s	Tatsache	f	fato	fact	@2	0n		Ihr müsst euch den	Tatsachen	stellen	.	You have to face the facts.	2300384 Zaghawa 689682
+s	Wert	m	valor, preço	value, worth	@6	0en		Dieser Artikel ist ohne	Wert		.	This article is of no value.	605505 juwu 463252
+s	Absicht	f	intenção	intention, intent	@1	0en		Hast du das mit	Absicht	getan	?	Did you do that intentionally?	6741550 Pfirsichbaeumchen 5494876
+s	Vorstellung	f	apresentação, ideia, noção	idea, image, presentation	@1	0en		Diese	Vorstellung	ist mir völlig neu	.	This idea is totally new to me.	772595 Pfirsichbaeumchen 681558
+s	Zweifel	m	dúvida	doubt	@4	0n		Ich habe noch so meine	Zweifel		.	I still have my doubts.	2597988 raggione 2406640
+s	Politik	f	política	politics, policy, politicians	@1	0en		Er hat kein Interesse an	Politik		.	Politics leaves him cold.	438705 xtofu80 509205
+s	Detail	n	detalhe	detail	@7	0s		Hier sind einige	Details		.	Here are some details.	5722540 wolfgangth 5720738
+s	Vorschlag	m	proposta, sugestão	suggestion, proposal, ornament in which one	@84	@26		Das ist ein sehr guter	Vorschlag		.	That's a very good suggestion.	3506986 al_ex_an_der 3127948
+s	Gewissen	n	consciência	conscience	@4	0		Ich habe ein reines	Gewissen		.	My conscience is clear.	2124333 freddy1 252097
+s	Aufmerksamkeit	f	atenção	attention, mindfulness, care	@1	0en		Er ist nur auf	Aufmerksamkeit	aus	.	He just wants attention.	1704650 al_ex_an_der 1702481
+s	Übersetzung	f	tradução	translation, gear ratio, mechanical advantage	@1	0en		Irgendwas stimmt nicht an dieser	Übersetzung		.	There's something about this translation that isn't quite right.	6967669 Pfirsichbaeumchen 954412
+s	Theorie	f	teoria	theory	@2	0n		Was halten Sie von meiner	Theorie		?	What do you think of my theory?	6978903 raggione 6976440
+s	Eindruck	m	impressão	impression	@156	@100		Der erste	Eindruck	ist wichtig	.	First impressions are important.	5349848 Pfirsichbaeumchen 276041
+*	de-a2-v-mudanca-1	A2	v-mudanca	Verbos: mudar
+v	erledigen		resolver, dar conta de	to finish, to finalize, to lower in status	1|2st|2t|0|2t|0|=hat erledigt|2te	@3		Ich habe meine ganze Arbeit	erledigt		.	I've finished all my work.	7791324 raggione 4011873
+v	brechen		romper, partir, quebrar	to break, to become broken, to vomit	1|5ichst|5icht|0|2t|0|=hat gebrochen|5ach	@79		Das	bricht	mir wirklich das Herz	.	It really breaks my heart.	7285763 Pfirsichbaeumchen 2199678
+v	verändern		alterar, modificar	to alter, to change	1e|1st|1t|0|1t|0|=hat verändert|1te	@11		Ich dachte, du hättest dich	verändert		.	I thought you'd changed.	2980403 pne 1961820
+v	beenden		acabar, terminar	to finish, to complete, to terminate	1|1st|1t|0|1t|0|=hat beendet|1te	@8		Endlich habe ich meine Arbeit	beendet		.	At last, I completed my work.	1371281 Manfredo 39890
+v	entfernen		remover, retirar, arredar	to remove, to gradually move away, to recede	1|2st|2t|0|2t|0|=hat entfernt|2te	@3		Du wurdest von der Liste	entfernt		.	You were removed from the list.	7459611 Pfirsichbaeumchen 7458904
+v	verlieben		apaixonar-se (sich)	to fall in love	1|2st|2t|0|2t|0|=hat verliebt|2te	@3		Ich habe mich in Sie	verliebt		.	I've fallen in love with you.	6277335 al_ex_an_der 2335903
+v	landen		aterrissar, pousar, desembarcar	to end up, to land	1|1st|1t|0|1t|0|=ist gelandet|1te	@8		Das Flugzeug wird in einer Stunde	landen		.	The plane will land in an hour.	817784 al_ex_an_der 749747
+v	wachsen		crescer	to grow, to increase, to wax	1|=wächst|=wächst|0|2t|0|=ist gewachsen|=wuchs	1|=wächst|0|2t|=wuchs|=wuchst|=wuchsen|=wüchse|=wüchsest|=wüchsen|=wüchset		Der Baum hörte auf zu	wachsen		.	The tree stopped growing.	1074750 MUIRIEL 1032121
+v	klappen		dar certo, funcionar, dobrar	to work out, to succeed, to clap	1|2st|2t|0|2t|0|=hat geklappt|2te	@3		Das wird nicht	klappen,	weißt du	.	This isn't going to work, you know.	3044319 Zaghawa 2892270
+v	vorbereiten		preparar	to prepare, to get ready	=bereite vor|=bereitest vor|=bereitet vor|=bereiten vor|=bereitet vor|=bereiten vor|=hat vorbereitet|=beritt vor	@250		Darauf hast du mich nicht	vorbereitet		.	You didn't prepare me for this.	1907341 Pfirsichbaeumchen 1895777
+v	brennen		queimar	to burn, to be on fire, to light on fire	1|2st|2t|0|2t|0|=hat gebrannt|5annte	@113		Meinst du, dass das hier	brennt		?	Do you think this will burn?	8005503 raggione 7793735
+v	starten		começar	to start, to start something	1|1st|1t|0|1t|0|=hat gestartet|1te	@8		Ich kann das Auto nicht	starten		.	I can't get the car to start.	569898 jakov 265488
+v	auftauchen		aparecer	to turn up, to show up, to come up	=tauche auf|=tauchst auf|=taucht auf|=tauchen auf|=taucht auf|=tauchen auf|=ist aufgetaucht|=tauchte auf	@251		Sie können nicht einfach nicht	auftauchen		.	You can't just not show up.	1952431 Pfirsichbaeumchen 1952004
+v	verbrennen		queimar	to burn, to incinerate, to burn oneself	1|2st|2t|0|2t|0|=hat verbrannt|5annte	@113		Ich habe mir den Finger	verbrannt		.	I burned my finger.	2100048 Pfirsichbaeumchen 680449
+v	reparieren		consertar, reparar	to repair	1|2st|2t|0|2t|0|=hat repariert|2te	@3		Kannst du den Schaden nicht	reparieren		?	Can't you repair the damage?	5826502 dasbeispielholz 3329821
+v	konzentrieren		concentrar-se, concentrar	to concentrate, to focus	1|2st|2t|0|2t|0|=hat konzentriert|2te	@3		Versuchen Sie, sich zu	konzentrieren		!	Try to concentrate.	2929890 raggione 2253807
+v	wechseln		cambiar, trocar, alternar	to change, to exchange, to switch	3le|1st|1t|0|1t|0|=hat gewechselt|1te	@16		Ich würde gerne mein Zimmer	wechseln		.	I'd like to change my room.	7328430 Yorwba 319614
+v	gewöhnen		acostumar-se, acostumar	to get used, to accustom oneself, to accustom	1|2st|2t|0|2t|0|=hat gewöhnt|2te	@3		Ich kann mich nicht daran	gewöhnen		.	I can't get used to it.	5176310 brauchinet 5175123
+v	heilen		curar, sarar	to heal, to become healed	1|2st|2t|0|2t|0|=hat geheilt|2te	@3		Die Wunde	heilt		.	The wound is healing.	1713443 Pfirsichbaeumchen 1662611
+v	abschließen		concluir, trancar	to end, to finish, to conclude	=schließe ab|=schließt ab|=schließt ab|=schließen ab|=schließt ab|=schließen ab|=hat abgeschlossen|=schloss ab	@134		Die Arbeit ist praktisch	abgeschlossen		.	The work is practically finished.	932344 Sudajaengi 47649
+v	entstehen		surgir, produzir	to come into being, to arise, to develop	1|2st|2t|0|2t|0|=ist entstanden|4and	@127		Wie ist dieses Missverständnis überhaupt	entstanden		?	How did this misunderstanding ever arise?	1519626 samueldora 38765
+v	ablehnen		recusar, rejeitar	to decline, to refuse	=lehne ab|=lehnst ab|=lehnt ab|=lehnen ab|=lehnt ab|=lehnen ab|=hat abgelehnt|=lehnte ab	@252		Sie hat sein Angebot	abgelehnt		.	She refused his offer.	1393221 jxan 316415
+v	einfallen		lembrar, recordar, invadir	to occur, to come, to invade	=falle ein|=fällst ein|=fällt ein|=fallen ein|=fallt ein|=fallen ein|=ist eingefallen|=fiel ein	@74		Das ist mir nicht	eingefallen		.	That hadn't occurred to me.	4877200 Manfredo 3594046
+*	de-a2-qualidades-1	A2	qualidades	Qualidades
+s	Kraft	f	força, poder	power, force, worker	@85	@75		Die Arbeiter haben das Problem mit vereinten	Kräften	gelöst	.	The workers united to solve the problem.	714630 Pfirsichbaeumchen 682264
+s	Stimme	f	voz, voto	voice, call of an animal, vote	@2	0n		Ich habe dir meine	Stimme	gegeben	.	I voted for you.	4421560 raggione 3917133
+s	Kontrolle	f	controle	control, inspection	@2	0n		Das Feuer ist außer	Kontrolle	geraten	.	The fires got out of control.	1550498 al_ex_an_der 807032
+s	Vorsicht	f	cuidado, cautela	caution, cautiousness, precaution	@9			Er riet zur	Vorsicht		.	He advised caution.	4943058 Hans_Adler 304516
+s	Zahl	f	número	number, numeral, tails	@1	0en		Das Rechnen befasst sich mit	Zahlen		.	Arithmetic deals with numbers.	1018720 Espi 245172
+s	Ring	m	anel, ringue	ring	@6	0en		Würden Sie mir einige	Ringe	zeigen	?	Would you show me some rings?	3112966 Manfredo 246270
+s	Unterschied	m	diferença	difference	@6	0en		Das macht den ganzen	Unterschied	aus	.	It makes all the difference.	2126088 Tamy 42243
+s	Form	f	forma, molde	shape, form	@1	0en		Ich bin noch immer in	Form		.	I'm still in shape.	5329714 Pfirsichbaeumchen 5264262
+s	Grad	m	grau	degree	@5	0en		Es sind sechs	Grad	unter Null	.	It's six degrees below zero.	2281481 Pfirsichbaeumchen 2280194
+s	Natur	f	natureza	nature, wilderness, wild	@1	0en		Sie ist von	Natur	aus schwach	.	She is weak by nature.	361978 Wolf 315349
+s	Mut	m	coragem	courage, bravery, mood	@22			Wir dürfen nicht den	Mut	verlieren	.	We shouldn't lose courage.	1685242 Pfirsichbaeumchen 6845085
+s	Macht	f	poder	power, authority, might	0|0|0|0|=Mächte	=Mächten		Das steht nicht in meiner	Macht		.	It is beyond my power.	1550367 Zaghawa 42365
+s	Fähigkeit	f	capacidade, habilidade	ability, capability	@1	0en		Ich glaube an meine	Fähigkeit		.	I believe in my abilities.	1411323 Esperantostern 1987940
+s	Majestät	f	majestade	majesty	@1	0en
+*	de-a2-v-sentir-1	A2	v-sentir	Verbos: sentir
+v	stören		perturbar, incomodar	to disturb, to interfere	1|2st|2t|0|2t|0|=hat gestört|2te	@3		Habe ich dich bei etwas	gestört		?	Did I interrupt something?	2233506 Pfirsichbaeumchen 2064694
+v	fürchten		temer	to fear, to be afraid	1|1st|1t|0|1t|0|=hat gefürchtet|1te	@8		Ich	fürchte,	wir kommen zu spät	.	I fear we're too late.	7972512 manese 8242243
+v	verlangen		exigir	to ask for, to demand	1|2st|2t|0|2t|0|=hat verlangt|2te	@3		Das ist ein bisschen viel	verlangt		.	That's a lot to ask.	4532565 brauchinet 4530137
+v	beruhigen		acalmar, acalmar-se	to calm down, to quiet, to become calm	1|2st|2t|0|2t|0|=hat beruhigt|2te	@3		Er	beruhigte	sich erst viel später	.	He didn't calm down until much later.	2376826 Pfirsichbaeumchen 2258303
+v	genießen		aproveitar, desfrutar	to enjoy, to relish, to have	1|2t|2t|0|2t|0|=hat genossen|5oss	@81		Ich habe es auch	genossen		.	I enjoyed it, too.	4231865 raggione 3819150
+v	enttäuschen		decepcionar	to disappoint	1|2st|2t|0|2t|0|=hat enttäuscht|2te	@3		Ich bin sehr	enttäuscht	von dir	.	I'm very disappointed in you.	1690985 Pfirsichbaeumchen 1553432
+v	achten		prestar atenção, cuidar, respeitar	to care about, to pay attention to, to pay attention to something	1|1st|1t|0|1t|0|=hat geachtet|1te	@8		Ich habe nicht auf ihn	geachtet		.	I didn't pay attention to him.	3033547 pne 1143451
+v	nerven		irritar, encher a paciência	to annoy, to irritate	1|2st|2t|0|2t|0|=hat genervt|2te	@3		Er weiß, was sie	nervt		.	He knows what annoys her.	2799053 al_ex_an_der 2799059
+v	empfinden		sentir, experimentar	to feel, to sense	1|1st|1t|0|1t|0|=hat empfunden|5and	@90		An deiner Stelle	empfände	ich genauso	.	I'd feel the same way if I were in your shoes.	7011200 Pfirsichbaeumchen 6831652
+v	bereuen		arrepender-se	to regret, to rue	1|2st|2t|0|2t|0|=hat bereut|2te	@3		Ich	bereue	nicht, was ich tat	.	I don't regret what I've done.	2852300 al_ex_an_der 2852841
+*	de-a2-estados-1	A2	estados	Situações
+s	Sicherheit	f	segurança, certeza	security, safety, certainty	@1	0en		Sie versuchten, in	Sicherheit	zu schwimmen	.	They tried to swim to safety.	1040968 Pfirsichbaeumchen 802205
+s	Gefahr	f	perigo	danger, hazard, threat	@1	0en		Ich glaube, du bist in	Gefahr		.	I think you're in danger.	2410408 Pfirsichbaeumchen 2408643
+s	Ärger	m	problema, confusão, raiva	annoyance, anger, trouble	@10			Das Kind sorgte für viel	Ärger		.	That child caused a lot of trouble.	2292927 Pfirsichbaeumchen 2267809
+s	Lage	f	situação, posição	situation, condition, location	@2	0n		Meine	Lage	hat sich verändert	.	My situation has changed.	5319830 raggione 3825793
+s	Situation	f	situação	situation, circumstances, setting	@1	0en		Ich bin mit der	Situation	vertraut	.	I'm familiar with the situation.	1683932 Pfirsichbaeumchen 1682651
+s	Frieden	m	paz	peace	@4	0		Endlich kann ich in	Frieden	sterben	.	I can finally die in peace.	5215760 brauchinet 5215567
+s	Hunger	m	fome	hunger	@10			Ich sterbe vor	Hunger		.	I'm dying of hunger.	3533959 Trinkschokolade 707144
+s	Schlaf	m	sono	sleep	@10			Ich bin an mehr	Schlaf	gewöhnt	.	I'm used to getting more sleep.	5984224 Pfirsichbaeumchen 5189288
+s	Freiheit	f	liberdade	freedom, liberty, clearance	@1	0en		Sie kämpften für	Freiheit		.	They fought for freedom.	340895 MUIRIEL 317705
+s	Gelegenheit	f	oportunidade, ocasião	opportunity, chance, facility	@1	0en		Ich schreibe bei jeder	Gelegenheit		.	I write every chance I get.	4199005 Pfirsichbaeumchen 4198385
+s	Operation	f	operação	operation	@1	0en		Wie lange brauchtest du, um dich von der	Operation	zu erholen	?	How long did it take you to recover from your operation?	6469454 raggione 2959417
+s	Zustand	m	condição, estado	condition, state, state pattern	@68	@31		Das Haus befand sich in schlechtem	Zustand		.	The house was in poor condition.	5634896 raggione 2492886
+s	Krankheit	f	doença	disease, sickness, illness	@1	0en		Er ist an dieser	Krankheit	gestorben	.	He died of that disease.	1399086 al_ex_an_der 291248
+s	Risiko	n	risco	risk	@7	0s		Er ging ein großes	Risiko	ein	.	He took a big risk.	1793834 Pfirsichbaeumchen 1792461
+s	Umstand	m	circunstância	circumstance, fuss, trouble	@68	@31		Er passte sich den	Umständen	an	.	He adapted himself to circumstances.	726792 tatomeimei 294927
+s	Wahnsinn	m	loucura	insanity, madness	@10			Genie und	Wahnsinn	liegen dicht beieinander	.	There's a fine line between genius and insanity.	1903353 Pfirsichbaeumchen 1898169
+s	Zufall	m	coincidência, acaso	chance, coincidence	@40	@24		Vielleicht ist es nur ein	Zufall		.	It could be a coincidence.	3421400 pne 2953037
+s	Schatten	m	sombra	shade, shadow	@4	0		Setzen wir uns in den	Schatten		!	Let's sit in the shade.	2496942 Pfirsichbaeumchen 2495042
+s	Einheit	f	unidade	unity, unit	@1	0en		Dieser Organisation mangelt es an	Einheit		.	This organization lacks unity.	509450 xtofu80 58046
+*	de-a2-v-maos-1	A2	v-maos	Verbos: usar as mãos
+v	werfen		jogar, lançar	to throw, to cast, to project	1|=wirfst|=wirft|0|2t|0|=hat geworfen|=warf	1|=wirfst|=wirft|0|2t|=warf|=warfst|=warfen|=warft|=wärfe|=wärfest|=wärfen|=wärfet		Bitte	werfen	Sie das weg	!	Please throw this away.	7601750 Pfirsichbaeumchen 7594616
+v	hängen		pender, enforcar	to hang, to be suspended, to suspend	1|2st|2t|0|2t|0|=hat gehangen|2te	@3		Es	hängt	von Ihrer Entscheidung ab	.	It hangs on your decision.	2207937 Tamy 42811
+v	fassen		capturar, conter	to grasp, to catch, to seize	1|2t|2t|0|2t|0|=hat gefasst|2te	@14			Fassen	Sie ihn	!	Seize him!	7369939 Yorwba 2111558
+v	küssen		beijar	to kiss, to make out	1|2t|2t|0|2t|0|=hat geküsst|2te	@14		Wir fingen an, uns zu	küssen		.	We began to kiss.	2789991 Pfirsichbaeumchen 2789176
+v	greifen		agarrar	to grab, to grasp, to reach	1|2st|2t|0|2t|0|=hat gegriffen|5iff	@115		Er	griff	über den Tisch und schüttelte meine Hand	.	He reached across the table and shook my hand.	782417 Hans_Adler 291819
+v	trennen		separar, dividir	to separate, to sever, to go apart	1|2st|2t|0|2t|0|=hat getrennt|2te	@3		Zahlt ihr zusammen oder	getrennt		?	Are you paying together or separately?	5571204 raggione 5571826
+v	schnappen		agarrar, pegar, abocanhar	to catch, to seize, to nab	1|2st|2t|0|2t|0|=hat geschnappt|2te	@3		Ich kann mich nicht von ihnen	schnappen	lassen	.	I can't let them catch me.	1712454 Pfirsichbaeumchen 1976411
+v	drücken		apertar, abraçar	to press, to push, to squeeze	1|2st|2t|0|2t|0|=hat gedrückt|2te	@3		Hast du auf den Knopf	gedrückt		?	Did you push the button?	1862731 Tamy 33423
+v	binden		amarrar, atar, vincular	to bind, to tie, to fasten a string etc	1|1st|1t|0|1t|0|=hat gebunden|=band	1|1st|1t|0|=band|=bandest|=banden|=bandet|=bände|=bändest|=bänden|=bändet		Er weiß, wie man Bücher	bindet		.	He knows how to bind books.	1753565 Pfirsichbaeumchen 1751975
+v	packen		colocar, agarrar, segurar	to pack, to get packed, to grab	1|2st|2t|0|2t|0|=hat gepackt|2te	@3		Ich muss jetzt zu Ende	packen		.	I have to finish packing.	3421224 pne 2360469
+v	entführen		raptar	to abduct, to kidnap, to hijack	1|2st|2t|0|2t|0|=hat entführt|2te	@3		Ich wurde, als ich zwölf war,	entführt		.	I was kidnapped when I was twelve years old.	1888560 Pfirsichbaeumchen 1887933
+v	reißen		rasgar, arrancar, romper-se	to tear, to pull apart, to break	1|2t|2t|0|2t|0|=hat gerissen|=riss	1|2t|0|=riss|=risst|=rissen|=risse|=rissest|=risset		Dieser Stoff	reißt	leicht	.	This cloth tears easily.	2669470 Tamy 57392
+v	laden		carregar, recarregar	to onto a vehicle, to load up, to load	1|=lädst|=lädt|0|1t|0|=hat geladen|=lud	1|=lädst|=lädt|0|1t|=lud|=ludest|=luden|=ludet|=lüde|=lüdest|=lüden|=lüdet		Die Waffe ist nicht	geladen		.	The gun isn't loaded.	1902293 Pfirsichbaeumchen 1898215
+v	ruinieren		arruinar, destruir	to ruin	1|2st|2t|0|2t|0|=hat ruiniert|2te	@3		Lasst uns das nicht	ruinieren		.	Let's not ruin this.	7837808 bonny37 2007737
+v	waschen		lavar	to wash	1|=wäschst|=wäscht|0|2t|0|=hat gewaschen|=wusch	1|=wäschst|=wäscht|0|2t|=wusch|=wuschst|=wuschen|=wuscht|=wüsche|=wüschest|=wüschen|=wüschet		Ich habe meine Haare nicht	gewaschen		.	I didn't wash my hair.	1066779 MUIRIEL 5930353
+v	hauen		golpear	to hit, to beat, to thrust	1|2st|2t|0|2t|0|3t gehauen|2te	@3		Ich muss mich aufs Ohr	hauen		.	I need to hit the sack.	2657962 Pfirsichbaeumchen 668530
+v	beißen		morder, picar	to bite, to sting, to burn	1|2t|2t|0|2t|0|=hat gebissen|=biss	1|2t|0|=biss|=bisst|=bissen|=bisse|=bissest|=bisset		Unser Hund	beißt	nur selten	.	Our dog seldom bites.	405665 xtofu80 65566
+v	sammeln		colecionar, apanhar	to gather, to assemble, to congregate	3le|1st|1t|0|1t|0|=hat gesammelt|1te	@16		Ich kann meine Gedanken nicht	sammeln		.	I can't collect my thoughts.	1724110 Pfirsichbaeumchen 1723929
+v	aufmachen		abrir	to open, to open for business, to get ready	=mache auf|=machst auf|=macht auf|=machen auf|=macht auf|=machen auf|=hat aufgemacht|=machte auf	@64		Lasst uns den Wein	aufmachen		.	Let's open the wine.	2150328 Lars224 2007736
+v	anfassen		tocar, encostar	to touch	=fasse an|=fasst an|=fasst an|=fassen an|=fasst an|=fassen an|=hat angefasst|=fasste an	@190		Wagen Sie es nicht, das	anzufassen		!	Don't you dare touch that.	3557094 Pfirsichbaeumchen 2275372
+v	festhalten		segurar, agarrar, gravar	to hold on, to record, to capture	1|5ältst|5ält|0|1t|0|=hat festgehalten|5ielt	@55		Tom wurde von der Polizei	festgehalten		.	Tom was detained by the police.	1931434 Pfirsichbaeumchen 1023992
+*	de-a2-v-geral-1	A2	v-geral	Verbos: mistura
+v	schießen		atirar	to shoot, to fire, to kick	1|2t|2t|0|2t|0|=hat geschossen|5oss	@81		Bleiben Sie stehen, oder ich	schieße		.	Stop, or I'll shoot.	1315641 al_ex_an_der 246314
+v	erschießen		matar a tiro, matar a tiros, fuzilar	to shoot dead	1|2t|2t|0|2t|0|=hat erschossen|5oss	@81		Ich werde euch beide	erschießen		.	I'll shoot both of you.	7466868 Yorwba 2546654
+v	weinen		chorar	to weep, to cry	1|2st|2t|0|2t|0|=hat geweint|2te	@3		Es ist nichts dabei zu	weinen		.	It's OK to cry.	2769151 Pfirsichbaeumchen 3825511
+v	beschützen		proteger	to protect, to guard	1|2t|2t|0|2t|0|=hat beschützt|2te	@14		Ich log, um dich zu	beschützen		.	I lied to protect you.	6999016 Pfirsichbaeumchen 5358248
+v	schützen		proteger, preservar	to defend, to protect, to protect oneself	1|2t|2t|0|2t|0|=hat geschützt|2te	@14		Ich werde dich vor Gefahr	schützen		.	I'll protect you from danger.	806419 Esperantostern 7112772
+v	angreifen		atacar	to attack, to touch, to handle	=greife an|=greifst an|=greift an|=greifen an|=greift an|=greifen an|=hat angegriffen|=griff an	@117		Wir wurden von hinten	angegriffen		.	We were attacked from behind.	2738295 brauchinet 2738281
+v	verwenden		usar, utilizar	to use, to employ, to intercede	1|1st|1t|0|1t|0|=hat verwandt|1te	@8		Wir werden	verwenden,	was wir haben	.	We'll use what we have.	6641100 Felixjp 3312210
+v	fressen		devorar, comer	to eat, to feed on, to stuff oneself	1|5isst|5isst|0|2t|0|=hat gefressen|5aß	@253		Ich gebe dem Hund zu	fressen		.	I'll feed the dog.	5902238 raggione 2648517
+v	feuern		despedir, demitir	to fire	1e|1st|1t|0|1t|0|=hat gefeuert|1te	@11		Sie können mich nicht	feuern		.	You can't fire me.	3409992 Plusquamperfekt 3331017
+v	atmen		respirar	to breathe	1|1st|1t|0|1t|0|=hat geatmet|1te	@8		Hunde	atmen	ungefähr 30 mal pro Minute	.	Dogs breathe approximately 30 times a minute.	837170 Zaghawa 680422
+v	anziehen		vestir, atrair	to put on, to dress oneself in, to get dressed	=ziehe an|=ziehst an|=zieht an|=ziehen an|=zieht an|=ziehen an|=hat angezogen|=zog an	@48		Mir gefällt, wie du dich	anziehst		.	I love the way you dress.	4736211 bonny37 2518417
+v	aufwachen		despertar	to awake, to wake up	=wache auf|=wachst auf|=wacht auf|=wachen auf|=wacht auf|=wachen auf|=ist aufgewacht|=wachte auf	1|2st|2t|0|2te|2test|2ten|2tet|6zuwachen		Es ist an der Zeit,	aufzuwachen		.	It's time to wake up.	3940123 Tamy 3818968
+v	rauchen		fumar	to smoke, to give off smoke	1|2st|2t|0|2t|0|=hat geraucht|2te	@3		Sie hielt an, um zu	rauchen		.	She stopped to smoke.	572864 lilygilder 312717
+v	gebrauchen		usar, utilizar	to use	1|2st|2t|0|2t|0|=hat gebraucht|2te	@3		Ich könnte hier etwas Hilfe	gebrauchen		.	I could use some help here.	3132984 Pfirsichbaeumchen 2308192
+v	wecken		despertar	to wake, to wake up	1|2st|2t|0|2t|0|=hat geweckt|2te	@3		Warum hast du mich nicht	geweckt		?	Why didn't you wake me?	2498967 Pfirsichbaeumchen 2281861
+v	entspannen		relaxar, melhorar	to relax	1|2st|2t|0|2t|0|=hat entspannt|2te	@3		Ich trinke, um mich zu	entspannen		.	I drink to relax.	2326062 Pfirsichbaeumchen 2325142
+v	benehmen		comportar-se, portar-se	to behave, to act	1|5immst|5immt|0|2t|0|=hat benommen|5ahm	@131		Hast du dich heute gut	benommen		?	Did you behave today?	2089227 Zaghawa 242840
+v	lächeln		sorrir	to smile	3le|1st|1t|0|1t|0|=hat gelächelt|1te	@16		Ich sehe dich sehr gerne	lächeln		.	I love to see you smile.	2185413 Pfirsichbaeumchen 2182807
+v	besiegen		vencer, derrotar	to defeat	1|2st|2t|0|2t|0|=hat besiegt|2te	@3		Er wird sie	besiegen		.	He will defeat them.	1697580 Pfirsichbaeumchen 1657733
+v	einsetzen		empregar, inserir, colocar	to use, to employ, to speak up for	=setze ein|=setzt ein|=setzt ein|=setzen ein|=setzt ein|=setzen ein|=hat eingesetzt|=setzte ein	@53		Wir wollen unser Geld sinnvoll	einsetzen		.	We want to put our money to good use.	2678184 Zaghawa 248782
+*	de-a2-geral-2	A2	geral	Mistura 2
+s	Lust	f	vontade, desejo	desire, wish to do, satisfaction of desire	0|0|0|0|=Lüste	=Lüsten		Hast du	Lust,	etwas zu essen	?	Do you feel like eating?	2298822 Pfirsichbaeumchen 953187
+s	Wand	f	parede	wall, partition, any large vertical surface	0|0|0|0|=Wände	=Wänden		Ihr Bett steht an der	Wand		.	Her bed is next to the wall.	1580179 Pfirsichbaeumchen 1580160
+s	Freude	f	alegria	joy, delight	@2	0n		Mein Herz war von	Freude	erfüllt	.	My heart was filled with joy.	4947636 Ikedatbike 4945663
+s	Meter	m	metro	meter	@4	0n		Kaufe von dem Stoff sechs	Meter		!	Buy six meters of that cloth.	2331543 Pfirsichbaeumchen 2264745
+s	Hälfte	f	metade	half, fifty percent of something, share	@2	0n		Schneiden Sie es in zwei	Hälften		.	Cut it in half.	2034113 Tamy 41774
+s	Drink	m	drinque, bebida	alcoholic drink, like a cocktail	@7	0s		Willst du auf ein paar	Drinks	mit uns kommen	?	Do you want to join us for some drinks?	2219381 Zaghawa 2194966
+s	Lösung	f	solução	solution, cancellation	@1	0en		Wir suchen verzweifelt nach einer	Lösung		.	We're desperate to find a solution.	3078452 faehrmann 3078339
+s	Farbe	f	cor, tinta	colour, paint, dye	@2	0n		Ich brauche ein bisschen blaue	Farbe		.	I need some blue paint.	6185299 Anth0rx 6177853
+s	Papier	n	papel	paper, sheet of paper, wrapping made of paper	@6	0en		Geben Sie mir ein Stück	Papier		.	Give me a piece of paper.	6051800 raggione 263355
+s	Bombe	f	bomba	bomb, bombe, bomb-shaped dessert	@2	0n		Ich bin der mit der	Bombe		.	I'm the one with the bomb.	3572640 Manfredo 2544646
+s	Wunsch	m	desejo	wish	0|0|0|0es|=Wünsche	=Wünschen		Mein	Wunsch	ist endlich wahr geworden	.	My wish has finally come true.	1450676 Espi 1450649
+s	Runde	f	rodada, volta, assalto	round, circle, group	@2	0n		Die erste	Runde	geht aufs Haus	.	The first round is on the house.	952156 Hans07 3084548
+s	Abendessen	n	janta, jantar	dinner, supper	@4	0		Es ist Zeit für das	Abendessen		.	It's supper time.	504339 Espi 3733132
+s	Vergnügen	n	prazer, divertimento	joy, pleasure	@4	0		Mit	Vergnügen	werde ich Ihnen helfen	.	I'll be pleased to help you.	773895 BraveSentry 1088895
+s	Taxi	n	táxi	taxi, cab	@7	0s		Ich werde mit dem	Taxi	fahren	.	I'll go by taxi.	3016258 Pfirsichbaeumchen 2549527
+s	Dach	n	teto	roof, circumflex, head	0|0|0|0s|=Dächer	=Dächern		Es liegt Schnee auf dem	Dach		.	There's snow on the roof.	5970509 wolfgangth 5961650
+s	Keller	m	porão, pilha	cellar, basement	@4	0n		Der	Keller	steht unter Wasser	.	The basement is full of water.	7364571 Pfirsichbaeumchen 7328175
+s	Kunst	f	arte, perícia	art, craft, skill	0|0|0|0|=Künste	=Künsten		Was hältst du von moderner	Kunst		?	What do you think of modern art?	367483 Wolf 239634
+s	Garten	m	jardim, horta	garden, yard, orchard	0|0|0|0s|=Gärten	=Gärten		Der	Garten	ist vor dem Haus	.	The garden is in front of the house.	719550 Manfredo 278502
+s	Gang	m	corredor, marcha	hallway, corridor, hall	0|0|0|0s|=Gänge	=Gängen		Der erste	Gang	ist Suppe	.	The first course is soup.	782699 Hans_Adler 462714
+s	Band	n	banda, conjunto musical, fita	tape, ribbon, band	0|0|0|0es|=Bänder	=Bändern		Ich spiele in einer	Band		.	I play in a band.	397831 xtofu80 25513
+s	Maul	n	boca	mouth of an animal, mouth of a person, carries something	0|0|0|0s|=Mäuler	=Mäulern		Der Löwe öffnete sein riesiges	Maul	und brüllte	.	The lion opened its huge mouth and roared.	1211792 PeterR 29845
+*	de-a2-v-social-1	A2	v-social	Verbos: conviver
+v	handeln		agir, negociar	to act, to take action, to be	3le|1st|1t|0|1t|0|5t gehandelt|1te	@16		Jetzt ist es Zeit, zu	handeln		.	Now is the time to act.	345560 MUIRIEL 2264340
+v	behandeln		tratar, manejar	to treat, to handle, to cover	3le|1st|1t|0|1t|0|=hat behandelt|1te	@16		Er	behandelt	mich wie ein Kind	.	He treats me like a child.	969608 MUIRIEL 1470414
+v	mitnehmen		levar	to take with, to carry along, to pick up	=nehme mit|=nimmst mit|=nimmt mit|=nehmen mit|=nehmt mit|=nehmen mit|=hat mitgenommen|=nahm mit	@47		Ich will, dass du mich	mitnimmst		.	I want you to take me with you.	2597350 al_ex_an_der 2014329
+v	erlauben		permitir	to allow, to permit	1|2st|2t|0|2t|0|=hat erlaubt|2te	@3		Bitte	erlauben	Sie mir zu gehen	.	Please allow me to go.	838636 Espi 433630
+v	teilen		dividir, compartilhar	to split, to share, to divide	1|2st|2t|0|2t|0|=hat geteilt|2te	@3		Sechs	geteilt	durch zwei ist drei	.	Six divided by two is three.	8215764 Pfirsichbaeumchen 713155
+v	verhaften		prender	to imprison, to make, to become bound	1|1st|1t|0|1t|0|=hat verhaftet|1te	@8		Hat man dich schon einmal	verhaftet		?	Have you ever been arrested?	5930946 raggione 1434561
+v	treiben		conduzir, levar, praticar	to do, to get up to, to drive	1|2st|2t|0|2t|0|=hat getrieben|5ieb	@78		Sie	treibt	mich in den Wahnsinn	.	She drives me mad.	787466 Hans_Adler 308506
+v	zwingen		forçar	to force, to compel, to necessitate	1|2st|2t|0|2t|0|=hat gezwungen|5ang	@62		Es hat mich niemand dazu	gezwungen		.	No one forced me to do that.	6682578 Pfirsichbaeumchen 6682115
+v	nutzen		usar, utilizar	to make use of, to deploy, to be useful	1|2t|2t|0|2t|0|=hat genutzt|2te	@14		Er	nutzt	seine Zeit gut	.	He makes good use of his time.	5343056 Zaghawa 288169
+v	verbinden		combinar, ligar, enfaixar	to join, to combine, to bandage	1|1st|1t|0|1t|0|=hat verbunden|5and	@90		Tom	verband	sich selbst das Bein	.	Tom bandaged his own leg.	4165377 Pfirsichbaeumchen 4135113
+v	trauen		confiar, atrever-se	to dare, to be brave enough, to trust	1|2st|2t|0|2t|0|=hat getraut|2te	@3		Dem Mann ist nicht zu	trauen		.	That man's not to be trusted.	2291708 Pfirsichbaeumchen 2267867
+v	ermorden		assassinar	to murder, to assassinate	1|1st|1t|0|1t|0|=hat ermordet|1te	@8		Sie haben versucht, den Präsidenten zu	ermorden		.	They attempted to assassinate the president.	351638 MUIRIEL 307108
+v	unterstützen		apoiar	to support, to assist, to endorse	=stütze unter|=stützt unter|=stützt unter|=stützen unter|=stützt unter|=stützen unter|=hat unterstützt|=stützte unter	@14		Ich	unterstütze	das voll und ganz	.	I fully support that.	5318183 Pfirsichbaeumchen 4499936
+v	kontrollieren		verificar, controlar	to check, to control	1|2st|2t|0|2t|0|=hat kontrolliert|2te	@3		Bitte	kontrolliere,	wann er zurück kommt	.	Please check on when he will return.	737407 Esperantostern 282932
+v	verhindern		evitar, impedir	to prevent, to inhibit	1e|1st|1t|0|1t|0|=hat verhindert|1te	@11		Ich hätte das nicht	verhindern	können	.	I couldn't have prevented this.	1675319 Pfirsichbaeumchen 1675320
+v	probieren		experimentar, provar	to try, to taste, to sample	1|2st|2t|0|2t|0|=hat probiert|2te	@3		Willst du es noch einmal	probieren		?	Do you want to try again?	5863372 dasbeispielholz 2012097
+v	verheiraten		casar	to wed, to marry, to get married	1|1st|1t|0|1t|0|=hat verheiratet|1te	@8		Sie wird glücklich sein, sobald sie	verheiratet	ist	.	She will be happy when she gets married.	4548958 feyzo 373404
+v	leiten		dirigir, administrar, conduzir	to lead, to manage, to conduct	@254	@8		Mein Vater	leitet	das Geschäft	.	My father manages the store.	2418011 Pfirsichbaeumchen 2403715
+v	zulassen		tolerar, permitir	to allow, to license, to admit	=lasse zu|=lässt zu|=lässt zu|=lassen zu|=lasst zu|=lassen zu|=hat zugelassen|=ließ zu	@65		Das kann ich leider nicht	zulassen		.	I'm afraid I can't allow that.	6306873 raggione 2542479
+v	befreien		libertar, liberar, libertar-se	to free, to liberate, to escape	1|2st|2t|0|2t|0|=hat befreit|2te	@3		Sie	befreiten	den Gefangenen	.	They freed the prisoner.	988844 MUIRIEL 1360726
+v	anstellen		contratar, empregar, fazer	to hire, to appoint, to queue	=stelle an|=stellst an|=stellt an|=stellen an|=stellt an|=stellen an|=hat angestellt|=stellte an	@32		Wer hat dich	angestellt		?	Who hired you?	1687899 Pfirsichbaeumchen 1663022
+v	umgehen		lidar, evitar	to handle, to deal with, to avoid	=gehe um|=gehst um|=geht um|=gehen um|=geht um|=gehen um|=ist umgegangen|=ging um	@34		Sie kann gut mit Kindern	umgehen		.	She's good at handling children.	551549 al_ex_an_der 313997
+v	begehen		cometer	to commit, to perpetrate, to celebrate	1|2st|2t|0|2t|0|=hat begangen|4ing	@135		Er	beging	ein schweres Verbrechen	.	He committed a serious crime.	2171379 Vortarulo 299358
+v	bilden		formar	to form, to train, to educate oneself	1|1st|1t|0|1t|0|=hat gebildet|1te	@8		Am Abend haben sich einige Wolken	gebildet		.	By evening, a few clouds had formed.	1893496 Espi 328122
+v	einstellen		ajustar, contratar, cessar	to hire, to adjust, to set	=stelle ein|=stellst ein|=stellt ein|=stellen ein|=stellt ein|=stellen ein|=hat eingestellt|=stellte ein	@32		Ich bin froh, Sie	eingestellt	zu haben	.	I'm glad I hired you.	3304068 Pfirsichbaeumchen 2547771
+v	riskieren		aventurar	to risk	1|2st|2t|0|2t|0|=hat riskiert|2te	@3		Ich finde, wir müssen das	riskieren		.	I think we have to risk it.	2581178 raggione 2408430
+v	sparen		poupar	to save, to conserve, to save up	1|2st|2t|0|2t|0|=hat gespart|2te	@3		Er	spart	das, was er verdient	.	He saves what he earns.	1800073 Tamy 302013
+v	betrügen		enganar, trair	to defraud, to swindle, to betray	1|2st|2t|0|2t|0|=hat betrogen|4og	@157		Wenn du das machst,	betrügst	du	.	If you do that, you will be cheating.	2012290 Tamy 41603
+v	üben		exercitar, fazer	to practice, to drill	1|2st|2t|0|2t|0|=hat geübt|2te	@3		Ich muss ein bisschen mehr	üben		.	I need to practice a little more.	2994899 pne 664252
+v	bestrafen		punir	to punish	1|2st|2t|0|2t|0|=hat bestraft|2te	@3		Er verdient es,	bestraft	zu werden	.	He deserves the punishment.	438414 xtofu80 291230
+*	de-a2-tempo-1	A2	tempo	Tempo
+s	Sekunde	f	segundo	A unit of time, second, A second	@2	0n		Der Kampf dauerte drei	Sekunden		.	The fight lasted three seconds.	4914138 Pfirsichbaeumchen 4904981
+s	Zukunft	f	futuro	future, future tense	@102	@103		Ich weiß nichts von der	Zukunft		.	I don't know anything about the future.	1712325 Pfirsichbaeumchen 1632126
+s	Augenblick	m	instante, momento	moment, instant	@5	0en		Es wird nur einen	Augenblick	dauern	.	It'll just take a moment.	4094696 Nachtiris 2953091
+s	Weile	f	momento, tempinho	while	@9			Nach einer	Weile	gingen sie weiter	.	They began to walk again after a while.	604658 juwu 53426
+s	Vergangenheit	f	passado	past	@1	0en		Du lebst in der	Vergangenheit		.	You're living in the past.	2671039 Pfirsichbaeumchen 2669465
+s	Datum	n	data	date, datum	@20	2en		Tragen Sie das	Datum	selbst ein	.	Write in the date yourself.	2009599 Manfredo 281155
+s	Zeitpunkt	m	momento, instante	moment, point in time	@6	0en		Wir warten auf den richtigen	Zeitpunkt		.	We're waiting for the right time.	1804345 Tamy 1804009
+s	Date	n	encontro	date	@7	0s		Ich habe kein	Date		.	I don't have a date.	6691366 srovorake 6691365
+s	Nachmittag	m	tarde	afternoon	@5	0en		Ich habe dich heute	Nachmittag	angerufen	.	I called you this afternoon.	7295099 raggione 7113014
+s	Jahrhundert	n	século	century	@5	0en		Hundert Jahre nennt man ein	Jahrhundert		.	100 years is called a century.	344651 MUIRIEL 706899
+s	Sonntag	m	domingo	Sunday	@5	0en		Wir haben uns am	Sonntag	getroffen	.	We met on Sunday.	3845283 futuro 384102
+s	Freitag	m	sexta-feira, sexta	Friday	@5	0en		Ich wünsche, dass heute	Freitag	wäre	.	I wish today were Friday.	1446805 Esperantostern 1167649
+s	Montag	m	segunda-feira, segunda	Monday	@5	0en		Am	Montag	bin ich wieder da	.	I'll be back on Monday.	5862846 Pfirsichbaeumchen 5858635
+s	Grab	n	sepultura, túmulo	grave, tomb	0|0|0|0s|2äber	2äbern		Wir schaufeln uns nur selber das	Grab		.	We're just digging our own graves.	6935061 raggione 5725868
+s	April	m	abril	April	@54	0en		Mai kommt nach	April		.	May comes after April.	901897 Espi 72522
+*	de-a2-ferramentas-1	A2	ferramentas	Ferramentas e máquinas
+s	Kamera	f	câmera	camera	@15	0s		In dieser	Kamera	ist kein Film	.	There's no film in this camera.	986473 Esperantostern 986472
+s	Maschine	f	máquina	machine, engine, airplane	@2	0n		Mit dieser	Maschine	ist irgendetwas nicht in Ordnung	.	There's something wrong with this machine.	604263 BraveSentry 59809
+s	System	n	sistema	system	@5	0en		Es ist ein sehr gefährliches	System		.	It's a very dangerous system.	1972706 Esperantostern 1972115
+s	Ball	m	bola, baile	ball, prom, pass	0|0|0|0es|=Bälle	=Bällen		Wie viel kostet der	Ball	hier	?	How much is this ball?	4020447 pullnosemans 3826378
+s	Kugel	f	esfera, bola	ball, usually solid, bullet	@2	0n		Die	Kugel	traf ihr Ziel	.	The bullet found its mark.	362264 Wolf 276758
+s	Falle	f	armadilha	trap, snare, spring latch	@2	0n		Wir sitzen in der	Falle		!	We're trapped!	2189801 Pfirsichbaeumchen 2160879
+s	Wache	f	guarda, vigia	watch, sentry, guard	@2	0n		Jemand wird	Wache	stehen müssen	.	Somebody will have to stand watch.	5708542 Pfirsichbaeumchen 2997102
+s	Internet	n	Internet	internet	@10			Ist dieser Computer mit dem	Internet	verbunden	?	Is this computer connected to the Internet?	3897538 Miyako 3875882
+s	Fan	m	fã	fan, devotee	@7	0s		Bist du ein	Fan		?	Are you a fan?	2830138 raggione 2649227
+s	Motor	m	motor	engine	@17	0en		Wie kann ich den	Motor	starten	?	How can I start the engine?	5286567 bonny37 38803
+*	de-a2-lugares-1	A2	lugares	Lugares
+s	Schluss	m	fim, conclusão	end, ending, logical conclusion	@45	@37		Er kämpfte bis zum	Schluss		.	He fought until the end.	1793811 Pfirsichbaeumchen 1793763
+s	Nähe	f	proximidade	vicinity, neighbourhood, nearness	@9			Sie wohnt ganz in der	Nähe		.	She lives quite close by.	7885239 Pfirsichbaeumchen 310959
+s	Richtung	f	direção	direction, school of thought, branch	@1	0en		In welche	Richtung	waren sie unterwegs	?	Which direction were they heading in?	2260051 Zaghawa 687696
+s	Grenze	f	fronteira	border, limit, boundary	@2	0n		Wir wohnen in der Nähe der	Grenze		.	We live near the border.	1308698 Pfirsichbaeumchen 1308703
+s	Gegend	f	região	area, region	@1	0en		Jeder in dieser	Gegend	arbeitet hart	.	Everyone around the area works hard.	1927548 Tamy 45145
+s	Position	f	posição	position, location	@1	0en		Ich habe meine	Position	deutlich gemacht	.	I've made my position clear.	3261737 Trinkschokolade 2359940
+s	Szene	f	cena	scene, tableau, row	@2	0n		Die	Szene	war unbeschreiblich schön	.	The scenery was too beautiful for words.	1706661 Alois 48574
+s	Bereich	m	área, zona	area, realm, course of study	@5	0en		Sichere den	Bereich	ab	.	Secure the area.	8245049 MisterTrouser 6049445
+s	City	f	centro	city center, downtown	@15	0s		Die erste Parkuhr der Welt wurde 1935 in Oklahoma	City	aufgestellt	.	The world's first parking meter was installed in Oklahoma City in 1935.	1418695 Zaghawa 1418697
+s	Mitte	f	centro, meio, cintura	middle, center	@2	0n		Ich bin der in der	Mitte		.	I'm the one in the middle.	2587786 raggione 2586781
+s	Hintern	m	traseiro, nádega	The backside, bottom	@4	0		Du scheinst Hummeln im	Hintern	zu haben	.	You look like you've got ants in your pants.	7924604 Pfirsichbaeumchen 6946919
+s	Gebiet	n	área	area, region, territory	@5	0en		Wir überprüfen das gesamte	Gebiet		.	We're checking the whole area.	2839937 brauchinet 2835683
+s	Versteck	n	esconderijo	hiding place, stash	@5	0en		Ich muss ein neues	Versteck	finden	.	I need to find a new hiding place.	3265275 dinkel_girl 3264755
+s	Feld	n	campo	field, playing field, domain of work	@25	0ern		Sie arbeiten auf den	Feldern		.	They work in the fields.	1706589 Alois 307312
+s	Sitz	m	assento, lugar, sede	seat, domicile	@6	0en		Ich überließ einer alten Dame meinen	Sitz		.	I gave up my seat to an old lady.	395456 xtofu80 262292
+*	de-a2-ligacoes-2	A2	ligacoes	Palavras de ligação 2
+p	anderer		outro	another, others				Mir wurde ein	anderer	Job angeboten	.	I've been offered another job.	3211503 Zaghawa 2359203
+e	wow		uau	wow
+l	entweder		ou	either				Wir durften	entweder	Englisch oder Japanisch sprechen	.	We were allowed to speak either in English or in Japanese.	353275 lilygilder 26369
+e	hm		hum	hm
+l	soweit		até onde	far as, if				Alles ist	soweit	gut	.	Everything is fine so far.	639823 kroko 241742
+p	dessen		cujo	whose, of which, his				Ich kenne ein Mädchen,	dessen	Vater Anwalt ist	.	I know a girl whose father is a lawyer.	1925605 Espi 253298
+l	ehe		antes que	before, ere, rather than				Denke nach,	ehe	du sprichst	!	Think before you speak.	2624886 Pfirsichbaeumchen 460299
+l	sowie		bem como	well as, soon as					Sowie	er allein gelassen wurde, öffnete er den Brief	.	As soon as he was left alone, he opened the letter.	790089 Espi 415440
+p	sowas		uma coisa dessas	that sort of thing, something like this				Warum würdest du	sowas	machen	?	Why'd you do that?	6641721 Felixjp 2191867
+e	ah		ah	expressing understanding, expressing contentment					Ah,	das ist viel besser	!	Ah, that's much better.	3190601 Pfirsichbaeumchen 1283282
+e	ähm		hum, é	Um, uh
+p	mehrere		vários	multiple, several				Ich werde	mehrere	Tage hier bleiben	.	I'm going to stay here for several days.	406970 MUIRIEL 253472
+e	ha		ha, ah	Expresses laughter, Expresses triumph, discovery
+l	innerhalb		dentro de	within, inside, in the space of				Er wird	innerhalb	einer Stunde ankommen	.	He'll arrive within an hour.	453665 Espi 453652
+l	trotz		apesar de, não obstante	in spite of, despite				Ich liebe ihn	trotz	seiner Fehler	.	I love him despite his faults.	5296872 Pfirsichbaeumchen 238511
+p	einiges		algumas coisas, bastante	some things				Du hast	einiges	zu erklären	.	You have some explaining to do.	2812913 brauchinet 2746695
+p	irgendjemand		alguém, qualquer um	someone, somebody, anyone				Es hätte	irgendjemand	gewesen sein können	.	It could have been anyone.	3613034 raggione 2996328
+l	desto		tanto (mais)	the				Je mehr ich bekomme,	desto	mehr will ich	.	The more I get, the more I want.	340963 MUIRIEL 263851
+l	aufgrund		por causa de	due to, because of				Wir mussten das Spiel	aufgrund	von Regen absagen	.	We had to call off the game because of rain.	526582 kroko 26741
+e	naja		bem, pois é	well, uh-huh, if you say so
+n	zwölf		doze	twelve				Ein Jahr besteht aus	zwölf	Monaten	.	A year has twelve months.	1812962 Esperantostern 73060
+*	de-a2-como-e-4	A2	como-e	Descrever 4
+a	dringend		urgente	urgent		@0		Beeilen Sie sich, es ist	dringend		.	Please hurry, it's urgent.	1552121 Zaghawa 19614
+a	klug		inteligente, ponderado	intelligent, prudent		@0		Das würde	klug	sein	.	That would be prudent.	3861810 Esperantostern 2876123
+a	politisch		político	political		@0		Der Krieg gegen Drogen ist ein	politischer	Krieg	.	The war on drugs is a political war.	1878617 Esperantostern 2038631
+a	schwach		fraco	weak, lacking in strength		@0		Ich trinke meinen Kaffee lieber	schwach		.	I'd like my coffee weak.	362702 Wolf 62233
+a	selten		raro	rare, infrequent, unusual		@0		Das ist ein sehr	seltener	Fall	.	This is a very rare case.	4808170 raggione 55530
+a	freundlich		amigável	friendly, benign, nice		@0		Das ist wirklich	freundlich	von ihnen	.	It is really nice of you.	2215396 Zaghawa 395743
+a	spannend		emocionante, interessante	thrilling, exciting, interesting		@0		Ich fand das Spiel sehr	spannend		.	I found the game very exciting.	366403 Wolf 254117
+a	scharf		afiado, picante	sharp, able to cut, hot		@0		So	scharf	siehst du nicht aus	.	You're not looking so hot.	1909226 Pfirsichbaeumchen 1895590
+a	einverstanden		de acordo, entendido	okay, agreed, in agreement		@0		Mit Ihrem Plan bin ich	einverstanden		.	I agree to your plan.	669902 BraveSentry 70744
+a	unschuldig		inocente	innocent, blameless, virgin		@0		Ich weiß, dass du	unschuldig	bist	.	I know you're innocent.	7529722 Pfirsichbaeumchen 2376675
+a	wundervoll		maravilhoso	wonderful		@0		Es muss	wundervoll	sein, hier zu leben	.	It must be wonderful to live here.	7030595 Pfirsichbaeumchen 6010396
+a	offiziell		oficial	official		@0		Der	offizielle	Anfang ist am Samstag	.	The official start is on Saturday.	1443795 al_ex_an_der 1477947
+a	ernsthaft		sério	serious		@0		Es gibt da ein	ernsthaftes	Problem	.	There's a serious problem.	1702812 al_ex_an_der 1702808
+a	fair		justo	fair		@0		Hältst du das wirklich für	fair		?	Do you really think that's fair?	2748530 Zaghawa 1911114
+a	langweilig		entediante, enfadonho	boring, dull, bored		@0		Nach einer Weile wird es	langweilig		.	It gets boring after a while.	8108757 Pfirsichbaeumchen 2915166
+a	einsam		sozinho, só, isolado	lonely, lone		@0		Ohne dich bin ich sehr	einsam		.	Without you, I'm very lonely.	3243734 al_ex_an_der 5997632
+a	fern		distante	far away, remote		@0		Meine Heimat ist	fern		.	My home is far away.	7500332 Yorwba 4757673
+a	dankbar		agradecido	grateful, thankful		@0		Ich bin	dankbar,	dass ich noch lebe	.	I'm grateful to be alive.	5826331 Pfirsichbaeumchen 4980215
+a	berühmt		famoso	famous, well-known		@0		Gefällt es dir,	berühmt	zu sein	?	Do you like being famous?	4914378 Pfirsichbaeumchen 4889784
+a	schlau		esperto, astuto	bright, intelligent, slightly sly		@0		Sie ist sehr	schlau		.	She is very bright.	562526 al_ex_an_der 311811
+a	erfolgreich		bem sucedido, exitoso	successful		@0		Sie war bei dem Versuch	erfolgreich		.	She was successful in the attempt.	5289677 Pfirsichbaeumchen 311255
+a	privat		particular	private		@0		Kann ich mit dir	privat	sprechen	?	Can I speak to you in private?	5412307 halfdan 5411962
+a	unbedingt		sem falta, a todo custo	absolute, unconditional, without probation		@0		Ich benutze keine Taxis, außer wenn es	unbedingt	nötig ist	.	I don't use taxis unless it's absolutely necessary.	510085 Espi 272637
+a	merkwürdig		estranho, curioso	strange, odd		@0		Kam dir das nicht	merkwürdig	vor	?	Didn't that seem odd?	2980573 pne 2288490
+a	eng		estreito, apertado	narrow, tight, close		@0		Sie hat sehr wenige	enge	Freunde	.	She has very few close friends.	1226539 Esperantostern 308777
+*	de-a2-comunicacao-2	A2	comunicacao	Comunicação 2
+s	Glückwunsch	m	parabéns	congratulation	0|0|0|0es|5ünsche	5ünschen		Herzlichen	Glückwunsch		.	Congratulations!	239 MUIRIEL 1437
+s	Unsinn	m	bobagem	nonsense	@10			Es ist	Unsinn,	das zu probieren	.	It's nonsense to try that.	2015902 Tamy 41627
+s	Neuigkeit	f	novidade, notícia	news	@1	0en		Ich habe schlechte	Neuigkeiten	für dich	.	I have bad news for you.	1671967 Pfirsichbaeumchen 1671788
+s	Artikel	m	artigo, matéria	article, item, paragraph	@4	0n		Lesen Sie den	Artikel	auf Seite 2	!	Read the article on page two.	8090508 Pfirsichbaeumchen 2259102
+s	Lüge	f	mentira	lie	@2	0n		Du erzählst schon wieder	Lügen		.	You're telling lies again.	3950732 Kuraimegami 3826892
+s	Untertitel	m	legenda	subtitle, subheading, caption	@4	0n		Dieser Film hat französische	Untertitel		.	This movie has French subtitles.	5720825 wolfgangth 5364213
+s	Vertrag	m	contrato, acordo	contract, agreement, treaty	@84	@26		Ich habe den	Vertrag	bereits unterschrieben	.	I've already signed the contract.	5313369 Pfirsichbaeumchen 3736362
+s	Quatsch	m	bobagem, besteira	nonsense, joking, kidding	@10			Es ist alles	Quatsch		.	It's all nonsense.	2343069 Espi 2249017
+s	Fernsehen	n	televisão	television	@10			Er hat den ganzen Tag	Fernsehen	geguckt	.	He was watching television all day.	1527494 Pfirsichbaeumchen 293803
+s	Scherz	m	brincadeira	joke, frolic, bread end	@6	0en		Ich hoffe, das ist ein	Scherz		.	I hope that's a joke.	2755609 al_ex_an_der 3940813
+s	Streit	m	briga, discussão	quarrel, dispute, fight	@6	0en		Wer hat mit dem	Streit	angefangen	?	Who started the fight?	2988048 Pfirsichbaeumchen 2987985
+s	Hinweis	m	dica, evidência, indício	hint, clue, evidence	@6	0en		Das kann ein wichtiger	Hinweis	sein	.	That may be an important clue.	3591321 freddy1 3591250
+s	Erklärung	f	declaração, explanação	explanation, declaration, statement	@1	0en		Bist du mit meiner	Erklärung	zufrieden	?	Are you satisfied with my explanation?	926260 Sudajaengi 251311
+s	Aussage	f	afirmação, depoimento	statement, claim, proposition	@2	0n		Die	Aussage	stimmt nicht ganz	.	The statement is not wholly true.	1492812 Pfirsichbaeumchen 45004
+s	Schrei	m	grito	shout, cry	@5	0en		Er hörte einen	Schrei		.	He heard a shout.	418984 MUIRIEL 295294
+s	Radio	n	rádio	radio	@7	0s		Das	Radio	ist ein bisschen laut	.	The radio is a bit loud.	785275 Pfirsichbaeumchen 29797
+s	Text	m	texto	text, lyrics, lines	@6	0en		Dieser	Text	ist schwer zu lesen	.	This text is hard to read.	2634335 Pfirsichbaeumchen 1079079
+s	Bedeutung	f	sentido, significado, importância	meaning, significance, sense	@1	0en		Das Wort hat mehrere	Bedeutungen		.	The word has several meanings.	1044490 MUIRIEL 48094
+s	Botschaft	f	embaixada, mensagem	embassy, message, news	@1	0en		Ich arbeite in einer	Botschaft		.	I work at an embassy.	2997921 pne 1761753
+*	de-a2-pessoas-2	A2	pessoas	Gente e profissões 2
+s	Mitglied	n	membro, sócio	member	@25	0ern		Wir brauchen noch ein	Mitglied		.	We need another member.	2461910 Zaghawa 680213
+s	Mädel	n	menina	girl	@4	0n		Braucht ihr Hilfe,	Mädels		?	Do you girls need some help?	7005829 Pfirsichbaeumchen 6973239
+s	Monster	n	monstro	monster	@4	0n		Ich bin kein	Monster		.	I'm not a monster.	2151018 Vortarulo 1839534
+s	Prinz	m	príncipe	prince	@13	0en		Ich wünschte, ich wäre ein	Prinz		.	I wish I were a prince.	1712696 Alois 246623
+s	Prinzessin	f	princesa	princess	@41	0nen		Du bist meine	Prinzessin		.	You're my princess.	767687 dima555 544700
+s	Nachbar	m	vizinho	neighbour	@12	0n		Meine	Nachbarn	sind sehr nette Leute	.	My neighbors are very nice people.	4141284 Pfirsichbaeumchen 4135288
+s	Engel	m	anjo	angel	@4	0n		Ihr Sohn ist ein	Engel		.	Your son is an angel.	5797703 Pfirsichbaeumchen 5797542
+s	Oma	f	vovó	grandma, granny, any elderly woman	@15	0s		Das ist ein Foto von meiner	Oma		.	This is a picture of my grandmother.	929689 Sudajaengi 56198
+s	Lady	f	dama, senhora	lady, Lady	@15	0s
+s	Amerikaner	m	americano	American, US-American, butter	@4	0n		Er scheint kein	Amerikaner	zu sein	.	He doesn't seem to be an American.	3851193 Pfirsichbaeumchen 67487
+s	Großvater	m	avô	grandfather	@191	@192		Ich kümmere mich um meinen	Großvater		.	I look after my grandfather.	370465 Wolf 2315159
+s	Star	m	estrela, celebridade	celebrity, star, starling	@5	0en		Der	Star	der Show war Tom	.	The star of the show was Tom.	3284126 freddy1 3216134
+s	Hexe	f	bruxa	witch, sorceress, hag	@2	0n		Die	Hexe	verfluchte das arme kleine Mädchen	.	The witch cursed the poor little girl.	820121 Pfirsichbaeumchen 322273
+s	Fremde	m	estranho, forasteiro	stranger, foreigner	@12	0r		Der	Fremde	kam auf mich zu	.	The stranger came toward me.	365872 Wolf 239336
+s	Direktor	m	diretor	director, principal	@17	0en		Er ist ein talentierter junger	Direktor		.	He's a talented young director.	2907733 Zaghawa 1386857
+s	Gefangene	f	prisioneira	prisoner, captive	@21	0n		Betrachten Sie sich als meine	Gefangenen		!	Consider yourselves my prisoners.	2938819 Pfirsichbaeumchen 2642220
+s	Fahrer	m	motorista, chofer	driver, agent noun of fahren	@4	0n		Ich bin ein sehr schneller	Fahrer		.	I'm a very fast driver.	8069665 Pfirsichbaeumchen 8069592
+s	Kapitän	m	capitão	captain	@5	0en		Der	Kapitän	hat den Befehl gegeben	.	The captain gave the order.	3062718 Pfirsichbaeumchen 2784316
+s	Opa	m	vovô, avô	grandpa, any elderly man	@7	0s		Mein	Opa	hört ein bisschen schlecht	.	My grandfather is a bit hard of hearing.	940508 Fingerhut 65095
+s	Bürger	m	cidadão, burguês	bourgeois, burgher, freeman	@4	0n		Ein guter	Bürger	folgt dem Gesetz	.	A good citizen obeys the laws.	344687 MUIRIEL 273660
+s	Verdächtige	f	suspeita	female suspect, female equivalent of Verdächtiger	@21	0n		Die	Verdächtige	ist eine Weiße	.	The suspect is a caucasian female.	1779842 Pfirsichbaeumchen 1779777
+s	Fräulein	n	senhorita, Senhorita	miss, young woman, young lady	@4	0		Wo bist du gewesen,	Fräulein		?	Where have you been, young lady?	6974300 Pfirsichbaeumchen 5350317
+s	Mitarbeiter	m	colaborador, colega	employee, staff member, collaborator	@4	0n		Ich komme mit den	Mitarbeitern	gut klar	.	I get along well with all the staff.	1097734 cumori 51972
+s	Vampir	m	vampiro	vampire	@5	0en		Gibt es wirklich	Vampire		?	Are vampires real?	4904631 Pfirsichbaeumchen 4903126
+*	de-a2-atos-2	A2	atos	Atividades 2
+s	Auftrag	m	ordem, solicitação, mandato	assignment, job, order	@84	@26		Mein	Auftrag	ist es, mit Ihnen zu gehen	.	My orders are to go with you.	3944647 Kuraimegami 3831726
+s	Projekt	n	projeto	project	@6	0en		Wir haben das	Projekt	erfolgreich beendet	.	We succeeded in finishing the project.	742328 Pfirsichbaeumchen 682101
+s	Verantwortung	f	responsabilidade	responsibility	@1	0en		Das liegt in Ihrer	Verantwortung		.	That's your responsibility.	2157831 Tamy 42488
+s	Gewalt	f	violência, poder	violence, strong, violent force	@1	0en		Wir können	Gewalt	nicht leiden	.	We dislike violence.	1315653 al_ex_an_der 1176018
+s	Pflicht	f	obrigação, dever	duty	@1	0en		Ich habe nur meine	Pflicht	erfüllt	.	I only did my duty.	1654435 al_ex_an_der 1652263
+s	Trick	m	truque	trick, ruse, gimmick	@7	0s		Es hätte ein	Trick	sein können	.	It could've been a trick.	3887624 Pfirsichbaeumchen 3724368
+s	Tat	f	ato	crime, offense, deed	@1	0en		Er ist ein Mann der	Tat		.	He is a man of action.	1318098 Pfirsichbaeumchen 296362
+s	Suche	f	busca	search	@2	0n		Auf der	Suche	nach Gold gingen viele Männer nach Westen	.	Many men went west in search of gold.	2051817 samueldora 18553
+s	Schau	f	exposição, espetáculo	show	@1	0en			Schau	her, ich zeig es dir	.	Look, I'll show you.	4738138 raggione 3636231
+s	Deal	m	acordo, negócio	deal	@7	0s		Tom hat wirklich einen schlechten	Deal	bekommen	.	Tom really got a bad deal.	6611319 Felixjp 3724549
+s	Schutz	m	proteção	protection, protective installation	@6	0en		Er nimmt sie sehr in	Schutz		.	He's very protective of her.	6168834 Pfirsichbaeumchen 3170838
+s	Karriere	f	carreira	career, quick, steep occupational advancement	@2	0n		Meine	Karriere	steht auf dem Spiel	.	My career is on the line.	7668628 manese 2020351
+s	Werk	n	obra, fábrica, usina	work, piece, factory	@5	0en		Die Arbeiter waren stolz auf ihr	Werk		.	The workers were proud of their work.	715372 Esperantostern 655864
+s	Untersuchung	f	investigação, análise	examination, investigation	@1	0en		Fahren Sie mit Ihrer	Untersuchung	fort	.	Continue your investigations.	2323952 pne 2245229
+s	Kuss	m	beijo	kiss	0|0|0|0es|=Küsse	=Küssen		Den ersten	Kuss	vergessen wir nie	.	We never forget our first kiss.	1492206 Esperantostern 7798560
+s	Unterstützung	f	apoio, amparo	support, assistance, financial aid	@1	0en		Ich habe so viel	Unterstützung	erfahren	!	I've had so much support.	8162910 Pfirsichbaeumchen 4983578
+s	Mühe	f	esforço	effort, difficulty	@2	0n		Es ist nicht der	Mühe	wert	.	It's not worth the effort.	1972476 Esperantostern 2045154
+s	Mittel	n	meio	means, medicament, remedy	@4	0n		Hier ist ein	Mittel	gegen Durchfall	.	Here's some medicine for diarrhea.	342034 lilygilder 25350
+s	Beruf	m	profissão	occupation, profession, vocation	@5	0en		Er ist Anwalt von	Beruf		.	He is a lawyer by profession.	1557216 nemoli 286784
+s	Fahrt	f	viagem, velocidade	drive, ride, journey	@1	0en		Ich habe eine lange	Fahrt	vor mir	.	I have a long drive ahead of me.	3261663 Trinkschokolade 2358748
+s	Rache	f	vingança	revenge, vengeance	@9			Er wurde von	Rache	getrieben	.	He was driven by revenge.	452240 al_ex_an_der 303444
+s	Aufnahme	f	gravação, foto, acolhimento	recording, admission, acceptance	@2	0n		Sein Vater besorgte ihm	Aufnahmen	von Vogelgesängen	.	His father got records of bird songs for him.	366353 Wolf 287440
+s	Prozess	m	processo	process, procedure, lawsuit	@6	0en		Der	Prozess	zog sich Tage lang hin	.	The trial went on day after day.	3856193 raggione 807130
+*	de-a2-v-fala-2	A2	v-fala	Verbos: falar 2
+v	liefern		entregar, fornecer, produzir	to deliver, to supply, to provide	1e|1st|1t|0|1t|0|=hat geliefert|1te	@11		Wie schnell können sie	geliefert	werden	?	How soon can they be delivered?	1432960 Manfredo 36869
+v	verbieten		proibir	to forbid, to prohibit	1|1st|1t|0|1t|0|=hat verboten|5ot	@193		Es ist jetzt	verboten	zu jagen	.	Hunting is forbidden now.	2369649 Pfirsichbaeumchen 2258695
+v	weisen		indicar, mostrar	to indicate, to show, to point	1|2t|2t|0|2t|0|=hat gewiesen|=wies	1|2t|0|=wies|=wiest|=wiesen|=wiese|=wiesest|=wieset		Er	wies	mir den Weg	.	He showed me the way.	1918750 Pfirsichbaeumchen 1911911
+v	informieren		informar, informar-se	to inform, to update, to read up on	1|2st|2t|0|2t|0|=hat informiert|2te	@3		Ich habe sie nicht	informiert		.	I didn't inform them.	3425810 Trinkschokolade 3425632
+v	beantworten		responder	to answer	1|1st|1t|0|1t|0|=hat beantwortet|1te	@8		Das kann sogar ein Kind	beantworten		.	Even a child can answer it.	784239 Hans_Adler 245806
+v	beibringen		ensinar, explicar	to teach, to break carefully to, to inflict on	=bringe bei|=bringst bei|=bringt bei|=bringen bei|=bringt bei|=bringen bei|=hat beigebracht|=brachte bei	@51		Ich kann dir das Fliegen	beibringen		.	I can teach you how to fly.	1743776 Pfirsichbaeumchen 1739414
+v	klären		esclarecer, resolver	to clarify, to clear up, to remove	1|2st|2t|0|2t|0|=hat geklärt|2te	@3		Es	klärt	sich bald auf	.	It will clear up soon.	478443 Espi 32436
+v	berichten		informar	to report, to relate, to tell	1|1st|1t|0|1t|0|=hat berichtet|1te	@8		Es gibt nichts Neues zu	berichten		.	There's nothing new to report.	1247420 Esperantostern 3736758
+v	verteidigen		defender	to defend, to justify	1|2st|2t|0|2t|0|=hat verteidigt|2te	@3		Danke, dass du meine Ehre	verteidigt	hast	!	Thanks for defending my honor.	6911260 Pfirsichbaeumchen 4850033
+v	fordern		exigir, reivindicar, desafiar	to demand, to ask, to claim	1e|1st|1t|0|1t|0|=hat gefordert|1te	@11		Er	forderte	viel Geld	.	He asked for a lot of money.	805768 Pfirsichbaeumchen 703083
+v	entlassen		despedir, soltar	to dismiss, to fire, to sack	1|5ässt|5ässt|0|2t|0|=hat entlassen|5ieß	@111		Ich habe dich noch nicht	entlassen		.	I haven't dismissed you yet.	4460325 Pfirsichbaeumchen 3728111
+v	zugeben		admitir, confessar, acrescentar	to admit, to confess, to add	=gebe zu|=gibst zu|=gibt zu|=geben zu|=gebt zu|=geben zu|=hat zugegeben|=gab zu	@38		Ich muss	zugeben,	dass du recht hast	.	I have to admit that you're right.	899801 Esperantostern 2466951
+v	vergeben		perdoar, conceder	to forgive, to assign, to allocate	1|4ibst|4ibt|0|2t|0|=hat vergeben|4ab	@132		Ich bitte dich, mir zu	vergeben		.	I beg you to forgive me.	2298119 Pfirsichbaeumchen 2293998
+v	beschreiben		descrever	to describe, to write on, to write to	1|2st|2t|0|2t|0|=hat beschrieben|5ieb	@78		Ich kann es nicht wirklich	beschreiben		.	I can't really describe it.	1100888 MUIRIEL 1096484
+v	übersetzen		traduzir	to translate, to interpret, to cross	=setze über|=setzt über|=setzt über|=setzen über|=setzt über|=setzen über|=hat übergesetzt|=setzte über	@53		Kannst du mir das hier	übersetzen		?	Can you translate this for me?	4090716 Pfirsichbaeumchen 4089994
+v	empfehlen		recomendar	to recommend, to advocate, to propose	1|5iehlst|5iehlt|0|2t|0|=hat empfohlen|5ahl	@153		Können Sie mir ein Hotel	empfehlen		?	Can you recommend a hotel?	444739 Espi 642536
+v	verfluchen		amaldiçoar	to curse	1|2st|2t|0|2t|0|=hat verflucht|2te	@3		Die Hexe	verfluchte	das arme kleine Mädchen	.	The witch cursed the poor little girl.	820121 Pfirsichbaeumchen 322273
+v	ausmachen		apagar, desligar, combinar	to agree, to settle on, to make out	=mache aus|=machst aus|=macht aus|=machen aus|=macht aus|=machen aus|=hat ausgemacht|=machte aus	@64		Inwiefern hat das etwas	ausgemacht		?	Why did that make a difference?	7452568 Pfirsichbaeumchen 6258161
+v	verurteilen		condenar	to condemn, to strongly denounce, to convict	1|2st|2t|0|2t|0|=hat verurteilt|2te	@3		Der Richter	verurteilte	ihn zu fünf Jahren Gefängnis	.	The judge sentenced him to a jail term of five years.	957317 Sudajaengi 244228
+v	ignorieren		ignorar	to ignore	1|2st|2t|0|2t|0|=hat ignoriert|2te	@3		Sie	ignorierte	ihn den ganzen Tag	.	She ignored him all day.	1728571 Zaghawa 887219
+*	de-a2-adverbios-3	A2	adverbios	Quando, como e quanto 3
+d	worum		sobre o quê, do que	about what, around what				Ich weiß nicht,	worum	es geht	.	I don't know what it's about.	5333107 Pfirsichbaeumchen 2361258
+d	heim		para casa	home, to the house				Dann gehe ich jetzt mal	heim		.	I might as well go home.	4009755 pullnosemans 3922306
+d	ebenso		igualmente, também	equally, much, likewise				Ich glaube, ich weiß	ebenso	viel wie du	.	I think I know as much as you do.	5331096 Pfirsichbaeumchen 5326092
+d	dadurch		por meio disso	through it, through that, thus				Wird das	dadurch	verständlicher	?	Does that make it clearer?	3954204 pne 2891157
+d	eh		de qualquer jeito, de todo modo	anyway, in any case, well				Ist das nicht irgendwie	eh	klar	?	Isn't this kind of obvious?	5070900 brauchinet 5069035
+d	anscheinend		aparentemente, pelo visto	apparently				Der Bus hatte	anscheinend	Verspätung	.	Apparently, the bus was late.	7775923 Pfirsichbaeumchen 7774448
+d	längst		desde muito, há muito tempo	long ago, long				Ich hätte das Rauchen schon	längst	aufgeben sollen	.	I should've quit smoking a long time ago.	2718896 raggione 2718587
+d	nachts		à noite	at night, nights				Der Laden ist auch	nachts	geöffnet	.	The store is also open at night.	656298 kolonjano 684754
+d	dorthin		lá	there, thither				Ich wusste, du würdest	dorthin	gehen	.	I knew you'd go there.	3844610 Tickler 2375801
+d	weiterhin		ainda, continuamente, daqui em diante	still, also, going further				Erholt sich Tom	weiterhin		?	Is Tom still recovering?	4293406 Tamy 2262194
+d	vorhin		há pouco, agora mesmo	earlier				Tom kam	vorhin	vorbei	.	Tom came by earlier.	3949641 Kuraimegami 3830658
+d	normalerweise		normalmente	normally				Ich lüge	normalerweise	nicht	.	I don't normally lie.	4772618 raggione 2271899
+d	seitdem		desde então	since then, since that time, since				Niemand hat ihn mehr gesehen	seitdem		.	Nobody has seen him ever since.	2214483 Tamy 43174
+d	womit		com o quê, com o qual	with what, what…with, with which				Ich habe nichts,	womit	ich schreiben kann	.	I don't have anything to write with.	1976810 Pfirsichbaeumchen 1976106
+d	zweimal		duas vezes	twice				Miss	zweimal	nach, bevor du schneidest	!	Measure twice, cut once!	3895649 Pfirsichbaeumchen 2123449
+d	drüber		por cima, sobre isso	about it, this				Er stritt ab, dass er irgendetwas	drüber	wisse	.	He denied knowing anything about it.	560109 cost 290475
+d	weshalb		por que	why, which is why				Lassen Sie mich erklären,	weshalb		.	Let me explain why.	3749534 Zaghawa 3403168
+d	inzwischen		entretanto, enquanto isso	since then, now, in the meantime				Ich dachte, du hättest	inzwischen	vielleicht Hunger	.	I figured you might be hungry by now.	2777473 Pfirsichbaeumchen 2641367
+d	dennoch		no entanto	anyhow, however				Unser Haus ist schön, aber ich vermisse das alte	dennoch		.	Our house is nice, but I still miss the old one.	1995027 Tamy 247437
+d	zuletzt		por último, por fim, recentemente	finally, lastly, recently				Wer	zuletzt	lacht, lacht am besten	.	He who laughs last laughs best.	1141 MUIRIEL 274040
+d	woran		em quê, no quê	on what, at what				Ist es das,	woran	Sie denken	?	Is that what you have in mind?	2300939 Tamy 43137
+d	hinein		para dentro	in				Ich kann da nicht wieder	hinein		.	I can't go back in there.	1953592 Pfirsichbaeumchen 1951704
+d	nachher		depois, logo	afterwards, later, in a short while				Ich komme	nachher,	um Sie zu treffen	.	I'll come and see you later.	182040 MUIRIEL 240113
+d	morgens		de manhã, pela manhã	in the morning, a.m				Das Flugzeug hebt	morgens	um 8 Uhr ab	.	The plane takes off at 8:00 a.m.	406754 xtofu80 318065
+d	neulich		outro dia, há pouco	recently				Sie hat ihn erst	neulich	getroffen	.	She met him only recently.	909989 Esperantostern 887305
+d	vorwärts		adiante	forwards, forward				Sie machten einige Schritte	vorwärts		.	They stepped a few paces forward.	724433 Esperantostern 816074
+d	umsonst		de graça, grátis, em vão	free of charge, gratis, in vain				Ich werde nie etwas	umsonst	übersetzen	.	I will never translate something for free.	1712608 Pfirsichbaeumchen 1635370
+d	woanders		alhures	elsewhere, somewhere else				Wir müssen noch	woanders	hin	.	We have somewhere else to go.	5260514 Pfirsichbaeumchen 2713137
+d	möglicherweise		possivelmente, talvez	possibly, potentially, perhaps					Möglicherweise	hat er den Zug verpasst	.	Perhaps he missed the train.	1406986 Zaghawa 1105414
+*	de-a2-como-e-5	A2	como-e	Descrever 5
+a	offensichtlich		óbvio	obvious, evident, apparent		@0		Es ist	offensichtlich,	dass er lügt	.	Obviously, he is lying.	1555030 al_ex_an_der 322989
+a	deutlich		claro	distinct, articulate, clear		@0		Das hast du nicht	deutlich	gemacht	.	You didn't make it clear.	2441615 karstenenh 2283627
+a	fett		gordo, gorduroso	fat, rich, bold		@0		Dein Hund ist sehr	fett		.	Your dog is very fat.	1192395 Sudajaengi 485958
+a	herzlich		caloroso, cordial	warm, warmhearted, hearty		@0		Meine Kollegen haben mich	herzlich	begrüßt	.	My colleagues warmly welcomed me.	5812163 raggione 543684
+a	fein		fino, delicado, ótimo	fine, very good, refined		@0		Das Mädchen hat sehr	feine	Züge	.	That girl has very delicate features.	2292904 Pfirsichbaeumchen 2267833
+a	zufällig		casualmente, por acaso	accidental, coincidental, random		@0		Wir haben uns total	zufällig	getroffen	.	We met completely by coincidence.	407157 MUIRIEL 572571
+a	peinlich		constrangedor, embaraçoso	embarrassing, cringeworthy, meticulous		@0		Das ist mir so	peinlich		.	I feel so embarrassed.	8050642 Luiaard 1648993
+a	brav		bom, bem-comportado	good, well-behaved, honest		@0		Du bist ein	braves	Mädchen	.	You're a good girl.	6645306 Felixjp 2548447
+a	lebend		vivo	living, live, alive		@0		Hier kommst du nie	lebend	heraus	.	You'll never make it out here alive.	3109530 Pfirsichbaeumchen 3109528
+a	blind		cego	blind, cloudy		@0		Er wurde durch den Unfall	blind		.	He became blind because of the accident.	2506823 Zaghawa 627219
+a	bewusst		consciente, intencional	conscious, aware, intentional		@0		Ich bin mir der Tatsache	bewusst		.	I am aware of the fact.	483760 Ullalia 254425
+a	vermutlich		provavelmente	suspected, presumable		@0		Sie hat	vermutlich	nur Angst	.	She's probably just scared.	6541096 Pfirsichbaeumchen 6539111
+a	kompliziert		complicado	complicated, complex, sophisticated		@0		Warum ist das Leben so	kompliziert		?	Why is life so complicated?	7418896 Pfirsichbaeumchen 7023495
+a	lebendig		vivo	living, alive, lively		@0		Ich fühlte mich nie so	lebendig		.	I've never felt so alive.	4756006 bonny37 3723576
+a	erwachsen		adulto, maduro	adult, grown-up		@0		Du bist jetzt ein	erwachsener	Mensch	.	You are now an adult.	3963054 Kuraimegami 16387
+a	vernünftig		sensato	reasonable, sensible		@0		Das hört sich alles	vernünftig	an	.	That all sounds reasonable.	5390403 Yakuwari 4501643
+a	nackt		nu, desnudo	nude, not wearing any clothes, not properly clothed		@0		Tom schläft im Sommer	nackt		.	Tom sleeps in the nude in the summer.	2681672 freddy1 2539350
+a	praktisch		prático	practical, convenient, applied		@0		Er ist	praktisch	schon tot	.	He is practically dead.	3019003 pne 288147
+a	fremd		estrangeiro, estranho	foreign, strange, external		@0		Er ist mir nicht	fremd		.	He is no stranger to me.	7712520 wolfgangth 295809
+a	heutig		atual	today's, contemporary, present-day		@0		Was hältst du von der	heutigen	Jugend	?	What do you think about young people today?	2981051 pne 242578
+a	folgend		seguinte	following, subsequent		@0		Bitte korrigieren Sie den	folgenden	Satz	.	Please correct the following sentence.	1362989 al_ex_an_der 1362977
+a	hässlich		feio, desagradável	ugly		@0		Denkst du, dass ich	hässlich	bin	?	Do you think I'm ugly?	1354080 Pfirsichbaeumchen 953230
+a	mächtig		poderoso	powerful, mighty, intense		@0		Er ist ein	mächtiger	Zauberer	.	He's a powerful sorcerer.	1791456 Pfirsichbaeumchen 1790818
+a	satt		satisfeito	not hungry, satiated, fed up		@0		Ich habe es	satt,	Fisch zu essen	.	I'm sick of eating fish.	2725034 Pfirsichbaeumchen 2006410
+a	ausgezeichnet		excelente	excellent, outstanding, awarded		@0		Sie haben	ausgezeichnete	Arbeit geleistet	.	You did an excellent job.	676670 samueldora 16171
+*	de-a2-geral-3	A2	geral	Mistura 3
+s	Schwert	n	espada	sword	@25	0ern		Geben Sie mir das	Schwert		.	Give me the sword.	7500301 Yorwba 4770240
+s	Lager	n	armazém, acampamento, campo	stock, storage, camp	@4	0n		Wir schlugen unser	Lager	am See auf	.	We camped on the side of the lake.	1811190 Pfirsichbaeumchen 1419643
+s	Meile	f	milha	mile, international mile, nautical mile	@2	0n		Es ist etwa zwei	Meilen		.	It's about two miles.	588756 cost 72903
+s	Knast	m	cadeia, calabouço, detenção	jail, nick	@22			Sie sollten in den	Knast	kommen	.	They should be put in jail.	2381373 Zaghawa 2172859
+s	Kiste	f	caixa	chest, box, crate	@2	0n		Was befindet sich in dieser	Kiste		?	What is in this box?	404664 xtofu80 57513
+s	Anzug	m	terno	suit, outfit, acceleration	@66	@28		Der Hut passt zu dem	Anzug		.	That hat matches the suit.	2292909 Pfirsichbaeumchen 2267839
+s	Labor	n	laboratório	laboratory	@5	0en		Er unternimmt in seinem	Labor	Experimente	.	He is carrying out experiments in his laboratory.	1067502 stupiddog 298699
+s	Wolf	m	lobo	wolf, constellation Lupus, shredder	0|0|0|0s|=Wölfe	=Wölfen		Ist es ein	Wolf		?	Is it a wolf?	7478424 Yorwba 2549771
+s	Theater	n	teatro	theater, to-do, fuss	@4	0n		Treffen wir uns vor dem	Theater		.	Let's meet in front of the theater.	2999363 pne 238478
+s	Toilette	f	vaso sanitário	toilet, toilette	@2	0n		Rauchen Sie nicht auf der	Toilette		!	Don't smoke in the toilet.	1712528 Pfirsichbaeumchen 1635243
+s	Kreis	m	círculo, distrito, condado	circle, district, range	@6	0en		Rote	Kreise	auf der Karte zeigen Schulen	.	Red circles on the map mark schools.	812463 stupiddog 277230
+s	Decke	f	teto, cobertor	any cloth, tablecloth, ceiling	@2	0n		Eine Fliege kann an der	Decke	laufen	.	A fly can walk on the ceiling.	341486 MUIRIEL 35496
+s	Pistole	f	pistola	pistol, gun	@2	0n		Sie hat ihn mit einer	Pistole	erschossen	.	She shot him with a pistol.	2717177 Pfirsichbaeumchen 887383
+s	Wesen	n	criatura, ser, caráter	creature, being, character	@4	0		Menschen sind soziale	Wesen		.	Human beings are social creatures.	4538273 Esperantostern 4538058
+s	Bauer	m	agricultor, camponês	pawn, jack, knave	@12	0n		Ich bin nur ein armer	Bauer		.	I am nothing but a poor peasant.	1290710 samueldora 261476
+s	Kuh	f	vaca	cow	0|0|0|0|=Kühe	=Kühen		In Indien sind	Kühe	heilige Tiere	.	In India, cows are sacred animals.	2463336 Zaghawa 1885725
+s	Steuer	n	imposto, volante	tax, steering wheel, wheel	@4	0n		Wir müssen	Steuern	zahlen	.	We must pay taxes.	369741 xtofu80 2137198
+s	Alkohol	m	álcool	alcohol, ethanol, liquor	@5	0en		Wo ist der ganze	Alkohol		?	Where is all the liquor?	8223893 mramosch 6713412
+s	Pfund	n	libra	currency called a "pound, metric pound, 500 grams	@5	0en		Ich muss ein paar	Pfund	abnehmen	.	I need to lose a few pounds.	6865640 raggione 2799058
+s	Eck	n	canto, esquina	synonym of Ecke f	@5	0en		Jemand versteckt sich in der	Ecke		.	Someone is hiding in the corner.	408549 MUIRIEL 51503
+s	Kilometer	m	quilômetro	kilometer	@4	0n		Wir gingen etwa sechs	Kilometer	zu Fuß	.	We walked for about 6 kilometers.	1440710 al_ex_an_der 249444
+s	Schlange	f	cobra, fila	snake, line, queue	@2	0n		Sie fürchtet sich vor	Schlangen	nicht	.	She isn't afraid of snakes.	5327729 raggione 314824
