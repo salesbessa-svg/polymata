@@ -17,6 +17,9 @@ const nextConfig: NextConfig = {
       { source: "/apps/volans/mobile/app/sw.js", headers: [{ key: "Cache-Control", value: "no-cache" }] },
       { source: "/apps/volans/mobile/app/index.html", headers: [{ key: "Cache-Control", value: "no-cache" }] },
       { source: "/apps/volans/mobile/app/versao.json", headers: [{ key: "Cache-Control", value: "no-cache" }] },
+      // conteúdo de Línguas: público, e o APK do Volans (outra origem) baixa daqui
+      { source: "/apps/volans/mobile/app/linguas/:arquivo*", headers: [{ key: "Access-Control-Allow-Origin", value: "*" }] },
+      { source: "/apps/volans/mobile/app/linguas/indice.json", headers: [{ key: "Cache-Control", value: "no-cache" }] },
     ]
   },
   // o app nicodemus e buscas antigas apontam para estes endereços

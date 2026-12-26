@@ -1,0 +1,1180 @@
+*	en-b2-gramatica-preposicoes	B2	gramatica	Preposições que o português engana	O verbo e a preposição andam juntos: aprenda os dois de uma vez
+e	depend on		depender de	depend on		=depends on|=depended on	Nunca "depend of".	It	depends on	the weather	.	Depende do tempo.	
+e	listen to		ouvir, escutar (algo)	listen to		=listens to|=listened to|=listening to	"Listen" pede "to" antes do que se ouve; "listen music" está errado.	I	listen to	podcasts on the bus	.	Eu ouço podcasts no ônibus.	
+e	married to		casado com	married to			Nunca "married with".	She is	married to	a dentist	.	Ela é casada com um dentista.	
+e	arrive at		chegar a (um lugar)	arrive at		=arrives at|=arrived at	"Arrive at" um prédio ou evento; "arrive in" uma cidade ou país. Nunca "arrive to".	We	arrived at	the station late	.	Chegamos atrasados à estação.	
+e	arrive in		chegar a (cidade, país)	arrive in		=arrives in|=arrived in	Cidade e país pedem "in"; lugar pontual pede "at".	They	arrived in	Berlin yesterday	.	Eles chegaram a Berlim ontem.	
+e	interested in		interessado em	interested in			Nunca "interested on" nem "interested for".	Are you	interested in	history	?	Você se interessa por história?	
+e	good at		bom em	good at			Habilidade pede "at": "good in maths" é erro comum.	He is	good at	chess	.	Ele é bom em xadrez.	
+e	think about		pensar em	think about		=thinks about|=thought about|=thinking about	"Think in" não existe com esse sentido.	I often	think about	you	.	Eu penso muito em você.	
+e	in the afternoon		à tarde	in the afternoon			"In the morning", "in the afternoon", "in the evening", mas "at night".	I study better	in the afternoon		.	Eu estudo melhor à tarde.	
+e	different from		diferente de	different from			"Different of" não existe.	This version is	different from	the first one	.	Esta versão é diferente da primeira.	
+e	pay for		pagar (por algo)	pay for		=pays for|=paid for	Paga-se "a bill", mas "pay for" o que se compra.	Who	paid for	the tickets	?	Quem pagou os ingressos?	
+e	on the other hand		por outro lado	on the other hand			É "on", e não "in the other hand".	It is cheap;	on the other hand,	it breaks easily	.	É barato; por outro lado, quebra fácil.	
+*	en-b2-gramatica-sem-preposicao	B2	gramatica	Verbos sem preposição	Onde o português põe "a", "em" ou "de" e o inglês não põe nada
+e	discuss		discutir, conversar sobre	discuss		=discussed|=discusses	Sem "about": "discuss about" está errado.	Let's	discuss	the plan	.	Vamos discutir o plano.	
+e	enter		entrar em	enter		=entered|=enters	Sem "in" ou "into" para um lugar.	She	entered	the room quietly	.	Ela entrou na sala em silêncio.	
+e	answer		responder a	answer		=answered|=answers	"Answer to me" está errado: é "answer me", "answer the question".	Please	answer	my question	.	Por favor, responda à minha pergunta.	
+e	ask		perguntar a, pedir a	ask		=asked|=asks	"Ask to him" está errado: é "ask him".	I will	ask	my teacher	.	Vou perguntar ao meu professor.	
+e	tell		dizer a, contar a	tell		=told|=tells	"Tell" pede a pessoa logo depois, sem "to": "tell me". Com "say", é "say to me".	Can you	tell	me the truth	?	Você pode me dizer a verdade?	
+e	need more time		precisar de mais tempo	need more time		=needs more time|=needed more time	"Need" não leva "of": "I need of help" está errado.	We	need more time	to finish	.	Precisamos de mais tempo para terminar.	
+e	approach		aproximar-se de	approach		=approached|=approaches	Sem "to" ou "of" quando é verbo.	He	approached	the dog slowly	.	Ele se aproximou do cachorro devagar.	
+e	resemble		parecer-se com	resemble		=resembles|=resembled	Sem "with": o objeto vem direto.	She	resembles	her mother	.	Ela se parece com a mãe.	
+e	lack		carecer de, faltar	lack		=lacks|=lacked	Como verbo, sem "of"; como substantivo, "a lack of".	The report	lacks	detail	.	Faltam detalhes ao relatório.	
+e	go home		ir para casa	go home		=went home|=goes home	"Home" não leva "to": "go to home" está errado.	I want to	go home	now	.	Quero ir para casa agora.	
+*	en-b2-gramatica-perfect	B2	gramatica	Present perfect ou passado	Tempo terminado pede passado simples; ligação com o agora pede have + particípio
+e	have lived		moro (desde, há)	have lived		=has lived	O que começou no passado e continua usa "have + particípio", e não o presente: "I live here for ten years" está errado.	I	have lived	here for ten years	.	Moro aqui há dez anos.	
+e	since 2010		desde 2010	since 2010			"Since" marca o começo (since 2010); "for" marca a duração (for ten years).	I have known her	since 2010		.	Eu a conheço desde 2010.	
+e	for three years		há três anos (duração)	for three years			Com duração, "for", nunca "since": "since three years" está errado.	We have been friends	for three years		.	Somos amigos há três anos.	
+e	saw		vi (em tempo terminado)	saw			Com "yesterday", "last week" ou "in 2020" não se usa "have seen".	I	saw	him yesterday	.	Eu o vi ontem.	
+e	have you ever been		você já esteve	have you ever been			Experiência de vida, sem data: present perfect com "ever".		Have you ever been	to Japan	?	Você já esteve no Japão?	
+e	have never		nunca (na vida)	have never		=has never	"Never" já nega: nada de "haven't never".	I	have never	eaten oysters	.	Nunca comi ostras.	
+e	yet		ainda (não), já (em pergunta)	yet			No fim da frase, em negativas e perguntas.	I haven't finished	yet		.	Ainda não terminei.	
+e	has already		já (fez algo)	has already		=have already	"Already" fica entre "have" e o particípio, em frases afirmativas.	She	has already	left	.	Ela já saiu.	
+e	have been waiting		estou esperando (há um tempo)	have been waiting		=has been waiting	Ação que continua agora: have been + -ing. "I am waiting since two" está errado.	I	have been waiting	since two o'clock	.	Estou esperando desde as duas.	
+e	just		acabar de	just			"I just finished" ou "I have just finished": é o nosso "acabei de".	I have	just	finished lunch	.	Acabei de almoçar.	
+e	ago		atrás, há (no passado)	ago			"Ago" pede passado simples: "I have arrived two days ago" está errado.	I arrived two days	ago		.	Cheguei há dois dias.	
+*	en-b2-gramatica-gerundio	B2	gramatica	Verbo + -ing ou to	Cada verbo escolhe a forma do seguinte
+e	enjoy reading		gostar de ler	enjoy reading		=enjoys reading|=enjoyed reading	"Enjoy" pede -ing: "enjoy to read" está errado.	I	enjoy reading	at night	.	Gosto de ler à noite.	
+e	avoid making		evitar cometer	avoid making			"Avoid" pede -ing.	Try to	avoid making	the same mistake	.	Tente evitar cometer o mesmo erro.	
+e	look forward to seeing		estar ansioso para ver	look forward to seeing		=looking forward to seeing	O "to" aqui é preposição, e por isso vem -ing: "look forward to see" está errado.	I	look forward to seeing	you	.	Estou ansioso para ver você.	
+e	used to working		acostumado a trabalhar	used to working			"Be used to" + -ing é estar acostumado; "used to work" é o que se fazia antes.	She is	used to working	at night	.	Ela está acostumada a trabalhar à noite.	
+e	used to live		morava (antes)	used to live			Hábito ou estado do passado que acabou. Na pergunta: "Did you use to…?"	We	used to live	in Recife	.	Nós morávamos em Recife.	
+e	want me to go		querer que eu vá	want me to go		=wants me to go	"Want that I go" está errado: é want + pessoa + to.	Do you	want me to go	with you	?	Você quer que eu vá com você?	
+e	suggest going		sugerir ir	suggest going		=suggested going	"Suggest" pede -ing ou "that": "suggest you to go" está errado.	I	suggest going	by train	.	Sugiro ir de trem.	
+e	stop smoking		parar de fumar	stop smoking		=stopped smoking	"Stop smoking" é largar; "stop to smoke" é parar para fumar.	He decided to	stop smoking		.	Ele decidiu parar de fumar.	
+e	without saying		sem dizer	without saying			Depois de preposição, sempre -ing.	She left	without saying	goodbye	.	Ela saiu sem dizer tchau.	
+e	let me know		me avisar	let me know		=lets me know	"Let" pede o verbo sem "to".	Please	let me know	if you can come	.	Por favor, me avise se puder vir.	
+e	made him laugh		fez ele rir	made him laugh		=makes him laugh	"Make" + pessoa + verbo sem "to".	The joke	made him laugh		.	A piada fez ele rir.	
+*	en-b2-gramatica-perguntas	B2	gramatica	Perguntas indiretas e ordem	Dentro de outra frase, a pergunta volta à ordem normal
+e	where the station is		onde fica a estação	where the station is			Em pergunta indireta, o verbo vem depois do sujeito: "Do you know where is…" está errado.	Do you know	where the station is		?	Você sabe onde fica a estação?	
+e	what time it is		que horas são	what time it is			Pergunta dentro de frase: ordem normal.	Can you tell me	what time it is		?	Você pode me dizer que horas são?	
+e	what he wants		o que ele quer	what he wants			Sem "does" na indireta: "I don't know what does he want" está errado.	I don't know	what he wants		.	Não sei o que ele quer.	
+e	who called		quem ligou	who called			Quando "who" é o sujeito, não há "did": "Who did call?" está errado.	Do you know	who called		?	Você sabe quem ligou?	
+e	did you go		você foi	did you go			Depois de "did", o verbo fica na forma base: "did you went" está errado.	Where	did you go	last night	?	Aonde você foi ontem à noite?	
+e	how long does it take		quanto tempo leva	how long does it take			"Take" com o sujeito "it": o tempo é o que "leva".		How long does it take	to get there	?	Quanto tempo leva para chegar lá?	
+e	i really like		eu gosto muito de	i really like			O advérbio não separa verbo e objeto: "I like very much coffee" está errado.		I really like	this city	.	Gosto muito desta cidade.	
+e	never did i imagine		nunca imaginei	never did i imagine			Negativa no começo inverte a ordem, em tom formal.		Never did I imagine	such a result	.	Nunca imaginei um resultado assim.	
+e	what it looks like		como ele é (aparência)	what it looks like			"How it looks like" está errado: "what … like" ou "how it looks".	Show me	what it looks like		.	Mostre como ele é.	
+*	en-b2-gramatica-sujeito	B2	gramatica	O sujeito que não pode faltar	Em inglês, toda oração tem sujeito, e "ter" de existência é there is
+e	it is		é, está	it is		=it's	"Is raining" está errado: falta o "it".		It is	important to rest	.	É importante descansar.	
+e	there are		há, tem (várias coisas)	there are			Existência é "there is/are", nunca "have": "In my city have many parks" está errado.		There are	many parks in my city	.	Tem muitos parques na minha cidade.	
+e	there was		havia, houve	there was			"Had a problem" sem sujeito está errado.		There was	a problem with the order	.	Houve um problema com o pedido.	
+e	people are		as pessoas são	people are			"People" é plural: "people is" está errado.	Most	people are	kind	.	A maioria das pessoas é gentil.	
+e	everybody knows		todo mundo sabe	everybody knows			"Everybody" pede verbo no singular.		Everybody knows	that song	.	Todo mundo conhece essa música.	
+e	i agree		concordo	i agree			"Agree" é verbo: "I am agree" está errado.		I agree	with you	.	Concordo com você.	
+e	i am thirty		tenho trinta anos	i am thirty			Idade é com "be": "I have thirty years" está errado.		I am thirty	years old	.	Tenho trinta anos.	
+e	am right		tenho razão	am right		=is right|=are right	"Have reason" está errado: ter razão é "be right".	I think I	am right	about this	.	Acho que tenho razão nisso.	
+e	makes sense		faz sentido	makes sense		=made sense|=make sense	"Make sense", e não "have sense".	That	makes sense	now	.	Isso faz sentido agora.	
+*	en-b2-gramatica-incontaveis	B2	gramatica	Incontáveis e quantidade	Palavras que em inglês não têm plural nem "a"
+e	information		informação, informações	information			Não tem plural: "informations" está errado. Uma só é "a piece of information".	I need more	information		.	Preciso de mais informações.	
+e	advice		conselho, conselhos	advice			Sem plural e sem "an": "a piece of advice". O verbo é "advise".	She gave me good	advice		.	Ela me deu bons conselhos.	
+e	homework		lição de casa	homework			Sem plural: "homeworks" está errado.	I have a lot of	homework		.	Tenho muita lição de casa.	
+e	research		pesquisa, pesquisas	research			Incontável: "a research" vira "a study" ou "some research".	They published their	research	last year	.	Eles publicaram a pesquisa no ano passado.	
+e	news		notícia, notícias	news			Tem s, mas é singular: "the news is good".	The	news	is good	.	As notícias são boas.	
+e	much		muito (incontável)	much			"Much" com incontável, "many" com o que se conta.	There isn't	much	time left	.	Não resta muito tempo.	
+e	many		muitos	many			Com o que se conta: many books, many people.	How	many	people came	?	Quantas pessoas vieram?	
+e	fewer		menos (contável)	fewer			"Fewer" com plural, "less" com incontável.	We made	fewer	mistakes this time	.	Cometemos menos erros desta vez.	
+e	furniture		móveis	furniture			Incontável: "furnitures" está errado.	We bought new	furniture		.	Compramos móveis novos.	
+e	equipment		equipamento, equipamentos	equipment			Incontável: "equipments" está errado.	The lab needs new	equipment		.	O laboratório precisa de equipamentos novos.	
+*	en-b2-gramatica-condicionais	B2	gramatica	Se, condições e desejos	Depois de "if", quase nunca vem "will" ou "would"
+e	if i were you		se eu fosse você	if i were you			Hipótese: "were" para todas as pessoas.		If I were you,	I would wait	.	Se eu fosse você, eu esperaria.	
+e	if i had known		se eu soubesse (antes)	if i had known			Passado que não aconteceu: if + had + particípio, e "would have" na outra parte. "If I would have known" está errado.		If I had known,	I would have called	.	Se eu soubesse, teria ligado.	
+e	would have come		teria vindo	would have come			would have + particípio, para o que não aconteceu.	She	would have come	if you had asked	.	Ela teria vindo se você tivesse pedido.	
+e	i wish i had		queria ter	i wish i had			"Wish" + passado para o presente: "I wish I have" está errado.		I wish I had	more free time	.	Queria ter mais tempo livre.	
+e	when i get		quando eu chegar	when i get			Futuro com "when": presente simples, e não "when I will get".	I will call you	when I get	home	.	Ligo quando chegar em casa.	
+e	unless		a menos que	unless			Já é negativo: "unless you don't" diz o contrário.	You won't pass	unless	you study	.	Você não vai passar a menos que estude.	
+e	in case		caso, por via das dúvidas	in case			"In case" é precaução; "if" é condição.	Take an umbrella	in case	it rains	.	Leve um guarda-chuva, caso chova.	
+e	as soon as		assim que	as soon as			Pede presente para falar do futuro.	I'll text you	as soon as	I arrive	.	Mando mensagem assim que eu chegar.	
+e	i'd rather		prefiro, preferiria	i'd rather			"I'd rather" + verbo sem "to".		I'd rather	stay home tonight	.	Prefiro ficar em casa hoje.	
+e	had better		é melhor (conselho forte)	had better			Verbo sem "to", e sempre "had".	You	had better	leave now	.	É melhor você sair agora.	
+*	en-b2-gramatica-falsos	B2	gramatica	Falsos amigos	Parecem português e querem dizer outra coisa
+e	actually		na verdade	actually			Não é "atualmente", que é "currently".	I thought it was easy, but it's	actually	hard	.	Achei que era fácil, mas na verdade é difícil.	
+e	currently		atualmente	currently			Para "atualmente", nunca "actually".	She is	currently	working in Lisbon	.	Atualmente ela trabalha em Lisboa.	
+e	eventually		no fim, com o tempo	eventually			Não é "eventualmente", que é "occasionally".	We	eventually	found the answer	.	No fim, achamos a resposta.	
+e	pretend		fingir	pretend		=pretends|=pretended	Não é "pretender", que é "intend".	Don't	pretend	you didn't hear me	.	Não finja que não me ouviu.	
+e	intend		pretender	intend		=intends|=intended	Plano ou intenção; "pretend" é fingir.	I	intend	to finish it today	.	Pretendo terminar isso hoje.	
+e	attend		comparecer a, frequentar	attend		=attends|=attended	Não é "atender", que é "answer" (telefone) ou "help".	I couldn't	attend	the meeting	.	Não pude comparecer à reunião.	
+e	assist		ajudar	assist		=assists|=assisted	Não é "assistir a um filme", que é "watch".	A nurse will	assist	you	.	Uma enfermeira vai ajudar você.	
+e	realize		perceber, dar-se conta	realize		=realized|=realizes	Raramente é "realizar", que é "carry out" ou "achieve".	I didn't	realize	it was so late	.	Não percebi que era tão tarde.	
+e	push		empurrar	push		=pushed|=pushes	Parece "puxar", mas é o contrário: puxar é "pull".	You have to	push	the door	.	Você tem que empurrar a porta.	
+e	pull		puxar	pull		=pulled|=pulls	O oposto de "push".	Don't	pull	the cat's tail	.	Não puxe o rabo do gato.	
+e	sensible		sensato	sensible			"Sensível" é "sensitive".	That was a	sensible	decision	.	Foi uma decisão sensata.	
+e	sensitive		sensível	sensitive			"Sensible" é sensato.	My skin is very	sensitive		.	Minha pele é muito sensível.	
+e	library		biblioteca	library			Livraria é "bookstore".	I borrowed it from the	library		.	Peguei emprestado na biblioteca.	
+e	parents		pais	parents			Parentes são "relatives".	My	parents	live abroad	.	Meus pais moram no exterior.	
+e	relatives		parentes	relatives			"Parents" são só pai e mãe.	We visited our	relatives	in the south	.	Visitamos nossos parentes no sul.	
+*	en-b2-gramatica-make-do	B2	gramatica	Make, do, take e have	O verbo que combina com cada substantivo
+e	make a decision		tomar uma decisão	make a decision		=made a decision	Em inglês se "faz" uma decisão: "take a decision" é raro.	We have to	make a decision	today	.	Temos que tomar uma decisão hoje.	
+e	make a mistake		cometer um erro	make a mistake		=made a mistake	"Do a mistake" está errado.	Everyone can	make a mistake		.	Todo mundo pode cometer um erro.	
+e	do the dishes		lavar a louça	do the dishes		=did the dishes	Tarefas de casa pedem "do".	Can you	do the dishes		?	Você pode lavar a louça?	
+e	do me a favor		me fazer um favor	do me a favor			"Do", e não "make".	Could you	do me a favor		?	Você poderia me fazer um favor?	
+e	take a picture		tirar uma foto	take a picture		=took a picture	"Take", e não "make" ou "take off".	Let me	take a picture	of you	.	Deixe eu tirar uma foto de você.	
+e	take a shower		tomar banho	take a shower		=took a shower	"Take" ou "have"; nunca "make a shower".	I need to	take a shower		.	Preciso tomar banho.	
+e	have breakfast		tomar café da manhã	have breakfast		=had breakfast	Refeição pede "have", sem "a" e sem "the": "take breakfast" soa estranho.	We usually	have breakfast	at seven	.	Costumamos tomar café às sete.	
+e	ask a question		fazer uma pergunta	ask a question		=asked a question	"Make a question" está errado.	May I	ask a question		?	Posso fazer uma pergunta?	
+e	take a test		fazer uma prova	take a test		=took a test	"Take", e não "make a test".	I have to	take a test	tomorrow	.	Tenho que fazer uma prova amanhã.	
+e	pay attention		prestar atenção	pay attention		=paid attention	Atenção se "paga"; quem ajuda é "to": pay attention to.	Please	pay attention	to the signs	.	Por favor, preste atenção às placas.	
+e	lose weight		perder peso, emagrecer	lose weight		=lost weight	"Lose" (perder) tem um o só; "loose" é frouxo.	He wants to	lose weight		.	Ele quer emagrecer.	
+e	miss the bus		perder o ônibus	miss the bus		=missed the bus	Transporte e oportunidade: "miss", e não "lose".	Hurry, or we'll	miss the bus		.	Corra, ou vamos perder o ônibus.	
+*	en-b2-gramatica-pares	B2	gramatica	Pares que se confundem	Duas palavras em inglês para uma só em português
+e	borrow		pegar emprestado	borrow		=borrowed|=borrows	Quem recebe "borrows"; quem dá "lends".	Can I	borrow	your pen	?	Posso pegar sua caneta emprestada?	
+e	lend		emprestar (a alguém)	lend		=lent|=lends	"Borrow me your pen" está errado: é "lend me".	Could you	lend	me some money	?	Você poderia me emprestar algum dinheiro?	
+e	say		dizer	say		=said|=says	"Say" não leva a pessoa direto: "he said me" está errado.	What did she	say		?	O que ela disse?	
+e	bring		trazer	bring		=brought|=brings	Para perto de quem fala; "take" é levar.	Please	bring	your notebook here	.	Por favor, traga seu caderno aqui.	
+e	boring		chato, entediante	boring			-ing é o que causa; -ed é quem sente. "I am boring" diz que você é chato.	The film was	boring		.	O filme foi chato.	
+e	bored		entediado	bored			-ed é quem sente: "I am bored".	The children are	bored		.	As crianças estão entediadas.	
+e	during		durante	during			"During" + substantivo; "while" + oração: "during I was sleeping" está errado.	He slept	during	the class	.	Ele dormiu durante a aula.	
+e	while		enquanto	while			Pede uma oração, com sujeito e verbo.	She called	while	I was cooking	.	Ela ligou enquanto eu cozinhava.	
+e	although		embora	although			Não se junta com "but" na mesma frase.		Although	it was late, we kept working	.	Embora fosse tarde, continuamos trabalhando.	
+e	despite		apesar de	despite			Sem "of" e sem oração: "despite of" está errado; "in spite of" leva.	We went out	despite	the rain	.	Saímos apesar da chuva.	
+e	remind		lembrar (alguém)	remind		=reminded|=reminds	"Remember" é a própria pessoa lembrar; "remind me" é fazer lembrar.	Please	remind	me to call her	.	Por favor, me lembre de ligar para ela.	
+e	raise		levantar, aumentar (algo)	raise		=raised|=raises	"Raise" pede objeto; "rise" sobe sozinho.	They will	raise	the prices	.	Eles vão aumentar os preços.	
+e	too much		demais (incontável)	too much			"Too" é excesso; "very" é só intensidade: "too beautiful" não é elogio.	There is	too much	sugar in this	.	Tem açúcar demais nisto.	
+*	en-b2-pessoas-1	B2	pessoas	Gente e profissões 1
+s	trader		comerciante, negociante	trader		=traders	someone who purchases and maintains an inventory of goods to be sold	International	traders	are struggling just to get by	.		241425 CM
+s	grandmother		avó	grandmother		=grandmothers	mother of someone's parent	I am hanging up a picture of my	grandmother		.		1665363 Amastan
+s	zombie		morto-vivo	zombie		=zombies	a dead body that has been brought back to life by a supernatural force	There are two	zombies	inside my house	.		863812 lugal
+s	advisor		conselheiro	advisor		=advisors	one who offers advice	He's the king's most trusted	advisor		.		1582100 Spamster
+s	gentleman		cavalheiro, gentil-homem	gentleman		=gentlemans	a man of refinement	The man I saw yesterday was a complete	gentleman		.		244570 CM
+s	collector		cobrador, trocador, colecionador	collector		=collectors	a person who collects things	My grandpa was an avid	collector	of stamps	.		576243 CM
+s	bride		noiva, mulher recém-casada	bride		=brides	a woman who has recently been married	The groom left the	bride	standing at the altar	.		1388154 CK
+s	taxpayer		contribuinte	taxpayer		=taxpayers	person who pays tax	That's just a waste of	taxpayer	money	.		1336114 Scott
+s	widow		viúva, feminino de widower	widow		=widows	a woman whose husband is dead especially one who has not remarried	A woman whose husband is dead is called a	widow		.		318701 CK
+s	fairy		fada, homem efeminado e, ou homossexual	fairy		=fairies	a small being, human in form, playful and having magical powers	That author translated those	fairy	tales into our language	.		2278861 CK
+s	retailer		varejista	retailer		=retailers	a merchant who sells goods at retail						
+s	monk		monge	monk		=monks	male member of monastic order	I think I want to be a	monk		.		2012964 CK
+s	ref		árbitro, referência	ref		=refs	(sports) the chief official (as in boxing or American football) who is expected to ensure fair play						
+s	tory		conservador	tory		=tories	an American who favored the British side during the American Revolution						
+s	nominee		nomeado	nominee		=nominees	a person named or designated to any office, duty or position						
+s	tenant		inquilino	tenant		=tenants	someone who pays rent to use land or a building or a car that is owned by someone else	Most of this building's	tenants	are artists	.		3579564 Hybrid
+s	potter		oleiro, oleira	potter		=potters	one who makes pots and ceramic wares	What's your favorite Harry	Potter	book	?		906772 CK
+s	vet		veterinário, veterano	vet		=vets	a doctor who practices veterinary medicine	We had to rush our dog to the	vet		.		6765676 Eccles17
+s	pal		amigo, camarada	pal		=pals	a close friend who accompanies his buddies in their activities	They were talking together like old	pals		.		2259665 _undertoad
+s	creep		sujeito esquisito, pessoa assustadora, rastejo	creep		=creeps	someone unpleasantly strange or eccentric	You probably think I'm a	creep		.		3178306 CK
+s	grandma		vovó	grandma		=grandmas	grandmother (informal) — see also granny	The red umbrella reminded her of her	grandma		.		272296 CK
+s	liar		mentiroso	liar		=liars	a person who has lied or who lies repeatedly	Just between you and me, he is a	liar		.		280772 orcrist
+s	keeper		quíper, goleiro	keeper		=keepers	someone in charge of other people	Am I my brother's	keeper		?		1397038 MrShoval
+*	en-b2-como-e-1	B2	como-e	Descrever 1
+a	beloved		amado	beloved			dearly loved						
+a	underlying		subjacente	underlying			in the nature of something though not readily apparent						
+a	unfair		injusto	unfair			not fair	You should've rejected such an	unfair	proposal	.		1396371 CK
+a	swift		rápido, veloz	swift			moving very fast	Life is short and time is	swift		.		270589 CK
+a	rocky		rochoso, pedregoso	rocky			abounding in, or full of, rocks	The river has its source in the	Rocky	Mountains	.		2268491 _undertoad
+a	deadly		mortal, fatal	deadly			causing or capable of causing death	He fell a victim to a	deadly	disease	.		295320 CK
+a	sporting		esportivo, desportivo	sporting			pertaining to sports	They sell	sporting	goods	.		2259635 _undertoad
+a	mock		falso, de imitação	mock			constituting a copy or imitation of something	It is cruel to	mock	a blind man	.		323759 CM
+a	awake		desperto, acordado	awake			not in a state of sleep	They made noises all night, which kept me	awake		.		1487671 verbum
+a	elderly		idoso, idosa	elderly			advanced in years	The bus was empty except for one	elderly	woman	.		27617 CK
+a	savage		selvagem, feroz	savage			(of persons or their actions) able or disposed to inflict pain or suffering	There are still some	savage	tribes on that island	.		44755 CM
+a	meaningful		significativo	meaningful			having meaning, significant	She gave me a	meaningful	look	.		309553 CK
+a	teenage		adolescente, de adolescente	teenage			being of the age 13 through 19	Mary and Alice are normal	teenage	girls	.		6528351 CK
+a	blank		vazio, sem cor, sem características marcantes	blank			(of a surface) not written or printed on	He told me point-	blank	that I was fired	.		64279 CM
+a	harsh		severo, duro, áspero	harsh			unpleasantly stern	We must adapt to today's	harsh	realities	.		248704 CK
+a	skilled		hábil, habilidoso	skilled			having or showing skill	He's a	skilled	linguist	.		2216463 Hybrid
+a	alike		muito semelhante	alike			having the same or similar characteristics	The two boys look more	alike	than I thought	.		280911 CM
+a	lesser		menor, inferior	lesser			of less size or importance	We chose the	lesser	of the two evils	.		631008 ulyssemc1
+a	keen		ávido, entusiasmado, afiado	keen			having or demonstrating ability to recognize or draw fine distinctions	The dog has a very	keen	sense of smell	.		3022410 sharptoothed
+a	unfortunate		desafortunado, azarado, infeliz	unfortunate			not favored by fortune	It would be	unfortunate	if he were to fail	.		2881146 CS
+a	selfish		egoísta	selfish			holding one's self-interest as the standard for decision making	A	selfish	man thinks of nothing but his own feelings	.		325322 CK
+a	mild		suave, gentil	mild			moderate in type or degree or effect or force	Surrounded by the sea, Japan has a	mild	climate	.		22252 CK
+a	unlimited		ilimitado	unlimited			having no limits in range or scope						
+a	mighty		poderoso	mighty			very strong, possessing might	Tom is a	mighty	important figure in our town	.		2600013 sharptoothed
+a	faithful		fiel, leal, crente	faithful			loyal; adhering firmly to person or cause	I'm	faithful	to my wife	.		953821 CK
+a	titled		intitulado, nobre, com título de nobreza	titled			belonging to the peerage						
+*	en-b2-atos-1	B2	atos	Atividades 1
+s	compliance		aderência, conformidade, cumprimento	compliance		=compliances	acting according to certain accepted standards						
+s	surveillance		vigilância	surveillance		=surveillances	observation of individuals or groups of individuals	Somebody tipped off the gang members to the police	surveillance		.		526843 darinmex
+s	boxing		boxe	boxing		=boxings	the sport of boxing	We have a	boxing	club in our school	.		247460 CK
+s	travelling		viagem	travelling		=travellings	the act of going from one place to another	My father is used to	travelling		.		319392 yorickvidal
+s	theft		roubo, furto	theft		=thefts	act of stealing property	I reported the	theft	of my car to the police	.		258387 CK
+s	breakdown		colapso mental, falha mecânica	breakdown		=breakdowns	the act of disrupting an established order so it fails to continue	He is on the verge of a nervous	breakdown		.		2968099 CM
+s	workout		série de exercícios físicos	workout		=workouts	the activity of exerting your muscles in various ways to keep fit	What's your favorite song to	workout	to	?		906890 CK
+s	offence		delito, infração, ofensa	offence		=offences	the action of attacking an enemy						
+s	rotation		rotação	rotation		=rotations	act of turning around a centre						
+s	homework		lição de casa	homework		=homeworks	preparatory school work done outside school (especially at home)	I think it's time to do my	homework		.		1294987 CK
+s	leap		salto	leap		=leaps	the act of leaping — see also jump	Except for	leap	years, February has only 28 days	.		2483429 CK
+s	prosecution		acusação, promotoria, processo judicial	prosecution		=prosecutions	the institution and conduct of legal proceedings against a defendant for criminal behavior						
+s	receipt		recibo, nota fiscal, recepção	receipt		=receipts	the act of receiving	I keep all my telephone	receipts	in this box	.		1334918 CM
+s	scam		golpe	scam		=scams	a fraudulent business scheme	I wonder if this is some sort of	scam		.		2539254 CK
+s	gesture		gesto, sinal	gesture		=gestures	motion of the limbs or body	I appreciate the	gesture,	but it's not enough	.		1933620 CK
+s	merger		fusão	merger		=mergers	the act or process of merging						
+s	hike		caminhada, passeio, aumento	hike		=hikes	a long walk	We took a long	hike	up to the summit	.		2259793 _undertoad
+s	roller		bóbi, bobe, rolo	roller		=rollers	a grounder that rolls along the infield	Can we	roller-skate	in this park	?		59332 CK
+s	slaughter		matança, carnificina	slaughter		=slaughters	the killing of animals (as for food)						
+s	feat		feito, façanha	feat		=feats	an accomplishment that's relatively rare or difficult	That's not an easy	feat		.		5021787 CK
+s	warfare		guerra, conflito armado, batalha	warfare		=warfares	the waging of armed conflict against an enemy						
+s	robbery		assalto, roubo, furto	robbery		=robberies	attempt of taking the property of another by threat	He was in prison on a charge of	robbery		.		295313 CK
+s	navigation		navegação, náutica	navigation		=navigations	theory, practice and technology of charting a course for a ship, aircraft or spaceship	Early explorers used the stars for	navigation		.		272150 CK
+*	en-b2-adverbios-1	B2	adverbios	Quando, como e quanto 1
+d	strictly		estritamente	strictly			in a strict manner		Strictly	speaking, she's not qualified for the job	.		239511 CM
+d	annually		anualmente	annually			once every year	The Japanese economy continued to grow by more than 5%	annually		.		281636 CM
+d	sometime		algum dia	sometime			at an indefinite but stated time in the past or future	Why don't you come and see me	sometime		?		2795051 CK
+d	moreover		ademais, além disso	moreover			in addition to what has been said						
+d	quietly		silenciosamente	quietly			producing little or no noise	You speak so	quietly	I can barely hear you	.		3183470 CK
+d	reportedly		segundo consta, supostamente	reportedly			according to reports or other information	Tom's divorce from Mary	reportedly	cost him more than a million dollars	.		5287475 Hybrid
+d	nowadays		atualmente, hoje em dia	nowadays			in these times		Nowadays,	you can't buy much for a dollar	.		2554161 DiscoNostalgia
+d	openly		abertamente	openly			in an open manner, visibly, not covertly	Some said	openly	that they did not care who won the war	.		802722 Source_VOA
+d	happily		alegremente, felizmente, de bom grado	happily			in a joyous manner	Everybody in the picture is smiling	happily		.		22075 CK
+d	purely		puramente, meramente	purely			restricted to something	I only found out about it	purely	by accident	.		246523 CK
+d	poorly		mal, precariamente	poorly			(`ill' is often used as a combining form) in a poor or improper or unsatisfactory manner	Don't despise a man just because he is	poorly	dressed	.		269810 CM
+d	technically		tecnicamente, na realidade	technically			having or using the skills or talent required for a certain job or profession		Technically	he is still a student	.		20226 CK
+d	seemingly		aparentemente, ao que parece	seemingly			from appearances alone		Seemingly	impossible things sometimes happen	.		2881958 Hybrid
+d	importantly		de modo importante	importantly			in an important way or to an important degree	The quality is good enough and more	importantly	it's in your price range	.		3147927 CK
+d	thoroughly		cabalmente, completamente	thoroughly			in an exhaustive manner	It was necessary to study the matter	thoroughly		.		2267401 _undertoad
+d	underneath		abaixo, na parte de baixo	underneath			on the lower or downward side	There are lots of presents	underneath	the Christmas tree	.		2936335 CK
+d	gently		gentilmente	gently			in a gentle manner	He put a hand	gently	on her shoulder	.		302775 CK
+d	altogether		completamente, sem exceção, inteiramente	altogether			to a complete degree or to the full or entire extent (`whole' is often used informally for `wholly')	Your composition is not	altogether	bad	.		70645 CK
+d	freely		livremente	freely			1. in a free manner	They supported his right to speak	freely		.		802576 Source_VOA
+d	nicely		bem, agradavelmente	nicely			in a nice way	The room's	nicely	fixed up for the party	.		2259373 _undertoad
+d	halfway		na metade	halfway			at half the distance	I'm	halfway	through this crime novel	.		968126 LittleBoy
+d	allegedly		supostamente	allegedly			according to allegation						
+d	someday		dia	someday			sometime; at some time in the future	I'd like to go to Boston again	someday		.		3377617 CK
+d	frankly		francamente	frankly			in a frank, open or (too) honest manner		Frankly,	I don't like what you're wearing	.		3731362 CM
+d	backwards		ao contrário, de trás para frente	backwards			at or to or toward the back or rear	Your T-shirt's on	backwards		.		2643412 CK
+d	emotionally		emocionalmente	emotionally			in an emotional manner	I'm	emotionally	drained	.		2768928 Hybrid
+*	en-b2-comunicacao-1	B2	comunicacao	Comunicação 1
+s	graph		gráfico, grafo	graph		=graphs	graph of a function	I'd like to look at that	graph		.		1936411 CK
+s	rhythm		ritmo	rhythm		=rhythms	variation of strong and weak elements of sounds over time	I like the slow	rhythm	of that song	.		68528 CK
+s	withdrawal		retirada, saque, síndrome de abstinência	withdrawal		=withdrawals	act of withdrawing	The	withdrawal	symptoms are more severe than I thought	.		663739 darinmex
+s	badge		distintivo, crachá, tarja	badge		=badges	an emblem (a small piece of plastic or cloth or metal) that signifies your status (rank or membership or affiliation etc	I don't have a	badge		.		2276015 CK
+s	accordance		acordo	accordance		=accordances	concurrence of opinion						
+s	sigh		suspiro	sigh		=sighs	an utterance made by exhaling audibly	Everybody in the room let out a	sigh	of relief	.		953262 CK
+s	tab		aba, guia, conta	tab		=tabs	the bill in a restaurant	Who is going to pick up the	tab	for this	?		57463 papabear
+s	overview		visão geral, apanhado, breve resumo	overview		=overviews	a general summary of a subject						
+s	filing		arquivamento, limalha	filing		=filings	act of storing documents in an archive; archiving	Tom walked over to the	filing	cabinet	.		1872437 CK
+s	laughter		riso, risada	laughter		=laughters	the sound of laughing	His joke made all the class burst into	laughter		.		286768 CM
+s	nickname		apelido, alcunha	nickname		=nicknames	familiar, invented given name	I hear you've got a new	nickname		.		3264752 CK
+s	advertisement		anúncio, tv	advertisement		=advertisements	a public promotion of some product or service	The play ran a big	advertisement	in the newspapers	.		2264394 sharptoothed
+s	plea		súplica, apelo, alegação	plea		=pleas	appeal, petition, entreaty	He was deaf to my	pleas		.		303759 CM
+s	whisper		sussurro, cochicho	whisper		=whispers	speaking softly without vibration of the vocal cords	It's rude to	whisper	in front of others	.		3763956 patgfisher
+s	comeback		retorno, patada	comeback		=comebacks	a quick reply to a question or remark (especially a witty or critical one)						
+s	lineup		escalação	lineup		=lineups	sports: collectively, the members of a team						
+s	disclosure		revelação, divulgação, exposição	disclosure		=disclosures	the act of revealing something						
+s	deed		feito, direito ou propriedade	deed		=deeds	a legal document signed and sealed and delivered to effect a transfer of property and to show the legal right to possess	The soldier was decorated for his brave	deed		.		2509465 sharptoothed
+s	vow		bodo, voto	vow		=vows	a solemn promise to perform some act, or behave in a specified manner						
+s	med		remédio, medicamento	med		=meds	a master's degree in education	Are you taking your	meds		?		3343279 CK
+s	carol		coro, canção de Natal	carol		=carols	joyful religious song celebrating the birth of Christ						
+s	thesis		tese, afirmação suportada por argumentos	thesis		=thesises	an unproved statement put forward as a premise in an argument	I've made a first draft of my	thesis		.		262304 CM
+s	wit		humor, esperteza	wit		=wits	a message whose ingenuity or verbal skill or incongruity has the power to evoke laughter	I'm at my	wit's	end	.		255154 CM
+s	accusation		acusação	accusation		=accusations	a formal charge of wrongdoing brought against a person	I'm shocked you could make such an	accusation		.		3725688 CM
+*	en-b2-pessoas-2	B2	pessoas	Gente e profissões 2
+s	broker		intermediário, corretor, corretor de bolsa	broker		=brokers	mediator between a buyer and seller	Tom was a stock	broker		.		3831704 CK
+s	cooky		biscoito, bolacha	cooky		=cookies	the cook on a ranch or at a camp	I went downstairs to get some milk and	cookies		.		2486566 Hybrid
+s	prosecutor		promotor, promotora, procurador	prosecutor		=prosecutors	a person instituting criminal prosecution	The	prosecutor	asked me a leading question	.		239088 CK
+s	applicant		requerente, candidato	applicant		=applicants	one who applies	Delete his name from the list of the	applicants		.		25675 CK
+s	darling		querido, querida	darling		=darlings	often used as an affectionate term of address: person who is very dear to one						
+s	shareholder		acionista	shareholder		=shareholders	someone who holds shares of stock in a corporation	Are you a	shareholder		?		4494653 CK
+s	adviser		consultor, assessor, conselheiro	adviser		=advisers	an expert who gives advice	He was appointed	adviser	to the board	.		2264236 sharptoothed
+s	wizard		mago, bruxo, adivinho	wizard		=wizards	someone who is dazzlingly skilled in any field	The	wizard	waved his magic wand and disappeared into thin air	.		526920 darinmex
+s	printer		impressora, gráfica	printer		=printers	someone whose occupation is printing	Please replace the empty ink cartridge in the	printer		.		481732 Benjameno
+s	casualty		baixa, emergências, urgências	casualty		=casualties	someone injured or killed or captured or missing in a military engagement	The first	casualty	of every war is the truth	.		3616260 Hybrid
+s	yankee		norte-americano, estadunidense	yankee		=yankees	an American who lives in the North (especially during the American Civil War)						
+s	butler		mordomo	butler		=butlers	a manservant (usually the head servant of a household) who has charge of wines and the table	He has a	butler	and a cook	.		2164625 Hybrid
+s	miner		minerador	miner		=miners	laborer who works in a mine	I was a coal	miner	for thirty years	.		6790423 CK
+s	hostage		refém	hostage		=hostages	person given as a pledge or security	Russia expresses regret for those lost in the	hostage	incident	.		327355 CK
+s	spouse		cônjuge	spouse		=spouses	a person's partner in marriage	How much time do you spend with your	spouse		?		909528 CK
+s	nephew		sobrinho	nephew		=nephews	fraternal or sororal nephew — see also fraternal nephew, sororal nephew	He is not my son, but my	nephew		.		297934 CK
+s	villain		vilão	villain		=villains	a wicked or evil person	Who's your favorite movie	villain		?		908728 CK
+s	clerk		atendente	clerk		=clerks	an employee who performs clerical work (e.g., keeps records or accounts)	You'll have to speak to the	clerk	about that	.		3045561 sharptoothed
+s	therapist		terapeuta	therapist		=therapists	one who provides therapy	Do you really think I should see a	therapist		?		1988215 CK
+s	ruler		régua, governante	ruler		=rulers	a person who rules or commands	Measure the length of the stick with a	ruler		.		30346 CM
+s	champ		campeão	champ		=champs	someone who has won first place in a competition	The	Champ	du Feu was covered in snow	.		2320089 Gulliver
+s	banker		banqueiro	banker		=bankers	a financier who owns or is an executive in a bank	The	banker's	pay cut was temporary, not permanent	.		681716 Source_VOA
+s	bailey		paliçada	bailey		=baileys	outer wall of a castle						
+s	trustee		curador, administrador fiduciário	trustee		=trustees	a person (or institution) to whom legal title to property is entrusted to use for another's benefit						
+*	en-b2-natureza-1	B2	natureza	Mundo natural 1
+s	scrap		sucata, apara, retalho	scrap		=scraps	a small fragment of something broken off from the whole	The government plans to	scrap	some of the older planes	.		2985491 sharptoothed
+s	needle		agulha	needle		=needles	the leaf of a conifer	It's not easy to thread a	needle		.		562347 darinmex
+s	sunshine		luz do sol, luz solar, sol	sunshine		=sunshines	direct rays of the sun	Open the curtains and let the	sunshine	in	.		63822 CK
+s	hail		granizo	hail		=hails	precipitation of ice pellets when there are strong rising air currents	There's no need to	hail	a taxi	.		5313708 csmjj
+s	slope		talude, declive	slope		=slopes	an elevated geological formation	It's a very steep	slope		.		7779724 AlanF_US
+s	trunk		porta-malas, porta-bagagem, tronco	trunk		=trunks	luggage storage compartment of a sedan/saloon style car	He lifted the	trunk	to show off his strength	.		2258399 _undertoad
+s	rainbow		arco-íris	rainbow		=rainbows	an arc of colored light in the sky caused by refraction of the sun's rays by rain	Looking out of the window, I saw a	rainbow		.		274184 CK
+s	reed		junco, cana, palheta	reed		=reeds	tall woody perennial grasses with hollow slender stems especially of the genera Arundo and Phragmites	Legendary American singer Lou	Reed	has died at the age of seventy-one	.		2811744 patgfisher
+s	hull		casco, casca	hull		=hulls	the body or frame of a vessel	The ship's	hull	is damaged	.		2259377 _undertoad
+s	pond		lagoa, tanque	pond		=ponds	a small lake	A squirrel is taking a bath in the	pond		.		281950 Scott
+s	spit		cuspe, espeto	spit		=spits	a narrow strip of land that juts out into the sea	If you have gum in your mouth,	spit	it out	.		1897683 CK
+s	peanut		amendoim, ginguba	peanut		=peanuts	a legume resembling a nut	Have you ever tried feeding your dog	peanut	butter	?		898560 CK
+s	nut		noz, castanha, louco	nut		=nuts	usually large hard-shelled seed	I don't want you to think I'm	nuts		.		2033636 CK
+s	isle		ilha	isle		=isles	a small island						
+s	wheat		trigo	wheat		=wheats	annual or biennial grass having erect flower spikes and light brown grains	The United States exports	wheat	all over the world	.		682411 Source_VOA
+s	herb		erva, tempero, erva medicinal	herb		=herbs	plant used to flavour food						
+s	leverage		alavanca	leverage		=leverages	the mechanical advantage gained by being in a position to use a lever						
+s	sticker		adesivo, decalque	sticker		=stickers	adhesive label or decal						
+s	highland		terra alta	highland		=highlands	elevated (e.g., mountainous) land						
+s	swamp		pântano	swamp		=swamps	low land that is seasonally flooded	Tom's body was found in the	swamp		.		5796857 Herobane
+s	mushroom		cogumelo	mushroom		=mushrooms	common name for an edible agaric (contrasting with the inedible toadstool)	Any	mushroom	can be eaten, but some only once	.		2924306 CK
+s	vine		videira, trepadeira	vine		=vines	a plant with a weak stem that derives support from climbing, twining, or creeping along a surface						
+*	en-b2-como-e-2	B2	como-e	Descrever 2
+a	pale		pálido, claro, fraco	pale			very light colored	The moment she heard the news, she turned	pale		.		45196 CM
+a	slim		magro, esbelto	slim			being of delicate or slender build	My uncle is	slim,	but my aunt is fat	.		1327474 CK
+a	suspicious		suspeito, desconfiado	suspicious			openly distrustful and unwilling to confide	Can't you see why we're	suspicious		?		3329789 CK
+a	anxious		ansioso, nervoso, desejoso	anxious			eagerly desirous	People all over the world are	anxious	for peace	.		271187 CK
+a	indoor		interno, coberto	indoor			located, suited for, or taking place within a building	If you have an	indoor	swimming pool, you're probably pretty rich	.		619780 darinmex
+a	passionate		ardente, apaixonado, fervoroso	passionate			fired with intense feeling	I'm	passionate	about my job	.		953843 CK
+a	unbelievable		inacreditável	unbelievable			beyond belief or understanding	It is	unbelievable	that he did something like that	.		628910 meloncurtains
+a	charming		encantador, simpático	charming			pleasing or delighting	She is just as	charming	as her sister	.		316528 CK
+a	nationwide		em todo o país, nacional	nationwide			occurring or extending throughout a country or nation						
+a	notable		notável	notable			worthy of notice; remarkable						
+a	ethical		ético	ethical			of or relating to the study of ethics	Cloning people raises serious	ethical	problems	.		754894 CK
+a	petty		mesquinho, rancoroso, pequeno	petty			inferior in rank or status	I don't think that I'm very	petty		.		7231735 CK
+a	sunny		ensolarado, animado	sunny			bright and pleasant	Tomorrow's weather should be	sunny	with occasional rain	.		323216 CK
+a	nude		nu, despido	nude			completely unclothed	I don't feel comfortable posing in the	nude		.		1132430 darinmex
+a	unhappy		infeliz, insatisfeito	unhappy			experiencing or marked by or causing sadness or sorrow or discontent	It's surprising how many	unhappy	marriages there are	.		66631 CM
+a	ashamed		envergonhado	ashamed			feeling shame or guilt or embarrassment or remorse	I am not	ashamed	to be seen with them	.		688024 ulyssemc1
+a	supportive		solidário	supportive			furnishing support or assistance	I was trying to be	supportive		.		2396159 CK
+a	surgical		cirúrgico	surgical			of or relating to surgery	Tom put on a pair of	surgical	gloves	.		3078348 CK
+a	creepy		assustador	creepy			annoying and unpleasant	Don't you think it's	creepy		?		2275408 CK
+a	shallow		raso, superficial	shallow			lacking physical depth	That's a really	shallow	thing to say	.		1488438 Spamster
+a	blonde		loura	blonde			being or having light colored skin and hair and usually blue or grey eyes	That	blonde	girl with curly hair is from Sweden	.		1739082 Amastan
+a	void		vazio, nulo, anulado	void			lacking any legal or binding force	The will was declared	void	by the court	.		49645 CM
+a	eager		ávido	eager			wanting something very much	He is	eager	for the chance to prove himself	.		298885 CK
+a	profitable		lucrativo	profitable			yielding material gain or profit	This is a very	profitable	business	.		1898112 CK
+a	burnt		queimado	burnt			ruined by overcooking	Half of the town	burnt	down in the fire	.		23832 CK
+a	tan		bronzeado, de cor marrom-amarelada	tan			of a light yellowish-brown color	I am going to try to get a good	tan		.		60196 CK
+*	en-b2-materiais-1	B2	materiais	Materiais
+s	ink		tinta	ink		=inks	coloured fluid used for writing	She was asked to write her name in	ink		.		310522 CK
+s	mud		lama	mud		=muds	water soaked soil	Don't be such a stick-in-the-	mud		.		7010702 Hybrid
+s	ore		minério	ore		=ores	rock that contains materials that can be economically extracted and processed						
+s	spice		especiaria, tempero	spice		=spices	plant matter used to season or flavour food	I love Korean food because of the hot	spices		.		258856 CK
+s	builder		construtor	builder		=builders	a substance added to soaps or detergents to increase their cleansing action	I'm going to work as a	builder	with my father	.		455901 lukaszpp
+s	lighter		isqueiro	lighter		=lighters	a substance used to ignite or kindle a fire	The man lit a cigarette with a	lighter		.		276878 CK
+s	coke		cocaína, coque	coke		=cokes	carbon fuel produced by distillation of coal	Which do you like better,	Coke	or Pepsi	?		3850971 CK
+s	tin		estanho, lata, folha de flandres	tin		=tins	a silvery malleable metallic element that resists corrosion	Do you know the difference between silver and	tin		?		387419 CK
+s	soda		refrigerante, soda cáustica	soda		=sodas	a sodium salt of carbonic acid	Add salt and baking	soda	to the water	.		2844217 CK
+s	fur		pelo de certos animais, pele	fur		=furs	the dressed hairy coat of a mammal	She had to part with her	fur	coat	.		317167 CK
+s	timber		madeira, viga de madeira	timber		=timbers	the wood of trees cut and prepared for use as building material						
+s	straw		canudo, palha	straw		=straws	plant fiber used e.g. for making baskets and hats or as fodder	A drowning man will catch at a	straw		.		354108 zipangu
+s	brass		latão	brass		=brasses	an alloy of copper and zinc	Gold is similar in color to	brass		.		18585 CK
+s	fraction		fração, fracção	fraction		=fractions	a component of a mixture that has been separated by a fractional process	Tom doesn't understand	fractions		.		7264536 Hybrid
+s	junk		porcaria, junco	junk		=junks	miscellaneous items of little value	Please get all of your	junk	out of this room	.		1988217 CK
+s	enzyme		enzima	enzyme		=enzymes	any of several complex proteins that are produced by cells and act as catalysts in specific biochemical reactions						
+s	marble		mármore, bola de gude, bolinha de gude	marble		=marbles	a hard crystalline metamorphic rock that takes a high polish	This statue is made of	marble		.		1737181 Espi
+s	glue		cola, grude	glue		=glues	sticky adhesive substance	It'll be difficult to	glue	the two pieces together	.		5255771 CK
+s	frost		geada	frost		=frosts	ice crystals forming a white deposit (especially on objects outside)	The plants were damaged by the late	frost		.		46163 CM
+s	wax		cera	wax		=waxes	any of various substances of either mineral origin or plant or animal origin	What do you use to pick	wax	out of your ears	?		264387 CM
+s	debris		escombros, destroços, entulho	debris		=debrises	the remains of something that has been destroyed or broken up	There was	debris	everywhere	.		4494046 CK
+s	rubbish		lixo	rubbish		=rubbishes	worthless material that is to be disposed of	Put all the	rubbish	in the barrel	.		2985567 sharptoothed
+*	en-b2-dinheiro-1	B2	dinheiro	Dinheiro e bens
+s	toll		pedágio, número de vítimas, baixas	toll		=tolls	a fee levied for the use of roads or bridges (used for maintenance)	We must pay a	toll	to drive on this road	.		57571 CK
+s	subscription		assinatura, inscrição	subscription		=subscriptions	a payment for consecutive issues of a newspaper or magazine for a given period of time	All	subscriptions	must be paid before the end of this year	.		324753 CK
+s	bail		fiança, caução	bail		=bails	release from imprisonment on payment of such money	Tom has posted	bail	and has been released	.		7130249 CM
+s	refund		reembolso	refund		=refunds	money returned to a payer	Please cancel my order and	refund	the money	.		277665 CK
+s	kitty		gatinho, vaquinha	kitty		=kitties	(informal) young cat — see also kitten						
+s	levy		arrecadação	levy		=levies	a charge imposed and collected						
+s	tuition		tutelagem, mensalidade	tuition		=tuitions	training or instruction provided by a teacher or tutor	They demonstrated against the raising of the	tuition	fees	.		306827 CK
+s	allowance		mesada, subsídio, auxílio	allowance		=allowances	an amount allowed or granted (as during a given period)	My dad gives me an	allowance	of $10 a week	.		699971 darinmex
+s	expenditure		despesa, gasto, gastamento	expenditure		=expenditures	money paid out	We explored all possible ways of cutting	expenditures		.		22949 CK
+s	plantation		grande fazenda	plantation		=plantations	an estate where cash crops are grown on a large scale (especially in tropical areas)						
+*	en-b2-qualidades-1	B2	qualidades	Qualidades
+s	dash		golpe inesperado, movimento súbito	dash		=dashes	distinctive and stylish elegance	A	dash	of vinegar is all the salad needs	.		2509401 sharptoothed
+s	trait		traço, peculiaridade	trait		=traits	an identifying characteristic, habit or trend	Woman's intuition is clearly a valuable	trait		.		267299 CM
+s	availability		disponibilidade	availability		=availabilities	the quality of being available						
+s	goodness		bondade	goodness		=goodnesses	state or characteristic of being good	For	goodness'	sake, please be nice to him	.		240180 CM
+s	uncertainty		incerteza	uncertainty		=uncertainties	doubt; the condition of being uncertain	The only thing that's certain is	uncertainty		.		3868368 patgfisher
+s	placement		colocação, posicionamento	placement		=placements	the spatial property of the way in which something is placed						
+s	vibe		vibração	vibe		=vibes	a distinctive emotional aura experienced instinctively	This place gives me a really bad	vibe		.		592488 darinmex
+s	stance		postura, posição	stance		=stances	opinion or point of view	Western countries are jumping on Japan for its	stance	on the issue	.		271950 CK
+s	caution		cuidado, caução, advertência	caution		=cautions	careful attention, prudence	From this point, we must proceed with	caution		.		2010893 marcelostockle
+s	shortage		ausência, insuficiência	shortage		=shortages	the property of being an amount by which something is less than expected or required	In 2010, there was a	shortage	of H1N1 vaccine	.		682301 Source_VOA
+s	effectiveness		eficiência	effectiveness		=effectivenesses	power to be effective						
+s	width		largura	width		=widths	measurement of something from side to side	The road is ten feet in	width		.		44665 CK
+s	disposal		descarte, eliminação, controle	disposal		=disposals	the power to use something or someone	I have a lot of money at my	disposal		.		258342 CK
+s	clearance		autorização, liquidação	clearance		=clearances	permission to have access to sensitive or secret documents or other information	Tom bought that pair of shoes at a	clearance	sale	.		1026969 CK
+s	disguise		disfarce, fantasia, roupa	disguise		=disguises	an outward semblance that misrepresents the true nature of something	The dirty boy turned out to be a prince in	disguise		.		49465 CK
+s	kindness		gentileza, caridade	kindness		=kindnesses	the quality of being warmhearted and considerate and humane and sympathetic	He had the	kindness	to show me the way	.		300059 CM
+s	specialty		especialidade	specialty		=specialties	that in which one specializes	Spaghetti is one of my	specialties		.		6818579 Hybrid
+s	trademark		marca comercial	trademark		=trademarks	a distinctive characteristic or attribute	The	trademark	is very well known	.		2268594 _undertoad
+s	reliability		confiabilidade	reliability		=reliabilities	the quality of being dependable or reliable						
+s	likelihood		probabilidade	likelihood		=likelihoods	the probability of a specified outcome	In all	likelihood,	they'll be away for a week	.		274995 CM
+s	accountability		responsabilidade de prestar contas	accountability		=accountabilities	responsibility to someone or for some activity						
+s	surplus		excedente, excesso, superávit	surplus		=surpluses	a quantity much larger than is needed	Japan's trade	surplus	soared to a record high	.		281454 CM
+*	en-b2-v-mover-1	B2	v-mover	Verbos: mover-se
+v	bounce		quicar, pular, rebater	bounce		=bounces|=bounced|=bouncing	to move quickly up and down	The children started	bouncing	up and down on the couch	.		4647230 Hybrid
+v	sneak		esgueirar	sneak		=sneaks|=sneaked|=sneaking	to go stealthily or furtively	Don't	sneak	up on me like that	.		4002873 Hybrid
+v	float		flutuar	float		=floats|=floated|=floating	be in motion due to some air or water current	He was the first man to	float	in space	.		293861 CK
+v	drift		derivar, derrapar	drift		=drifts|=drifted|=drifting	to move slowly, pushed by currents of water, air, etc	The raft has	drifted	far off from the shore	.		66652 CM
+v	stir		mexer	stir		=stirs|=stirred|=stirring	move an implement through	I don't want to	stir	up old memories	.		7585618 AlanF_US
+v	halt		estagnar, parar, interromper	halt		=halts|=halted|=halting	to stop either temporarily or permanently	The soldiers	halted	at the entrance to the town	.		2259425 _undertoad
+v	crawl		rastejar, arrastar-se, engatinhar	crawl		=crawls|=crawled|=crawling	move slowly	I just want to	crawl	into a hole and die	.		5012880 Hybrid
+v	dodge		esquivar	dodge		=dodges|=dodged|=dodging	to avoid by moving out of the way	We've	dodged	another bullet	.		2953958 CK
+v	recycle		reciclar, reusar	recycle		=recycles|=recycled|=recycling	to break down and reuse component materials	This chair is made out of	recycled	materials	.		6936796 Hybrid
+v	dispatch		despachar, apressar-se	dispatch		=dispatches|=dispatched|=dispatching	to send with promptness						
+v	flee		escapar, fugir	flee		=flees|=fleed|=fleeing	run away quickly	The teenager smashed the car into a tree while	fleeing	from the police	.		3006190 patgfisher
+v	sweep		varrer, escovar	sweep		=sweeps|=sweeped|=sweeping	to clean using a broom or brush	All you have to do is	sweep	the floor	.		1369535 CK
+v	wade		vadear	wade		=wades|=waded|=wading	to walk through water or something that impedes progress						
+v	stumble		tropeçar, caminhar de maneira errática	stumble		=stumbles|=stumbled|=stumbling	walk unsteadily	The kid	stumbled	and fell to his knees	.		47414 CK
+v	depart		partir, sair, afastar-se de	depart		=departs|=departed|=departing	move away from a place into another direction	What time does the train for New York	depart		?		35883 Eldad
+v	shove		empurrar, tchovar	shove		=shoves|=shoved|=shoving	come into rough contact with while moving	I think it's time for me to	shove	off	.		903866 CK
+v	wander		perambular, vagabundear	wander		=wanders|=wandered|=wandering	move about aimlessly or without any destination, often in search of food or employment	We can't	wander	around the park at night	.		1955126 CK
+v	tilt		inclinar	tilt		=tilts|=tilted|=tilting	to slope or incline (something); to slant	Don't	tilt	your chair back	.		5397303 Hybrid
+v	displace		deslocar	displace		=displaces|=displaced|=displacing	to move something or someone						
+v	revolve		girar, orbitar	revolve		=revolves|=revolved|=revolving	to turn on an axis	The earth	revolves	on its axis once every 24 hours	.		689751 ulyssemc1
+v	navigate		navegar, orientar-se	navigate		=navigates|=navigated|=navigating	travel over water						
+v	sway		balançar	sway		=sways|=swayed|=swaying	move back and forth or sideways	Look how the trees	sway	in that wind	.		3060724 sharptoothed
+*	en-b2-construcoes-1	B2	construcoes	Construções
+s	closet		armário, guarda-roupa	closet		=closets	a small room (or recess) or cabinet used for storage space	I don't have a	closet	in my bedroom	.		6661787 CK
+s	haven		refúgio, santuário	haven		=havens	a shelter serving as a place of safety or sanctuary	I	haven't	got rid of my cold yet	.		2741076 CK
+s	cafe		cafeteria, outras bebidas relacionadas, restaurante	cafe		=cafes	a small restaurant where drinks and snacks are sold	I had a cup of coffee at the	cafe		.		602919 xiuqin
+s	inn		albergue, pousada	inn		=inns	a hotel providing overnight lodging for travelers	Since it was late at night and I was very tired, I stayed at an	inn		.		570908 CK
+s	prop		acessório, objeto de cena, escora	prop		=props	item placed on a stage to create a scene	He fetched a few cushions to	prop	up her head	.		302002 CK
+s	rack		estante, armário, cavalete	rack		=racks	series of shelves	The hat's hanging on the	rack		.		2268170 _undertoad
+s	cottage		chalé	cottage		=cottages	a small house; a cot; a hut	The	cottage	looked as if nobody were living in it	.		46542 CM
+s	barn		celeiro	barn		=barns	an outlying farm building for storing grain or animal feed and housing farm animals	The	barn	is full of farm equipment and tools	.		3097004 CK
+s	mosque		mesquita	mosque		=mosques	a place of worship for Muslims	There are around three thousand	mosques	in Istanbul	.		1820756 al_ex_an_der
+s	asylum		asilo, manicômio	asylum		=asylums	place of safety	A dangerous criminal has escaped from the insane	asylum		.		4684587 Hybrid
+s	fountain		fonte, chafariz	fountain		=fountains	artificial water feature	No one has yet found the	fountain	of youth	.		715709 darinmex
+s	vault		cofre, jazigo, abóbada	vault		=vaults	a burial chamber (usually underground)						
+s	billboard		outdoor	billboard		=billboards	large advertisement along side of highway						
+s	hut		cabana	hut		=huts	temporary military shelter	This	hut	is in danger of falling down	.		58504 CK
+s	coil		espiral, bobina	coil		=coils	a structure consisting of something wound in a continuous series of loops						
+s	abbey		abadia	abbey		=abbeys	a church associated with a monastery or convent						
+s	porch		alpendre, pórtico	porch		=porches	a structure attached to the exterior of a building often forming a covered entrance	Let's sun ourselves on the sun	porch		.		2267531 _undertoad
+*	en-b2-tempo-1	B2	tempo	Tempo
+s	duration		duração	duration		=durations	amount of time						
+s	restoration		restauração	restoration		=restorations	the process of bringing an object back to its original state						
+s	noon		meio-dia	noon		=noons	the middle of the day	The train will arrive at the station before	noon		.		43424 CK
+s	threshold		limiar, patamar	threshold		=thresholds	the starting point for a new state or experience	I have a low	threshold	for pain	.		3725596 CM
+s	sunset		pôr do sol	sunset		=sunsets	the time in the evening at which the sun begins to fall below the horizon	I've never seen such a beautiful	sunset		.		645177 CK
+s	meantime		meio-tempo, intervalo	meantime		=meantimes	the time between one event, process, or period and another	What can I do in the	meantime		?		3415280 CK
+s	offset		ajuste, desconto, deslocamento	offset		=offsets	the time at which something is supposed to begin						
+s	tenure		estabilidade, tença	tenure		=tenures	status of having a permanent post	I just got	tenure		.		2362214 CK
+s	overtime		hora extra, prolongamento, prorrogação	overtime		=overtimes	work done in addition to regular working hours	He put in ten hours of	overtime	this week	.		296551 CK
+s	leisure		lazer, ócio	leisure		=leisures	time available for ease and relaxation	You can do it at your	leisure		.		42552 CK
+s	nap		cochilo, soneca, lanugem	nap		=naps	a period of time spent sleeping	Since I was tired, I took a	nap		.		4025271 eeyinn
+*	en-b2-animais-1	B2	animais	Animais
+s	puppy		filhote de cachorro, cachorrinho, indivíduo arrogante	puppy		=puppies	a young dog	I had a	puppy	when I was a boy	.		245883 CK
+s	hawk		falcão	hawk		=hawks	diurnal bird of prey typically having short rounded wings and a long tail	The bird was half the size of a	hawk		.		45010 BraveSentry
+s	cattle		vacum, gado bovino	cattle		=cattles	domesticated bovine animals as a group regardless of sex or age		Cattle	would not eat grass where sheep had eaten	.		807644 Source_VOA
+s	butterfly		borboleta	butterfly		=butterflies	diurnal insect typically having a slender body with knobbed antennae and broad colorful wings	The life span of a	butterfly	is short	.		1874077 CK
+s	deer		veado, carne de um veado	deer		=deers	distinguished from Bovidae by the male's having solid deciduous antlers	He looked like a	deer	caught in the headlights	.		1702287 Spamster
+s	ant		formiga	ant		=ants	social insect living in organized colonies	An	ant	can lift more than 50 times its weight	.		1167020 CM
+s	dolphin		golfinho	dolphin		=dolphins	large slender food and game fish widely distributed in warm seas (especially around Hawaii)	The boy considered the	dolphin	his best friend	.		267967 CK
+s	lamb		cordeiro, carne de ovelha	lamb		=lambs	young sheep	The	lamb	was cooked perfectly	.		4121174 Hybrid
+s	worm		minhoca, verme, miserável	worm		=worms	any of numerous relatively small elongated soft-bodied animals especially of the phyla Annelida and Chaetognatha and Nem	Some people say stepping on a	worm	makes it rain	.		32233 CK
+s	frog		rã, sapo	frog		=frogs	any of various tailless stout-bodied amphibians with long hind limbs for leaping	I can't tell a	frog	from a toad	.		1103222 supplementfacts
+s	raven		corvo	raven		=ravens	large black bird with a straight bill and long wedge-shaped tail						
+s	penguin		pinguim	penguin		=penguins	short-legged flightless birds of cold southern especially Antarctic regions having webbed feet and wings modified as fli	A	penguin	is a bird that cannot fly	.		1406501 Spamster
+s	owl		coruja, mocho	owl		=owls	nocturnal bird of prey with hawk-like beak and claws and large head with front-facing eyes		Owls	can't see in the daytime	.		6873435 CK
+s	crow		corvo, grito do galo	crow		=crows	black birds having a raucous call	The bird on the roof is a	crow		.		25582 CK
+s	charger		carregador	charger		=chargers	formerly a strong swift horse ridden into battle	I've left my	charger	at home	.		5669998 Hybrid
+s	pony		pônei	pony		=ponies	a range horse of the western United States	I drew a picture of a	pony		.		2325140 CK
+s	crab		caranguejo, siri	crab		=crabs	decapod having eyes on short stalks and a broad flattened carapace with a small abdomen folded under the thorax and pinc	You can't teach a	crab	how to walk straight	.		1107540 Scott
+s	colt		potro, poldro, novato	colt		=colts	young male horse						
+s	spawn		ovas, descendência	spawn		=spawns	the mass of eggs deposited by fish or amphibians or molluscs						
+s	mankind		raça, gênero	mankind		=mankinds	all of the living human inhabitants of the earth	Ultimately, space flight will be beneficial to all	mankind		.		19550 CK
+*	en-b2-corpo-1	B2	corpo	Corpo e saúde
+s	skull		crânio, caveira	skull		=skulls	the bony skeleton of the head of vertebrates	The boy fell off the bicycle and fractured his	skull		.		2253235 _undertoad
+s	kidney		rim	kidney		=kidneys	either of two bean-shaped excretory organs that filter wastes (especially urea) from the blood and excrete them and wate	I need a new	kidney		.		6713183 Eccles17
+s	beard		barba	beard		=beards	the hair growing on the lower part of a man's face	He grew a	beard	while he was on holiday	.		295200 CM
+s	belly		barriga, pança	belly		=bellies	abdomen — see also abdomen	I hit him in the	belly		.		401967 CK
+s	jaw		mandíbula, queixada, maxilar	jaw		=jaws	the part of the skull of a vertebrate that frames the mouth and holds the teeth	He got a broken	jaw	and lost some teeth	.		294880 CK
+s	wrist		punho, pulso	wrist		=wrists	a joint between the distal end of the radius and the proximal row of carpal bones	The man caught the girl by the	wrist		.		45293 CK
+s	ankle		tornozelo	ankle		=ankles	a gliding joint between the distal ends of the tibia and fibula and the proximal end of the talus	That's how I injured my	ankle		.		3591726 CK
+s	tooth		dente	tooth		=tooths	hard bonelike structures in the jaws of vertebrates	She bought a hair brush and a	tooth	brush	.		312142 CK
+s	limb		membro de um animal	limb		=limbs	one of the jointed appendages of an animal used for locomotion or grasping: arm	I'm not going out on a	limb	for you because you never helped me before	.		17370 papabear
+s	chin		queixo	chin		=chins	the protruding part of the lower jaw	How did you get that scar on your	chin		?		5852221 CK
+s	fist		punho, mão fechada, peido	fist		=fists	a hand with the fingers clenched in the palm (as for hitting)	He banged on the table with his	fist		.		287993 CM
+s	spine		coluna	spine		=spines	the series of vertebrae forming the axis of the skeleton and protecting the spinal cord	One of the bullets damaged his	spine		.		1605807 fanty
+s	pathway		via, caminho, trilha	pathway		=pathways	biochemistry: sequence of biochemical compounds						
+s	thigh		coxa	thigh		=thighs	the part of the leg between the hip and the knee	She has a tattoo of a lizard on her	thigh		.		543551 darinmex
+s	elbow		cotovelo	elbow		=elbows	hinge joint between the forearm and upper arm and the corresponding joint in the forelimb of a quadruped	The water's leaking from the	elbow	of the pipe	.		2268648 _undertoad
+s	waist		cintura	waist		=waists	the narrowing of the body between the ribs and hips	He got wet from the	waist	to the knees	.		296450 CM
+s	corpse		cadáver, corpo sem vida	corpse		=corpses	the dead body of a human being	The	corpse	has a gunshot wound in the chest	.		1923432 CK
+s	dope		droga, maconha, idiota	dope		=dopes	street names for marijuana						
+s	eyebrow		sobrancelha	eyebrow		=eyebrows	the arch of hair above each eye	I hate my	eyebrows		.		2334102 CK
+s	forehead		testa	forehead		=foreheads	the part of the face above the eyes	He wiped the sweat from his	forehead		.		285794 CK
+s	lid		tampa	lid		=lids	top or cover	The date of manufacture is shown on the	lid		.		271939 Zifre
+*	en-b2-roupa-1	B2	roupa	Roupa e tecido
+s	sock		meia	sock		=socks	hosiery consisting of a cloth covering for the foot	You've got a big hole in your	sock		.		606880 baisong
+s	silk		seda	silk		=silks	a fabric made from the fine threads produced by certain insect larvae	How much is a meter of this red	silk		?		3022604 sharptoothed
+s	turtle		tartaruga, tartaruga marinha	turtle		=turtles	land or marine reptile with a shell	We went to see	turtles	on the beach	.		249325 CK
+s	jewelry		joias, bijuterias	jewelry		=jewelries	an adornment (as a bracelet or ring or necklace) made of precious metals and set with gems (or imitation gems)	I want to report the loss of some	jewelry		.		2761542 sharptoothed
+s	towel		toalha	towel		=towels	a rectangular piece of absorbent cloth (or paper) for drying or wiping	There's only one bath	towel	in our bathroom	.		35407 CK
+s	cloth		tecido, pano	cloth		=cloths	artifact made by weaving or felting or knitting or crocheting natural or synthetic fibers	What is the length of this piece of	cloth		?		2270127 _undertoad
+s	laundry		roupa suja, lavandaria, lavanderia	laundry		=laundries	garments or white goods that can be cleaned by laundering	I don't have time to do the	laundry		.		1655807 Spamster
+s	canvas		tela, lona	canvas		=canvases	a heavy, closely woven fabric (used for clothing or chairs or sails or tents)						
+s	bra		sutiã	bra		=bras	an undergarment worn by women to support their breasts	Mary hid the money in her	bra		.		4540648 Hybrid
+s	underwear		peças íntimas	underwear		=underwears	undergarment worn next to the skin and under the outer garments	You can wash your	underwear	in the sink	.		6453832 Eccles17
+s	textile		tecido	textile		=textiles	artifact made by weaving or felting or knitting or crocheting natural or synthetic fibers	Scotland is famous for its woollen	textiles		.		51990 BE
+s	jewel		joia, gema	jewel		=jewels	a precious or semiprecious stone incorporated into a piece of jewelry	The royal	jewels	are kept under lock and key	.		584277 darinmex
+s	necklace		colar	necklace		=necklaces	jewelry consisting of a cord or chain (often bearing gems) worn about the neck as an ornament (especially by women)	This is the same	necklace	that I lost yesterday	.		55670 CM
+s	wool		lã	wool		=wools	a fabric made from the hair of sheep	These garments are made of 100 percent	wool		.		55267 CM
+s	bead		madeira, gota	bead		=beads	a small ball with a hole through the middle	A	bead	of sweat started forming on his brow	.		558339 darinmex
+*	en-b2-pessoas-3	B2	pessoas	Gente e profissões 3
+s	sailor		marinheiro, marujo	sailor		=sailors	worker on a ship, seafarer, mariner	We'll make a	sailor	out of you yet	.		3109438 CK
+s	goddess		deusa	goddess		=goddesses	a female deity	Until Manet painted this picture, his female nudes were limited to	goddesses		.		329519 fcbond
+s	fisher		pescador	fisher		=fishers	someone whose occupation is catching fish	This is the boy whose name is Tom	Fisher		.		61533 CM
+s	hart		cervo	hart		=harts	United States playwright who collaborated with George S. Kaufman (1904-1961)						
+s	heir		herdeiro	heir		=heirs	a person who is entitled by law or by the terms of a will to inherit the estate of another	Which prince is the legitimate	heir	to the throne	?		37965 CM
+s	cub		filhote, cachorro	cub		=cubs	the young of certain animals	The tiger	cub	looked like a large kitten	.		36937 CK
+s	herald		arauto	herald		=heralds	(formal) a person who announces important news						
+s	traveler		viajante	traveler		=travelers	a person who changes location	I always travel with	travelers'	checks instead of cash	.		262207 CK
+s	admiral		almirante	admiral		=admirals	the supreme commander of a fleet	The	admiral	is never satisfied	.		1911873 Spamster
+s	practitioner		praticante	practitioner		=practitioners	person who practices a profession or art						
+s	striker		grevista, atacante, centroavante	striker		=strikers	person who is on strike						
+s	raider		assaltante, ladrão	raider		=raiders	someone who takes spoils or plunder (as in war)						
+s	crane		guindaste, grua, grou	crane		=cranes	United States writer (1871-1900)	The	crane,	unlike the dog, has never dreamed of flying	.		646792 kebukebu
+s	foreigner		estrangeiro, gringo	foreigner		=foreigners	a person who comes from a foreign country	Do you know any	foreigners	living in your country	?		1972556 dryhay
+s	inmate		prisioneiro, interno	inmate		=inmates	one of several resident of a dwelling (especially someone confined to a prison or hospital)	Many	inmates	on death row say they don't want to die	.		2034584 CK
+s	patron		mecenas, cliente, freguês	patron		=patrons	wealthy individual who supports an artist etc.						
+s	mod		modificação, modificador	mod		=mods	video games: an end user-created package containing modifications for a video game						
+s	messenger		mensageiro	messenger		=messengers	a person who carries a message	Instead of going myself, I sent a	messenger		.		27650 CK
+s	murderer		assassino	murderer		=murderers	a criminal who commits homicide (who performs the unlawful premeditated killing of another human being)						
+s	psychologist		psicólogo, psicóloga	psychologist		=psychologists	expert in the field of psychology	The	psychologist	asked me a whole battery of questions	.		1875724 darinmex
+s	referee		árbitro, juiz	referee		=referees	(sports) the chief official (as in boxing or American football) who is expected to ensure fair play	The	referee	blew his whistle to end the match	.		268945 CM
+s	shepherd		pastor, raça de cachorros	shepherd		=shepherds	a clergyman who watches over a group of people	German	Shepherds	are good at sniffing out drugs	.		1524471 CS
+s	prey		presa, preia	prey		=preys	that which may be seized by animals	Some large birds	prey	upon small birds and animals	.		275532 CM
+*	en-b2-pensamento-1	B2	pensamento	Ideias
+s	acceptance		aceitação, estado de ser aceito	acceptance		=acceptances	the mental attitude that something is believable and should be accepted as true						
+s	fare		tarifa, passageiro	fare		=fares	money paid for a transport ticket	Subway	fares	will be raised as of April 1st, 1999	.		73253 CM
+s	southeast		sudeste	southeast		=southeasts	the compass point midway between south and east	Deal is in the	southeast	of England, about 110 kilometers away from London	.		39733 CK
+s	headache		dor de cabeça, enxaqueca, problema incômodo ou desagradável	headache		=headaches	something or someone that causes anxiety	Do you have a	headache	and a sore throat	?		280178 CM
+s	layout		leiaute	layout		=layouts	a plan or design of something that is laid out	I've changed my website's	layout		.		2032 CK
+s	southwest		sudoeste	southwest		=southwests	the compass point midway between south and west						
+s	wont		hábito	wont		=wonts	habitual way of doing things						
+s	outlook		perspectiva, ponto de vista	outlook		=outlooks	place from which something can be viewed	The weather	outlook	for tomorrow is not good	.		323217 Zifre
+s	sympathy		compaixão, pesar, tristeza	sympathy		=sympathies	an inclination to support or be loyal to or to agree with an opinion	You often find that	sympathy	turns into love	.		487156 CM
+s	northeast		nordeste	northeast		=northeasts	the compass point midway between north and east	The wind is blowing from the	northeast		.		7120477 CM
+s	illusion		ilusão, truque de mágica	illusion		=illusions	anything that seems to be something that it is not	In my opinion, permanent peace is nothing but	illusion		.		250867 CM
+s	remainder		resto, sobra	remainder		=remainders	something left after other parts have been taken away	Tom spent the	remainder	of the night thinking about Mary	.		2958176 CK
+s	counterpart		homólogo	counterpart		=counterparts	a person or thing having the same function or characteristics as another						
+s	axis		eixo	axis		=axises	a straight line through a body or figure that satisfies certain conditions	The earth revolves on its	axis	once every 24 hours	.		689751 ulyssemc1
+s	creativity		criatividade	creativity		=creativities	the ability to create	Language acquisition requires	creativity		.		239748 CM
+s	audition		teste, ensaio	audition		=auditions	performance by an aspiring performer	You have to	audition	to join the choir	.		4740672 patgfisher
+s	bait		isca, engodo	bait		=baits	anything that serves as an enticement	It's hard to catch fish without	bait		.		3736612 CK
+s	assurance		garantia, segurança	assurance		=assurances	freedom from doubt	Tom could offer no	assurances		.		5735988 CM
+s	turnover		rotatividade, faturamento, volume de negócios	turnover		=turnovers	the ratio of the number of workers that had to be replaced in a given time period to the average number of workers						
+s	scent		odor, cheiro	scent		=scents	a distinctive odor that is pleasant	The hunting dogs followed the	scent	of the fox	.		325809 CK
+s	breakthrough		avanço, brecha	breakthrough		=breakthroughs	a productive insight	This is a real	breakthrough		.		5090013 CK
+s	prejudice		preconceito	prejudice		=prejudices	a partiality that prevents objective consideration of an issue or situation	I don't have a	prejudice	against foreign workers	.		21875 CK
+s	strand		madeixa, mecha, cordel	strand		=strands	individual length of string-like substance						
+s	mindset		mentalidade, jeito de pensar	mindset		=mindsets	a habitual or characteristic mental attitude that determines how you will interpret and respond to situations						
+*	en-b2-v-fala-1	B2	v-fala	Verbos: falar
+v	assure		assegurar, garantir	assure		=assures|=assured|=assuring	to give someone confidence in the trustworthiness of something	I	assure	you everything will be ready on time	.		2258701 _undertoad
+v	accuse		acusar	accuse		=accuses|=accused|=accusing	bring an accusation against	I was	accused	of eating the boss's lunch	.		953696 CK
+v	preach		pregar, dar um sermão	preach		=preaches|=preached|=preaching	deliver a sermon	I'm fed up with him always	preaching	to me	.		403325 CK
+v	assert		afirmar, declarar, defender	assert		=asserts|=asserted|=asserting	state categorically	He	asserts	that she is innocent	.		288270 CM
+v	doom		condenar	doom		=dooms|=doomed|=dooming	decree or designate beforehand	The plan was	doomed	to failure from the start	.		59523 CM
+v	dub		dublar, dobrar, apelidar	dub		=dubs|=dubbed|=dubbing	give a nickname to	Do you prefer subtitled or	dubbed	TV shows	?		2130892 AlanF_US
+v	convey		comunicar, transmitir	convey		=conveys|=conveyed|=conveying	(of information) make known	I can't	convey	my feelings in words	.		258266 CK
+v	bark		latir	bark		=barks|=barked|=barking	speak in an unfriendly tone	Bears like to scratch their back on tree	bark		.		676313 darinmex
+v	nod		acenar, assentir	nod		=nods|=nodded|=nodding	express or signify by nodding	He	nodded	to show that he agreed with me	.		297615 CM
+v	greet		saudar, cumprimentar	greet		=greets|=greeted|=greeting	to address with salutations or expressions of kind wishes	He rose to his feet to	greet	me	.		297560 CK
+v	repeal		revogar, anular	repeal		=repeals|=repealed|=repealing	cancel officially						
+v	boo		vaiar	boo		=booes|=booed|=booing	show displeasure, as after a performance or speech	I've seen Tom play peek-a-	boo	with his baby	.		2050671 CK
+v	boast		jactanciar-se, ufanar-se	boast		=boasts|=boasted|=boasting	show off	The region	boasts	the most beautiful women in the country	.		1343489 Chrikaru
+v	advertise		anunciar, informar	advertise		=advertises|=advertised|=advertising	call attention to	There's no need to	advertise	a good wine	.		838888 Scott
+v	betray		trair, revelar	betray		=betrays|=betrayed|=betraying	to deliver into the hands of an enemy	He is the last person to	betray	his friends	.		295856 Zifre
+v	vent		desabafar, extravasar	vent		=vents|=vented|=venting	to express a strong emotion	I need to	vent	my anger	.		2133953 shanghainese
+v	amend		corrigir, emendar	amend		=amends|=amended|=amending	make amendments to	The constitution was	amended	so that women could vote	.		318747 CM
+v	summon		convocar, invocar	summon		=summons|=summoned|=summoning	call in an official matter, such as to attend court	I think you know why I	summoned	you	.		2915191 Hybrid
+v	plead		implorar, suplicar, pleitear	plead		=pleads|=pleaded|=pleading	appeal or request earnestly	She	pleaded	with him to not leave	.		887330 CK
+v	concede		reconhecer, admitir algo como verdade, dar	concede		=concedes|=conceded|=conceding	admit (to a wrongdoing)	Neither side will	concede		.		4496810 CK
+v	dictate		ditar, ordenar, comandar	dictate		=dictates|=dictated|=dictating	to speak in order for someone to write down the words	The schedule	dictates	that this work be done by the weekend	.		930036 FeuDRenais
+v	tempt		tentar	tempt		=tempts|=tempted|=tempting	to provoke someone to do wrong	The sight of the money	tempted	him into stealing	.		48633 CM
+v	disrupt		interromper, impedir	disrupt		=disrupts|=disrupted|=disrupting	to interrupt or impede something	He was careful not to	disrupt	the meeting	.		294611 kebukebu
+v	flirt		flertar, flartar	flirt		=flirts|=flirted|=flirting	talk or behave amorously, without serious intentions	I can't help it if girls want to	flirt	with me	.		1951841 CK
+v	discourage		desencorajar, desanimar, despersuadir	discourage		=discourages|=discouraged|=discouraging	try to prevent	She did not let failure	discourage	her	.		264961 CK
+v	lure		atrair	lure		=lures|=lured|=luring	provoke someone to do something through (often false or exaggerated) promises or persuasion	He	lured	her away from her husband	.		317627 CK
+v	rant		desabafar	rant		=rants|=ranted|=ranting	to criticise by ranting						
+v	contend		afirmar, sustentar, competir	contend		=contends|=contended|=contending	maintain or assert						
+v	warp		empenar	warp		=warps|=warped|=warping	to twist or turn something out of shape	The door frame is	warped	and the door won't close properly	.		3150956 patgfisher
+*	en-b2-acontecimentos-1	B2	acontecimentos	Acontecimentos
+s	accommodation		alojamento, hospedagem, acomodação	accommodation		=accommodations	making or becoming suitable	The airline provided free	accommodation	to stranded passengers as a goodwill gesture	.		2951709 patgfisher
+s	thunder		trovão	thunder		=thunders	a deep prolonged loud noise	The animals were scared by the	thunder		.		325174 CK
+s	tide		maré	tide		=tides	the periodic rise and fall of the sea level under the gravitational pull of the moon	People don't like to swim against the	tide		.		32081 CM
+s	spike		espinho, cravo	spike		=spikes	very large nail	I saw her	spike	his drink	.		1657878 Spamster
+s	outbreak		surto	outbreak		=outbreaks	an eruption, sudden appearance						
+s	triumph		triunfo	triumph		=triumphs	conclusive success; victory; conquest	In the end, good will	triumph	over evil	.		7060179 Hybrid
+s	bloom		flor, floração, lupa	bloom		=blooms	the organic process of bearing flowers	In Tokyo, the cherry blossoms are in full	bloom		.		279720 Dejo
+s	rebound		rebote, rebatida	rebound		=rebounds	recoil of an object bouncing off another						
+s	lottery		lotaria, loteria	lottery		=lotteries	scheme for the distribution of prizes by lot or chance	What would you buy if you won the	lottery		?		4256820 CK
+s	splash		impressão, impacto	splash		=splashes	the sound like water splashing	The baby likes to	splash	in the tub	.		3045697 sharptoothed
+s	whistle		assobio, silvo	whistle		=whistles	the sound made by something moving rapidly or by steam coming out of a small aperture	The referee blew his	whistle	to end the match	.		268945 CM
+s	surge		surto	surge		=surges	sudden transient rush or flood						
+s	decay		deterioração, apodrecimento	decay		=decays	process or result of being gradually decomposed	Salt helps to preserve food from	decay		.		25752 CK
+s	replay		repetição	replay		=replays	something (especially a game) that is played again						
+s	burial		enterro, sepultura	burial		=burials	the ritual placing of a corpse in a grave						
+s	zoom		zum	zoom		=zooms	a rapid rise						
+s	tick		tique, visto, marca de verificação	tick		=ticks	a metallic tapping sound	I like to take things apart to see what makes them	tick		.		637199 darinmex
+s	chorus		coro, refrão	chorus		=choruses	any utterance produced simultaneously by a group	They sang in	chorus		.		308570 CM
+s	opener		abridor	opener		=openers	the first event in a series	Do you have a letter	opener	I can borrow	?		3385042 CK
+s	occurrence		ocorrência	occurrence		=occurrences	an event that happens	Needless to say, theft was a rare	occurrence		.		620837 ulyssemc1
+*	en-b2-objetos-1	B2	objetos	Objetos
+s	helmet		capacete	helmet		=helmets	armor plate that protects the head	You should wear a	helmet	when riding a motorcycle	.		1495722 CK
+s	sleeve		manga	sleeve		=sleeves	the part of a garment that is attached at the armhole and that provides a cloth covering for the arm	The dog has bitten a hole in my	sleeve		.		239198 CM
+s	skirt		saia	skirt		=skirts	cloth covering that forms the part of a garment below the waist	I wonder why tennis is played in mini-	skirts		.		328646 fcbond
+s	marker		marco, marcador	marker		=markers	object used to mark location						
+s	dairy		laticínio, produto lácteo, leiteria	dairy		=dairies	a farm where dairy products are produced	Cheese and other	dairy	products do not agree with me	.		1219392 PeterR
+s	commodity		bem, artigo para consumo	commodity		=commodities	articles of commerce	Salt was a rare and costly	commodity	in ancient times	.		239874 CM
+s	workplace		local de trabalho	workplace		=workplaces	place where someone works						
+s	collar		colarinho, gola, coleira	collar		=collars	fabric garment part fitting around throat	I need a shirt with a stiff	collar		.		2267048 _undertoad
+s	pillow		travesseiro	pillow		=pillows	a cushion to support the head of a sleeping person	Could you bring me a	pillow	and blanket, please	?		322495 CK
+s	ditch		fosso, trincheira	ditch		=ditches	a long narrow excavation in the earth	I am afraid to jump over the	ditch		.		19174 CK
+s	tile		azulejo, ladrilho	tile		=tiles	sheet of ceramic or fired clay to cover surfaces	The	tiles	that fell from the roof broke into pieces	.		1992902 CK
+s	subway		metrô	subway		=subways	an electric railway operating below the surface of the ground (usually in a city)	When was the last time you took the	subway		?		1748133 Amastan
+s	dial		mostrador graduado de relógio	dial		=dials	the face of a timepiece	Do I have to	dial	the area code, too	?		246131 CK
+s	fixture		instalação, luminária	fixture		=fixtures	an object firmly fixed in place (especially in a household)						
+s	cleaner		limpador, produto de limpeza	cleaner		=cleaners	person who cleans	This vacuum	cleaner	makes a lot of noise	.		58038 CK
+s	mat		capacho, tapete, esteira	mat		=mats	a thick flat pad used as a floor covering	The dog was sleeping on the	mat		.		48267 CK
+s	shipment		carregamento	shipment		=shipments	load of goods	The	shipment	was damaged by the rain	.		2259379 _undertoad
+s	junction		junção, junta	junction		=junctions	a place where two things meet						
+s	tomb		tumba, túmulo	tomb		=tombs	a place for the burial of a corpse (especially beneath the ground and marked by a tombstone)	Ancient coins were found inside the mysterious	tomb		.		3667153 Hybrid
+s	lace		renda, cadarço, cordão	lace		=laces	a cord that is drawn through eyelets or around hooks in order to draw together two edges (as of a shoe or garment)	The dress was trimmed with	lace		.		2259309 _undertoad
+s	freight		carga, frete	freight		=freights	goods or items in transport — see also cargo	The locomotive was pulling a long line of	freight	cars	.		20470 CK
+s	armor		armadura, couraça	armor		=armors	protective layer over a body, vehicle, or other object intended to deflect or diffuse damaging forces	Tom came to save Mary like a knight in shining	armor		.		5357930 Hybrid
+s	stripe		listra	stripe		=stripes	long straight region of a colour	The national flag of the USA is called the Stars and	Stripes		.		241321 CK
+s	umbrella		guarda-chuva, sombrinha	umbrella		=umbrellas	a lightweight handheld collapsible canopy	Don't forget to take an	umbrella	with you	.		569828 CK
+s	staple		grampo, alimento básico, item básico	staple		=staples	(usually in the plural) a necessary commodity for which demand is constant	Instant noodles are a	staple	among college students	.		723226 darinmex
+s	merchandise		mercadoria	merchandise		=merchandises	goods offered for sale	Please don't touch the	merchandise		.		6953272 CK
+s	lining		forro, revestimento	lining		=linings	covering for the inside of something	What are you	lining	up for	?		66970 CK
+s	trench		trincheira, fosso	trench		=trenches	a ditch dug as a fortification having a parapet of the excavated earth	Tom is wearing a	trench	coat	.		2643231 CK
+s	backyard		quintal	backyard		=backyards	the grounds in back of a house	My grandmother was pulling up weeds in her	backyard		.		273921 CK
+s	teddy		urso de pelúcia	teddy		=teddies	plaything consisting of a child's toy bear (usually plush and stuffed with soft materials)	My little brother always sleeps with his	teddy	bear	.		278540 CK
+s	firework		fogo de artifício	firework		=fireworks	(usually plural) a device with an explosive that burns at a low rate and with colored flames	It's easy to see the	fireworks	from over there	.		71796 CK
+s	foil		papel-alumínio, folha	foil		=foils	thin aluminium/aluminum or tin used for wrapping food						
+*	en-b2-comida-1	B2	comida	Comida e bebida
+s	lemon		limão	lemon		=lemons	yellow oval fruit with juicy acidic flesh	I ate a fresh	lemon	for the vitamin C	.		34776 CK
+s	ham		pernil, presunto	ham		=hams	meat cut from the thigh of a hog (usually smoked)	Would you slice me a piece of	ham,	please	?		35093 CK
+s	spam		lixo eletrônico na internet	spam		=spams	a canned meat made largely from pork	I keep getting	spam	email	.		1538693 erikspen
+s	potato		batata	potato		=potatos	an edible tuber native to South America	I love the way you make	potato	salad	.		7123611 CK
+s	brew		cerveja, copo de chá	brew		=brews	drink made by steeping and boiling and fermenting rather than distilling	Wait for the tea to	brew		.		7873616 Hybrid
+s	cocktail		coquetel	cocktail		=cocktails	a short mixed drink	A Cuba Libre is a	cocktail	with a rum base	.		29727 Scott
+s	steak		bife	steak		=steaks	a slice of meat cut from the fleshy part of an animal or large fish	I would like	steak	with a baked potato	.		51919 CK
+s	pork		carne de porco, porco	pork		=porks	meat of a pig	As for me, I like chicken better than	pork		.		249712 CM
+s	flour		farinha, farinha de trigo, farinha branca	flour		=flours	fine powdery foodstuff obtained by grinding and sifting the meal of a cereal grain	He bought a lot of	flour	and oil	.		291615 CK
+s	gum		chiclete, gengiva	gum		=gums	a preparation (usually made of sweetened chicle) for chewing	If you have	gum	in your mouth, spit it out	.		1897683 CK
+s	hay		feno, grama	hay		=hays	grass cut and dried for use as animal fodder	A lot of people are dealing with	hay	fever now	.		953074 CK
+s	beverage		bebida, líquido para se consumir, drinque	beverage		=beverages	any liquid suitable for drinking	Please don't bring alcoholic	beverages	into the stadium	.		4662821 CK
+s	dessert		sobremesa	dessert		=desserts	sweet confection served as the last course of a meal	Would you like to share my	dessert	with me	?		682010 Source_VOA
+s	strawberry		morango	strawberry		=strawberries	sweet fleshy red fruit	That's the biggest	strawberry	I've ever seen	.		3187258 CK
+s	pasta		massa, macarrão	pasta		=pastas	a dish that contains pasta as its main ingredient		Pasta	heated up again is never any good	.		3012830 patgfisher
+s	sausage		salsicha, salsichão, linguiça	sausage		=sausages	highly seasoned minced meat stuffed in casings	He dropped the	sausage	on the ground	.		915902 papabear
+s	pea		ervilha	pea		=peas	seed of a pea plant used for food	Those twins look like two	peas	in a pod	.		68012 Zifre
+s	noodle		miojo, talharim	noodle		=noodles	string or flat strip of pasta or other dough	Do you want to eat	noodles	or rice	?		1477322 eastasiastudent
+*	en-b2-casa-1	B2	casa	A casa por dentro
+s	basket		cesto	basket		=baskets	a container that is usually woven and has handles	Don't put all your eggs in one	basket		.		354740 Hautis
+s	booth		cabine, banca	booth		=booths	a table (in a restaurant or bar) surrounded by two high-backed benches	I've left my umbrella in the phone	booth		.		7792962 CK
+s	basin		bacia, pia	basin		=basins	wide bowl for washing						
+s	fork		garfo, forqueadura, bifurcação	fork		=forks	cutlery used for serving and eating food	Have you ever stirred your coffee with a	fork		?		1725439 Amastan
+s	oven		forno	oven		=ovens	chamber used for baking or heating	You took it out of the	oven	too soon	.		7682553 abadf
+s	curtain		cortina	curtain		=curtains	hanging cloth used as a blind (especially for a window)	When the	curtain	went up, the stage was dark	.		2270165 _undertoad
+s	cab		cabine, carona, táxi	cab		=cabs	a compartment at the front of a motor vehicle or locomotive where driver sits	Would you like me to get you a	cab		?		40944 CK
+s	purse		bolsa feminina, geralmente pequena	purse		=purses	a container used for carrying money and small personal items or accessories (especially by women)	I lost my	purse	on my way to school	.		21591 CK
+s	locker		armário, cacifo	locker		=lockers	a storage compartment for clothes and valuables	While swimming in the pool, she lost her	locker	key	.		34399 Zifre
+s	cooler		geleira, caixa térmica	cooler		=coolers	insulated bin or box to keep food cold while picnicking or camping	As we go up higher, the air becomes	cooler		.		241230 CK
+s	spoon		colher, colherada	spoon		=spoons	a piece of cutlery with a shallow bowl-shaped container and a handle	She stirred her tea with a little gold	spoon		.		311588 CK
+s	lounge		sala de estar, sala de espera	lounge		=lounges	an upholstered seat for more than one person						
+s	nursery		berçário, viveiro	nursery		=nurseries	a child's room for a baby	My little sister goes to	nursery	school	.		1458088 CK
+s	drawer		gaveta, desenhista	drawer		=drawers	a boxlike container in a piece of furniture	He opened the	drawer,	and took out a letter	.		293850 CK
+s	tub		tina	tub		=tubs	broad, flat-bottomed vessel	Japanese love to soak in a hot	tub	before bed	.		281759 CM
+s	backpack		mochila	backpack		=backpacks	a bag carried by a strap on your back or shoulder	She is carrying a	backpack	on her back	.		316151 CM
+s	wheelchair		cadeira de rodas	wheelchair		=wheelchairs	a movable chair mounted on large wheels	Does an electric	wheelchair	require a driver's license	?		3590468 CK
+s	coffin		caixão, ataúde	coffin		=coffins	box in which a dead person is buried	The	coffin	was loaded into the hearse	.		1482716 Spamster
+*	en-b2-v-corpo-1	B2	v-corpo	Verbos do corpo
+v	cough		tossir	cough		=coughs|=coughed|=coughing	exhale abruptly, as when one has a chest cold or congestion	I'm concerned about my wife's hacking	cough		.		329164 fcbond
+v	choke		engasgar, asfixiar, estrangular	choke		=chokes|=choked|=choking	breathe with great difficulty, as when experiencing a strong emotion	The baby almost	choked	on a piece of candy	.		64737 CK
+v	pee		urinar	pee		=pees|=peed|=peeing	eliminate urine						
+v	shave		barbear, fazer a barba	shave		=shaves|=shaved|=shaving	remove body hair with a razor	My mother asked me to	shave	off my beard	.		4135345 CK
+v	revive		reavivar, reanimar	revive		=revives|=revived|=reviving	transitive: to cause to recover from a state of decline, etc.	We used emergency measures to	revive	the cardiac arrest patient	.		393807 blay_paul
+v	exhaust		esgotar, exaurir, esvaziar	exhaust		=exhausts|=exhausted|=exhausting	to use up; to deplete, drain or expend wholly (literally, figuratively) — see also use up, deplete, drain, expend	Although he was	exhausted,	he had to keep working	.		290279 CM
+v	hatch		eclodir, chocar	hatch		=hatches|=hatched|=hatching	1. to emerge from an egg	Don't count your chickens before they	hatch		.		684022 jakov
+v	faint		desmaiar	faint		=faints|=fainted|=fainting	to lose consciousness	It's not for the	faint	of heart	.		1815750 Spamster
+v	relieve		aliviar, substituir	relieve		=relieves|=relieved|=relieving	provide physical relief, as from pain	I was	relieved	to hear that he was alive	.		283951 CK
+v	bathe		tomar um banho, banhar-se, dar um banho	bathe		=bathes|=bathed|=bathing	cleanse the entire body	She was dressed in a red	bathing	suit	.		315405 CM
+v	cleanse		limpar, purificar	cleanse		=cleanses|=cleansed|=cleansing	to clean, purify	He	cleansed	the wound before putting on a bandage	.		320956 CK
+*	en-b2-ferramentas-1	B2	ferramentas	Ferramentas e máquinas
+s	candle		vela	candle		=candles	stick of wax with a wick in the middle	Thousands of	candles	illuminated the church during the ceremony	.		1327465 CM
+s	setup		configuração	setup		=setups	equipment designed to serve a specific function						
+s	pencil		lápis	pencil		=pencils	a thin cylindrical pointed writing implement	My	pencil	fell off the edge of my desk	.		25776 CK
+s	machinery		maquinaria, maquinário	machinery		=machineries	machines constituting a production apparatus	The factory decided to do away with the old	machinery		.		48002 CM
+s	shelf		prateleira	shelf		=shelfs	a support that consists of a horizontal surface for holding objects	I'm too short to reach the top	shelf		.		2712780 CK
+s	sander		lixadeira, lixadora	sander		=sanders	machine for sanding						
+s	rib		costela	rib		=ribs	support resembling the rib of an animal	I think I have a broken	rib		.		4938588 Hybrid
+s	runway		pista, passarela	runway		=runways	a bar or pair of parallel bars of rolled steel making the railway along which railroad cars or other vehicles can roll	An airplane touched down on the	runway		.		318060 CM
+s	headphone		fone de cabeça	headphone		=headphones	electro-acoustic transducer for converting electric signals into sounds	With these	headphones,	I can't hear anything	.		5226860 jaxhere
+s	axe		machado, acha	axe		=axes	an edge tool with a heavy bladed head mounted across a handle						
+s	strap		faixa, tira, cinta	strap		=straps	a long, narrow, pliable strip of leather, cloth, or the like	Tighten the	strap	around the suitcase	.		52368 CM
+s	shuttle		traslado, naveta, lançadeira	shuttle		=shuttles	badminton equipment consisting of a ball of cork or rubber with a crown of feathers	My dream is to travel in a space	shuttle		.		251929 sacredceltic
+s	magnet		ímã, íman	magnet		=magnets	piece of material that attracts some metals by magnetism	The students used a	magnet	in science class	.		681410 Source_VOA
+*	en-b2-v-sentir-1	B2	v-sentir	Verbos: sentir
+v	obsess		obcecar, ficar obcecado	obsess		=obsesses|=obsessed|=obsessing	haunt like a ghost	Why are you so	obsessed	with cars	?		5379023 Hybrid
+v	annoy		aborrecer, importunar	annoy		=annoys|=annoyed|=annoying	cause annoyance in	This will teach you not to	annoy	other people	.		2062539 Eldad
+v	dislike		não gostar de, desgostar de	dislike		=dislikes|=disliked|=disliking	have or feel a dislike or distaste for	I	dislike	living in such a noisy place	.		60435 CK
+v	tease		caçoar, tirar sarro, provocar	tease		=teases|=teased|=teasing	to poke fun at	I can't stand to see animals be	teased		.		259707 CK
+v	terrify		aterrorizar	terrify		=terrifies|=terrified|=terrifying	to frighten greatly; to fill with terror	I'm	terrified	of being alone in the dark	.		7364414 AlanF_US
+v	brace		preparar-se	brace		=braces|=braced|=bracing	prepare (oneself) for something unpleasant or difficult	I'd like to have a consultation about getting	braces		.		263642 CK
+v	overwhelm		sobrecarregar, assoberbar, oprimir	overwhelm		=overwhelms|=overwhelmed|=overwhelming	overcome, as with emotions or perceptual stimuli	He was	overwhelmed	by the intensity of her love	.		302758 CM
+v	harass		incomodar, assediar	harass		=harasses|=harassed|=harassing	annoy continually or chronically	Tell your son to quit	harassing	my daughter	.		4135475 CK
+v	dread		temer	dread		=dreads|=dreaded|=dreading	to fear greatly so./sth.	He	dreaded	having to spend Christmas in the hospital	.		1409030 CK
+v	depress		deprimir, pressionar	depress		=depresses|=depressed|=depressing	to make depressed, sad or bored	I can't believe that he is that	depressed		.		283142 CK
+*	en-b2-estados-1	B2	estados	Situações
+s	realm		reino, domínio, campo	realm		=realms	territory or state						
+s	hazard		perigo, risco	hazard		=hazards	a source of danger	This is a	hazard	to your health	.		55988 CK
+s	guilt		culpa	guilt		=guilts	the state of having committed an offense	I'm afraid he will never admit his	guilt		.		300612 CK
+s	bankruptcy		falência, bancarrota	bankruptcy		=bankruptcies	a state of complete lack of some abstract property	Does this mean that we have to file	bankruptcy		?		1140193 CK
+s	hunger		fome, sede	hunger		=hungers	need for food	Some people in the world suffer from	hunger		.		271120 CM
+s	citizenship		cidadania	citizenship		=citizenships	state of being a citizen	I want my children to have dual	citizenship		.		2030030 CK
+s	plague		praga	plague		=plagues	a serious (sometimes fatal) infection of rodents caused by Yersinia pestis and accidentally transmitted to humans by the	Thousands of people died during the	plague		.		49484 CK
+s	licence		mesmo que license: licença	licence		=licences	excessive freedom	I had my	licence	renewed a week ago	.		252470 CK
+s	flaw		falha, defeito	flaw		=flaws	an imperfection in an object or machine	Are you suggesting it's a design	flaw		?		3732006 CM
+s	sphere		esfera, âmbito	sphere		=spheres	mathematics: regular three-dimensional object	Our	sphere	of influence has expanded so much since then	.		41727 CM
+s	showcase		vitrine, montra	showcase		=showcases	a setting for displaying something favorably						
+s	esteem		estima	esteem		=esteems	the condition of being honored (esteemed or respected or well regarded)	Why do so many people suffer from low self-	esteem		?		2943791 patgfisher
+s	glow		irradiação, brilho	glow		=glows	an alert and refreshed state	You could see the	glow	of the fire for miles	.		2662330 sharptoothed
+s	seizure		convulsão, ataque	seizure		=seizures	sudden attack or convulsion — see also seize, convulsion	Tom had a	seizure	again	.		7466943 CK
+s	madness		loucura, insanidade	madness		=madnesses	obsolete terms for legal insanity	We must do something to stop this	madness		.		7117513 CM
+s	flu		gripe	flu		=flus	an acute febrile highly contagious viral disease	I think I'm coming down with the	flu		.		2483348 sharptoothed
+s	wilderness		natureza selvagem	wilderness		=wildernesses	(politics) a state of disfavor	Just three kilometers past my house is complete	wilderness		.		3071638 sharptoothed
+s	drought		seca, estiagem	drought		=droughts	a shortage of rainfall	The	drought	has done great harm to the crops	.		281138 CM
+s	fatigue		fadiga	fatigue		=fatigues	temporary loss of strength and energy resulting from hard physical or mental work		Fatigue	follows a flight to Europe	.		30027 Zifre
+s	immunity		imunidade	immunity		=immunities	the quality of being resistant to infection						
+s	spotlight		holofote, destaque, foco das atenções	spotlight		=spotlights	a focus of public attention	Tom stepped into the	spotlight		.		5731879 CM
+s	allergy		alergia, ojeriza	allergy		=allergies	disorder of the immune system	A lot of people are dealing with	allergies	now	.		953073 CK
+s	moisture		umidade	moisture		=moistures	wetness caused by water	If your windows are not airtight,	moisture	will seep in	.		20271 CK
+s	slash		açougue, corte, barra	slash		=slashes	a wound made by cutting						
+s	vacancy		vaga, lacuna	vacancy		=vacancies	being unoccupied	I'm sorry, we have no	vacancies		.		269520 CK
+*	en-b2-transporte-1	B2	transporte	Caminhos e transporte
+s	bomber		bombardeiro, bombista	bomber		=bombers	a military aircraft that drops bombs during flight						
+s	balloon		balão, bexiga	balloon		=balloons	inflatable and buoyant object	Have you ever ridden in a hot air	balloon		?		282121 mamat
+s	ladder		escada	ladder		=ladders	steps consisting of two parallel members connected by rungs	He lost his balance and fell off the	ladder		.		303525 CK
+s	ferry		balsa	ferry		=ferries	a boat that transports people or vehicles across a body of water and operates on a regular schedule	They run a	ferry	service across the river	.		45776 CK
+s	airplane		avião	airplane		=airplanes	an aircraft that has a fixed wing and is powered by propellers or jets	We'll get on the	airplane	in an hour	.		680142 Source_VOA
+s	wagon		carro, carroça	wagon		=wagons	four-wheeled cart for hauling loads — see also cart, carriage	In the	wagon	were a few tools and some extra guns	.		807683 Source_VOA
+s	pickup		retirada, picape	pickup		=pickups	act of collecting and taking away, usually in a vehicle	I was rear-ended by a	pickup	truck	.		2540226 CK
+s	alley		beco, corredor	alley		=alleys	a narrow street with walls on both sides	There's a swimming pool and a bowling	alley		.		1935256 Spamster
+s	yacht		iate	yacht		=yachts	an expensive vessel propelled by sail or power and used for cruising or racing	You are welcome to the use of my	yacht		.		16086 Swift
+s	bypass		desvio, contorno, baipasse	bypass		=bypasses	a highway that encircles an urban area so that traffic does not have to pass through the center						
+s	gateway		portal	gateway		=gateways	an entrance that can be closed by a gate						
+*	en-b2-sentimentos-1	B2	sentimentos	Sentimentos
+s	distress		angústia, aflição, perigo	distress		=distresses	psychological suffering	The ship flashed a	distress	signal	.		2549958 sharptoothed
+s	ambition		ambição	ambition		=ambitions	a cherished desire	My greatest	ambition	is to be an opera singer	.		2450029 sharptoothed
+s	grief		pesar, sofrimento	grief		=griefs	intense sorrow caused by loss of a loved one (especially by death)	He hid his	grief	behind a smile	.		2780319 Dejo
+s	delight		deleite	delight		=delights	a feeling of extreme pleasure or satisfaction	The gifts will	delight	the children	.		45583 CK
+s	disappointment		decepção	disappointment		=disappointments	a feeling of dissatisfaction that results when your expectations are not realized	I have been a	disappointment	to my parents	.		262227 CK
+s	hatred		ódio, repulsa	hatred		=hatreds	the emotion of intense dislike	He had an intense	hatred	of his teacher	.		300650 CM
+s	spite		despeito, desprezo	spite		=spites	feeling a need to see others suffer	In	spite	of the hurricane, the ship reached port	.		2267276 _undertoad
+s	outrage		raiva, indignação, ultraje	outrage		=outrages	a feeling of righteous anger	What that man's done is an	outrage		.		2270141 _undertoad
+s	temper		jeito, maneira de ser	temper		=tempers	a sudden outburst of anger	He lost his	temper	and began calling me names	.		289600 CK
+s	harassment		assédio, incômodo	harassment		=harassments	persistent attacks and criticism causing worry and distress	It wasn't	harassment		.		2248913 CK
+s	pity		pena, lástima	pity		=pities	feeling of sympathy	It is a	pity	that he can't come	.		284324 CM
+s	attachment		anexo, apego, afeição	attachment		=attachments	file sent along with a message	I feel a strong	attachment	to this house	.		60174 CK
+s	liking		gosto	liking		=likings	a feeling of pleasure and enjoyment	Today's a bit too hot for my	liking		.		3750453 patgfisher
+s	affection		afeto, afeição	affection		=affections	a positive feeling of liking	Everyone knows of his	affection	for that dog	.		2264196 sharptoothed
+s	fury		fúria	fury		=furies	a feeling of intense anger						
+s	disgust		repugnância, nojo	disgust		=disgusts	strong feelings of dislike	He refused the food with	disgust		.		2258445 _undertoad
+s	envy		inveja, invídia	envy		=envies	a feeling of grudging admiration and desire to have something that is possessed by another	I have to say I	envy	you	.		3729263 CM
+s	sadness		tristeza	sadness		=sadnesses	emotions experienced when not in a state of well-being	He hid his	sadness	behind a smile	.		303033 CK
+s	forgiveness		perdão	forgiveness		=forgivenesses	compassionate feelings that support a willingness to forgive	Why can't you ask them for	forgiveness		?		7890260 raggione
+*	en-b2-v-geral-1	B2	v-geral	Verbos: mistura
+v	swap		permutar, trocar	swap		=swaps|=swapped|=swapping	exchange or give (something) in exchange for	Never	swap	horses while crossing a stream	.		325457 CM
+v	forge		forjar	forge		=forges|=forged|=forging	to shape a metal	The signature was	forged		.		2268521 _undertoad
+v	analyse		analisar	analyse		=analyses|=analysed|=analysing	consider in detail and subject to an analysis in order to discover essential features or meaning	Tom	analysed	the results	.		4877319 jshholland
+v	accomplish		realizar, atingir, alcançar	accomplish		=accomplishes|=accomplished|=accomplishing	put in effect	I am proud of having	accomplished	such a task	.		49791 CM
+v	rebuild		reconstruir	rebuild		=rebuilds|=rebuilded|=rebuilding	to build again	The south had no money to	rebuild		.		804352 Source_VOA
+v	stall		enrolar, protelar	stall		=stalls|=stalled|=stalling	postpone doing what one should be doing	He pushed the	stalled	car with all his might	.		289393 CM
+v	undergo		passar por, experienciar, sofrer	undergo		=undergoes|=undergoed|=undergoing	pass through	He will have to	undergo	an operation next week	.		325101 CM
+v	sustain		sustentar, suster	sustain		=sustains|=sustained|=sustaining	to provide for or nourish something	The judge	sustained	the lawyer's objections	.		3060796 sharptoothed
+v	inherit		herdar	inherit		=inherits|=inherited|=inheriting	to receive property or a title by legal succession etc.	My sixty-year-old aunt	inherited	the huge estate	.		250191 CK
+v	gauge		medir, estimar	gauge		=gauges|=gauged|=gauging	judge tentatively or form an estimate of (quantities or time)	Is there an air pressure	gauge	here	?		2253662 MrShoval
+v	starve		estar morrendo de fome, estar faminto, morrer de fome	starve		=starves|=starved|=starving	to be very hungry	It was a dry year, and many animals	starved		.		682064 Source_VOA
+v	retrieve		recuperar, resgatar	retrieve		=retrieves|=retrieved|=retrieving	to regain or get back something	Dogs like	retrieving	balls	.		5544748 Hybrid
+v	endure		aguentar, suportar, prevalecer	endure		=endures|=endured|=enduring	to tolerate something	I just can't	endure	it any more	.		2549978 sharptoothed
+v	chew		mastigar, mascar	chew		=chews|=chewed|=chewing	to crush food with teeth prior to swallowing	Don't bite off more than you can	chew		.		707318 papabear
+v	cater		prover, servir	cater		=caters|=catered|=catering	provide anything required or desired						
+v	conceal		esconder, omitir	conceal		=conceals|=concealed|=concealing	to hide something	She tried in vain to	conceal	her fear	.		1338691 CM
+v	overlap		sobrepor, cobrir, sobrepor-se	overlap		=overlaps|=overlapped|=overlapping	transitive: to extend over and partly cover something		Overlap	can occur	.		874751 CM
+v	regain		reconquistar	regain		=regains|=regained|=regaining	to get back, to recover possession of	The man	regained	the use of his left arm	.		45323 CM
+v	allocate		alocar	allocate		=allocates|=allocated|=allocating	to set aside for a purpose						
+v	postpone		postergar, adiar	postpone		=postpones|=postponed|=postponing	to delay or put off an event	We had to	postpone	the gathering because of rain	.		476638 Swift
+v	enlist		alistar, recrutar	enlist		=enlists|=enlisted|=enlisting	to join a cause or organization	He	enlisted	in the Foreign Legion	.		2258339 _undertoad
+v	flavour		variante ortográfica de flavor	flavour		=flavours|=flavoured|=flavouring	lend flavor to						
+v	sting		ferroar	sting		=stings|=stinged|=stinging	cause a sharp or stinging pain or discomfort	I got a nasty	sting	from a wasp	.		51983 CK
+v	underestimate		menosprezar, subestimar	underestimate		=underestimates|=underestimated|=underestimating	to perceive as having lower value	People have a tendency to	underestimate	their future needs	.		2280683 megamanenm
+v	reckon		considerar, contar	reckon		=reckons|=reckoned|=reckoning	expect, believe, or suppose	I	reckon	it's time for us to leave	.		2391520 CK
+v	browse		navegar na internet, folhear	browse		=browses|=browsed|=browsing	shop around	Tom is	browsing	the web	.		6303760 Hybrid
+v	excel		superar, ultrapassar, distinguir-se	excel		=excels|=excelled|=excelling	transitive: to surpass someone or something	I have attached a Microsoft	Excel	file	.		32895 CK
+v	neglect		negligenciar, descurar	neglect		=neglects|=neglected|=neglecting	fail to care for	Some students	neglect	their studies in favor of sports	.		51635 CM
+v	safeguard		salvaguardar	safeguard		=safeguards|=safeguarded|=safeguarding	to protect, to keep safe	Free flow of information is the only	safeguard	against tyranny	.		1463043 Spamster
+v	blur		borrar, desfocar, embaçar	blur		=blurs|=blurred|=blurring	become glassy						
+v	shelve		arquivar	shelve		=shelves|=shelved|=shelving	to place (something) on a shelf	There are not many books on these	shelves		.		55139 CK
+v	gaze		contemplar	gaze		=gazes|=gazed|=gazing	to stare intently or earnestly	Her cool	gaze	made my heart skip a beat	.		308987 CM
+v	loot		saquear, pilhar	loot		=loots|=looted|=looting	take illegally	We split up the	loot	among the three of us	.		7928408 AlanF_US
+v	encompass		rodear, circundar, compreender	encompass		=encompasses|=encompassed|=encompassing	include in scope						
+v	ensue		resultar, seguir-se	ensue		=ensues|=ensued|=ensuing	to occur as consequence	Much confusion	ensued	following this news report	.		416898 CM
+v	surpass		ultrapassar, superar	surpass		=surpasses|=surpassed|=surpassing	distinguish oneself	This boy	surpasses	the rest of the class	.		2259689 _undertoad
+*	en-b2-v-social-1	B2	v-social	Verbos: conviver
+v	endorse		endossar, apoiar	endorse		=endorses|=endorsed|=endorsing	be behind	The local newspaper is	endorsing	the conservative candidate	.		706764 darinmex
+v	rig		manipular, aparelhar	rig		=rigs|=rigged|=rigging	to manipulate something dishonestly	The game is	rigged		.		1669552 Spamster
+v	enroll		registrar-se, inscrever-se	enroll		=enrolls|=enrolled|=enrolling	register formally as a participant or member	He was not allowed to	enroll	in the college	.		291122 CK
+v	stoke		atiçar, avivar, cutucar	stoke		=stokes|=stoked|=stoking	to feed, stir up						
+v	wive		esposar, casar	wive		=wives|=wived|=wiving	to marry (a woman)	Wealthy older men often marry younger trophy	wives		.		1412075 darinmex
+v	entertain		divertir, entreter, considerar	entertain		=entertains|=entertained|=entertaining	provide entertainment for	Will you	entertain	the guests while I get dressed	?		2549870 sharptoothed
+v	unite		unir	unite		=unites|=united|=uniting	(transitive) to bring together as one	I have a few friends in the	United	States	.		249779 CK
+v	lynch		linchar	lynch		=lynches|=lynched|=lynching	execute without a proper legal trial — see also take the law into one's own hands, vigilantism	The last mass	lynching	in America occured in 1946	.		5844779 Hybrid
+v	enrol		matricular-se, inscrever-se	enrol		=enrols|=enrolled|=enrolling	register formally as a participant or member	Tom is now	enrolled	in college	.		3732828 CK
+v	strive		esforçar	strive		=strives|=strived|=striving	attempt by employing effort	The authorities are	striving	in vain to stabilize the currency	.		279893 CM
+v	undermine		solapar, sabotar, minar	undermine		=undermines|=undermined|=undermining	destroy property or hinder normal operations						
+v	prosecute		processar, acusar judicialmente	prosecute		=prosecutes|=prosecuted|=prosecuting	conduct a prosecution in a court of law	The	prosecuting	attorney can't prove that somebody else didn't do it	.		1954708 CK
+v	enact		promulgar, passar, realizar	enact		=enacts|=enacted|=enacting	to make (a bill) into law						
+v	attain		atingir, alcançar	attain		=attains|=attained|=attaining	(transitive) to gain (a desired result or other objective) through effort — see also accomplish, achieve	I have to	attain	my purpose at all costs	.		36743 CM
+v	obey		obedecer	obey		=obeys|=obeyed|=obeying	be obedient to	You don't have to	obey	such a law	.		41270 CK
+v	boycott		boicotar	boycott		=boycotts|=boycotted|=boycotting	refuse to sponsor	The	boycott	lasted a little more than a year	.		807536 Source_VOA
+v	detain		deter	detain		=detains|=detained|=detaining	put under custody	The police	detained	several suspects for questioning	.		2163164 Source_VOA
+v	appoint		nomear, designar para um cargo	appoint		=appoints|=appointed|=appointing	create and charge with a task or function	The board unanimously decided to	appoint	her as CEO	.		1477102 weihaiping
+v	woo		cortejar	woo		=wooes|=wooed|=wooing	to endeavor to gain someone's affection/support						
+v	oversee		supervisar	oversee		=oversees|=overseed|=overseeing	watch and direct						
+v	oblige		obrigar, fazer um favor para	oblige		=obliges|=obliged|=obliging	force somebody to do something	I am much	obliged	to you for your help	.		54433 mamat
+v	imprison		aprisionar, prender	imprison		=imprisons|=imprisoned|=imprisoning	put in prison	He ran the risk of being caught and	imprisoned		.		301190 CK
+*	en-b2-v-mudanca-1	B2	v-mudanca	Verbos: mudar
+v	rev		acelerar	rev		=revs|=revved|=revving	to increase the speed of a motor						
+v	grill		grelhar	grill		=grills|=grilled|=grilling	to cook food on a grill	When was the last time you	grilled	meat	?		1747805 Amastan
+v	merge		fundir-se, unir-se, mesclar	merge		=merges|=merged|=merging	become one	The Mitsubishi Bank	merged	with the Bank of Tokyo	.		245007 CK
+v	fade		desbotar, esmaecer, ficar fraco	fade		=fades|=faded|=fading	become less clearly visible or distinguishable	Hope of finding the child alive is	fading	rapidly	.		47545 CM
+v	boil		ferver, cozinhar em água	boil		=boils|=boiled|=boiling	come to the boiling point and change from a liquid to vapor	It takes about ten minutes to	boil	an egg	.		680394 Source_VOA
+v	scroll		rolar, deslocar	scroll		=scrolls|=scrolled|=scrolling	to change one's view of data on a computer's display		Scroll	down to the bottom of the page	.		5353406 mailohilohi
+v	commence		começar	commence		=commences|=commenced|=commencing	take the first step or steps in carrying out an action						
+v	align		alinhar	align		=aligns|=aligned|=aligning	place in a line or arrange so as to be parallel or straight						
+v	weaken		enfraquecer	weaken		=weakens|=weakened|=weakening	to make weaker	European currencies	weakened	against the dollar	.		25655 CK
+v	dye		tingir	dye		=dyes|=dyed|=dying	color with dye	I'm going to have to	dye	my hair	.		4533381 CK
+v	suppress		suprimir, abafar	suppress		=suppresses|=suppressed|=suppressing	to put an end to	It will take a long time to	suppress	the revolt	.		43974 CM
+v	vanish		desaparecer, esvair, anular-se	vanish		=vanishes|=vanished|=vanishing	become invisible or to move out of view unnoticed	Many kinds of animals have	vanished	from the earth	.		65791 CM
+v	unify		unificar	unify		=unifies|=unified|=unifying	cause to become one	He tried to	unify	the various groups	.		304511 CK
+v	shatter		estilhaçar	shatter		=shatters|=shattered|=shattering	break into many pieces	The vase fell to the floor and	shattered		.		23699 CK
+v	shrink		encolher, contrair	shrink		=shrinks|=shrinked|=shrinking	intransitive: to contract, to become smaller	That material's going to	shrink	if it's washed	.		2267869 _undertoad
+v	erase		apagar	erase		=erases|=erased|=erasing	remove from memory or existence	It's written in pencil, so you can	erase	it	.		1341458 CK
+v	sync		sincronizar	sync		=syncs|=synced|=syncing	make synchronous and adjust in time or manner						
+v	rot		apodrecer, tornar-se podre, estragar	rot		=rots|=rotted|=rotting	break down	The meat has begun to	rot		.		1926410 dexique
+v	flourish		florescer	flourish		=flourishes|=flourished|=flourishing	to thrive or grow well	The fine arts	flourished	in Italy in the 15th century	.		73322 CK
+v	roast		assar, zombar, ridicularizar	roast		=roasts|=roasted|=roasting	cook with dry heat, usually in an oven	There is nothing like the smell of	roasted	coffee	.		4876192 meirad
+v	stun		aturdir, chocar, tontear	stun		=stuns|=stunned|=stunning	make senseless or dizzy by or as if by a blow	Everyone in the room was	stunned	by what happened	.		3135948 CK
+v	unfold		desdobrar, desenrolar-se, desenvolver-se	unfold		=unfolds|=unfolded|=unfolding	To undo a folding	The man was folding and	unfolding	his arms	.		45258 CM
+v	tighten		apertar	tighten		=tightens|=tightened|=tightening	to make tighter	Small businesses will have to	tighten	their belts to survive	.		277522 CM
+v	thrive		prosperar, progredir	thrive		=thrives|=thrived|=thriving	grow vigorously						
+v	widen		alargar	widen		=widens|=widened|=widening	to make wider	This road was	widened	last year	.		6349297 CK
+v	cripple		aleijar, paralisar, prejudicar gravemente	cripple		=cripples|=crippled|=crippling	deprive of strength or efficiency	The Tokaido Line was	crippled	by the typhoon	.		279706 CM
+v	escalate		intensificar	escalate		=escalates|=escalated|=escalating	increase in extent or intensity						
+*	en-b2-grupos-1	B2	grupos	Grupos e instituições
+s	aviation		aviação	aviation		=aviations	the aggregation of a country's military aircraft						
+s	cluster		aglomeração, aglomerado	cluster		=clusters	bunch or group of several discrete items that are close to each other						
+s	bundle		embrulho	bundle		=bundles	a collection of things wrapped or boxed together	She was a	bundle	of nerves last night	.		244887 CK
+s	streak		série, risco	streak		=streaks	continuous series of events	This lucky	streak	won't last forever	.		1575220 isrtcify
+s	mob		multidão, turba, gentalha	mob		=mobs	unruly group of people	The policeman was confronted by the angry	mob		.		48452 CM
+s	faction		facção, fação	faction		=factions	group of people						
+s	grove		bosque, bosquete	grove		=groves	a small growth of trees without underbrush						
+s	feast		banquete	feast		=feasts	a ceremonial dinner party for many people						
+s	bracket		colchete, suporte, mão-francesa	bracket		=brackets	a category falling within certain defined limits	I told them to use parentheses, not	brackets		.		1256892 CM
+s	batch		lote, fornada	batch		=batches	all the loaves of bread baked at the same time	Mary made a	batch	of cupcakes for the party, and they were eaten in no time	.		3380359 patgfisher
+s	knot		nó	knot		=knots	a tight cluster of people or things	You must tighten the	knot		.		3823218 CK
+s	queue		fila	queue		=queues	a line of people or vehicles waiting for something	The	queue	for buying tickets was unbelievably long	.		775614 eastasiastudent
+s	workforce		mão de obra	workforce		=workforces	workers employed by an organization						
+s	herd		manada, rebanho	herd		=herds	any collection of animals gathered or travelling in a company	The cowboys rounded up the	herd	of cattle	.		322039 CM
+s	fellowship		irmandade, bolsa de estudos, bolsa de pesquisa	fellowship		=fellowships	Company of people that shares the same interest or aim						
+s	choir		coro, canto em grupo	choir		=choirs	a chorus that sings as part of a religious ceremony	Singing in a	choir	is good for the soul	.		3091062 patgfisher
+s	dynasty		dinastia	dynasty		=dynasties	a series of rulers or dynasts from one family	Kublai Khan established the Yuan	Dynasty	in 1271	.		564756 gracehero
+s	battalion		batalhão	battalion		=battalions	an army unit usually consisting of a headquarters and three or more companies	The	battalion	surrendered to the enemy	.		2267963 _undertoad
+s	lump		protuberância, grupo, conjunto	lump		=lumps	a compact mass	He banged his head against a shelf and got a big	lump		.		302006 CK
+s	flock		coletivo de pássaros, bando	flock		=flocks	a church congregation guided by a pastor	A	flock	of sheep was grazing in the fields	.		2649634 sharptoothed
+s	litter		entulho	litter		=litters	the offspring at one birth of a multiparous mammal	Don't forget to change the cat	litter		.		5769632 Hybrid
+*	en-b2-lugares-1	B2	lugares	Lugares
+s	jungle		jângal, selva	jungle		=jungles	a location marked by an intense competition and struggle for survival	I can't go back to the	jungle		.		1951713 CK
+s	northwest		noroeste	northwest		=northwests	the northwestern region of the United States	In 2008, Delta and	Northwest	airlines united to form the world's largest airline	.		682263 Source_VOA
+s	commons		plebe, povo comum, Câmara dos Comuns	commons		=commonses	a piece of open land for recreational use in an urban area	The British Parliament is divided into the House of	Commons	and the House of Lords	.		66591 CM
+s	cemetery		cemitério	cemetery		=cemeteries	a tract of land used for burials	I buried my dog at the pet	cemetery		.		6048 Zifre
+s	outline		esboço, esquema	outline		=outlines	the line that appears to bound an object		Outline	Boston on this map with a red pencil	.		2796738 sharptoothed
+s	lawn		gramado	lawn		=lawns	a field of cultivated and mowed grass	I water our	lawn	several times a week	.		5937005 CK
+s	den		toca, covil, esconderijo	den		=dens	the habitation of wild animals	They're either in the shed or in the	den		.		839184 CM
+s	harbour		porto	harbour		=harbours	a sheltered port where ships can take on or discharge cargo						
+s	landmark		marco, cartão-postal	landmark		=landmarks	the position of a prominent or well-known object in a particular landscape						
+s	neighbourhood		vizinhança, bairro	neighbourhood		=neighbourhoods	a surrounding or nearby region	Last night there was a big fire in the	neighbourhood		.		1183214 Ignoto
+s	upside		lado positivo, vantagem	upside		=upsides	the highest or uppermost side of anything	Take care not to turn the box	upside	down	.		44448 CM
+s	homeland		pátria, terra natal	homeland		=homelands	country which one regards as home	We'll fight to the end to protect our	homeland		.		1522262 erikspen
+s	battlefield		campo de batalha	battlefield		=battlefields	a region where a battle is being (or has been) fought	The	battlefield	was full of the dead and the dying	.		273256 CM
+s	desktop		parte superior da mesa, tampo da mesa, área de trabalho	desktop		=desktops	the top of a desk	A laptop is better than a	desktop		.		491241 aandrusiak
+s	terrain		terreno	terrain		=terrains	a piece of ground having specific characteristics or military potential						
+s	tee		camiseta, nome da letra T	tee		=tees	the starting place for each hole on a golf course						
+s	plaza		praça	plaza		=plazas	a towns' public square						
+s	borough		município, concelho	borough		=boroughs	one of the administrative divisions of a large city						
+s	countryside		campo, campanha, roça	countryside		=countrysides	a rural landscape	They lived in the	countryside	during the war	.		307026 CK
+s	hometown		cidade natal	hometown		=hometowns	place of birth or residence	I returned to my	hometown	after five years' absence	.		252599 CM
+s	meadow		campos, campina, pasto	meadow		=meadows	a field where grass or alfalfa are grown to be made into hay	There's a beautiful	meadow	behind the house	.		8174411 Hybrid
+s	midst		meio, centro	midst		=midsts	the location of something surrounded by other things						
+s	midland		interior, região central	midland		=midlands	a town in west central Texas						
+*	en-b2-medidas-1	B2	medidas	Números e medidas
+s	node		nó, dos computadores numa rede	node		=nodes	a connecting point at which several lines come together						
+s	handful		punhado	handful		=handfuls	a small number or amount	There are a	handful	of naughty boys in my neighborhood	.		18676 Zifre
+s	eleven		equipe com onze jogadores	eleven		=elevens	the cardinal number that is the sum of ten and one	Be at the station at	eleven	on the dot	.		73361 CK
+s	disk		disco	disk		=disks	something with a round shape resembling a flat circular plate	It looks like your hard	disk	is fragmented	.		35610 spockofvulcan
+s	mint		menta	mint		=mints	(often followed by `of') a large number or amount or extent						
+s	rim		borda, geralmente circular	rim		=rims	the shape of a raised edge of a more or less circular object	Tom filled Mary's wine glass to the	rim		.		2956722 CK
+s	skeleton		esqueleto	skeleton		=skeletons	something reduced to its minimal form	Every family has a	skeleton	in the closet	.		37541 CK
+s	fringe		franja	fringe		=fringes	the outside boundary or surface of something						
+s	mug		caneca	mug		=mugs	the quantity that can be held in a mug	Has anybody seen my beer	mug		?		1563144 jorge855
+s	gal		garota, moça	gal		=gals	United States liquid unit equal to 4 quarts or 3.785 liters	You're a funny	gal		.		1110450 Scott
+s	flare		sinalizador	flare		=flares	source of brightly burning light or intense heat						
+s	curl		cacho, caracol, rotacional	curl		=curls	curving lock of hair						
+s	trinity		trindade, trio	trinity		=trinities	the cardinal number that is the sum of one and one and one						
+*	en-b2-v-maos-1	B2	v-maos	Verbos: usar as mãos
+v	rub		esfregar	rub		=rubs|=rubbed|=rubbing	move over something with pressure	Never	rub	your eyes when your hands are dirty	.		3399641 Hybrid
+v	smash		destroçar, esmagar, golpear	smash		=smashes|=smashed|=smashing	(transitive) to break violently	The front windshield of a car was	smashed	to pieces	.		265518 ArizonaJim
+v	haul		puxar, arrastar	haul		=hauls|=hauled|=hauling	draw slowly or heavily	We're here for the long	haul		.		5734252 CM
+v	archive		arquivar	archive		=archives|=archived|=archiving	put into an archive						
+v	trim		aparar, cortar as pontas	trim		=trims|=trimmed|=trimming	remove the edges from and cut down to the desired size	I'd like to have my hair	trimmed		.		3254058 CK
+v	clutch		agarrar, segurar firme	clutch		=clutches|=clutched|=clutching	take hold of	He slowly let the	clutch	out and drove off	.		3444304 patgfisher
+v	bash		bater, criticar duramente	bash		=bashes|=bashed|=bashing	hit hard	The robber	bashed	her head in	.		19196 CK
+v	grasp		agarrar, segurar	grasp		=grasps|=grasped|=grasping	hold firmly	Sometimes I can't really	grasp	the meaning of a word	.		1198859 CK
+v	carve		esculpir, trinchar, fatiar	carve		=carves|=carved|=carving	form by carving	The couple	carved	their initials into the oak tree	.		1428412 CK
+v	unveil		revelar, tirar o véu	unveil		=unveils|=unveiled|=unveiling	remove the veil from						
+v	tow		rebocar	tow		=tows|=towed|=towing	pull something using a line	If you park here, your car will get	towed		.		1897685 CK
+v	embed		encaixar, colocar, incluir	embed		=embeds|=embedded|=embedding	lay as in a bed; lay in surrounding matter						
+v	poke		cutucar, espetar, enfiar	poke		=pokes|=poked|=poking	poke or thrust abruptly	I don't	poke	my nose into other people's business	.		1922376 Balamax
+v	lick		lamber	lick		=licks|=licked|=licking	beat thoroughly and conclusively in a competition or fight	They don't do a	lick	of work	.		306869 CK
+v	scrub		esfregar	scrub		=scrubs|=scrubbed|=scrubbing	to rub hard	The floor has to be	scrubbed		.		2268136 _undertoad
+v	batter		bater violenta e repetitivamente	batter		=batters|=battered|=battering	strike against forcefully	He is a very good	batter		.		292067 CK
+v	smack		dar um tapa, beijar	smack		=smacks|=smacked|=smacking	deliver a hard blow to	Kansas is	smack	dab in the middle of the US	.		741579 darinmex
+v	weave		tecer	weave		=weaves|=weaved|=weaving	interlace by or as if by weaving	She learned the craft of basket	weaving	from her grandmother	.		315499 CK
+v	bind		conectar, ligar, enfaixar	bind		=binds|=binded|=binding	stick to firmly	I am in a	bind	as my money has been stolen	.		253279 CM
+v	snatch		arrebatar, abocanhar	snatch		=snatches|=snatched|=snatching	to grasp hastily or eagerly	She had her purse	snatched	from her arm	.		317529 CM
+v	weld		soldar	weld		=welds|=welded|=welding	to join materials (especially metals) by applying heat	This door has been	welded	shut	.		3736812 CK
+v	reopen		reabrir	reopen		=reopens|=reopened|=reopening	(transitive) to open again	Our store will	reopen	on October 20th	.		7316605 CK
+v	clap		aplaudir, bater palmas	clap		=claps|=clapped|=clapping	transitive: to applaud by clapping the hands	They did not	clap	for us	.		306138 CK
+*	en-b2-como-e-3	B2	como-e	Descrever 3
+a	pending		pendente	pending			awaiting a conclusion or a confirmation						
+a	theoretical		teórico	theoretical			concerned primarily with theories or hypotheses rather than practical considerations						
+a	sheer		puro, límpido	sheer			complete and without restriction or qualification	It is a	sheer	waste of time	.		42273 CM
+a	stark		severo, rigoroso	stark			devoid of any qualifications or disguise or adornment	She's	stark	naked	.		2040563 halfb1t
+a	minus		menos, abaixo de determinado valor, negativo	minus			on the negative side or lower end of a scale	The temperature now is	minus	ten degrees	.		5442667 tabular
+a	acute		agudo	acute			having or experiencing a rapid onset and short but severe course	A blind person's hearing is often very	acute		.		323722 CM
+a	aggregate		global, coletivo	aggregate			formed of separate units gathered into a mass or whole						
+a	sore		dolorido	sore			hurting	Do you have a headache and a	sore	throat	?		280178 CM
+a	uncertain		incerto, indeterminado	uncertain			not known for certain; questionable	It is	uncertain	whether he will agree or not	.		283683 CM
+a	wicked		cruel, malvado, imoral	wicked			morally bad in principle or practice	Punish the	wicked	and save the weak	.		28599 CM
+a	skinny		magro	skinny			being very thin	That man is	skinny,	but his wife is fat	.		45342 CK
+a	deaf		surdo, mouco, surdos	deaf			unable to hear	He went	deaf	as a result of an accident	.		298321 CK
+a	steep		íngreme, íngrime	steep			having a sharp inclination	The climb will be	steep	and difficult	.		2481209 sharptoothed
+a	neat		limpo, bem acabado	neat			clean or organized	Keep your room as	neat	as you can	.		264786 CK
+a	quarterly		trimestral, esquartelado	quarterly			occurring once every quarter year	A	quarterly	growth of 1.2% means an annual growth rate of 4.8%	.		841680 CM
+a	mistaken		equivocado, enganado	mistaken			wrong in e.g. opinion or judgment	I'm sorry, but I think you're	mistaken		.		51469 CK
+a	sensible		sensato	sensible			showing reason or sound judgment	It was very	sensible	of him to reject the bribe	.		246521 CK
+a	sovereign		soberano	sovereign			(of political bodies) not controlled by outside forces						
+a	utter		absoluto, completo, decisivo	utter			without qualification	It was a complete and	utter	waste of time	.		3281716 CK
+a	hardcore		de carteirinha, doente	hardcore			intensely loyal						
+a	tactical		tático	tactical			of or relating to tactics						
+a	thorough		minucioso, acurado	thorough			painstakingly careful and accurate	I'd like you to have a	thorough	examination	.		271910 CK
+a	harmful		prejudicial, nocivo	harmful			likely to be damaging	Too much nitrogen is just as	harmful	as too little	.		7245015 AlanF_US
+a	handy		útil, prático, à mão	handy			easy to use	This tool will come in	handy	during the trip	.		2481217 sharptoothed
+a	deceased		falecido, morto	deceased			no longer alive	I have known the	deceased	for a long time	.		629072 Eldad
+a	tricky		complicado	tricky			hard to deal with	This is the	tricky	part	.		1869873 Spamster
+*	en-b2-geral-1	B2	geral	Mistura
+s	cannon		canhão	cannon		=cannons	a large artillery gun that is usually on wheels	He's a loose	cannon		.		1883008 Spamster
+s	firearm		arma de fogo	firearm		=firearms	a portable gun	Can you handle a	firearm		?		3328175 CK
+s	stitch		ponto, pontada	stitch		=stitches	single pass of the needle in sewing	Apparently the wound itself only needs a few	stitches		.		394388 blay_paul
+s	spear		lança	spear		=spears	a long pointed rod used as a tool or weapon	The actor walked on stage carrying a	spear		.		3045703 sharptoothed
+s	puppet		fantoche	puppet		=puppets	a small figure of a person operated from above with strings by a puppeteer	A	puppet	does not know that it is being controlled	.		1487438 marshmallowcat
+s	ammunition		munição	ammunition		=ammunitions	projectiles to be fired from a gun	We can't afford to waste any more	ammunition		.		1950674 CK
+s	masterpiece		obra-prima	masterpiece		=masterpieces	the most outstanding work of a creative artist or craftsman	The millionaire intended to purchase the	masterpiece	regardless of cost	.		45481 Dejo
+s	shotgun		caçadeira, espingarda, banco do carona	shotgun		=shotguns	firearm that is a double-barreled smoothbore shoulder weapon for firing shot at short ranges	The hunter aimed a	shotgun	at the flock of birds	.		34953 CK
+s	grenade		granada	grenade		=grenades	a small explosive bomb thrown by hand or fired from a missile	The	grenade	blew up before the terrorist could throw it, and his arm was blown off	!		39133 CS
+*	en-b2-adverbios-2	B2	adverbios	Quando, como e quanto 2
+d	nonetheless		ainda assim, todavia	nonetheless			despite anything to the contrary (usually preceding a concession)	You may not believe it, but it is	nonetheless	true	.		69195 CK
+d	likewise		similarmente, igualmente	likewise			in like manner						
+d	anyways		enfim, de qualquer forma	anyways			used to indicate that a statement explains or supports a previous statement	I have to get up	anyways		.		2360495 CK
+d	thereby		assim, desse modo, como consequência disso	thereby			by that means or because of that						
+d	reasonably		razoavelmente, justamente	reasonably			in accordance with reason	Tom is looking for a	reasonably-priced	used car	.		1024965 CK
+d	namely		saber, nomeadamente	namely			as follows						
+d	accordingly		conforme, de acordo com isto, aprovando isto	accordingly			(sentence connectors) because of the reason given						
+d	utterly		totalmente, inteiramente	utterly			completely and without qualification	The shy boy was	utterly	embarrassed in her presence	.		44657 CK
+d	notably		notavelmente	notably			in a notable manner						
+d	specially		especialmente	specially			for a special purpose						
+d	kindly		gentilmente	kindly			in a kind manner	The girl	kindly	told me the way to the museum	.		267866 CM
+d	firmly		firmemente	firmly			in a firm or definite or strong manner	This custom has become	firmly	established among the Japanese	.		58572 CM
+d	accurately		precisamente	accurately			with few mistakes	This work's very	accurately	done	.		2268986 _undertoad
+d	desperately		desesperadamente	desperately			in a desperate manner	He's	desperately	trying to make up for the delay	.		301508 CM
+d	randomly		aleatoriamente, ao acaso	randomly			in a random way						
+d	fortunately		felizmente, afortunadamente	fortunately			it is fortunate that		Fortunately,	I've got you to talk to	.		26628 CK
+d	lightly		levemente, levianamente	lightly			in a light manner	The team took the loss of the game	lightly		.		2761528 sharptoothed
+d	supposedly		supostamente	supposedly			as a matter of supposition	They	supposedly	have reached a deal	.		2835615 CK
+d	readily		prontamente	readily			without much difficulty	Guns are	readily	accessible to Americans	.		266611 CK
+d	luckily		felizmente, por sorte	luckily			in a lucky manner		Luckily,	all of the passengers were wearing seat belts	.		8192210 CK
+d	beautifully		belamente, lindamente	beautifully			in a beautiful manner	Your blouse goes	beautifully	with that skirt	.		34279 CK
+d	arguably		possivelmente, argumentavelmente, de forma argumentável	arguably			as can be shown by argument						
+d	sharply		bruscamente, acentuadamente, agudamente	sharply			in an aggressive manner	Corporate earnings in the first quarter improved	sharply		.		20727 CK
+d	awhile		por um tempo	awhile			For some time; for a short time						
+d	undoubtedly		indubitavelmente, sem dúvida	undoubtedly			without doubt						
+d	illegally		ilegalmente	illegally			in a manner contrary to the law	A lot of bicycles are	illegally	parked in front of the station	.		25972 CK
+d	upstairs		em cima	upstairs			up the stairs; on or to a higher floor or level	You can take a shower in the	upstairs	bathroom	.		7842169 karloelkebekio
+*	en-b2-pessoas-4	B2	pessoas	Gente e profissões 4
+s	commentator		comentarista	commentator		=commentators	person who comments						
+s	freshman		calouro, caloiro	freshman		=freshmans	a person of either sex entering the first year of an institution	My brother is a	freshman		.		1413223 MrShoval
+s	prophet		profeta	prophet		=prophets	an authoritative person who divines the future	A	prophet	is not recognized in his own land	.		3501303 CK
+s	tailor		alfaiate	tailor		=tailors	a person whose occupation is making and altering garments	I'd like to become a	tailor		.		6353019 CK
+s	drake		pato, marreco	drake		=drakes	English explorer and admiral who was the first Englishman to circumnavigate the globe and who helped to defeat the Spani						
+s	philosopher		filósofo	philosopher		=philosophers	a specialist in philosophy	Who was the greatest	philosopher	that ever lived	?		55349 CK
+s	browser		navegador	browser		=browsers	a viewer who looks around casually without seeking anything in particular	Do you want to install this free	browser	add-on	?		2160875 Hybrid
+s	believer		crente	believer		=believers	a supporter who accepts something as true	Are you a	believer		?		70284 CM
+s	bunny		coelhinho	bunny		=bunnies	a young waitress in a nightclub whose costume includes the tail and ears of a rabbit		Bunnies	are so cute	.		1346174 Spamster
+s	groom		noivo, recém-casado	groom		=grooms	a man participant in his own marriage ceremony	The	groom	left the bride standing at the altar	.		1388154 CK
+s	toddler		criancinha, bebê	toddler		=toddlers	young child who has started walking but not fully mastered it						
+s	peel		casca	peel		=peels	British politician (1788-1850)	The paper was beginning to	peel	off the walls	.		1597388 trieuho
+s	dodger		trapaceiro	dodger		=dodgers	a shifty deceptive person	Tom is a draft	dodger		.		1400304 Spamster
+s	lender		emprestador, mutuador	lender		=lenders	one who lends, especially money						
+s	maid		empregada, servente, donzela	maid		=maids	female servant or cleaner	Please have the	maid	carry it to my room	.		38474 CK
+s	moron		retardado	moron		=morons	a person of subnormal intelligence	My sister is a	moron		.		1908951 Spamster
+s	pitcher		lançador, jarra, jarro	pitcher		=pitchers	the player who throws the ball to the batter	Please put a	pitcher	of water in my room	.		2267655 _undertoad
+s	businessman		empresário, homem de negócios	businessman		=businessmans	a man in business, one who works at a commercial institution	A Japanese	businessman	bought the artwork for 200 million yen	.		281783 CK
+s	roommate		companheiro de quarto, colega de quarto, colocatário	roommate		=roommates	a person with whom one shares a room	What do you think of your new	roommate		?		5936876 CK
+s	mutation		mutação	mutation		=mutations	(biology) an organism that has characteristics resulting from chromosomal alteration						
+s	peasant		pessoa rústica, do campo	peasant		=peasants	a country person	Those	peasants	badly need land to grow rice	.		41987 Swift
+s	technician		técnico	technician		=technicians	someone whose occupation involves training in a specific technical process	The forensic	technician	found gunshot residue on the victim's hand	.		1923431 CK
+s	accountant		contador	accountant		=accountants	someone who maintains and audits business accounts	I was an	accountant	before I became a teacher	.		5904673 CK
+s	undergraduate		estudante de graduação, graduando	undergraduate		=undergraduates	student at a university who has not yet received a degree						
+*	en-b2-atos-2	B2	atos	Atividades 2
+s	coup		golpe	coup		=coups	takeover of one group by another	The	coup	attempt was foiled at the last moment	.		63055 CM
+s	trek		caminhada longa, expedição	trek		=treks	a journey by ox wagon (especially an organized migration by a group of settlers)						
+s	accomplishment		realização	accomplishment		=accomplishments	the action of accomplishing something	The	accomplishment	of this task took many years	.		59154 Dejo
+s	relay		revezamento, relé	relay		=relays	the act of passing something along from one person or group to another	I'll	relay	your message to Tom	.		5789458 CK
+s	intake		tomada, ingestão	intake		=intakes	act of taking in	Tom's doctor advised him to cut down on his sugar	intake		.		3287879 patgfisher
+s	deployment		distribuição, disponibilização	deployment		=deployments	the distribution of forces in preparation for battle or work	The general ordered the	deployment	of two battalions	.		699993 darinmex
+s	voyage		viagem	voyage		=voyages	long journey; especially by ship	This ship is not fit for an ocean	voyage		.		58092 CM
+s	stunt		proeza	stunt		=stunts	a difficult or unusual or dangerous feat	That's just a cheap publicity	stunt		.		42190 CK
+s	booking		reserva	booking		=bookings	employment for performers or performing groups that lasts for a limited period of time						
+s	wholesale		atacado	wholesale		=wholesales	sale of products, often in large quantities, to retailers or other merchants						
+s	prep		preparação	prep		=preps	preparatory school work done outside school (especially at home)						
+s	pardon		perdão	pardon		=pardons	the act of excusing a mistake or offense		Pardon	me, what's the name of this place	?		2117552 erikspen
+s	revival		reavivamento	revival		=revivals	bringing again into activity and prominence						
+s	siege		sítio, cerco	siege		=sieges	military blockade of settlement						
+s	enrollment		matrícula, inscrição	enrollment		=enrollments	act of enrolling or state of being enrolled						
+s	glimpse		vislumbre, olhadela	glimpse		=glimpses	a quick look	I caught a	glimpse	of him in the crowd	.		258880 CK
+s	aerial		antena	aerial		=aerials	a pass to a receiver downfield from the passer	The town was subjected to an	aerial	attack	.		2264404 sharptoothed
+s	rejection		rejeição	rejection		=rejections	the act of rejecting something						
+s	sip		gole	sip		=sips	a small drink	May I have a	sip	of your wine	?		7755356 CK
+s	liner		forro, revestimento, navio de linha	liner		=liners	(baseball) a hit that flies straight out from the batter						
+s	renovation		reforma	renovation		=renovations	act or process of renovating	The museum is closed for	renovations		.		7969455 Hybrid
+s	homicide		assassinato	homicide		=homicides	the killing of a human being by another human being		Homicide	is punishable by death	.		1042314 yessoos
+s	renewal		renovação, renovamento	renewal		=renewals	act of renewing						
+*	en-b2-como-e-4	B2	como-e	Descrever 4
+a	viable		viável	viable			able to live on its own						
+a	superb		sublime, excelente	superb			of surpassing excellence	It was a truly	superb	meal	.		7306616 Hybrid
+a	architectural		arquitetônico	architectural			pertaining to architecture	Many	architectural	monstrosities are seen in Tokyo	.		279739 CM
+a	renowned		de renome, renomado	renowned			widely known and esteemed						
+a	countless		incontável, inumerável	countless			too many to count, innumerable	A human body consists of a	countless	number of cells	.		270630 CM
+a	hollow		oco, vazio	hollow			not solid	The fox hid in the	hollow	tree	.		63325 CK
+a	lame		manco, ruim	lame			pathetically lacking in force or effectiveness	That's a	lame	excuse for giving up the work	.		2761520 sharptoothed
+a	philosophical		filosófico	philosophical			of or pertaining to philosophy						
+a	blunt		brusco, obtuso, cego	blunt			abrupt in address; plain; unceremonious	Forgive me for being	blunt		.		7715409 Hybrid
+a	dull		chato, maçante, enfado	dull			lacking in liveliness or animation	I can't write with this	dull	pencil	.		58166 CK
+a	optimal		ótimo	optimal			most desirable possible under a restriction expressed or implied						
+a	unconscious		inconsciente, desacordado, automático	unconscious			not conscious	He was found lying	unconscious	on the kitchen floor	.		301193 CK
+a	risky		arriscado	risky			dangerous, involving risks	Banks charge higher interest on loans to	risky	customers	.		18430 Zifre
+a	sour		azedo, ácida, fermentado	sour			smelling of fermentation or staleness	Those grapes look sweet, but in fact they're	sour		.		49953 CM
+a	thankful		grato, agradecido	thankful			feeling or showing gratitude	Being deeply	thankful,	he tried to express his thanks	.		389178 CK
+a	prone		propenso, suscetível	prone			having a tendency (to)	Tom is	prone	to mood swings	.		3369083 patgfisher
+a	unclear		ambíguo, indecifrável, difícil de ler	unclear			poorly stated or described	It's	unclear	if they love each other or not	.		1754538 Djef_Messaoudi
+a	incoming		entrante, chegante, recebido	incoming			arriving at a place or position						
+a	costly		custoso	costly			entailing great loss or sacrifice	Salt was a rare and	costly	commodity in ancient times	.		239874 CM
+a	polite		educado, polido	polite			showing regard for others in manners, speech, behavior, etc.	The little girl made a	polite	bow to me	.		259468 CK
+a	fierce		feroz, violento	fierce			marked by extreme and violent energy	We are in a	fierce	competition with that company	.		23284 CK
+a	underwater		submarino, subaquático	underwater			beneath the water surface	Let's see who can hold their breath	underwater	the longest	.		2594360 Hybrid
+a	nonprofit		sem fins lucrativos	nonprofit			not seeking to produce a profit						
+a	lone		só	lone			having no companion						
+a	charitable		caritativo	charitable			relating to or characterized by charity						
+a	enjoyable		agradável, divertido	enjoyable			affording satisfaction or pleasure	He thanked the host for the very	enjoyable	party	.		1316482 CK
+*	en-b2-comunicacao-2	B2	comunicacao	Comunicação 2
+s	denial		negação	denial		=denials	the act of refusing to comply (as with a request)	She's in total	denial	about her husband's philandering	.		874570 darinmex
+s	textbook		livro didático, livro-texto	textbook		=textbooks	a book prepared for use in schools or colleges	I don't know where my French	textbook	is	.		2315305 CK
+s	citation		citação	citation		=citations	the act of citing a passage from a book	Tom's paper lacks any	citations		.		1536844 Spamster
+s	token		ficha, vale, símbolo	token		=tokens	piece of stamped metal used as a currency	He gave me this doll in	token	of his gratitude	.		294916 CK
+s	oath		juramento, jura, palavrão	oath		=oaths	profane or obscene expression usually of surprise or anger	I remind you that you are still under	oath		.		2247182 CK
+s	shaft		eixo, túnel	shaft		=shafts	a line that forms the length of an arrow pointer						
+s	sally		investida, saída repentina	sally		=sallies	witty remark						
+s	anthem		hino	anthem		=anthems	a song of devotion or loyalty (as to a nation or school)	The program will finish with the national	anthem		.		282843 phiz
+s	cue		pista, dica, bastão	cue		=cues	an actor's line that immediately precedes and serves as a reminder for some action or speech		Cue	cards are used primarily on television to help the actors remember their lines	.		39250 CK
+s	header		cabeçalho, cabeçada	header		=headers	upper portion of a page layout	Tom took a	header	down the stairs	.		1568646 Biga
+s	flyer		folheto, panfleto, piloto	flyer		=flyers	leaflet, often for advertising						
+s	gossip		bisbilhotice, cusquice	gossip		=gossips	light informal conversation for social occasions	I have no time to engage in	gossip		.		26633 CK
+s	caption		legenda, cabeçalho	caption		=captions	piece of text appearing on screen as part of a film or broadcast						
+s	farewell		despedida	farewell		=farewells	an acknowledgment or expression of goodwill at parting	I got a	farewell	present from everyone	.		32185 CK
+s	query		consulta, indagação	query		=queries	an instance of questioning						
+s	rhyme		rima, verso, poesia	rhyme		=rhymes	correspondence in the sounds of two or more lines (especially final sounds)	There's no	rhyme	or reason to that plan	.		2259507 _undertoad
+s	advancement		avanço, progresso	advancement		=advancements	encouragement of the progress or growth or acceptance of something						
+s	handbook		manual	handbook		=handbooks	a book of reference	I consulted the	handbook		.		2308024 CK
+s	comp		cortesia, brinde	comp		=comps	an intensive examination testing a student's proficiency in some special field of knowledge						
+s	blah		blablablá	blah		=blahs	pompous or pretentious talk or writing						
+s	endorsement		recomendação, aprovação, apoio	endorsement		=endorsements	the act or quality of endorsing						
+s	hypothesis		hipótese	hypothesis		=hypothesises	a proposal intended to explain certain facts or observations	I think your	hypothesis	is correct	.		5238240 CK
+s	memo		nota	memo		=memos	a short note	Lend me a	memo	pad or something	.		412912 blay_paul
+*	en-b2-natureza-2	B2	natureza	Mundo natural 2
+s	reef		recife, arrecife	reef		=reefs	rocks at or near surface of the water						
+s	peach		pêssego, cor de pêssego	peach		=peaches	cultivated in temperate regions	There was a large harvest of	peaches	last year	.		244698 CM
+s	mainland		continente	mainland		=mainlands	the main landmass of a country or continent	We took a ferry from the island to the	mainland		.		22795 CK
+s	marsh		brejo, pântano	marsh		=marshes	low-lying wet land with grassy vegetation	The	marsh	is knee-deep	.		1117617 Scott
+s	ginger		gengibre	ginger		=gingers	perennial plants having thick branching aromatic rhizomes and leafy reedlike stems	Can you taste the	ginger		?		6939256 Eccles17
+s	ribbon		fita, faixa de opções	ribbon		=ribbons	long, narrow strip of material	The girl wore a yellow	ribbon	in her hair	.		46633 CK
+s	chess		xadrez	chess		=chesses	weedy annual native to Europe but widely distributed as a weed especially in wheat	What do you say to a game of	chess		?		40250 CM
+s	carrot		cenoura	carrot		=carrots	deep orange edible root of the cultivated carrot plant	I hate	carrots	even more than I hate onions	.		2770068 CK
+s	garlic		alho	garlic		=garlics	bulbous herb of southern Europe widely naturalized	Will feeding my dog	garlic	cause any problems	?		898590 CK
+s	pumpkin		abóbora, cor de abóbora	pumpkin		=pumpkins	a coarse vine widely cultivated for its large pulpy round orange fruit with firm orange skin and numerous seeds	We had a	pumpkin-carving	party	.		2818958 Hybrid
+s	moss		musgo	moss		=mosses	plants of the division Bryophyta	A rolling stone gathers no	moss		.		279026 CM
+s	fog		neblina	fog		=fogs	droplets of water vapor suspended in the air near the ground	The	fog	began to disappear around ten o'clock	.		73421 CK
+s	breeze		brisa, tranquilo	breeze		=breezes	a light, gentle wind	The flag fluttered in the	breeze		.		2649742 sharptoothed
+s	aftermath		resultado, rescaldo	aftermath		=aftermaths	that which happens after, that which follows						
+s	pod		cápsula	pod		=pods	the vessel that contains the seeds of a plant (not the seeds themselves)	Those twins look like two peas in a	pod		.		68012 Zifre
+s	blossom		flor, floração, florada	blossom		=blossoms	reproductive organ of angiosperm plants especially one having showy or colorful parts	In Tokyo, the cherry	blossoms	are in full bloom	.		279720 Dejo
+s	glen		cânion, ravina	glen		=glens	secluded and narrow valley						
+s	cod		bacalhau	cod		=cods	any marine fish of the family Gadidae	Children hate	cod	liver oil	.		3734310 CK
+s	foam		espuma	foam		=foams	substance composed of a large collection of bubbles or their solidified remains	I	foam	at the mouth whenever someone mentions his name	.		1176540 paula_guisard
+s	maple		ácer	maple		=maples	wood of any of various maple trees	There are	maple	trees in this forest	.		7683459 Hybrid
+s	heather		urze	heather		=heathers	common Old World heath represented by many varieties						
+*	en-b2-pessoas-5	B2	pessoas	Gente e profissões 5
+s	counselor		conselheiro, orientador, advogado	counselor		=counselors	someone who gives advice about problems	You'd make a good	counselor		.		3109538 CK
+s	listener		ouvinte	listener		=listeners	someone who listens attentively	He is a good	listener	but a poor speaker	.		303509 CK
+s	archer		arqueiro	archer		=archers	a person who is expert in the use of a bow and arrow						
+s	orphan		órfão, órfã	orphan		=orphans	person whose (parent or) parents have died	A child whose parents are dead is called an	orphan		.		325656 qdii
+s	grandparent		avó ou avô	grandparent		=grandparents	a parent of your father or mother	Do you have any pictures of your great	grandparents		?		3308363 CK
+s	butcher		açougueiro	butcher		=butchers	a retailer of meat	The bakery is located next to the	butcher	shop	.		1738544 belgavox
+s	tutor		professor particular	tutor		=tutors	a person who gives private instruction (as in singing, acting, etc.)	Tom is Mary's private	tutor		.		6862763 Hybrid
+s	griffin		grifo	griffin		=griffins	mythical creature with the body of a lion and head and wings of an eagle						
+s	councillor		membro, de qualquer sexo	councillor		=councillors	a member of a council						
+s	mommy		mamãe	mommy		=mommies	informal terms for a mother	My	mommy	and daddy will love me no matter what	.		3636169 CK
+s	mistress		amante, senhora	mistress		=mistresses	an adulterous woman						
+s	insider		informante interno	insider		=insiders	an officer of a corporation or others who have access to private information about the corporation's operations						
+s	traveller		viajante	traveller		=travellers	a person who changes location						
+s	niece		sobrinha	niece		=nieces	fraternal or sororal niece — see also fraternal niece, sororal niece	His	niece	is attractive and mature for her age	.		287671 jakov
+s	comrade		camarada, parceiro, companheiro	comrade		=comrades	mate, companion, or associate						
+s	temp		funcionário temporário, temperatura	temp		=temps	a worker (especially in an office) hired on a temporary basis						
+s	dwarf		anão, anã	dwarf		=dwarfs	a being from folklore, underground-dwelling nature spirit						
+s	grandson		neto	grandson		=grandsons	son of one's child	The old man is always accompanied by his	grandson		.		43411 CM
+s	footballer		futebolista, jogador de futebol	footballer		=footballers	one who plays football						
+s	stud		garanhão, caudelaria, haras	stud		=studs	male animal kept for breeding						
+s	thief		ladrão	thief		=thiefs	a criminal who takes property belonging to someone else with the intention of keeping it or selling it	The	thief	ran away when he saw a policeman	.		238160 CK
+s	aide		assessor, auxiliar	aide		=aides	an officer who acts as military assistant to a more senior officer	The dictator had the absolute loyalty of all his	aides		.		44659 CK
+s	maiden		donzela, senhorita, virgem	maiden		=maidens	unmarried young female	What's your wife's	maiden	name	?		2541622 CK
+*	en-b2-como-e-5	B2	como-e	Descrever 5
+a	renewable		renovável	renewable			able to be renewed	We need to invest in clean,	renewable	energy	.		897925 CO
+a	stern		severo	stern			of a stern or strict bearing or demeanor	Her	stern	look told the boys that they were in trouble	.		308991 CM
+a	stiff		duro	stiff			not moving or operating freely	I need a shirt with a	stiff	collar	.		2267048 _undertoad
+a	terrific		formidável, estupendo, tremendo	terrific			very great or intense	I've got a	terrific	surprise for you	.		3110103 CK
+a	accountable		responsável	accountable			liable to account for one's actions	I am	accountable	to him for the loss	.		45577 CM
+a	unemployed		desempregado	unemployed			having no job	Hundreds of	unemployed	men sleep there day and night	.		847171 Source_Benedict_1921
+a	exempt		isento, dispensado	exempt			(of persons) freed from or not subject to an obligation or liability (as e.g. taxes) to which others or other things are						
+a	mute		mudo	mute			not having the power of speech	Helen Keller was blind, deaf and	mute		.		4289162 CK
+a	foolish		idiota, tolo	foolish			lacking good sense or judgement; unwise	It was	foolish	of you to accept his offer	.		17751 kebukebu
+a	gifted		talentoso, dotado	gifted			endowed with talent or talents	You're a very	gifted	artist	.		2954904 CK
+a	liable		responsável, passível	liable			at risk of or subject to experiencing something usually unpleasant	If you disagree with him, he is	liable	to get angry	.		284441 CK
+a	fond		afeiçoado, meigo, indulgente	fond			having or displaying warmth or affection	He seems to be very	fond	of the boy	.		291025 CM
+a	stray		sem dono, perdido	stray			not close together in time	Stay down or you might get hit by a	stray	bullet	.		3185455 CK
+a	sage		sábio	sage			having wisdom that comes with age and experience	Better to be a happy fool than an unhappy	sage		.		862982 papabear
+a	shiny		brilhante, reluzente	shiny			reflecting light	Some people are fascinated by	shiny	new things	.		1346313 Spamster
+a	yearly		anual	yearly			happening once every year	It's worth ten times my	yearly	salary	.		3859335 CK
+a	pointless		inútil	pointless			having no purpose	Life without love is just totally	pointless		.		1609 CK
+a	wee		pequeno, minúsculo	wee			(used informally) very small						
+a	vague		vago	vague			not clearly expressed	Questioned about his policies, the candidate gave only	vague	answers	.		271357 CM
+a	unacceptable		inaceitável	unacceptable			unsatisfactory; not acceptable	That kind of behavior is	unacceptable		.		4495422 CK
+a	psychiatric		psiquiátrico	psychiatric			of, or relating to, psychiatry						
+a	messy		desorganizado, bagunçado	messy			in a disorderly state; causing mess or confusion; chaotic; disorderly	My room's a little	messy		.		1637647 Spamster
+a	uncommon		incomum, excepcional	uncommon			rare; not readily found; unusual	A six-figure income is not	uncommon	for physicians	.		28070 CK
+a	unstable		instável	unstable			lacking stability or fixity or firmness	It's too	unstable		.		2249339 CK
+a	unaware		não-ciente	unaware			(often followed by `of') not aware	He seems to be	unaware	of his mistake	.		298703 CK
+a	neighboring		vizinho, limítrofe	neighboring			Situated or living nearby or adjacent to	We should keep up friendly relations with	neighboring	countries	.		262965 CM

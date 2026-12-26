@@ -1,0 +1,940 @@
+*	ja-a2-atos-1	A2	atos	Atividades 1
+s	用意	ようい vsn	preparação	preparation, arrangements				母さん​が​昼食​の	用意	を​して​くれた	。	Mom prepared lunch for me.	83146 small_snow 10680363
+s	移動	いどう vsn	transferência, deslocamento, locomoção	movement, transfer				車​の	移動	を​お願い​します	。	Please move your car out of here.	8571079 bunbuku 264492
+s	実現	じつげん vsn	realização, implementação, concretização	implementation, materialization
+s	登録	とうろく vsn	registro	registration, accession, record				もう	登録	した​よ	。	I've registered already.	12148207 small_snow 11867095
+s	努力	どりょく vsn	esforço	effort, exertion				無駄​な	努力	は​したくない	。	I don't want to exert myself in vain.	80914 KK_kaku_ 8382122
+s	宿題	しゅくだい	tarefa, dever, lição de casa	homework, assignment, pending issue					宿題	は​終わった​ん​です​か	。	Have you finished your homework?	147874 tommy__san 31331
+s	警備	けいび vsn	guarda, vigilância, defesa	defense, defence, security guard				誰​か	警備	員​を​呼ん​だ	？	Did anybody call for security?	3450109 arnab 2995494
+s	裁判	さいばん vsn	julgamento, processo	trial, judgement, court
+s	テニス	テニス	tênis	tennis				彼女​は	テニス	が​上手​です	。	She's good at tennis.	1101775 bunbuku 1101779
+s	作業	さぎょう vsn	trabalho, tarefa, operação	work, operation					作業	は​全部​自分​が​やりました	。	I did all the work myself.	10900730 bunbuku 5191961
+s	連携	れんけい vsn	coordenação	cooperation, coordination, integration
+s	料理	りょうり vsn	cozinha, prato, culinária	cooking, cookery, dealing with				母​は	料理	が​好き​です	。	My mother likes cooking.	10901753 small_snow 10901754
+s	取り組み	とりくみ	iniciativa	effort, initiative, bout
+s	治療	ちりょう vsn	tratamento, terapia, cura	treatment, care, medical treatment					治療	法​は​ある​ん​です​か	？	Is there a treatment?	8800492 bunbuku 2891454
+s	導入	どうにゅう vsn	introdução	introduction, bringing in, introductory part
+s	任務	にんむ	missão	duty, function
+s	注意	ちゅうい vsn	atenção, cuidado	care, caution, attention				十分​に	注意	しなければ​いけない​な	。	We should be very careful.	148036 bunbuku 266523
+s	デザイン	デザイン vsn	design	design				彼​が​その​車​を	デザイン	した	。	He designed the car.	1168359 bunbuku 283115
+s	保護	ほご vsn	proteção	protection, safeguard, preservation				彼女​は​警察​に	保護	を​求めた	。	She asked the police for protection.	90329 bunbuku 313385
+s	式	しき	cerimônia, fórmula	ceremony, rite, way				その	式	に​参加​して​くれます​か	。	Will you take part in the ceremony?	209673 small_snow 46935
+s	展開	てんかい vsn	desenvolvimento	development, evolution, expansion				それ​は​予想​だ​に​しない	展開	だっ​た	。	That was an unexpected development.	10540325 small_snow 10540338
+s	授業	じゅぎょう vsn	aula, lição	lesson, class				明日	授業	が​あります	。	I have class tomorrow.	5276 bunbuku 2075
+*	ja-a2-geral-1	A2	geral	Mistura 1
+s	製品	せいひん	produto	manufactured goods, finished goods				この	製品	は​中国​製​です	。	This product was made in China.	10303907 Ninja 5568134
+s	飛行機	ひこうき	avião	airplane, aeroplane					飛行機	は​大変​低く​飛んで​いた	。	The airplane flew very low.	85627 bunbuku 318086
+s	はず	はず	dever ser, era para	should, bound				彼​は​すぐ​戻る	はず	です	。	He should be back any minute.	113406 bunbuku 290267
+s	信頼	しんらい vsn	confiança	trust, confidence				先生​の​こと	信頼	してます	。	I trust the teacher.	9964209 small_snow 3820365
+s	皆様	みなさま	senhoras e senhores	everyone				ご​支援​いただきました	皆様	に​感謝​申し上げます	。	I'd like to thank everyone for their support.	8814750 small_snow 1936315
+s	イベント	イベント	evento	event					イベント	を​延期​しました	。	We postponed the event.	228564 KK_kaku_ 65922
+s	人物	じんぶつ	personalidade, figura	person, character, one's character				彼​は​大変​重要​な	人物	です	。	He's a very important person.	102346 bunbuku 868183
+s	下	した	embaixo	below, down, bottom					下	の​階​に​行こう​か	。	Let's go downstairs.	8976677 bunbuku 6273899
+s	自転車	じてんしゃ	bicicleta	bicycle, bike				これ​が​私​の	自転車	です	。	That's my bike.	1160752 bunbuku 2251091
+s	絵	え	desenho, foto, imagem	picture, drawing, image				妹​は	絵	が​上手​です	。	My younger sister is good at drawing.	10901736 small_snow 10901737
+s	服	ふく	roupa, roupas	clothes, clothing				川​で	服	を​洗いました	。	I washed my clothes in the river.	12010587 small_snow 12221300
+s	本気	ほんき	seriedade, sinceridade	seriousness, earnestness, sanity				君​は	本気	で​そう​言う​の​か	。	Are you serious?	176873 bunbuku 373215
+s	跡	あと	traço, impressão, marca	trace, tracks, site				私​は​シカ​の	跡	を​追った	。	I followed the deer's tracks.	160644 bunbuku 253876
+s	食事	しょくじ vsn	refeição, comida	meal, diet					食事	は​ついています​か	。	Are meals included?	145837 bunbuku 268725
+s	馬	うま	cavalo	horse, horse racing, promoted bishop				私​は	馬	が​好き​です	。	I like horses.	2445792 x_meta 1331062
+s	動物	どうぶつ	animal, besta	animal, living creature, animal other than humans					動物	の​赤ちゃん​って、​かわいいです	。	Baby animals are cute.	9740692 small_snow 3120767
+s	個人	こじん	indivíduo	individual, private person, natural person				彼​は​社長​の	個人	秘書​だ	。	He is the boss's private secretary.	2283790 bunbuku 299010
+s	希望	きぼう vsn	esperança	hope, wish, prospects					希望	を​失い​つつ​あります	。	I'm starting to lose hope.	11253136 small_snow 3010165
+s	一方	いっぽう	por outro lado	one, other, just keeps				どちら​か	一方	が​出て​行く​しか​ない​な	。	One of us will have to go.	200801 bunbuku 38003
+s	多	た	muito	multi-
+s	靴	くつ	sapato	shoe, shoes					靴	は​どこ​に​あります​か	。	Where're the shoes?	179248 bunbuku 18105
+s	楽しみ	たのしみ	prazer, diversão, divertimento	enjoyment, pleasure, anticipation				次​の​夏​が	楽しみ	です	。	I'm looking forward to next summer.	11582540 small_snow 5694058
+s	関連	かんれん vsn	relação	relation, connection				英語​と​ドイツ​語​は	関連	性​の​ある​言語​です	。	English and German are related languages.	10655763 small_snow 7496814
+s	ごと	ごと	cada	each, every				患者​の​状況​は​日	ごと	に​変化​する	。	The patient's condition changes every day.	183941 bunbuku 1276126
+*	ja-a2-como-e-1	A2	como-e	Descrever 1
+a	親切	しんせつ ana	gentil	kind, gentle				彼​は	親切	な​人​です	。	He is kind.	2078734 bunbuku 324290
+a	完全	かんぜん ana	completo	perfect, complete					完全	に​失敗​だっ​た​よ	。	It was a complete failure.	9029413 bunbuku 32533
+a	っぽい	っぽい ai	com jeito de	-ish, -like, apparently				怒り	っぽい	人​は​嫌い​です	。	I don't like people who get angry easily.	10970697 small_snow 253982
+a	上手	じょうず ana	bom em, habilidoso	skillful, skilled				私​は​日本語​が	上手	です	。	I'm good at Japanese.	366778 mookeee 416136
+a	嬉しい	うれしい ai	feliz, contente	happy, glad, joyful				手伝って​いただける​と、​大変	嬉しいです		。	I'd be happy if you'd help me.	3357761 arnab 1223584
+a	新た	あらた ana	novo	new, fresh, renewed					新た	な​事実​が​明らか​に​なった	。	New facts have been brought to light.	145307 small_snow 269256
+a	素敵	すてき ana	encantador	lovely, wonderful					素敵	な​時​を​過ごしました	。	I had a lovely time.	11623884 small_snow 6614720
+a	みたい	みたい ana	parecer	it seems that, it looks like, -like				いい​人	みたい	じゃ​ない​か	。	He seems like quite a find.	229343 small_snow 66701
+a	正直	しょうじき ana	honesto, honestidade	honest, frank				私​は	正直	に​話しています	。	I'm an honest person.	4763647 small_snow 258975
+a	結構	けっこう ana	bastante, está bem assim	not needing, having enough, sufficient				嫌​なら	結構	です	。	I'm not forcing you to do anything.	175403 mookeee 10483631
+a	かわいい	かわいい ai	fofo, bonito, encantador	cute, adorable, dear				うち​の​犬​は​本当に	かわいいです		。	Our dog is really cute.	10901895 small_snow 10901896
+a	古い	ふるい ai	velho, antigo	old, aged, old-fashioned				これ​は​大変	古い	本​です	。	This is a very old book.	218216 mookeee 55529
+a	最悪	さいあく ana	horrível	worst, horrible, horrid				この​映画​は	最悪	です	。	This is the worst movie I've ever seen.	2974391 Fukuko 3923354
+a	嫌い	きらい ana	não gostar, detestar	disliking, hating, hateful				卵​は	嫌い	です	。	I dislike eggs.	78489 mookeee 593244
+a	大切	たいせつ ana	importante, querido	important, significant, precious				これ​は	大切	な​手紙​です	。	This is an important letter.	10901767 small_snow 55533
+a	いわゆる	いわゆる	o assim chamado	what is called, what you call				彼​は	いわゆる	本​の​虫​だ	。	He is what is called a bookworm.	114360 bunbuku 289312
+a	硬い	かたい ai	duro, rígido	hard, solid, stiff				鉄​は​金​より​も	硬い		。	Iron is harder than gold.	125249 KK_kaku_ 278744
+a	当然	とうぜん	natural, é claro	natural, right				彼女​が​怒る​の​も	当然	だ	。	It is quite natural for her to get angry.	95274 bunbuku 308233
+a	こういう	こういう	deste tipo	such, this sort of, this kind				よく	こういう	症状​が​起きます​か	。	Do you have this symptom often?	192821 mookeee 29986
+a	平気	へいき ana	tranquilo, nem ligar	cool, calm, all right					平気	だ​よ	。	I'm fine.	83566 tommy_san 257272
+a	小さい	ちいさい ai	pequeno	small, little, slight				もっと	小さい	サイズ​が​あります​か	。	Do you have a smaller size?	193270 small_snow 30436
+a	嫌	いや ana	desagradável, não querer	unpleasant, disagreeable, disliking					嫌	なら​結構​です	。	I'm not forcing you to do anything.	175403 mookeee 10483631
+a	静か	しずか ana	quieto, calmo, tranquilo	quiet, silent, calm				ここ​は	静か	な​通り​です	。	This is a quiet street.	9958250 small_snow 2514141
+*	ja-a2-grupos-1	A2	grupos	Grupos e instituições 1
+s	大学	だいがく	universidade	university, college, Great Learning				あなた​は	大学	に​行っています​か	。	Do you go to college?	231753 KK_kaku_ 69120
+s	政府	せいふ	governo	government, administration, cabinet					政府	の​経済​政策​について​勉強​しました	。	We studied the government's economic policy.	10987899 bunbuku 22865
+s	連中	れんちゅう	turma, bando	company, lot, troupe				悪い	連中	と​は​付き合わない​よう​に​し​なさい​よ	。	Try to avoid bad company.	9199432 bunbuku 28519
+s	業務	ぎょうむ	serviço	business, work
+s	社会	しゃかい	sociedade	society, public, social studies					社会	に対する​科学​の​影響​は​大きい	。	The impact of science on society is great.	149220 tommy__san 265338
+s	株式会社	かぶしきがいしゃ	sociedade anônima	stock company, corporation, British public limited company
+s	隊	たい	tropa, grupo	party, group, company
+s	地下	ちか	subsolo, passagem subterrânea	underground, below the ground, world of the dead				条約​は	地下	で​の​核​実験​を​禁止​して​いなかった	。	The treaty did not ban nuclear tests under the ground.	1783172 bunbuku 805486
+s	全国	ぜんこく	o país todo	whole country, nationwide, countrywide
+s	組織	そしき vsn	organização	organization, organisation, structure				この	組織	は​まとまり​に​欠けて​いる	。	This organization lacks unity.	220724 bunbuku 58046
+s	線	せん	linha	line, stripe, wire				地図​の​青い	線	は​川​を​表す	。	The blue lines on the map represent rivers.	126861 arnab 277229
+s	クラス	クラス	classe	class, category, rank				新しい	クラス	は​いかが​です​か	。	How do you like your new class?	145497 tommy__san 269066
+s	何者	なにもの	quem (que tipo de pessoa)	who, what kind of person				一体、​あなた​は	何者	な​の	？	Who on earth are you?	9983866 bunbuku 66254
+s	社	しゃ	empresa	company, firm, shrine				我が	社	の​本拠地​は​東京​で​ある	。	Our company's base is in Tokyo.	186408 huizi99 23544
+s	種類	しゅるい	tipo, espécie, variedade	variety, kind				どんな	種類	の​ビール​が​あります​か	。	What kinds of beer do you have?	199413 bunbuku 10677479
+s	会議	かいぎ vsn	reunião, conferência	meeting, conference				その	会議	は​ここ​で​行われました	。	The meeting was held here.	1099185 bunbuku 22502
+s	公開	こうかい vsn	abertura ao público	opening to the public, exhibiting
+s	国民	こくみん	cidadão, povo	people, nation, nationals				全	国民	が​平和​を​望んで​いる	。	The whole nation wants peace.	140808 mookeee 273764
+s	テーブル	テーブル	mesa	table, stand, chart				この	テーブル	は​予約​済み​です	。	This table is reserved.	223528 bunbuku 60863
+s	文化	ぶんか	cultura	culture, civilization, Bunka era				生徒​たち​は、​言葉​と	文化	について​話しています	。	The students are talking about language and culture.	142750 small_snow 271820
+s	チーム	チーム	equipe	team				どの	チーム	が​勝つ​だろ​う​か	。	Which team will win?	200386 KK_kaku_ 37587
+s	シリーズ	シリーズ	série	series
+*	ja-a2-pensamento-1	A2	pensamento	Ideias 1
+s	選択	せんたく vsn	escolha, opção	choice, selection				難しい	選択	です​ね	。	It's a tough choice.	11698077 bunbuku 3618618
+s	精神	せいしん	psique, espírito	mind, spirit, attitude					精神	的​な​健康​も​大切​です	。	Mental health is also important.	8468428 Sim5634 8468430
+s	記憶	きおく vsn	memória, lembrança	memory, recollection, storage				それ​を​した​という	記憶	は​ありません	。	I don't have any memory of doing that.	8071190 Ninja 8070016
+s	価値	かち	valor	value, worth				頑張る	価値	が​ある​の​か	？	Is it worth the effort?	11842596 small_snow 10639620
+s	代わり	かわり	substituto, em vez de	substitute, replacement, stand-in				機械​を​人​の	代わり	に​する​の​は​不可能​だ	。	It's impossible to substitute machines for people.	183351 small_snow 9039466
+s	経験	けいけん vsn	experiência	experience				大切​な​の​は	経験	です	。	What's important is the experience.	10125545 small_snow 3444776
+s	期待	きたい vsn	expectativa	expectation, anticipation				あまり​私​に	期待	しないで​よ	。	Don't expect too much of me.	9439827 bunbuku 249666
+s	全体	ぜんたい	totalidade	whole, entirety				そこ​から​市	全体	が​見えます	。	You can see the whole city from here.	213755 KK_kaku_ 51041
+s	作戦	さくせん	operação, estratégia	tactics, strategy, military operation
+s	科学	かがく vsn	ciência	science, field of study					科学	は​好き​で​は​ありません	。	I don't like science.	186871 small_snow 5389132
+s	事実	じじつ	fato	fact, truth				あなた​は​この	事実	を​どう​説明​します​か	。	How do you account for this fact?	232715 tommy__san 70085
+s	体験	たいけん vsn	experiência, vivência	experience, personal experience				思い​も​よらない	体験	を​しました	。	I had an unexpected experience.	10540379 small_snow 10540391
+s	現実	げんじつ	realidade	reality, actuality				これ​は	現実	です	。	This is reality.	3225625 e4zh1nmcz 3224692
+s	件	けん	coisa, caso, situação	matter, affair, incident				この	件	を​どう​思います​か	。	How do you view this matter?	222136 small_snow 59461
+s	モデル	モデル	modelo	model, dummy, fashion model					モデル	さん​な​の	？	Are you a model?	8697554 bunbuku 2649057
+s	ポイント	ポイント vsn	ponto	point, key point, points				これ​は​とても​重要​な	ポイント	です	。	This is a very important point.	218563 tommy_san 1543317
+s	プログラム	プログラム vsn	programa	program, programme, programming					プログラム	を​いただけます​か	。	May I have a program?	196880 bunbuku 34060
+s	技	わざ	técnica	technique, art
+s	画像	がぞう	imagem	image, picture, imagery				この	画像、	前​に​も​見た​な	。	I've seen this image before.	10990283 small_snow 10990312
+s	支配	しはい vsn	domínio, dominação	rule, domination, control				インド​は​長年​にわたって​英国​に	支配	されて​いた	。	India was governed by Great Britain for many years.	228366 tommy__san 65722
+s	学習	がくしゅう vsn	aprendizado, estudo	learning, study				これ​が​彼​の​英語	学習	法​です	。	This is the way he learned English.	1173605 bunbuku 56161
+s	経済	けいざい	economia	economy, economics, finance				アメリカ	経済	は​世界​最大​です	。	The U.S. economy is the largest in the world.	230140 Unaden 67505
+s	思い	おもい	pensamento	thought, feelings, emotion					思い	も​よらなかった	。	I never thought of that.	10758583 small_snow 2388216
+s	面倒	めんどう	problema	trouble, bother, difficulty					面倒	な​こと​に​なる​よ	。	You'll get into trouble.	80195 bunbuku 323522
+*	ja-a2-adverbios-1	A2	adverbios	Quando, como e quanto 1
+d	決して	けっして	nunca, jamais	ever, by any means				誰​も	決して	私​を​助ける​こと​は​出来ない	。	Nobody can ever help me.	136294 bunbuku 276622
+d	かなり	かなり	bastante	considerably, fairly				彼女​は​今	かなり	機嫌​が​悪い​よ	。	She's in a fairly bad mood now.	90060 bunbuku 1442231
+d	まず	まず	primeiro	first, firstly, anyway					まず	どこ​に​行きたい​です​か	。	Where would you like to go first?	195627 small_snow 32801
+d	全然	ぜんぜん	de jeito nenhum, nada	at all, in the slightest, wholly					全然	変​だ​と​思わない​ん​です	。	I don't think it's odd at all.	518605 nihonjin 534033
+d	いくつ	いくつ	quantos, quantos anos	how many, how old				お​荷物​は	いくつ	ございます​か	。	How many pieces of baggage do you have?	227389 tommy__san 64741
+d	しっかり	しっかり	firmemente	properly, well, tightly				彼​は​私​の​手​を	しっかり	と​握った	。	He held on to my hand tightly.	8657782 small_snow 299200
+d	すでに	すでに	já	already, previously, before					すでに	上​に​は​話​を通して​あります	。	I've already talked to the manager.	3598306 arnab 3181909
+d	一生懸命	いっしょうけんめい	com todo o esforço	very hard, with utmost effort				彼​は	一生懸命	働きました	。	He worked very hard.	109927 bunbuku 291584
+d	必ず	かならず	necessariamente, sem falta, sempre	always, without exception				彼​は	必ず	約束​を​守る	。	He always keeps appointments.	100631 bunbuku 1174906
+d	ちょうど	ちょうど	exatamente, justamente, agora mesmo	exactly, precisely, just				今​から	ちょうど	試合​が​始まります	。	The match is starting just now.	11013933 small_snow 12005401
+d	なんとなく	なんとなく	de alguma forma, de alguma maneira	somehow, for some reason, vaguely
+d	なんだか	なんだか	de alguma forma	little, somewhat, Used other than figuratively					なんだか	危なっかしい​わ​ね	。	That looks somewhat dangerous.	10538054 small_snow 3105174
+d	時々	ときどき	às vezes, de vez em quando	sometimes, occasionally				彼女​は	時々	学校​に​遅れます	。	She's sometimes late for school.	9628689 small_snow 1450202
+d	再び	ふたたび	de novo, novamente	again, once more, for the second time				米​の​値段​が	再び	上がって​いる	。	The price of rice is going up again.	83515 bunbuku 320201
+d	何と	なんと	que…!	what, how, surprisingly				お​名前​は	何と	おっしゃいました​か	。	What was your name?	226567 bunbuku 63913
+d	半分	はんぶん	metade	half				私​なら	半分	の​時間​で​できます	。	I can do it in half the time.	1174582 bunbuku 249657
+d	なかなか	なかなか	bastante; dificilmente	very, considerably, by no means					なかなか	面白​そう​な​プロジェクト​だ	。	It's a very interesting project.	10946049 small_snow 10946045
+d	きっと	きっと	certamente, com certeza	surely, undoubtedly, sternly				今晩	きっと	彼​から​電話​が​かかる​だろ​う	。	Surely he'll phone me tonight.	171265 bunbuku 3627112
+d	常に	つねに	sempre, constantemente	always, constantly				私​は	常に	学び​続けています	。	I'm always learning something.	9554443 small_snow 7737372
+d	こう	こう	assim	in this way, like this, this				人生、	こう	で​なく​ちゃ	！	This is the life.	144052 small_snow 270514
+*	ja-a2-comunicacao-1	A2	comunicacao	Comunicação 1
+s	指定	してい vsn	designação, nomeação	designation, specification				この​地域​は​保全​地域​に	指定	されています	。	This has been designated a conservation area.	220596 KK_kaku_ 57918
+s	規定	きてい vsn	regulamento	stipulation, prescription
+s	本物	ほんもの	autêntico, verdadeiro	genuine article, real thing, state of being real				これ​は	本物	の​金​です​か	？	Is this real gold?	8725526 bunbuku 3393000
+s	掲載	けいさい vsn	publicação	publication, carrying, publication in a magazine
+s	許可	きょか vsn	autorização, permissão	permission, approval, legal permit				ご	許可	いただき​ありがとう​ござい​ます	。	Thank you for granting me permission.	9387386 bunbuku 1256214
+s	メール	メール vsn	e-mail	email, message, instant message				もう​サポート​センター​に	メール	を​送りました	。	I've already sent an email to the support department.	1577069 bunbuku 1185498
+s	知らせ	しらせ	notícia, novidade	news, word, omen				いい	知らせ	が​あります	。	We have good news.	229337 small_snow 66695
+s	ファイル	ファイル vsn	arquivo	file, filing					ファイル	を​暗号​化​しないで​ください	。	Please don't encrypt your file.	197236 bunbuku 34418
+s	歌	うた	canção	song, singing, classical Japanese poem				その	歌	を​もう一度​聞きたい​です	。	I'd like to hear that song again.	2085749 bunbuku 1936448
+s	辞書	じしょ	dicionário	dictionary, lexicon				それ​は​私​の	辞書	です	。	That's my dictionary.	468674 Namikaze 42367
+s	笑い	わらい	riso, risada	laugh, laughter, smile				彼​は​急​に	笑い	出した	。	He burst into laughter.	108461 bunbuku 295225
+s	指導	しどう vsn	liderança	guidance, leadership, shido
+s	手がかり	てがかり	pista	clue, lead, handhold
+s	警告	けいこく vsn	advertência, aviso	warning, caution, keikoku				彼​は​我々​の	警告	を​無視​した	。	He took no notice of our warning.	115567 small_snow 288103
+s	行為	こうい	ato, ação	act, deed				あなた​は​自分​の	行為	を​正当​化​できます​か	。	Can you justify your action?	231904 bunbuku 69271
+s	新聞	しんぶん	jornal	newspaper, news				日本語​の	新聞	は​あります​か	。	Do you have any Japanese newspapers?	122349 bunbuku 281420
+s	文字	もじ	letra, escrita	letter, character, writing				壁​に​書かれた	文字	を​判読​しよう​と​した	。	We tried to make out the letters written on the wall.	83458 bunbuku 320258
+s	小説	しょうせつ	romance	novel, story				彼​は	小説	を​書き​始めました	。	He's started writing a novel.	1937596 Unaden 1937598
+s	保証	ほしょう vsn	garantia	guarantee, security, warranty					保証	は​一​年間​です	。	We guarantee our products for one year.	83233 bunbuku 320483
+s	議論	ぎろん vsn	discussão, debate	argument, discussion, debate				昨日​の	議論	に​は​参加​しました​か	。	Did you take part in the discussion yesterday?	170048 KK_kaku_ 244438
+s	要求	ようきゅう vsn	exigência, reclamação	demand, firm request				彼ら​は​給料​を​上げる​こと​を	要求	した	。	They demanded a salary increase.	97347 mookeee 4220046
+s	おすすめ	おすすめ vsn	recomendação	recommendation, advice					おすすめ	の​場所​は​あります​か	？	Is there any place you recommend?	10089715 small_snow 71372
+s	指示	しじ vsn	indicação, instrução, diretiva	instructions, directions, indication				君​は	指示	に従って​さえ​いれば​いい​の​です	。	All you have to do is follow the instructions.	177250 bunbuku 12184436
+s	映像	えいぞう	vídeo, imagem, filme	video, film, image
+*	ja-a2-pessoas-1	A2	pessoas	Gente e profissões 1
+s	両親	りょうしん	os pais	parents, both parents				私​は	両親	と​一緒​に​住んでいます	。	I live with my parents.	152330 arnab 262220
+s	生徒	せいと	aluno	pupil, student				私​は​この​学校​の	生徒	です	。	I'm a student of this school.	160946 small_snow 10545419
+s	男性	だんせい	homem, varão	man, male, masculine gender				あの	男性	は​誰​です​か	。	Who is that man?	230584 bunbuku 67951
+s	敵	てき	adversário	opponent, rival, menace					敵	の​敵​は​味方​です	。	The enemy of my enemy is my friend.	9641139 small_snow 1517827
+s	ばか	ばか	idiota	idiot, moron, incredibly
+s	職員	しょくいん	pessoal	staff member, employee, staff
+s	委員	いいん	delegado, comissário	committee member, committee				彼​は	委員	会​の​委員​だ	。	He is a member of the committee.	110122 bunbuku 293566
+s	娘	むすめ	filha, moça	daughter, girl				私​に​は	娘	が​います	。	I have a daughter.	152657 tommy_san 261892
+s	お母さん	おかあさん	mãe	mother, mom, wife
+s	市民	しみん	cidadão, cidadã	citizen, citizenry, resident				私​は​世界	市民	で​ある	。	I'm a citizen of the world.	2260134 Ianagisacos 1313351
+s	主人	しゅじん	dono, mestre, marido	one's husband, husband, head					主人	は​料理​が​とても​上手​です	。	My husband is a very good cook.	148699 mookeee 251602
+s	お父さん	おとうさん	pai, papai	father, dad, husband					お父さん	は​お​元気​です​か	？	How's your dad?	3523159 tommy_san 4083733
+s	患者	かんじゃ	paciente	patient				私​は	患者	です	。	I'm a patient.	2348820 arnab 2348816
+s	妻	つま	esposa, mulher	wife, spouse, garnish				私​の	妻	は​医者​です	。	My wife is a doctor.	404077 qahwa 370580
+s	少女	しょうじょ	menina, moça, mocinha	girl, young lady, shojo				あの	少女	は​誰​です​か	。	Who's that girl?	230853 bunbuku 68220
+s	警部	けいぶ	inspetor	police inspector
+s	おやじ	おやじ	velho, pai (informal)	one's father, one's old man, middle-aged man
+s	弟	おとうと	irmão mais novo	younger brother, little brother, brother-in-law				彼​は​私​の	弟	です	。	He's my brother.	511851 e4zh1nmcz 757405
+s	夫	おっと	marido, esposo	husband				私​の	夫	は​医者​です	。	My husband is a doctor.	8637335 bunbuku 2863855
+s	選手	せんしゅ	jogador	player, athlete				彼​は​素晴らしい	選手	です	。	He is a good athlete.	102890 bunbuku 290317
+s	女王	じょおう	rainha	queen, female monarch, queen consort					女王	は​寛大​に​も​我々​を​招待​して​くださった	。	The queen was gracious enough to invite us.	147295 KK_kaku_ 267265
+s	師	し	mestre	teacher, master, religious leader				私​は​鍵	師	です	。	I'm a locksmith.	11257741 small_snow 10457108
+s	将軍	しょうぐん	general, xogum	shogun, general, commander of troops
+s	ユーザー	ユーザー	usuário	user
+s	教授	きょうじゅ vsn	professor	professor, teaching, instruction				私​は​大学	教授	です	。	I'm a professor.	2226309 tommy_san 5853142
+s	強盗	ごうとう	assalto, assaltante	robber, mugger, robbery				警察​は	強盗	を​逮捕​した	。	The police arrested the burglar.	176199 bunbuku 238266
+s	魔女	まじょ	bruxa	witch				あの​子、	魔女	じゃ​ない​か​な	。	I think she's a witch.	10502097 small_snow 5388584
+*	ja-a2-v-geral-1	A2	v-geral	Verbos: mistura
+v	現れる	あらわれる v1	aparecer	to appear, to come in sight, to show up				彼​は​どこ​から​とも​なく	現れた		。	He appeared from nowhere.	111672 bunbuku 292011
+v	見せる	みせる v1	mostrar	to show, to display, to make look				他​の​を	見せて	いただけます​か	。	Could you show me another one?	2069329 bunbuku 274630
+v	笑う	わらう v5	rir	to laugh, to smile, to sneer				彼​は​いつも	笑っています		。	He is always laughing.	114512 bunbuku 66062
+v	図る	はかる v5	planejar	to aim for, to strive for, to plan				彼​は​逃亡​を	図った		。	He attempted to escape.	101708 bunbuku 301984
+v	示す	しめす v5	mostrar, apontar, demonstrar	to show, to demonstrate, to indicate				例​を​一つ	示して	ください	。	Show me an example.	77683 mookeee 395402
+v	食う	くう v5	comer (informal, homem)	to eat, to live, to make a living					食いたい	ん​なら、​食え	。	If you want to eat, eat.	11195681 small_snow 8876108
+v	遊ぶ	あそぶ v5	brincar, jogar	to play, to enjoy oneself, to meet up				通り​で	遊ぶ	と​危険​です	。	It is dangerous to play in the street.	125655 bunbuku 278337
+v	用いる	もちいる v1	usar, utilizar	to use, to make use of, to adopt
+v	歌う	うたう v5	cantar	to sing, to recite, to tweet					歌う	こと​は​好き​です​か	。	Do you like singing?	186793 small_snow 23929
+v	思い出す	おもいだす v5	lembrar, recordar	to recall, to remember, to begin to think				例​の​場所​の​こと、	思い出しています		。	I remember that place.	2976864 Fukuko 2507416
+v	放つ	はなつ v5	atirar, disparar, soltar	to fire, to shoot, to set free
+v	定める	さだめる v1	estabelecer, decidir, fixar	to decide, to determine, to establish
+v	落ち着ける	おちつける v1	poder relaxar	to quiet, to calm down, to settle				もう​そろそろ​腰​を	落ち着けて	も​いい​ん​じゃ​ない​の	。	It's about time you settled down for good.	194402 bunbuku 31575
+v	眠る	ねむる v5	dormir	to sleep, to die, to rest				赤ちゃん​は​まだ	眠っています		。	The baby is still sleeping.	142247 bunbuku 272323
+v	吸う	すう v5	sugar, chupar	to breathe in, to inhale, to suck				落ち着いて、​ゆっくり​息​を	吸って		。	Relax and breathe slowly.	7807858 koba 7807521
+v	愛する	あいする vs	amar	to love				あなた​の​こと​を​まだ	愛しています		。	I still love you.	8785580 small_snow 1457529
+v	応じる	おうじる v1	responder, aceitar	to respond, to answer, to accept				君​が	応じる	必要​は​ない	。	You don't have to respond.	8797651 small_snow 2283654
+v	比べる	くらべる v1	comparar	to compare, to make a comparison, to compete				ロンドン​は​東京​に	比べて	小さい	。	London is small compared to Tokyo.	665085 arihato 4581845
+v	受け入れる	うけいれる v1	aceitar	to accept, to receive				部長​が​提案​を	受け入れました		。	The section chief accepted the proposal.	125409 Blanka_Meduzo 278583
+v	鳴る	なる v5	soar	to sound, to ring, to be widely known				電話​が	鳴る	音​が​聞こえた	。	I heard the phone ring.	2381902 heppoko1987 450711
+*	ja-a2-atos-2	A2	atos	Atividades 2
+s	世話	せわ vsn	cuidado	care, looking after, trouble				我が​子​の	世話	を​する​必要​が​あります	。	I need to take care of my kids.	10498916 small_snow 5647627
+s	検索	けんさく vsn	busca	looking up, search					検索	エンジン​って、​どれ​使っ​てる	？	Which search engine do you use?	11056009 small_snow 3670669
+s	検査	けんさ vsn	inspeção, rastreio	inspection, examination					検査	の​結果​が​出たら​電話​します	。	I'll call you when I get the results of the examination.	237494 mookeee 239083
+s	決定	けってい vsn	decisão, determinação	decision, determination, choice					決定	は​君​に​任せる​よ	。	It's up to you to make the decision.	3468896 arnab 238743
+s	侵入	しんにゅう vsn	incursão, invasão, intrusão	invasion, incursion, trespassing
+s	散歩	さんぽ vsn	passeio	walk, stroll				私​たち​は	散歩	に​行きました	。	We went for a walk.	8663731 small_snow 3312619
+s	運営	うんえい vsn	administração, gestão	management, administration, management team				この​病院​は​市​が	運営	しています	。	This hospital is run by the city.	10955074 bunbuku 57428
+s	到着	とうちゃく vsn	chegada	arrival				昨日​の​夜、	到着	しました	。	I arrived last night.	962033 hambird 3631372
+s	撮影	さつえい vsn	filmagem	photography, photographing				写真	撮影	に​興味​ある	？	Are you interested in photography?	8844984 bunbuku 6713260
+s	ゲーム	ゲーム	jogo	game, video game				これ​は​どんな	ゲーム	だ​と​思います​か	。	What kind of game do you think this is?	2349397 hutian 2355824
+s	更新	こうしん vsn	renovação	renewal, update				パスポート​を	更新	しない​と​いけない​ん​です	。	I must renew my passport.	159120 KK_kaku_ 255405
+s	採用	さいよう vsn	recrutamento, contratação	appointment, employment, use				彼​は​彼女​の​意見​を	採用	した	。	He adopted her idea.	100936 bunbuku 302761
+s	担当	たんとう vsn	encarregado	being in charge, being responsible, person in charge				彼女​が	担当	する​こと​に​なります	。	She's going to be in charge.	10954066 bunbuku 308390
+s	サポート	サポート vsn	suporte, apoio	support, customer support, after-sales service				もう	サポート	センター​に​メール​を​送りました	。	I've already sent an email to the support department.	1577069 bunbuku 1185498
+s	準備	じゅんび vsn	preparação	preparation, arrangements				旅行​の	準備	は​済みました​か	。	Have you made all the arrangements for your trip?	78162 mookeee 325556
+s	反対	はんたい vsn	oposição	opposition, resistance, reverse				私​は	反対	です	。	I oppose it.	3583428 arnab 65858
+s	コース	コース	curso, percurso	course, route, program				この​近く​に​ゴルフ	コース	は​あります​か	。	Is there a golf course near here?	222308 bunbuku 59635
+s	工事	こうじ vsn	obra	construction work, roadwork					工事	は​10​月​に​始まった	。	Construction began in October.	7422012 Ninja 4495997
+s	研修	けんしゅう vsn	treinamento, capacitação	training, induction course, work-related
+s	事務	じむ	trabalho de escritório	office work, clerical work				大学	事務	室​は​どちら​です​か	。	Where is the registrar's office?	137615 bunbuku 275621
+s	出席	しゅっせき vsn	presença	attendance, presence				彼女​は​会議​に	出席	しました	。	She attended the meeting.	9856637 small_snow 311166
+s	賛成	さんせい vsn	aprovação, consentimento	approval, agreement				あなた​の​計画​に	賛成	です	。	I agree to your plan.	233374 KK_kaku_ 70744
+*	ja-a2-v-ter-1	A2	v-ter	Verbos: dar e ter
+v	売る	うる v5	vender	to sell, to betray, to sell out				それ​は	売らない	つもり​です	。	I don't plan to sell it.	204950 bunbuku 11505702
+v	乗せる	のせる v1	embarcar	to give a ride, to give a lift, to place on				ホテル​まで	乗せて	行って​くれません​か	。	Will you give me a ride to my hotel?	196175 small_snow 33351
+v	貸す	かす v5	emprestar	to lend, to loan, to rent out				一​万​円	貸して	くれません​か	。	Can you lend me 10,000 yen?	190043 small_snow 27198
+v	勝つ	かつ v5	vencer, ganhar	to win, to gain victory, to dominate				どの​チーム​が	勝つ	だろ​う​か	。	Which team will win?	200386 KK_kaku_ 37587
+v	払う	はらう v5	pagar	to pay, to show, to brush off				いくら	払えば	いい​の​です​か	。	How much should I pay?	1035024 bunbuku 703318
+v	くれる	くれる v1	dar (a mim)	to give, to let have, to give to me				彼​が​来たら​教えて	くれません	か	。	Will you let me know when he comes?	119396 bunbuku 284267
+v	借りる	かりる v1	pegar emprestado	to borrow, to rent, to hire				自転車​を	借りて	も​いいです​か	。	May I borrow your bicycle?	150059 small_snow 264498
+v	もらう	もらう v5	receber	to receive, to take, to have do				手紙​の​返事​は	もらいました	か	。	Have you received an answer to your letter?	148583 mookeee 1286501
+v	挙げる	あげる v1	erguer, citar	to give, to list, to hold
+v	失う	うしなう v5	perder	to lose, to be bereaved of, to lose a person				彼​は​不幸​に​も​息子​を	失った		。	He had the misfortune to lose his son.	100477 KK_kaku_ 303221
+v	受け取る	うけとる v5	receber	to receive, to get, to take				その​手紙​を	受け取りました	か	。	Did you receive the letter?	209486 bunbuku 46747
+v	盗む	ぬすむ v5	roubar	to steal, to plagiarize, to do stealthily					盗む	の​は​いけない​こと​だ	。	It's wrong to steal.	124141 bunbuku 2713676
+v	なくす	なくす v5	perder, eliminar	to lose, to get rid of, to eliminate				時計​を	なくしました		。	I lost my watch.	150488 tommy_san 258139
+v	まとめる	まとめる v1	reunir	to collect, to put together, to summarize				彼女​は​スタッフ​を	まとめて	いける​と​思います​か	。	Do you think she can handle her staff?	92714 mookeee 310995
+v	捨てる	すてる v1	jogar fora	to throw away, to cast away, to abandon				彼​は​家族​を	捨てた		。	He abandoned his family.	109232 bunbuku 294456
+*	ja-a2-ligacoes-1	A2	ligacoes	Palavras de ligação
+p	これら	これら	estes	these					これら	は​あなた​の​物​です​か	。	Are these yours?	217728 arnab 55038
+n	七	しち	sete	seven
+e	いや	いや	não	no, incorrect, well
+e	何より	なにより	acima de tudo	above anything else, above all, best				お​役​に​立てて	何より	です	。	It's our pleasure.	9433762 bunbuku 21307
+n	八	はち	oito	eight, 8				私​は​十	八	歳​です	。	I'm eighteen.	1037391 bunbuku 2769875
+l	といった	といった	como, tais como	such ... as, some such
+e	とも	とも	certamente	certainly, of course, without even				両方	とも	可能​です	。	Both are possible.	10553465 small_snow 10553201
+e	その後	そのあと	depois, em seguida	after that, afterwards, then
+e	これから	これから	de agora em diante	from now on, after this, from here					これから	は​もっと​勉強​します	。	I'll study harder from now on.	218973 small_snow 1225392
+e	その他	そのほか	além disso	and so forth, and the like, in addition
+l	次に	つぎに	em seguida	next, then				誰​が	次に	行きたい​です​か	。	Who wants to go next?	2583539 Hirashiki 2011624
+p	あたし	あたし	eu (mulher, informal)	I, me
+e	実は	じつは	na verdade	a matter of fact, by the way					実は、	私​たち​は​昨年​結婚​しました	。	To tell the truth, we got married last year.	149460 mookeee 265098
+n	二つ	ふたつ	dois	two				質問​を	二つ	したい​と​思います	。	I would like to address two questions.	149507 bunbuku 265042
+p	あちら	あちら	para lá, aquele lado	that way, that direction, that					あちら	の​絵​を​ご覧​ください	。	Please take a look at that picture.	11433911 small_snow 68286
+e	やってくる	やってくる	vir, chegar	to come along, to come around, to be coming
+l	ただし	ただし	mas	but, however
+l	そこで	そこで	então	so, accordingly					そこで	誰​か​に​会いました​か	。	Did you see anybody there?	213713 bunbuku 51001
+e	あら	あら	nossa! (mulher)	oh, ah
+n	百	ひゃく	cem	hundred, 100				私​は​彼​に	百	ドル​借りて​いる	。	I owe him $100.	154061 bunbuku 260482
+e	それから	それから	depois	and then, after that, also					それから	彼​は​メガネ​を​はずした	。	He took off his glasses after that.	205912 small_snow 43157
+e	に関して	にかんして	sobre, quanto a	regarding, concerning				この​問題	に関して	どの​よう​に​お​考え​です​か	。	What's your opinion with regard to this matter?	219423 bunbuku 56743
+e	もう一度	もういちど	de novo	once more, again					もう一度、	やって​みたい​です​か	？	Would you like to try it again?	3385046 e4zh1nmcz 3385040
+e	男の子	おとこのこ	menino, garoto, rapaz	boy, son, young man				あの	男の子	は​誰​です​か	。	Who is that boy?	230611 small_snow 67978
+l	だから	だから	por isso, então, de modo que	so, therefore, like I said					だから、	彼氏​が​いない​ん​です	。	This is why I don't have a boyfriend.	10349024 small_snow 2004945
+e	気に入る	きにいる	gostar de, agradar	to like, to be pleased with
+n	千	せん	mil	thousand, 1				五	千	円​しか​持って​いない	。	I have only five thousand yen.	1174262 bunbuku 252597
+n	億	おく	cem milhões	hundred million, 100
+e	もう少し	もうすこし	mais um pouco	bit more, bit longer					もう少し	だけ、​いて​も​いいです​か	？	Can we stay just a bit longer?	11643082 small_snow 10738840
+e	ごらん	ごらん	veja	look, try to				あの​絵​を​ちょっと​見て	ごらん		。	Have a look at that picture.	231131 bunbuku 68497
+e	こうした	こうした	este tipo de	such					こうした	時、​痛みます​か	？	Does it hurt when I do this?	9065794 small_snow 9065787
+e	ごめん	ごめん	desculpa (informal)	I'm sorry, my apologies, may I come in					ごめん、	今​忙しい​ん​だ	。	I'm sorry, I'm busy right now.	9237302 small_snow 51478
+p	いずれ	いずれ	mais cedo ou mais tarde	which, where, all					いずれ	に​して​も​彼​は​来る​だろ​う	。	He will come after all.	2285048 bunbuku 295884
+e	同時に	どうじに	ao mesmo tempo	at the same time, at once, just as
+e	おい	おい	ei	hey, say, I				そろそろ	おい	と​まします	。	It's time to say goodbye.	8899018 bunbuku 2645043
+l	それで	それで	por isso, e aí	so, therefore					それで	結構​だ​と​思います	。	That would be fine.	205736 bunbuku 42981
+l	かつ	かつ	ademais, além disso	and, moreover
+*	ja-a2-v-ser-1	A2	v-ser	Verbos: ser e estar
+v	驚く	おどろく v5	surpreender-se	to be surprised, to be taken aback, to be frightened				ニュース​を​聞いて、​とても	驚きました		。	I was very surprised at the news.	236865 mookeee 35945
+v	基づく	もとづく v5	basear-se em	to be based, to be founded, to be due to
+v	過ごす	すごす v5	passar (o tempo)	to spend, to pass, to overdo				休暇​を​どの​よう​に	過ごしました	か	。	How did you spend your vacation?	182663 mookeee 19794
+v	当たる	あたる v5	acertar, bater	to be hit, to strike, to be selected				雨​が​窓​に​激しく	当たって	いる	。	The rain is beating against the windows.	189667 bunbuku 26819
+v	似る	にる v1	parecer	to resemble, to look like, to be similar to				彼​は​お父さん​に	似ています		。	He looks like his father.	114169 bunbuku 289503
+v	なくなる	なくなる v5	sumir, acabar	to be used up, to be run out, to be lost				残念​だ​けど​コーヒー​が	なくなりました		。	I'm afraid I've run short of coffee.	169269 bunbuku 62271
+v	決まる	きまる v5	ficar decidido	to be decided, to be settled, to be unchanging				赤ちゃん​の​名前​は	決まりました	か	？	Have you chosen a name for your baby?	3560578 tommy_san 11187125
+v	間違う	まちがう v5	errar	to be mistaken, to be incorrect, to make a mistake				誰​でも	間違える	こと​は​ある	。	We all make mistakes.	11095648 small_snow 248341
+v	異なる	ことなる v5	diferir, divergir	to differ, to be different				僕​の​考え​は​君​と	異なる		。	My opinion differs from yours.	82226 mookeee 321490
+v	含める	ふくめる v1	incluir	to include, to put in, to instruct
+v	足りる	たりる v1	bastar	to be sufficient, to be enough, to be worth doing
+v	困る	こまる v5	ficar em apuros	to be troubled, to have difficulty, to be bothered					困った	こと​が​あったら​電話​して	。	Call me if you have a problem.	3807719 tommy_san 2663365
+v	喜ぶ	よろこぶ v5	alegrar-se	to be delighted, to be glad, to congratulate				ただ	喜ぶ	顔​が​見たい​ん​です	。	I just want to see you happy.	11016621 small_snow 10017107
+v	合う	あう v5	combinar, servir	to fit, to match, to come together				これ​は​サイズ​が	合いません		。	This size doesn't fit me.	218610 small_snow 55925
+v	間に合う	まにあう v5	chegar a tempo	to be in time, to serve the purpose, to be good enough				電車​に	間に合う	だろ​う​か	。	Will we be in time for the train?	124809 small_snow 279184
+v	伴う	ともなう v5	acarretar, implicar	to accompany, to be consequent upon, to be accompanied by
+v	残る	のこる v5	ficar, permanecer	to remain, to be left, to hold one's ground				できる​こと​なら​ボストン​に	残りたい		。	I'd stay in Boston if I could.	10906763 SomeHungryBois 6260546
+v	暮らす	くらす v5	viver	to live, to lead a life, to make a living				私​は​両親​と	暮らしています		。	I live with my parents.	152329 arnab 262220
+v	黙る	だまる v5	calar-se	to be silent, to say nothing, to refrain from intervening				どう​言って​いい​の​か​わからない​ので	黙って	いた	。	Not knowing what to say, I kept silent.	201107 bunbuku 36018
+v	つながる	つながる v5	ligar-se, conectar-se	to be connected, to be joined together, to connect
+v	売れる	うれる v1	vender bem	to sell, to be well known, to be popular				この​型​の​携帯​電話​は​よく	売れています		。	This type of mobile phone sells well.	222237 bunbuku 59563
+v	持てる	もてる v1	durar	to be well liked, to be popular, to be able to possess
+v	外れる	はずれる v1	soltar-se, errar	to be disconnected, to get out of place, to miss the mark				最初​の​攻撃​は​目標​を	外れた		。	The first attack missed the target.	170458 mookeee 244025
+v	生き残る	いきのこる v5	sobreviver	to survive				新聞​は	生き残れる	だろ​う​か	。	Will newspapers be able to survive?	75991 kmt 327727
+v	付く	つく v5	grudar, vir junto	to be attached, to be connected with, to remain imprinted					付いて	行って​も​いいです​か	。	May I go with you?	85028 bunbuku 318686
+v	生じる	しょうじる v1	surgir, acontecer	to result from, to arise, to produce				事故​は​不注意​から	生じる		。	Accidents arise from carelessness.	150815 small_snow 263742
+v	飼う	かう v5	criar (animal)	to keep, to have				犬​を	飼っています	か	。	Do you have a dog?	1842219 bunbuku 1195261
+v	限る	かぎる v5	limitar, restringir	to be restricted to, to be limited to, to restrict
+v	見つかる	みつかる v5	ser encontrado	to be found, to be discovered				武器​は	見つかった	ん​です​か	？	Were any weapons found?	8842201 bunbuku 4498667
+*	ja-a2-geral-2	A2	geral	Mistura 2
+s	りんご	りんご	maçã	apple, apple tree, company Apple Inc				私​は	りんご	が​好き​です	。	I like apples.	7422036 Ninja 262240
+s	部下	ぶか	subordinado	subordinate person, subordinate
+s	一名	いちめい	uma pessoa	one person, another name, nickname
+s	鳥	とり	pássaro, ave	bird, bird meat, fowl					鳥	が​水​を​飲んでいます	。	The bird is drinking water.	10961081 bunbuku 10961080
+s	箱	はこ	caixa	box, case, car					箱	を​開けて​も​いいです​か	。	May I open the box?	121349 small_snow 282657
+s	感情	かんじょう	emoção, sentimento	emotion, feeling				そう	感情	的​に​ならない​で	。	Don't get so emotional.	10610189 small_snow 2270384
+s	夕食	ゆうしょく	jantar	evening meal, dinner					夕食	を​食べ​に​来ません​か	。	Why don't you come over for dinner?	2099009 bunbuku 1886482
+s	安心	あんしん vsn	alívio	peace of mind, relief					安心	しました	。	I'm relieved.	191327 Ianagisacos 5840012
+s	グループ	グループ	grupo	group				先生​は​私​たち​を​二つ​の	グループ	に​分けた	。	Our teacher separated us into two groups.	141607 KK_kaku_ 272963
+s	人類	じんるい	humanidade	mankind, humanity					人類	の​未来​が​心配​だ	。	I fear for the future of mankind.	2432246 tommy_san 1390288
+s	量	りょう	quantidade	quantity, amount, generosity					量	より​質​が​重要​だ	。	Quality is more important than quantity.	77818 bunbuku 325900
+s	以降	いこう	a partir de	on and after, from ... onward, after
+s	机	つくえ	mesa, escrivaninha	desk				これ​は​誰​の	机	です​か	？	Whose desk is this?	9961535 small_snow 9930442
+s	他人	たにん	próximo, semelhante	another person, other people, unrelated person					他人	の​事​は​心配​する​な	。	Don't worry about others.	138499 small_snow 274705
+s	帽子	ぼうし vsn	chapéu, gorro, boné	hat, cap				この	帽子	は​いくら​です​か	。	How much is this hat?	219808 small_snow 4817728
+s	以来	いらい	desde	ever since					以来	ずっと​友人​です	。	We've been friends ever since.	191155 mookeee 28315
+s	食べ物	たべもの	comida, alimento	food, food in general, provisions				それ​は​どんな	食べ物	です​か	？	What kind of food is that?	10962429 small_snow 10962428
+s	虫	むし	inseto, verme	insect, bug, worm					虫	って、​食べた​こと​ある	？	Have you ever eaten insects?	11491197 small_snow 2661475
+s	図書館	としょかん	biblioteca	library				学生​は	図書館	を​利用​できます	。	Students have access to the library.	184237 bunbuku 21365
+s	荷物	にもつ	bagagem	luggage, baggage, burden				お	荷物	は​いくつ​ございます​か	。	How many pieces of baggage do you have?	227389 tommy__san 64741
+s	個	こ	parte	individual, one person				１	個	は​重かった​よ	。	One was heavy.	8953828 bunbuku 2249743
+s	満足	まんぞく vsn	satisfação	satisfaction, contentment, satisfying				私​として​は、	満足	してます	。	As for me, I'm satisfied.	9823797 bunbuku 9345028
+s	目撃	もくげき vsn	avistamento	witnessing, observing				彼​は​その​事故​を	目撃	した	。	He witnessed the accident.	112755 bunbuku 290921
+s	額	がく	testa, quantia	amount, sum, frame				この	額	は​税込み​です	。	This amount includes tax.	222592 small_snow 59922
+*	ja-a2-tempo-1	A2	tempo	Tempo
+s	過去	かこ	passado	past, bygone days, one's past				すべて	過去	の​こと​です	。	It's all in the past.	10792738 small_snow 10010937
+s	一日	いちにち	um dia	one day
+s	以前	いぜん	antes	past, before					以前	は​この​教会​に​いました	。	I've been in this church before.	191181 bunbuku 10179247
+s	夏	なつ	verão	summer					夏	は​どう​でし​た​か	。	How was your summer?	1452360 bunbuku 953358
+s	時代	じだい	época, período, era	period, epoch, times					時代	に​乗り遅れる​な​よ	。	Get with the times.	9826412 small_snow 3726976
+s	未来	みらい	futuro	future, future existence, world beyond the grave					未来	から​来ました	。	I come from the future.	11049486 small_snow 2396935
+s	年間	ねんかん	por ano, anual	year, period of one year				保証​は​一	年間	です	。	We guarantee our products for one year.	83233 bunbuku 320483
+s	午後	ごご	tarde	afternoon, p.m				明日​の	午後	に​電話​します	。	I'll call you tomorrow afternoon.	80568 KK_kaku_ 6530089
+s	期間	きかん	período	period, term				滞在	期間	は​どの​くらい​です​か	。	How long will you stay?	137896 bunbuku 820783
+s	今朝	けさ	hoje de manhã	this morning					今朝	テレビ​で​ニュース​を​見ました	。	I saw the news on TV this morning.	10931378 small_snow 11008344
+s	今夜	こんや	esta noite	this evening, tonight					今夜	テレビ​を​見る​つもり​です	。	I'm going to watch TV this evening.	1179141 bunbuku 6873027
+s	日曜日	にちようび	domingo	Sunday					日曜日	は​家​で​ゆっくり​しました	。	I relaxed at home last Sunday.	122136 bunbuku 281867
+s	誕生	たんじょう vsn	nascimento	birth, nativity, creation				彼女​の	誕生	パーティー​は​明日​の​夜​行われます	。	Her birthday party will be tomorrow evening.	94141 bunbuku 508918
+s	冬	ふゆ	inverno	winter				私​は	冬	が​好き​です	。	I like winter.	154888 bunbuku 259651
+s	昨夜	さくや	ontem à noite	last night, yesterday evening					昨夜	は、​遅かった​ん​です	。	I stayed up late last night.	79130 small_snow 257711
+s	何時	なんじ	que horas	what time, which hour
+s	歴史	れきし	história	history, study of history				オーストラリア​の	歴史	に​興味​が​あります	。	I'm interested in the history of Australia.	3565573 tommy_san 3567269
+s	一週間	いっしゅうかん	uma semana	one week
+s	瞬間	しゅんかん	momento, instante	moment, instant				見た	瞬間、	彼女​だ​と​わかった	。	I recognized her the moment I saw her.	157274 bunbuku 257258
+s	時期	じき	período, momento, fase	time, season, time for doing something				この	時期	に​して​は​暖かい	。	It's warm for this time of year.	12035424 small_snow 242060
+s	来週	らいしゅう	semana que vem	next week					来週	また​お​会い​したい​です	。	I'd like to see you again next week.	1167597 bunbuku 325081
+s	誕生日	たんじょうび	aniversário	birthday
+s	先週	せんしゅう	semana passada	last week, week before					先週	彼​に​会いました	。	I saw him last week.	155474 bunbuku 259064
+s	休み	やすみ	férias, repouso	vacation, holiday, rest				お	休み	は​どう​でし​た​か	。	How was your holiday?	227300 bunbuku 64651
+s	第二	だいに	segundo	second
+s	昨年	さくねん	ano passado (formal)	last year					昨年	の​夏​オーストラリア​を​旅行​しました	。	I traveled to Australia last summer.	9044375 small_snow 8995888
+s	一時間	いちじかん	uma hora	one hour
+s	月曜日	げつようび	segunda-feira	Monday					月曜日	が​私​は​好き​です	。	I like Mondays.	2445796 x_meta 10576621
+s	回復	かいふく vsn	recuperação	restoration, recovery, recuperation				彼​は	回復	します​か	。	Will he recover?	1276641 bunbuku 2805901
+s	秋	あき	outono	autumn, fall				彼女​は​この	秋	結婚​します	。	She is getting married this fall.	92878 small_snow 310830
+s	日間	にっかん	dias (duração)	daytime, during the day
+s	将来	しょうらい vsn	futuro	future, prospects, future prospects				この​国​の	将来	が​心配​です	。	I am uneasy about the future of this country.	221934 tommy_san 59261
+s	暇	ひま vsn	tempo livre	spare time, free time, time off				午後​なら​少し	暇	が​あります	。	I have some free time in the afternoon.	174406 KK_kaku_ 240063
+*	ja-a2-v-fala-1	A2	v-fala	Verbos: falar
+v	語る	かたる v5	contar, narrar	to talk about, to speak of, to recite				自分​の​こと​を	語る	の​は​苦手​です	。	I don't like talking about myself.	11258009 small_snow 2322743
+v	聞ける	きける v1	poder ouvir	to tell
+v	知らせる	しらせる v1	avisar, informar	to notify, to advise, to let someone know something				わかって​いたら​あなた​に	知らせた	のに	。	I'd have let you know if I had known.	2068078 bunbuku 1890843
+v	頼む	たのむ v5	pedir	to request, to beg, to call				私​は​この​料理​を	頼みます		。	I'll order this dish.	10903677 small_snow 10903678
+v	答える	こたえる v1	responder	to answer, to reply, to answer a question				この​質問​に​どう	答えます	か	？	How would you answer this question?	11501627 bunbuku 1885873
+v	話しかける	はなしかける v1	abordar	to address, to accost a person, to begin to talk				隣​の​席​の​人​が​私​に	話しかけて	きました	。	The person sitting next to me started talking to me.	2129331 Blanka_Meduzo 9058333
+v	許す	ゆるす v5	permitir, perdoar, desculpar	to permit, to allow, to forgive				私​は​彼女​を	許さない		。	I won't forgive her.	2228452 tommy_san 2228453
+v	表す	あらわす v5	representar	to express, to represent, to signify				地図​の​青い​線​は​川​を	表す		。	The blue lines on the map represent rivers.	126861 arnab 277229
+v	しゃべる	しゃべる v5	falar	to talk, to chat, to let secrets out				彼​は​よく	しゃべる	人​だ	。	He talks a lot.	236981 bunbuku 2295540
+v	申し上げる	もうしあげる v1	dizer	to say, to tell				お詫び​の​言葉​を	申し上げたい	と​思います	。	I wish to say a word of apology.	9408321 bunbuku 63842
+v	尋ねる	たずねる v1	perguntar	to ask, to enquire, to search				明日​その​こと​について​彼​に	尋ねる	つもり​です	。	I will ask him about it tomorrow.	80600 bunbuku 323114
+v	数える	かぞえる v1	contar	to count, to enumerate, to number				うち​の​息子​は​百​まで	数えられる	ん​だ	。	My son can count up to a hundred now.	228176 bunbuku 24167
+v	呼びかける	よびかける v1	apelar	to appeal, to urge, to call out to
+v	命じる	めいじる v1	ordenar	to order, to command, to appoint				彼​は​私​に​部屋​を​掃除​せよ​と	命じた		。	He ordered me to sweep the room.	105974 mookeee 297712
+v	誘う	さそう v5	convidar, atrair	to invite, to ask, to tempt				友達​が​夕飯​に	誘って	くれました	。	A friend invited me to dinner.	11582755 small_snow 12418169
+*	ja-a2-v-mover-1	A2	v-mover	Verbos: mover-se
+v	泳ぐ	およぐ v5	nadar	to swim, to struggle through, to get along				魚​は	泳ぐ	こと​が​できます	。	Fish can swim.	3875292 small_snow 10798144
+v	降りる	おりる v1	descer	to alight, to get off, to descend				次​が​君​の	降りる	駅​です	。	The next station is where you get off.	150398 mookeee 876945
+v	下がる	さがる v5	descer, baixar	to come down, to go down, to hang				米​の​値段​が	下がった		。	The price of rice has come down.	83516 bunbuku 320200
+v	落ちる	おちる v1	cair	to fall, to drop, to decrease					落ちない	よう​に​注意​し​なさい	。	Be careful not to fall.	78536 mookeee 1345547
+v	越える	こえる v1	ultrapassar, exceder, atravessar	to cross over, to cross, to exceed				観光​バス​は、​国境​を	越えました		。	The tourist bus crossed the border.	11505775 small_snow 680398
+v	近づく	ちかづく v5	aproximar-se	to approach, to draw near, to get acquainted with				列車​は​町​に	近づいた		。	The train approached the town.	77471 mookeee 326248
+v	進む	すすむ v5	avançar, progredir	to make progress, to move ahead, to advance				さあ、	進んで、	進んで	。	Now move on.	3507474 arnab 2249709
+v	下ろす	おろす v5	arriar, derrubar, baixar	to take down, to bring down, to withdraw				これ​を	下ろす	の​手伝って​ください	。	Please help me take this down.	217665 bunbuku 987493
+v	動かす	うごかす v5	mover, mexer	to move, to shift, to operate				この​机​を	動かす	の​を​手伝って​くれません​か	。	Will you help me move this desk?	222511 mookeee 59840
+v	取り戻す	とりもどす v5	recuperar, reaver	to take back, to get back
+v	上る	のぼる v5	subir	to ascend, to go up, to rise
+v	別れる	わかれる v1	separar	to part, to part from, to separate				それ​って、	別れたい	って​こと	？	Does that mean you want to break up?	9698978 bunbuku 42397
+v	踏む	ふむ v5	pisar	to step on, to tread on, to set foot on				割れた​ガラス​を	踏む	な	。	Don't step on the broken glass.	184110 mookeee 21238
+v	飛ぶ	とぶ v5	voar	to fly, to soar, to jump				鳥​が​群れ​で	飛んで	いました	。	The birds were flying in a group.	10578156 small_snow 278195
+v	通る	とおる v5	passar, atravessar	to go by, to go past, to run				すみません、​前	通ります		。	Excuse me, I'm coming through.	2983012 tommy_san 2991970
+v	至る	いたる v5	alcançar, chegar, chegar a	to arrive at, to reach, to lead to					至って	普通​の​こと​です	。	It's very ordinary.	11582337 small_snow 9974556
+v	達する	たっする vs	alcançar	to reach, to get to, to accomplish				彼女​は​目的​を	達した		。	She achieved her goal.	86501 bunbuku 389034
+v	流す	ながす v5	derramar, despejar	to drain, to pour, to float
+v	渡る	わたる v5	atravessar, cruzar	to cross over, to go across, to extend				彼​が​道​を	渡る	の​を​見ました	。	I saw him cross the street.	9034866 bunbuku 260124
+v	去る	さる v5	partir, sair, abandonar	to leave, to go away, to pass				僕​が	去る	前​に​君​と​話したい	。	I'd like to talk to you before I leave.	7824116 Ninja 7821195
+v	出会う	であう v5	encontrar	to meet, to come across, to emerge and engage				どう​やって	出会った	の	？	How did you meet?	8719641 small_snow 8719514
+v	返す	かえす v5	devolver	to return, to restore, to turn over				明日​に​あなた​から​借りて​いた​お金​を	返します		。	Tomorrow, I'll return the money you lent me.	876687 thyc244 464276
+v	導く	みちびく v5	conduzir, canalizar	to guide, to lead, to derive
+v	押す	おす v5	empurrar	to push, to thrust, to press				ここ​を	押す	と​痛いです​か	？	Does it hurt when I press here?	8576147 small_snow 5336525
+v	迎える	むかえる v1	receber, ir buscar	to go out to meet, to receive, to reach				笑顔​で	迎えて	くれました	。	He greeted me with a smile.	10551968 small_snow 299654
+v	逃げる	にげる v1	fugir, escapar	to run away, to flee, to avoid				彼​が	逃げる	の​を​見ました	。	I saw him run away.	154413 bunbuku 28945
+v	落とす	おとす v5	deixar cair, soltar, perder	to drop, to lose, to clean off				すみません、​ナイフ​を	落として	しまいました	。	I'm sorry, I dropped my knife.	214129 bunbuku 51419
+v	回る	まわる v5	girar, circular, virar	to turn, to rotate, to go around				この​ハンドル​が​どうして​も	回らない	ん​だ	。	This handle will not turn.	223301 bunbuku 60632
+*	ja-a2-v-mudanca-1	A2	v-mudanca	Verbos: mudar
+v	慣れる	なれる v1	acostumar-se	to get used to, to grow accustomed to, to become skilled in				朝​早く​起きる​の​に​は	慣れています		。	I'm accustomed to getting up early.	126161 mookeee 277831
+v	頑張る	がんばる v5	esforçar-se	to persevere, to persist, to insist that					頑張る	価値​が​ある​の​か	？	Is it worth the effort?	11842596 small_snow 10639620
+v	加える	くわえる v1	adicionar, acrescentar	to add, to add up, to include				彼​は​コーヒー​に​少し​砂糖​を	加えた		。	He added a little sugar to the coffee.	113859 bunbuku 289814
+v	増える	ふえる v1	aumentar	to increase, to multiply				人口​は​着実​に	増えて	いた	。	There was a steady increase in population.	11090435 bunbuku 270347
+v	外す	はずす v5	soltar	to remove, to take off, to drop				すでに​あなた​の​名前​は​リスト​から	外しました		。	We've already taken your name off the list.	11652308 bunbuku 3442282
+v	減る	へる v5	diminuir	to decrease, to diminish, to decrease in size				この​町​の​人口​は	減った		。	The population of this city has decreased.	220522 mookeee 57845
+v	終える	おえる v1	concluir, terminar, acabar	to finish, to get through with, to come to an end				その​小説​は​読み	終えました	か	。	Have you finished reading the novel?	209253 bunbuku 16581
+v	育てる	そだてる v1	criar	to raise, to rear, to train				子供​を	育てる	に​は​良い​環境​です	。	It's a good place to raise children.	10219193 small_snow 10219190
+v	咲く	さく v5	desabrochar, florescer	to bloom, to flower				多く​の​植物​は​春​に​花​が	咲きます		。	Many plants bloom in the spring.	10157824 bunbuku 274876
+v	亡くなる	なくなる v5	falecer, morrer	to die, to pass away				彼​は​三​年​前​に	亡くなりました		。	He died three years ago.	1035901 bunbuku 822043
+v	済む	すむ v5	terminar, resolver-se	to finish, to end, to suffice				旅行​の​準備​は	済みました	か	。	Have you made all the arrangements for your trip?	78162 mookeee 325556
+v	下げる	さげる v1	baixar, reduzir	to lower, to reduce, to hang				価格​を	下げて	くだされば​条件​に​同意​します	。	I'll agree to the terms if you lower the price.	187279 bunbuku 24416
+*	ja-a2-acontecimentos-1	A2	acontecimentos	Acontecimentos
+s	開始	かいし vsn	início, começo	start, commencement
+s	始め	はじめ	começo, início	beginning, start, first				君​から	始め	なさい	。	You go first.	179089 small_snow 17945
+s	一度	いちど	uma vez	once, one time, temporarily				髪​は​月​に	一度	切る​よ	。	I get a haircut once a month.	11994172 small_snow 11163944
+s	向上	こうじょう vsn	aperfeiçoamento, elevação, progresso	elevation, rise
+s	変化	へんか vsn	mudança, transformação, variação	change, variation, variety					変化	の​時​でし​た	。	It was time for a change.	5348310 pekerappo 2891515
+s	爆発	ばくはつ vsn	explosão	explosion, detonation, outburst					爆発	で​建物​全体​が​揺れました	。	The explosion shook the whole building.	121384 KK_kaku_ 282622
+s	処理	しょり vsn	tratamento, processamento	processing, dealing with				すぐ​に	処理	します	。	We will take care of this for you.	214856 mookeee 52151
+s	大会	たいかい	torneio, competição, congresso	tournament, competition, mass meeting				私​たち​は​５月​に​サッカー​の	大会	が​あります	。	We have a soccer tournament in May.	166670 bunbuku 247832
+s	原因	げんいん vsn	causa	cause, origin				事故​の	原因	は​不明​だ	。	The cause of the accident is unknown.	236932 mookeee 263708
+s	運命	うんめい	destino	fate, destiny				あなた​は	運命	を​信じます​か	？	Do you believe in fate?	3555721 arnab 2646085
+s	改善	かいぜん vsn	melhoria, melhora	betterment, improvement, kaizen
+s	入り	いり	entrada	entering, entrance, attendance				今日​は​客​の	入り	が​悪い	。	There is only a small audience today.	171650 small_snow 242825
+s	反応	はんのう vsn	reação	reaction, response, physical reaction				彼​は​その​悪い​知らせ​に​どう	反応	しました​か	。	How did he react to the bad news?	1092017 bunbuku 681849
+s	殺害	さつがい vsn	assassinato	killing, murder
+s	前回	ぜんかい	da última vez	previous time, last time				彼​は	前回	の​会議​に​来なかった	。	He didn't come to the last meeting.	6037210 atmarksharp 289928
+s	勝利	しょうり vsn	vitória, triunfo	victory, triumph				ついに​彼ら​は	勝利	の​喜び​を​経験​した	。	At last, they experienced the joy of victory.	202620 arnab 39854
+s	当時	とうじ	naquela época	at that time, in those days				これ​が	当時	私​たち​の​泊まった​ホテル​です	。	This is the hotel where we stayed that time.	218850 bunbuku 2075864
+s	死亡	しぼう vsn	morte	death, dying				我々​は​彼​の	死亡	の​ニュース​に​ショック​を​受けた	。	We were shocked at the news of his death.	185608 bunbuku 22740
+s	総合	そうごう vsn	síntese	synthesis, combination, colligation
+s	偶然	ぐうぜん	acaso	coincidence, chance, contingency				私​は​彼​に	偶然	会った	。	I met him by chance.	154168 mookeee 257016
+s	地震	じしん	sismo, terremoto, terramoto	earthquake				昨夜、	地震	を​感じました​か	。	Did you feel the earthquake last night?	192980 small_snow 1422123
+s	成長	せいちょう vsn	crescimento, desenvolvimento	growth, development				その​少年​は​植物​の	成長	を​観察​した	。	The boy observed the growth of the plant.	209071 KK_kaku_ 46332
+s	救急	きゅうきゅう	urgência	first-aid, emergency, emergency medical aid
+s	調整	ちょうせい vsn	coordenação, regulação	adjustment, regulation, correction				彼​は​望遠鏡​を​自分​に​合う​よう​に	調整	した	。	He adjusted the telescope to his sight.	115382 bunbuku 288290
+s	強化	きょうか vsn	reforço, fortalecimento, consolidação	strengthening, intensifying, reinforcement
+s	流れ	ながれ	corrente, fluxo, curso	flow, stream, passage					流れ	は​池​に​注いで​いる	。	The stream flows into the pond.	78261 mookeee 495618
+*	ja-a2-v-maos-1	A2	v-maos	Verbos: usar as mãos
+v	取れる	とれる v1	soltar-se, sair	to come off, to go away, to disappear				この​シミ​が	取れない	ん​だ	。	This stain won't come out.	9927363 bunbuku 58106
+v	引く	ひく v5	puxar, tirar	to pull, to tug, to draw				私​は​連続​で​引き金​を	引いた		。	I pulled the trigger again and again.	10996935 bunbuku 11243550
+v	蹴る	ける v5	chutar	to kick, to refuse, to reject				彼女​は​彼​を	蹴った		。	She kicked him.	1431681 bunbuku 887256
+v	運ぶ	はこぶ v5	transportar	to carry, to transport, to carry out				その​箱、​僕​が	運びます	よ	。	Let me carry that box for you.	9941512 bunbuku 7733253
+v	切る	きる v5	cortar	to cut, to cut through, to sever				昨日、​木​を	切りました		。	I cut down a tree yesterday.	10899651 small_snow 12455090
+v	描く	えがく v5	pintar, desenhar	to draw, to paint, to depict				この​絵​は、​私​が	描きました		。	I painted this picture.	11588921 small_snow 10055318
+v	休む	やすむ v5	descansar, faltar	to rest, to have a break, to be absent				お腹​が​痛い​ので​今日​は	休みます		。	I have a stomachache, so I'll take the day off.	10587764 Sonata 10587777
+v	洗う	あらう v5	lavar	to wash, to cleanse, to inquire into				彼​は​車​を	洗っています		。	He is washing a car.	104632 tommy_san 299059
+v	打つ	うつ v5	bater, golpear	to hit, to strike, to sound				誰​が​ホームラン​を	打った	の​です​か	。	Who hit the home run?	136966 tommy__san 276270
+v	消す	けす v5	apagar, extinguir	to turn off, to switch off, to erase				テレビ​を	消して	いただけない​でしょ​う​か	？	Could you please turn off the TV?	8934043 bunbuku 4012248
+v	張る	はる v5	esticar, tensionar	to stretch, to spread, to stick
+v	破る	やぶる v5	rasgar, quebrar, derrotar	to tear, to rip, to break through				絶対​に​約束​を	破らない	こと	。	Never break your promise.	10320228 bunbuku 238540
+v	触れる	ふれる v1	tocar	to touch, to feel, to touch on				あの​青い​ボタン​に	触れて	は​いけない	。	Don't touch that blue button.	3555497 arnab 2275341
+v	結ぶ	むすぶ v5	amarrar, atar, ligar	to tie, to bind, to close				ネクタイ​を	結べる	の	？	Can you tie a tie?	9257453 small_snow 9257438
+v	掘る	ほる v5	cavar, escavar	to dig, to excavate, to dig up				その​犬​は​穴​を	掘って	いた	。	The dog was digging a hole.	210987 mookeee 48258
+v	投げる	なげる v1	atirar, jogar, lançar	to throw, to hurl, to give up				俺​に​物​を	投げる	な​よ	。	Don't throw things at me.	12115524 bunbuku 11915164
+*	ja-a2-estados-1	A2	estados	Situações
+s	幸せ	しあわせ	felicidade	happiness, good fortune					幸せ	は​心​の​状態​だ	。	Happiness is a state of mind.	10906862 SomeHungryBois 10501783
+s	無事	ぶじ	são e salvo	good health, safety, security				彼​は	無事	に​到着​した	。	He arrived safely.	99712 bunbuku 303987
+s	可能性	かのうせい	possibilidade, potencial	possibility, chance, potential
+s	調子	ちょうし	tom, condição	condition, state of health, vein				彼女​は​今日、​良い	調子	だ	。	She's in a good mood today.	8435582 Shigure 745685
+s	危険	きけん	perigo	danger, peril, risk				火​は	危険	な​の​です	。	Fire is dangerous.	12051974 bunbuku 4498706
+s	地獄	じごく	inferno	hell realm, Naraka, Hell
+s	有	ゆう	existência	existence, possession, having
+s	幸運	こううん	sorte	good luck, fortune				僕​は	幸運	に​も​成功​した	。	I had the good fortune to succeed.	81907 bunbuku 257378
+s	緊急	きんきゅう	urgência	urgency, emergency					緊急	事態​な​の​です	。	It's an emergency.	179934 bunbuku 1173321
+s	風邪	かぜ	resfriado	cold, influenza					風邪	が​ひどい​の​です	。	I have a bad cold.	83990 bunbuku 255478
+s	混乱	こんらん vsn	confusão, desordem	disorder, chaos, commotion				これ​が	混乱	の​元​です	。	This is the source of the confusion.	10464863 small_snow 10366265
+s	陰	かげ	sombra, yin	shade, shadow, behind				月​は​雲​の	陰	に​隠れています	。	The moon is behind the clouds.	175643 arnab 238821
+s	機会	きかい	oportunidade, chance, ocasião	chance, opportunity				彼女​に​自己​紹介​する	機会	が​なかった	。	I didn't get a chance to introduce myself to her.	94820 bunbuku 308886
+s	勝手	かって	por conta própria, egoísta	one's own convenience, one's way, convenience
+s	保安	ほあん	segurança	peace preservation, security, preservation of peace
+s	事態	じたい	situação, estado de coisas	situation, state of affairs				彼​は	事態	を​知らなかった	。	He was unaware of the situation.	105342 bunbuku 298347
+s	平和	へいわ	paz	peace, harmony					平和	は​とても​大切​です	。	Peace is very important.	83539 small_snow 9968716
+s	停止	ていし vsn	paralisação, interrupção, suspensão	stoppage, coming to a stop, ceasing				私​たち​の​乗った​電車​が​急	停止	した	。	Our train stopped suddenly.	1035153 bunbuku 20272
+s	感染	かんせん vsn	infecção	infection, contagion, being infected				パソコン​が​ウイルス​に	感染	した​よう​です	。	It seems that the computer was infected by a virus.	2515523 tommy_san 2592621
+s	一生	いっしょう	a vida inteira	whole life, lifetime				これ​は	一生	に​一​度​の​チャンス​な​ん​だ	。	This is the chance of a lifetime.	10944415 bunbuku 55614
+s	条件	じょうけん	condição	condition, term, terms				価格​を​下げて​くだされば	条件	に​同意​します	。	I'll agree to the terms if you lower the price.	187279 bunbuku 24416
+s	幸福	こうふく	felicidade, alegria	happiness, well-being				誰​でも	幸福	を​望んで​いる	。	Everybody wishes for happiness.	136808 mookeee 920171
+s	具合	ぐあい	condição, estado	condition, state, health				風邪​の	具合	は​どう​です​か	。	How's your cold?	83970 bunbuku 319746
+s	充実	じゅうじつ vsn	enriquecimento	fullness, completeness, enhancement
+s	怪我	けが vsn	ferida, lesão	injury, wound, mistake				彼​は​事故​で	怪我	を​した	。	He was hurt in the accident.	105371 bunbuku 298318
+s	加減	かげん vsn	grau, ajuste	degree, extent, condition
+s	不安	ふあん	ansiedade, inquietação, preocupação	anxiety, uneasiness, unrest				彼​は	不安	に​なった	。	He felt uneasy.	100485 bunbuku 303213
+s	名誉	めいよ	honra	honor, honour, prestige
+*	ja-a2-como-e-2	A2	como-e	Descrever 2
+a	有名	ゆうめい ana	famoso	famous, well-known, having a name				あなた​は	有名	です​か	？	Are you famous?	3368796 verbum 2244945
+a	遠い	とおい ai	distante	far, distant, remote				ボストン​は	遠い	ん​です​か	？	Is Boston far away?	8716658 bunbuku 3024127
+a	第一	だいいち	primeiro	first, foremost, most important
+a	正確	せいかく ana	preciso, exato, certo	accurate, correct				この​データ​は	正確	です​か	？	Is this data accurate?	8727523 bunbuku 4494634
+a	具体的	ぐたいてき ana	concreto	concrete, definite
+a	変	へん ana	estranho	strange, odd, unexpected				彼​は​時々	変	です	。	He's strange sometimes.	4730 bunbuku 1009348
+a	主	おも ana	principal, dono	chief, main				彼​は​その​計画​の	主	な​目的​を​説明​した	。	He explained the plan's main objective.	112957 KK_kaku_ 901560
+a	突然	とつぜん	de repente	abrupt, sudden					突然、	音​が​しなく​なった	。	The noise suddenly stopped.	10098062 small_snow 10098055
+a	偉大	いだい ana	magnífico	great, grand				彼女​は	偉大	な​画家​に​なった	。	She became a great artist.	91207 tommy__san 312507
+a	無料	むりょう	grátis, gratuito	free, gratuitous				この​新聞​は、	無料	です	。	This newspaper is free.	1012984 hambird 329684
+a	広い	ひろい ai	largo, amplo	spacious, vast, extensive				この​家​は​とても	広い		。	This house is very spacious.	222829 mookeee 60160
+a	白い	しろい ai	branco	white, blank, uncolored				その​犬​は	白いです		。	The dog is white.	210953 bunbuku 526365
+a	異常	いじょう ana	anormal, anormalidade	abnormal, unusual				僕​は	異常	な​物音​を​聞いた	。	I heard an unusual noise.	82001 bunbuku 454099
+a	厳しい	きびしい ai	rigoroso, duro, severo	severe, strict, hard				ここ​に​は​とても	厳しい	規則​が​あります	。	We have very strict rules here.	9462372 small_snow 9462363
+a	怖い	こわい ai	assustador, ter medo	scary, frightening, frightened				お母さん​が	怖い	ん​だ​よ	。	I'm scared of my mom.	10764043 small_snow 10620786
+a	暖かい	あたたかい ai	quente	warm, mild, physically warm				外​は	暖かい	よう​です	。	It seems warm outside.	184862 bunbuku 21993
+a	一般	いっぱん	geral, comum	general, universal, ordinary				その​理論​は	一般	に​認められて​いない	。	That theory isn't generally accepted.	206246 bunbuku 585472
+a	よろしい	よろしい ai	bom, bem	good, OK				それ​は	よろしく	ない​ん​じゃ​ない​か​な	。	Maybe it's not a good idea.	11633678 bunbuku 4015190
+a	赤い	あかい ai	vermelho	red, crimson, Red					赤い	色​の​自転車​を​持っています	。	I have a red bike.	2976168 Fukuko 1312784
+a	暗い	くらい ai	escuro	dark, gloomy, depressed					暗く	なる​前​に​帰ります	。	I'll be back before dark.	191271 small_snow 28432
+a	重い	おもい ai	pesado	heavy, weighty, important				この​箱​は​とても	重いです		。	This box is very heavy.	10901789 small_snow 1933181
+a	直接	ちょくせつ ana	direto, diretamente	direct, immediate				彼​は​あなた​に	直接	連絡​する​と​思います	。	He will be contacting you directly.	114926 bunbuku 288745
+a	最終	さいしゅう	último	last, final				これ​が	最終	電車​です	。	This is the last train.	10645490 bunbuku 790955
+*	ja-a2-qualidades-1	A2	qualidades	Qualidades
+s	新	しん	novidade	newness, novelty, Gregorian calendar
+s	違い	ちがい	diferença	difference, distinction, mistake				同じ​やつ​の​色	違い	って​あります​か	？	Do you have the same thing in a different color?	9682315 bunbuku 56055
+s	無駄	むだ	desperdício	futility, waste				それ​は​時間​の	無駄	です	。	It's a waste of time.	205106 small_snow 42348
+s	効果	こうか	efeito, eficácia	effect, effectiveness, effects				薬​の	効果	は​消えて​いた	。	The effect of the drug had worn off.	79488 bunbuku 324230
+s	程度	ていど	grau	degree, amount
+s	勇気	ゆうき	coragem	courage, bravery				君​は​とても	勇気	が​ある​ね	。	You're very brave.	177622 bunbuku 2218476
+s	色	いろ	cor	colour, color, complexion				好き​な	色	は​あります​か	？	Do you have a favorite color?	8576347 small_snow 6740409
+s	サイズ	サイズ	tamanho	size				他​の	サイズ	は​あります​か	？	Is there any other size?	10763914 small_snow 1137460
+s	陛下	へいか	majestade	Your Majesty, His Majesty
+s	自然	しぜん	natureza	nature, spontaneity				地震​や​洪水​は	自然	災害​です	。	Earthquakes and floods are natural disasters.	126869 bunbuku 277221
+s	能力	のうりょく	habilidade, capacidade	ability, faculty				彼​は​その​仕事​を​する	能力	が​ある	。	He has the ability to do the work.	210336 bunbuku 47603
+s	人気	にんき	popularidade	popularity, public favor					人気	が​ある​ん​です​か	？	Is it popular?	144227 small_snow 270338
+s	済み	ずみ	conclusão	finish, completion				この​テーブル​は​予約	済み	です	。	This table is reserved.	223528 bunbuku 60863
+s	部隊	ぶたい	tropa, força	force, unit, military unit
+s	権利	けんり	direito	right, privilege				お前​に​それ​を​言う	権利	は​ない	。	You've got no right to say that.	2690777 tommy_san 2541136
+s	集中	しゅうちゅう vsn	concentração	concentration, focusing one's attention, centralization				大切​な​こと​は	集中	する​こと​です	。	The important thing is to stay focused.	137445 KK_kaku_ 11117813
+s	途中	とちゅう	no meio do caminho	on the way, en route, in the middle of				駅​に​行く	途中	です​か	？	Are you on your way to the station?	232268 bunbuku 69638
+s	専門	せんもん	especialidade	speciality, specialty, sole interest				その​会社​で​は​高度​な	専門	性​が​要求​されます	。	A high degree of specialization is required in that company.	5955853 tatoebane 327093
+s	表現	ひょうげん vsn	expressão, representação	expression, representation, performance				もっと​いい	表現	方法​が​あります​か	？	Is there a better way to express this?	10531213 small_snow 10531216
+s	曲	きょく	canção, música	composition, piece of music, tune				この	曲	知っ​てる	？	Do you know this tune?	8026854 Ninja 8026567
+s	価格	かかく	preço	price, value				朝食​は	価格	に​含まれています​か	？	Does the price include breakfast?	733565 arihato 5270225
+s	距離	きょり	distância	distance, range, difference				学校​は​家​から​歩いて​いける	距離	です	。	The school is within walking distance of my house.	184390 small_snow 21518
+s	制御	せいぎょ vsn	controle	control, governing
+s	構成	こうせい vsn	composição	composition, construction				その​委員​会​は​全員​若い​先生​で	構成	されて​いた	。	The committee was composed entirely of young teachers.	212370 bunbuku 49652
+s	指輪	ゆびわ	anel	ring					指輪	は​どこ​に​も​なかった	。	The ring was nowhere to be found.	10172750 small_snow 47342
+s	我慢	がまん vsn	paciência, aguentar	endurance, patience, self-control				ちょっと	我慢	して	。	Just be patient.	10320510 small_snow 2249391
+s	レベル	レベル	nível	level, standard
+s	アクセス	アクセス vsn	acesso	access				彼​は​その​保存​情報​に	アクセス	できる	。	He has access to the stored information.	1179466 bunbuku 291165
+s	周辺	しゅうへん	periferia, arredores	circumference, outskirts, peripheral
+s	魅力	みりょく	atração	charm, fascination				彼女​は	魅力	的​な​女性​だ	。	She is a charming woman.	86598 bunbuku 539523
+s	安定	あんてい vsn	estabilidade	stability, steadiness
+s	権	けん	direito, poder	authority, power
+s	遅刻	ちこく vsn	atraso	lateness, tardiness				なぜ	遅刻	した​の​です​か	。	Why were you late?	199164 small_snow 36363
+s	態度	たいど	atitude, postura	attitude, manner, position				お前​の	態度、	あまり​良くない​ぞ	。	Your manners aren't very good.	9547812 bunbuku 433802
+s	正義	せいぎ	justiça	justice, right, justice (specifically				力​は	正義	なり	。	Might is right.	77809 mookeee 325909
+*	ja-a2-ferramentas-1	A2	ferramentas	Ferramentas e máquinas
+s	列車	れっしゃ	trem	train, railway train				君​は	列車	で​行きます​か	。	Will you go by train?	176814 bunbuku 237647
+s	試合	しあい vsn	partida, jogo	match, game				明日​テニス​の	試合	が​あります	。	I have a tennis match tomorrow.	10982719 small_snow 12016774
+s	時計	とけい	relógio	clock, watch				私​は	時計	を​買いました	。	I bought a watch.	156397 bunbuku 258137
+s	鍵	かぎ	chave	key, clue, lock					鍵	を​探す​の、​手伝いましょう​か	？	Shall I help you look for your keys?	11601138 bunbuku 2726740
+s	議員	ぎいん	deputado	member of an assembly, member of the Diet, member of a legislature
+s	ピアノ	ピアノ	piano	piano				部屋​に	ピアノ	が​置いて​あります	。	There's a piano in the room.	11821542 small_snow 10049999
+s	カメラ	カメラ	câmara, máquina fotográfica	camera, video camera, movie camera					カメラ	は​お​持ち​です​か	？	Do you have a camera?	3416580 arnab 63552
+s	台	だい	suporte, mesa	stand, rest, setting				車​を​何	台	お​持ち​です​か	。	How many cars do you own?	148957 bunbuku 5827791
+s	機械	きかい	máquina	machine, mechanism, instrument					機械	じゃ​なく​て、​人間​です	。	I'm a man, not a machine.	10759973 small_snow 10755595
+s	コンピュータ	コンピュータ	computador	computer				その	コンピュータ、	使えない​かも	。	The computer might not work.	8900632 small_snow 8900618
+s	インターネット	インターネット	internet, rede	Internet					インターネット	は​世界​を​変える​でしょ​う	。	The internet will change the world.	11924203 small_snow 10101043
+s	パソコン	パソコン	computador, computador pessoal	personal computer, PC					パソコン	が​好き​な​ん​です	。	I like computers.	11741901 small_snow 10117032
+s	ペン	ペン	caneta	pen					ペン	を​お​借り​できます​か	？	Can I borrow a pen?	11559607 small_snow 3327439
+s	ネット	ネット	rede	Internet, network, net				この​パソコン、	ネット	つながってます​か	？	Is this computer connected to the Internet?	3878596 tommy_san 3875882
+s	対処	たいしょ vsn	lidar com	dealing with, coping with, coping				この​問題​は​誰​が	対処	する​ん​だ	？	Who'll handle this problem?	5020168 huizi99 3821367
+*	ja-a2-v-social-1	A2	v-social	Verbos: conviver
+v	取り組む	とりくむ v5	abordar	to tackle, to come to grips with, to grapple with
+v	戦う	たたかう v5	lutar	to make war, to wage war, to compete				私​たち​は​最後​まで	戦います		。	We'll fight to the last.	10330004 bunbuku 7815362
+v	助ける	たすける v1	ajudar, salvar	to save, to rescue, to help				彼​は​よく​他​の​人​たち​を	助けています		。	He often helps others.	1163924 bunbuku 398875
+v	間違える	まちがえる v1	errar	to make a mistake, to commit an error, to mistake				すみません、	間違えました		。	Sorry, I made a mistake.	2312026 tommy_san 2312025
+v	分ける	わける v1	dividir	to divide, to split, to share				これ、​お​友達​と	分けて		。	Share this with your friends.	11589799 small_snow 5735591
+v	付き合う	つきあう v5	relacionar-se	to date, to go out with, to associate with					付き合った	こと​ない​ん​でしょ​う	？	You've never dated, have you?	10958161 small_snow 10958222
+v	訪ねる	たずねる v1	visitar	to visit, to call on				ボストン​を	訪ねる	こと​に​しました	。	I've decided to visit Boston.	8545619 small_snow 6262349
+v	訪れる	おとずれる v1	visitar	to visit, to call on, to arrive				どこ​を	訪れる	予定​です​か	。	Where will you visit?	200832 bunbuku 38034
+v	従う	したがう v5	obedecer	to obey, to abide by, to follow				私​は​指示​に	従って	いる​だけ​です	。	I'm just following orders.	2904879 tommy_san 2544742
+v	なす	なす v5	fazer	to do, to commit, to accomplish
+v	習う	ならう v5	aprender	to take lessons in, to be taught				お​花​を	習っています		。	I take lessons in flower arrangement.	227391 small_snow 64743
+v	生かす	いかす v5	ressuscitar	to make use of, to put to good use, to let live				その​魚​は	生かして	おこう	。	I'll keep the fish alive.	211433 bunbuku 9489119
+*	ja-a2-natureza-1	A2	natureza	Mundo natural
+s	銀行	ぎんこう	banco	bank, banking institution				私​は	銀行	で​働いて​いました	。	I worked at a bank.	157553 small_snow 12455240
+s	地	ち	terra, chão	earth, ground, place				社長​は	地	に​足​の​ついた​人物​だ	。	The president is a down-to-earth kind of man.	1700308 mookeee 265382
+s	天気	てんき	tempo (clima)	weather, fair weather, fine weather				この	天気	が​好き​です​か	？	Do you like this weather?	8026851 Ninja 8026573
+s	星	ほし	estrela	star, planet, asterisk				これ​は	星	の​本​です	。	This is a book about stars.	218240 bunbuku 55552
+s	草	くさ	grama, erva	grass, weed, LOL				馬​は	草	を​食べる	。	Horses eat grass.	2354089 wakatyann630 1830623
+s	天	てん	céu	sky, heaven, God				神​は	天	と​地​を​創造​した	。	God created the heaven and the earth.	144903 mookeee 269661
+s	太陽	たいよう	sol	Sun, greater yang					太陽	は​月​より​大きい​の​です	。	The sun is larger than the moon.	138110 bunbuku 275124
+s	せい	せい	culpa	consequence, outcome				私​の	せい	だ​と​思います​か	？	Do you think I'm to blame?	1456183 bunbuku 953225
+s	確保	かくほ vsn	garantia	securing, obtaining, belay				地方​の​道路​整備​の​ため​の​財源	確保	が​必要​です	。	It is necessary to secure financing for local road maintenance.	75879 mookeee 327839
+s	土	ど	terra, solo	earth, dirt, Saturday
+s	桜	さくら	cerejeira	cherry tree, cherry blossom, light pink				庭​に	桜	の​木​が​あります	。	There's a cherry tree in the garden.	9415252 small_snow 8910245
+s	島	しま	ilha	island, one's territory, one's turf					島	の​人​たち​は、​優しいです	。	The islanders are kind.	11589044 small_snow 12415520
+s	交換	こうかん vsn	troca	exchange, interchange				彼​は​円​を​ドル​と	交換	した	。	He exchanged yen for dollars.	1284778 bunbuku 294102
+s	電気	でんき	eletricidade	electricity, light, electric light					電気	が​消して​ありました	。	The electricity was turned off.	10901550 bunbuku 11085501
+s	雲	くも	nuvem	cloud, something clouded, foggy				月​は	雲	の​陰​に​隠れています	。	The moon is behind the clouds.	175643 arnab 238821
+s	運	うん	sorte	fortune, luck					運	が​良かった​だけ​だ​よ	。	I was just lucky.	8849874 bunbuku 2549373
+*	ja-a2-corpo-1	A2	corpo	Corpo e saúde
+s	毛	け	cabelo	hair, human hair, fur
+s	耳	みみ	orelha, ouvido	ear, hearing				あの​犬​は	耳	が​大きいです	。	That dog has big ears.	10901773 small_snow 10901774
+s	背	せ	costas, altura, estatura	back, one's back, height				彼​は​古い​伝統​に	背	を​向けた	。	He turned his back on the old tradition.	107555 tommy__san 296131
+s	歯	は	dente	tooth, teeth, cog					歯	が​ひどく​痛む​ん​です	。	I have a terrible toothache.	150976 bunbuku 263578
+s	遺体	いたい	corpo, cadáver	body, corpse
+s	髪	かみ	cabelo	hair, hair on the head				彼女​は​長い	髪	を​しています	。	She has long hair.	87846 bunbuku 315861
+s	腕	うで	braço	arm, ability, skill					腕	を​放して​くれません​か	。	Please let go of my arm.	77112 mookeee 776013
+s	首	くび	pescoço	neck, head, dismissal					首	が​少し​痛いです	。	My neck is a bit sore.	11310749 small_snow 5808863
+s	腹	はら	barriga, pança	abdomen, belly, womb
+s	肌	はだ	pele	skin, body, surface					肌	あれ​が​ひどい​の​です	。	I have a serious skin problem.	121346 mookeee 282660
+s	鼻	はな	nariz	nose, trunk				彼​は	鼻	が​高い	。	He has a long nose.	100654 bunbuku 296383
+s	神経	しんけい	nervo	nerve, nerves, sensitivity				その​雑音​は、​私​の	神経	に​さわります	。	The noise gets on my nerves.	210488 small_snow 47756
+s	涙	なみだ	lágrima	tear, tears, sympathy				彼女​は	涙	を​流し​ながら​答えました	。	She answered in tears.	86230 bunbuku 388578
+s	身体	しんたい	corpo	body, physical system					身体、	硬い​ね	。	My body is stiff.	9042359 small_snow 10214445
+*	ja-a2-comunicacao-2	A2	comunicacao	Comunicação 2
+s	提案	ていあん vsn	proposta, sugestão	proposal, proposition				あなた​の	提案	に​賛成​です	。	I agree to your proposal.	161593 small_snow 257119
+s	テーマ	テーマ	tema	theme, topic, musical motif				論文​の	テーマ	は​もう​決まった​の	？	Have you already decided what the topic of your thesis will be?	994919 mookeee 11521644
+s	基準	きじゅん	critério, norma	standard, criterion, standards				どんな	基準	で​誰​に​投票​する​か​決めています​か	。	What criteria do you use in deciding who to vote for?	1598454 bunbuku 997088
+s	司令	しれい vsn	comandante	command, commander
+s	文	ぶん	frase	sentence, composition, text				この	文	は​現在​形​です	。	This sentence is in the present tense.	2243170 tommy_san 2242959
+s	通信	つうしん vsn	correspondência, comunicação	correspondence, communication					通信	手段​が​機能​しなく​なった	。	Communications broke down.	1306248 bunbuku 56409
+s	契約	けいやく vsn	contrato, acordo	contract, compact					契約	書​に​ご​署名​を​お願い​します	。	Please sign your name on the contract.	9134127 bunbuku 237917
+s	言語	げんご	língua, linguagem, idioma	language, langue				たくさん​の	言語	を​勉強​しています	。	I study many languages.	2978471 Fukuko 2456789
+s	住所	じゅうしょ	endereço, residência	address, residence				名前​と	住所	を​お願い​します	。	Name and address, please.	993064 mookeee 266466
+s	ニュース	ニュース	notícia, novidade	news					ニュース	を​聞いて、​とても​驚きました	。	I was very surprised at the news.	236865 mookeee 35945
+s	証言	しょうげん vsn	testemunho	testimony, evidence				午後​に	証言	した​よ	。	I testified in the afternoon.	10914884 small_snow 10914885
+s	信号	しんごう vsn	semáforo, sinal	traffic light, traffic signal, signal					信号	は​全部​赤​だっ​た	。	The traffic lights were all red.	145705 bunbuku 268857
+s	申請	しんせい vsn	pedido	application, request				もう​パスポート​を	申請	しました​か	。	Have you applied for a passport yet?	194375 arnab 31549
+s	会話	かいわ vsn	conversa, conversação, diálogo	conversation, talk				この	会話	は​録音​されています	。	This conversation is being recorded.	1039345 bunbuku 700476
+s	一致	いっち vsn	acordo, concordância	agreement, accord, union				意見​が	一致	して​いる	。	We agree.	191067 bunbuku 628230
+s	指摘	してき vsn	observação	pointing out, identification				ご	指摘	ありがとう​ござい​ます	。	Thanks for pointing that out.	2665202 tommy_san 3728885
+s	詳細	しょうさい	detalhe, pormenor	details, particulars					詳細	を​教えて​ください	。	Give me the details.	7577137 Iwashi 1491976
+s	案内	あんない vsn	guia, informação	guidance, leading, information					案内	して​くれます​か	。	Show me the way, will you?	191238 small_snow 28399
+s	禁止	きんし vsn	proibição	prohibition, inhibition				この​通り​は​駐車	禁止	です	。	Parking is prohibited on this street.	220484 KK_kaku_ 11839555
+s	書類	しょるい	documento	document, papers				こちら​が​ご​依頼​の	書類	です	。	Here are the documents you asked for.	8924563 bunbuku 6569121
+s	記事	きじ	artigo	article, news story				あなた​は​この	記事	を​読みました​か	。	Have you read this article?	467414 Namikaze 70090
+s	同意	どうい vsn	consentimento	agreement, consent, same opinion				彼​は​私​の​意見​に	同意	しました	。	He agreed with me.	105907 bunbuku 2007154
+s	噂	うわさ vsn	rumor, boato	rumour, rumor				そんな	噂、	信じる​な​よ	。	Don't believe that rumor.	10668448 small_snow 9757300
+*	ja-a2-lugares-1	A2	lugares	Lugares
+s	現場	げんば	local, lugar	site, ground, actual spot				警察​が​事故	現場	に​着いた	。	The police got to the scene of the accident.	176284 tommy__san 238179
+s	州	しゅう	cantão, província	state, province, continent				アメリカ​で​は	州	によって​法律​が​違う	。	Laws differ from state to state in the United States.	230255 tommy_san 67621
+s	場	ば	lugar	place, spot, occasion				公園​は​憩い​の	場	です	。	Parks are places for relaxation.	10630326 small_snow 10630875
+s	向こう	むこう	o outro lado	opposite side, other side, over there					向こう	に​大きな​山​が​見えます	。	We can see a big mountain over there.	173851 bunbuku 240619
+s	公園	こうえん	parque	park				この​道​は	公園	まで​続いています	。	This road goes to the park.	1168377 bunbuku 57624
+s	オーストラリア	オーストラリア	Austrália	Australia					オーストラリア	から​来た​ん​です​か	？	Are you from Australia?	8722373 bunbuku 2646109
+s	側	がわ	lado	side, part, case				彼​は​彼女​の	側	に​います	。	He's at her side.	764103 arihato 712993
+s	米	べい	arroz	America, USA					米	文学​の​蔵書​が​たくさん​ある	。	I have a large library on American literature.	83482 bunbuku 261629
+s	分野	ぶんや	área, setor, disciplina	field, sphere
+s	行方	ゆくえ	paradeiro	whereabouts, destination, where one is headed
+s	地区	ちく	distrito, bairro	district, area				彼​は​ロンドン​の​貧しい	地区	に​住んで​いる	。	He lives in a poor district of London.	110300 arnab 293388
+s	席	せき	lugar, assento	seat, location, place				そこ​は​私​の	席	です	。	That's my seat.	10643769 small_snow 5906064
+s	ロシア	ロシア	Rússia	Russia					ロシア	は​とても​大きな​国​だ	。	Russia is a very big country.	8631614 small_snow 1475452
+s	県	けん	província	prefecture, county, type of administrative district
+s	周り	まわり	arredores	surroundings, neighbourhood, circumference
+s	様子	ようす	aparência	state, situation, appearance				彼​は​ひどく​疲れた	様子	だっ​た	。	He looked quite tired.	111137 mookeee 292548
+s	ロンドン	ロンドン	Londres	London				将来​は	ロンドン	に​行く​こと​を​希望​します	。	I'd like to go to London someday.	650667 arihato 654187
+s	大阪	おおさか	Osaka	Osaka					大阪	から​京都​まで​どれ​くらい​あります​か	。	How far is it from Osaka to Kyoto?	137560 bunbuku 275676
+s	末	まつ	fim	end, powder				今週	末	まで​に​は​届く​はず​です	。	You should receive them by the end of the week.	148142 tommy_san 266417
+s	終了	しゅうりょう vsn	fim	end, close				会議​は	終了	しました	。	The meeting ended.	1282979 bunbuku 1284135
+s	南	みなみ	sul	south, southerly, south wind				この​窓​は	南	向き​です	。	These windows look to the south.	220708 bunbuku 58030
+s	国家	こっか	nação, estado, país	state, country					国家	の​繁栄​は​市民​の​手​に​かかって​いる	。	The prosperity of a country depends upon its citizens.	173102 bunbuku 241370
+s	位置	いち vsn	posição, lugar	place, position, standing				選手​達​は​みな	位置	に​ついて​いた	。	All the players were in position.	141014 bunbuku 273558
+s	ニューヨーク	ニューヨーク	Nova York	New York				来週	ニューヨーク	に​行く​つもり​です	。	I will go to New York next week.	78659 mookeee 325057
+s	方向	ほうこう	direção	direction, orientation, course				あなた​は​どの	方向	へ​行こう​と​して​いる​の​です​か	？	What direction are you going?	1523070 jj1bdx 464534
+s	パリ	パリ	Paris	Paris					パリ	は​どこ​に​あります​か	。	Where is Paris?	197840 bunbuku 35029
+s	都市	とし	cidade	town, city				東京​は​とても​大きな	都市	です	。	Tokyo is a very big city.	124217 bunbuku 279776
+s	米国	べいこく	Estados Unidos (formal)	America, USA				彼​は	米国	の​市民​権​を​得た	。	He acquired American citizenship.	100157 bunbuku 303540
+s	帰宅	きたく vsn	volta para casa	returning home, going home				彼​は​すぐ​に	帰宅	します	。	He will soon return home.	113455 bunbuku 290217
+s	東京都	とうきょうと	metrópole de Tóquio	Tokyo Metropolis, Tokyo metropolitan area
+s	予約	よやく vsn	reserva	reservation, appointment, contract				この​テーブル​は	予約	済み​です	。	This table is reserved.	223528 bunbuku 60863
+s	立場	たちば	posição	position, situation, viewpoint				私​は​今​難しい	立場	に​います	。	I'm now in a delicate position.	156972 mookeee 6873074
+s	土地	とち	terreno	plot of land, lot, locality				いくつ​か​この	土地	の​ワイン​も​ござい​ます	。	We have some local wine.	229205 arnab 66563
+s	フランス	フランス	França	France				いつか	フランス	に​行って​みたい​です	。	I'd like to go to France sometime.	1035020 bunbuku 1035185
+s	地方	ちほう	região	district, region, country				彼​は​この​夏、​東北	地方	を​旅行​した	。	He traveled through the Tohoku district this summer.	113790 bunbuku 289883
+s	市内	しない	dentro da cidade	in the city, within the city, interior of a city				午後​は	市内	を​見て​回りました	。	We saw the sights of the city this afternoon.	11165388 bunbuku 242527
+s	出身	しゅっしん	origem, natural de	one's origin, hometown, place one comes from				ボストン​の	出身	な​ん​です	。	I'm from Boston.	10242747 bunbuku 2549516
+*	ja-a2-construcoes-1	A2	construcoes	Construções
+s	館	かん	solar, mansão	building, public building, large building				私​は​映画	館	に​いました	。	I was at the theater.	9580799 bunbuku 256730
+s	局	きょく	escritório, departamento	office, broadcasting station, bureau				郵便	局	は​どこ​です​か	。	Where's the post office?	79171 bunbuku 1477098
+s	ビル	ビル	prédio	multi-floor building, multi-storey building, bill of sale
+s	お店	おみせ	loja (educado)	store, shop
+s	壁	かべ	parede, muro	wall, partition, barrier				これら​の	壁	の​色​が​嫌い​です	。	I hate the color of these walls.	8545598 small_snow 2334117
+s	会場	かいじょう	local	assembly hall, meeting place
+s	建物	たてもの	edifício, construção	building				かなり​古い	建物	です	。	It's a very old building.	11582487 small_snow 12418503
+s	アパート	アパート	apartamento	apartment building, apartment block, apartment					アパート	を​借りた​の​です​か	。	Did you rent an apartment?	1306423 bunbuku 67769
+s	門	もん	portão	gate, school, phylum					門	の​前​で​待つ​よ	。	I'll wait for you at the front gate.	8572349 small_snow 8572348
+s	レストラン	レストラン	restaurante	restaurant				私​たち​は	レストラン	に​行きました	。	We went to a restaurant.	166112 bunbuku 248392
+s	橋	はし	ponte	bridge, bridge-like walkway, palace					橋	の​下​を​水​が​流れています	。	The water flows under the bridge.	2122000 Blanka_Meduzo 1224092
+s	構造	こうぞう	estrutura, construção	structure, construction
+*	ja-a2-objetos-1	A2	objetos	Objetos
+s	追加	ついか vsn	adição	addition, supplement					追加	料金​は​いくら​だっ​た	？	How much was the additional charge?	10802272 bunbuku 21240
+s	トランプ	トランプ	carta	playing cards					トランプ	は​好き​です​か	？	Do you like playing cards?	9812296 small_snow 6949893
+s	全	ぜん	todo	complete, in total
+s	庭	にわ	jardim	garden, yard, field				どの​家​に​も	庭	が​ありました	。	Every house had a garden.	200341 bunbuku 37543
+s	解放	かいほう vsn	libertação, emancipação, liberação	release, unleashing, deallocation				人質​は​無事​全員	解放	された	。	All the hostages were released unharmed.	144194 bunbuku 270372
+s	ケーキ	ケーキ	bolo	cake				母​は	ケーキ	が​大好き​です	。	My mother loves cake.	10901809 small_snow 10901811
+s	傘	かさ	guarda-chuva	umbrella, parasol, conical hat				この	傘	誰​の​です​か	？	Whose umbrella is this?	4769898 tommy_san 55519
+s	基地	きち	base	base				昨日、​彼​は	基地	に​帰らなかった	。	He didn't come back to the base yesterday.	170137 bunbuku 244347
+s	画面	がめん	tela	screen, image, picture					画面	もう​ちょっと​明るく​できます​か	？	Could you make the screen a bit brighter?	8943106 tommy_san 10106804
+s	搭載	とうさい vsn	equipado com	loading, equipping with
+s	空港	くうこう	aeroporto	airport					空港	は​すぐ​近く​に​あります	。	The airport is close by.	179345 bunbuku 1748541
+s	カード	カード	cartão	card, credit card, debit card				この​かばん​は	カード	で​買いました	。	I bought this bag with my credit card.	10899680 small_snow 12272760
+s	ジム	ジム	ginásio, academia, academia de ginástica	gym, gymnasium, fitness center				今日​は	ジム	に​行く​の	？	Are you going to the gym today?	8836520 bunbuku 2135459
+s	素材	そざい	material	ingredient, material, web page				この	素材	は​決して​すり減っ​たり​しない	。	This material never wears out.	220727 mookeee 58049
+s	床	ゆか	chão	floor, bed				僕、	床	で​寝れる​よ	。	I can sleep on the floor.	10470712 small_snow 10470674
+*	ja-a2-atos-3	A2	atos	Atividades 3
+s	提出	ていしゅつ vsn	apresentação	presentation, submission				もう​宿題​を	提出	しました​か	。	Have you handed in your homework?	194158 small_snow 31327
+s	旅	たび	viagem	travel, trip				彼​は	旅	を​する​事​に​慣れています	。	He is used to traveling.	99012 bunbuku 304688
+s	募集	ぼしゅう vsn	recrutamento	recruitment, invitation, raising
+s	おかげ	おかげ	graças a	assistance, help, grace					おかげ	さ​まで、​早く​終わらせる​こと​が​できました	。	Thanks to your help, I was able to finish early.	10859943 bunbuku 71001
+s	医療	いりょう	atendimento médico	medical treatment, medical care					医療	保険​に​は​入っています​か	。	Do you have medical insurance?	190732 small_snow 27892
+s	倍	ばい	dobro, vezes	double, twice				私​の​年齢​は​あなた​の​二	倍	です	。	I'm twice your age.	1237528 bunbuku 252791
+s	野球	やきゅう	beisebol	baseball				私​たち​は	野球	を​しました	。	We played baseball.	165066 bunbuku 249440
+s	プロジェクト	プロジェクト	projeto	project				なかなか​面白​そう​な	プロジェクト	だ	。	It's a very interesting project.	10946049 small_snow 10946045
+s	実験	じっけん vsn	experiência, experimentação, experimento	experiment, experimentation				その	実験	は​失敗​だっ​た	。	The experiment failed.	209634 small_snow 351258
+s	実行	じっこう vsn	execução	execution, carrying out, run				あなた​の​計画、	実行	した​ん​です​か	？	Did you carry out your plan?	997253 mookeee 70295
+s	講座	こうざ	cátedra, curso	course, academic university unit, chair				この	講座	って、​いい	？	Is this course good?	10570046 small_snow 10570038
+s	発売	はつばい vsn	lançamento	sale, offering for sale, launch of a product
+s	戦闘	せんとう vsn	combate, luta	battle, fight				彼​は​その	戦闘	で​負傷​した	。	He was wounded in the battle.	112579 bunbuku 291097
+s	合格	ごうかく vsn	aprovação	passing, pass, meeting				試験​に	合格	する​こと​が​できました	。	I was able to pass the test.	9838668 bunbuku 254153
+s	企画	きかく vsn	plano, projeto	planning, plan				彼​は	企画	課​で​働いて​いる	。	He works in the planning section.	108686 bunbuku 295002
+s	呼吸	こきゅう vsn	respiração	breathing, respiration, knack				普通​に	呼吸	して	。	Breathe normally.	3366933 arnab 2549401
+s	分析	ぶんせき vsn	análise	analysis				状況​を​どう	分析	します​か	。	How would you analyze the situation?	146016 bunbuku 268546
+s	外出	がいしゅつ vsn	saída	going out, outing				今​は	外出	したくない​気分​だ	。	I don't feel like going out right now.	1166932 bunbuku 257468
+s	助け	たすけ	socorro, ajuda	assistance, help				私​に​は	助け	が​必要​です	。	I need help.	11254430 sh5555 582309
+s	経営	けいえい vsn	gestão, administração	management, administration				父​は​その​店​を	経営	して​いる	。	My father manages the store.	84711 small_snow 2403715
+s	手続き	てつづき	procedimento	procedure, process, procedures					手続き	を​説明​して​いただけます​か	。	Please explain the procedure.	2552498 OrangeTart 2280393
+s	練習	れんしゅう vsn	exercício, treino, prática	practice, training				今朝​ピアノ	練習	を​しました​か	。	Did you practice the piano this morning?	172239 bunbuku 242233
+s	取得	しゅとく vsn	aquisição	obtaining, acquisition
+*	ja-a2-grupos-2	A2	grupos	Grupos e instituições 2
+s	代	だい	era	generation, age, charge				部屋	代	は​いくら​です​か	？	How much is the room charge?	84094 bunbuku 319622
+s	教会	きょうかい	igreja	church, congregation				以前​ここ​に	教会	が​ありました	。	There used to be a church here.	191193 mookeee 28341
+s	方々	かたがた	pessoas (respeitoso)	people, persons, here and there
+s	園	えん	jardim, jardim de infância, infantário	kindergarten, nursery school				動物	園	に​行きたい​ん​です	。	I'd like to go to the zoo.	123732 bunbuku 280263
+s	団体	だんたい	organização, grupo	organization, organisation, group					団体	旅行​は​楽しめない​ん​だ	。	I don't enjoy traveling in large groups.	1099149 bunbuku 953421
+s	スタッフ	スタッフ	equipe, pessoal	staff, staff member				彼女​は	スタッフ	を​まとめて​いける​と​思います​か	。	Do you think she can handle her staff?	92714 mookeee 310995
+s	委員会	いいんかい	comitê, comissão	committee, commission
+s	村	むら	aldeia	village				彼女​は​小さな	村	で​生まれました	。	She was born in a small village.	92413 bunbuku 311298
+s	軍	ぐん	forças armadas	army, armed forces, military authorities				家​から​遠くない​ところ​に​ある​の​は	軍	の​病院​です	。	Not far from the house was a military hospital.	2205072 bunbuku 807594
+s	当社	とうしゃ	nossa empresa	this company, this firm, this shrine
+s	軍隊	ぐんたい	forças armadas	armed forces, military, navy					軍隊	に​入りたい​ん​です	。	I want to join the army.	10655899 small_snow 2011910
+s	森	もり	floresta	forest, shrine grove					森	は​とても​静か​だっ​た	。	The forest was very still.	145074 tommy__san 269489
+s	ネットワーク	ネットワーク	rede	network
+s	小学校	しょうがっこう	escola primária	primary school, elementary school					小学校	の​時、​よく​椅子​取り​ゲーム​を​して​遊びました	。	We used to play musical chairs in elementary school.	2064078 bunbuku 1111141
+s	セット	セット vsn	conjunto, kit	set, combo, setting up				チェス	セット	が​欲しい​な	。	I want a chess set.	8720702 small_snow 3022560
+s	法律	ほうりつ	lei, legislação	law, legislation, The field				それ​は	法律	違反​です	。	That's against the law.	204869 bunbuku 42111
+s	高校	こうこう	ensino médio	senior high school, high school				彼​は	高校	の​生徒​です	。	He's a high school student.	107286 bunbuku 521976
+s	外国	がいこく	país estrangeiro	foreign country					外国	の​切手​を​持ってます​か	。	Do you have any foreign stamps?	184810 bunbuku 21940
+s	三人	さんにん	três pessoas	three people
+s	連邦	れんぽう	federação, confederação	federation, confederation					連邦	予算​は​かろうじて​議会​の​承認​を​得た	。	The federal budget was narrowly approved by Congress.	77411 mookeee 326308
+s	産業	さんぎょう	indústria	industry					産業	革命​は​イギリス​で​最初​に​起こった	。	The Industrial Revolution took place first in England.	1802563 bunbuku 245166
+s	里	さと	aldeia	village, hamlet, home
+*	ja-a2-adverbios-2	A2	adverbios	Quando, como e quanto 2
+d	結局	けっきょく	no fim das contas, finalmente, afinal	after all, in the end					結局、	お前​が​正しかった​な	。	You were right after all.	11635268 small_snow 238651
+d	どうぞ	どうぞ	por favor	please, kindly, by all means					どうぞ	窓​を​開けて​ください	。	Please open the window.	201262 bunbuku 274213
+d	何かと	なにかと	de um jeito ou de outro	one way, another
+d	ついに	ついに	finalmente, por fim	finally, in the end, after all				うち​の​姉​が	ついに	結婚​した​ん​です	。	My older sister finally got married.	9682288 bunbuku 1450204
+d	まさに	まさに	exatamente, precisamente, por excelência	exactly, just, right					まさに	これ​が​欲しかった​ん​です	。	This is just what I wanted.	2416433 tommy_san 55891
+d	同じく	おなじく	igualmente	in the same way, like
+d	一日中	いちにちじゅう	dia todo	all day long, all the day
+d	そのまま	そのまま	tal qual	without change, is, immediately
+d	つまり	つまり	em outras palavras, isto é, ou seja	that is to say, that is, in short
+d	まもなく	まもなく	em breve	soon, shortly, having no time to					まもなく	電車​が​到着​します	。	The train will arrive soon.	9372547 small_snow 2470191
+d	なんか	なんか	tipo assim, algo como	something like, things like				私	なんか	悪い​こと​した​っけ	？	Have I done something wrong?	9540621 small_snow 2062722
+d	はっきり	はっきり	claramente	clearly, plainly, visibly				もっと	はっきり	話せます​か	？	Can you speak more clearly?	11853681 small_snow 10049975
+d	何ら	なんら	nenhum, nada	in any way, at all
+d	いかが	いかが	como, que tal (educado)	how, in what way, what about				ビール​もう​一杯	いかが	です​か	？	How about another beer?	3698210 tommy_san 553951
+d	まるで	まるで	como se	if, though, at all				その​少年​は	まるで	女の子​の​よう​に​話します	。	That boy talks like a girl.	209120 small_snow 9525243
+d	しばらく	しばらく	por um tempo	for a while, for some time, for a moment				ここ	しばらく、	いい​天気​が​続いています	。	We've had nice weather for a while now.	11195094 small_snow 4141409
+d	別に	べつに	especialmente	particularly, especially, separately
+d	やっと	やっと	finalmente, enfim	at last, finally, barely				私​は	やっと	川​を​渡った	。	I finally got across the river.	158694 bunbuku 255834
+d	二度と	にどと	nunca mais	never again					二度と	しない​と​約束​します	。	I promise I'll never do it again.	10825527 small_snow 1877182
+*	ja-a2-pessoas-2	A2	pessoas	Gente e profissões 2
+s	閣下	かっか	excelência	your Excellency, his Excellency
+s	怪物	かいぶつ	monstro	monster, mysterious figure				以前​恐ろしい	怪物	が​住んで​いた	。	A hideous monster used to live there.	191161 bunbuku 28320
+s	戦士	せんし	guerreiro	soldier, combatant
+s	天使	てんし	anjo	angel, imperial messenger, envoy				君​は	天使	の​よう​な​人​だ	！	You're an angel.	4965 bunbuku 2218081
+s	親	おや	pais, pai ou mãe	parent, parents, dealer				うち​の	親	は​まだ​若いです	。	My parents are still young.	12164785 small_snow 10247725
+s	赤ちゃん	あかちゃん	bebê	baby, infant				動物​の	赤ちゃん	って、​かわいいです	。	Baby animals are cute.	9740692 small_snow 3120767
+s	金持ち	かねもち	rico	rich person, wealthy person					金持ち	に​なりたい​です​か	。	Do you want to be rich?	179667 bunbuku 18527
+s	夫人	ふじん	esposa, senhora	wife, Mrs, wife of a nobleman				招待客​の​中​に​は​市長​と​その	夫人	が​いた	。	Among the guests were the mayor and his wife.	146444 wat 268119
+s	竜	りゅう	dragão	dragon, Chinese dragon, Japanese dragon
+s	モンスター	モンスター	monstro	monster, monstrosity, giant				ベッド​の​下​に	モンスター	が​いる	。	There's a monster under my bed.	1528150 bunbuku 371429
+s	老人	ろうじん	velho, idoso	old person, senior citizen				あの	老人	は​誰​です​か	。	Who is that old man?	230414 mookeee 1147593
+s	王子	おうじ	príncipe	prince				私​が	王子	様​だっ​たら​いい​のに	。	I wish I were a prince.	167875 bunbuku 246623
+s	巨人	きょじん	gigante, titã	giant, great man, titan
+s	恋人	こいびと	namorado, namorada	lover, sweetheart, The Lovers					恋人	たち​は​お互い​に​腕​を​組んで​歩いて​いた	。	The lovers were walking arm in arm.	77436 mookeee 326283
+s	白	しろ	branco	white, innocence, innocent person					白	ワイン​は​お​好き​です​か	？	Do you like white wine?	3283009 tommy_san 434610
+s	惑星	わくせい	planeta	planet, dark horse, surprise contender				地球​は​美しい	惑星	だ	。	The earth is a beautiful planet.	126947 small_snow 277143
+s	味方	みかた vsn	aliado	friend, ally, taking sides				敵​の​敵​は	味方	です	。	The enemy of my enemy is my friend.	9641139 small_snow 1517827
+s	親友	しんゆう	melhor amigo	close friend, bosom friend				私​たち​は	親友	です	。	We're close friends.	1315711 bunbuku 248919
+s	赤ん坊	あかんぼう	bebê	baby, infant				来月	赤ん坊	が​生まれる​ん​です	。	We're going to have a baby next month.	78673 bunbuku 6874179
+s	大人	おとな	adulto	adult, grown-up, elder of a group				これ​は	大人	向け​の​映画​です	。	This is a film for adults.	9961109 small_snow 9961092
+s	会員	かいいん	membro	member, membership				私​は	会員	で​は​ない	。	I'm not a member.	3366878 arnab 2549317
+s	社長	しゃちょう	presidente da empresa	company president, manager, president					社長	は​現実​的​な​タイプ​の​人​だ	。	The president is a down-to-earth kind of man.	149176 mookeee 265382
+s	教師	きょうし	professor	teacher, instructor, religious instructor				私​の​父​は	教師	です	。	My father is a teacher.	162806 bunbuku 251708
+s	英雄	えいゆう	herói	hero, heroine					英雄	に​なんて​なりたく​も​ない	。	I don't want to be a hero.	9684672 small_snow 2049763
+s	首相	しゅしょう	primeiro-ministro	prime minister, chancellor					首相	は​明日​記者​会見​を​します	。	The Prime Minister will hold a press conference tomorrow.	148389 bunbuku 1318674
+s	サーバー	サーバー	servidor	server					サーバー	が​落ちて​いた	。	The server was down.	2298216 e4zh1nmcz 54205
+s	大佐	たいさ	coronel	colonel, captain
+*	ja-a2-pensamento-2	A2	pensamento	Ideias 2
+s	手術	しゅじゅつ vsn	cirurgia	surgery, operation					手術	が​必要​です​か	。	Do I need an operation?	148543 tommy__san 266016
+s	判断	はんだん vsn	juízo, julgamento	judgment, judgement, divination				あなた​の	判断	に​お​任せ​します	。	I will leave it to your judgement.	2265689 Ianagisacos 54341
+s	知り合い	しりあい	conhecido, conhecimento	acquaintance				あの​人​と​お	知り合い	です​か	。	Are you acquainted with the man?	230783 small_snow 68150
+s	接続	せつぞく vsn	conexão	connection, attachment, changing trains				インターネット​の	接続	が​遮断​された	。	My internet connection was cut off.	76852 mookeee 326868
+s	主義	しゅぎ	princípio	doctrine, rule				事​なかれ	主義	な​ん​です	。	I am playing it safe.	150912 KK_kaku_ 263644
+s	目標	もくひょう	objetivo	goal, target, mark				最初​の​攻撃​は	目標	を​外れた	。	The first attack missed the target.	170458 mookeee 244025
+s	タイプ	タイプ vsn	tipo	type, kind, one's type				彼女​は​私​の	タイプ	だ	。	She's my type.	89427 bunbuku 314284
+s	確信	かくしん vsn	convicção, certeza	conviction, belief				私​は​自分​が​正しい​と	確信	して​いる	。	I'm convinced that I'm right.	156304 bunbuku 6872916
+s	イメージ	イメージ vsn	imagem	image, impression, depiction				自分​の	イメージ	を​変えたい​ん​です	。	I'd like to change my image.	10094236 bunbuku 65871
+s	数学	すうがく	matemática	mathematics				彼​は	数学	が​得意​です	。	He's good at mathematics.	103464 bunbuku 10596973
+s	事業者	じぎょうしゃ	empresário	business operator, business person, businessperson
+s	設計	せっけい vsn	desenho, projeto, plano	plan, design				ご​自分​で	設計	なさった​の​です​か	。	Did you plan it yourself?	217151 bunbuku 54458
+s	意識	いしき vsn	consciência	consciousness, becoming aware, awareness				彼​は​病院​で	意識	を​回復​した	。	He regained consciousness in the hospital.	2311291 bunbuku 303088
+s	医	い	medicina	medicine, healing art, doctor
+s	負担	ふたん vsn	carga	burden, load, bearing				両親​に​これ​以上	負担	を​かけたくない	。	I don't want to be any more burden to my parents.	78047 mookeee 325671
+s	才能	さいのう	talento	talent, ability				彼​の	才能	は​素晴らしい	。	I admire his talent.	2208044 bunbuku 398525
+s	特徴	とくちょう	característica	feature, trait
+s	政治	せいじ	política	politics, government					政治	に​興味​が​あります​か	。	Are you interested in politics?	143204 bunbuku 69172
+s	正体	しょうたい	verdadeira identidade	true character, true form, consciousness
+s	テスト	テスト vsn	teste, prova	test, exam, trial				来週​から​毎日	テスト	が​あります	。	Starting next week, I have tests every day.	10982439 small_snow 11162143
+s	アイデア	アイデア	ideia	idea					アイデア	の​ご​提供、​ありがとう​ござい​ます	。	Thank you for sharing your ideas with us.	12049864 small_snow 8565814
+s	規則	きそく	regulamento, regra	rule, regulation				ここ​に​は​とても​厳しい	規則	が​あります	。	We have very strict rules here.	9462372 small_snow 9462363
+s	認識	にんしき vsn	reconhecimento	recognition, awareness				世界​は​彼​を	認識	して​いなかった	。	The world did not recognize him.	143465 arihato 271102
+*	ja-a2-geral-3	A2	geral	Mistura 3
+s	登場	とうじょう vsn	aparição	entrance, appearance, arrival
+s	朝食	ちょうしょく	café da manhã, desjejum	breakfast					朝食	の​準備​は​できています​か	。	Is breakfast ready?	126206 small_snow 277786
+s	卵	たまご	ovo	egg, eggs, future					卵	は​どう​料理​しましょう​か	。	How do you want your eggs?	78495 mookeee 2951896
+s	後悔	こうかい vsn	arrependimento	regret, repentance				やった​こと​を	後悔	してます	。	I regret having done it.	11273967 small_snow 9584690
+s	以内	いない	dentro de	within, inside of				三​日	以内	に​お​返事​いたします	。	I will answer within three days.	3468510 arnab 72650
+s	無視	むし vsn	desprezo	disregarding, ignoring				どうして	無視	する​の	？	Why do you ignore me?	9997579 small_snow 1291663
+s	知識	ちしき	conhecimento	knowledge, information				テレビ​は​私​たち​の	知識	を​広げて​くれます	。	Television helps us widen our knowledge.	10654625 bunbuku 39231
+s	兵器	へいき	arma, armamento	arms, weapon
+s	最大	さいだい	máximo	biggest, greatest				これ​が​世界	最大	の​車​です	。	This is the biggest car in the world.	10641529 bunbuku 55558
+s	ドレス	ドレス	vestido	dress, gown				私​は​姉​より​たくさん	ドレス	を​持っています	。	I have more dresses than my sister.	156580 bunbuku 257954
+s	ビール	ビール	cerveja	beer					ビール	は​お​好き​です​か	？	Do you like beer?	11555052 bunbuku 6785938
+s	両方	りょうほう	os dois, ambos	both, both sides				これ​と​あれ、	両方	買います	。	I'll buy both this one and that one.	10617805 small_snow 8768441
+s	タクシー	タクシー	táxi	taxi					タクシー	が​外​で​待機​しています	。	The taxi is waiting outside.	10227951 small_snow 40978
+s	酒	さけ	bebida alcoólica, saquê	alcohol, sake, any alcoholic beverage				あなた​は	酒	を​飲みます​か	？	Do you drink?	2876127 chaDQI 2782057
+s	支払い	しはらい	pagamento	payment				彼​は​借金​の	支払い	を​要求​した	。	He demanded payment of the debt.	104616 mookeee 299074
+s	道路	どうろ	estrada, caminho, rua	road, highway				これ​は	道路	地図​です	。	This is a road map.	218173 bunbuku 55484
+s	資金	しきん	fundos, capital	funds, capital					資金	の​こと​を​心配​する​必要​は​ない​よ	。	You don't have to worry about funds.	151004 bunbuku 263554
+s	海外	かいがい	exterior	foreign, abroad, area beyond seas					海外	に​行って​みたい​です​か	？	Would you like to go abroad?	9640653 bunbuku 16238
+s	六時	ろくじ	seis horas	six o'clock
+s	団	だん	grupo	group, body
+s	増加	ぞうか vsn	aumento, crescimento	increase, rise, increasing				犯罪​が	増加	して​いる	。	Crime is on the increase.	121227 bunbuku 282779
+s	ワイン	ワイン	vinho	wine					ワイン	は​お​嫌い​です​か	？	Don't you like wine?	10801972 small_snow 7745477
+s	空気	くうき	ar	air, atmosphere, mood				ここ​の	空気	は​ひどい​な	。	The air here is terrible.	12074588 small_snow 12074586
+s	興奮	こうふん vsn	agitação, excitação	excitement, stimulation				彼​は​大変	興奮	した	。	He was very excited.	102348 mookeee 301346
+*	ja-a2-como-e-3	A2	como-e	Descrever 3
+a	基本的	きほんてき ana	fundamental	fundamental, basic
+a	同様	どうよう	mesmo, igual	same, similar
+a	弱い	よわい ai	fraco	weak, frail, unskilled				私​の​足​は	弱い		。	My legs are weak.	1614460 Meow 1135866
+a	明らか	あきらか ana	óbvio, claro	clear, obvious, apparent				あなた​が​間違って​いる​の​は	明らか	です	。	It's obvious you're wrong.	2147332 bunbuku 7212533
+a	不思議	ふしぎ ana	misterioso, estranho	wonderful, marvelous, unthinkable				私​は​昨夜	不思議	な​夢​を​見ました	。	Last night I had a weird dream.	156681 bunbuku 932513
+a	たいてい	たいてい ana	em geral, geralmente	mostly, ordinarily, most					たいてい	の​人​が​そう​考える	。	Most people think so.	203944 bunbuku 41186
+a	当該	とうがい	em questão	appropriate, concerned
+a	特定	とくてい	específico	specific, particular
+a	確か	たしか ana	certo	sure, certain, reliable					確か	に​彼​は​信頼​できます	。	You can certainly rely on him.	184565 bunbuku 21692
+a	らしい	らしい ai	parece que	seeming, appearing				彼​は​急いで​いた	らしい		。	It appears that he was in a hurry.	108481 bunbuku 295205
+a	最低	さいてい	mínimo, horrível	worst, least, lowest				そこ​まで​は、	最低	１​時間​は​かかります	。	It takes an hour to get there, at least.	11257832 small_snow 10557207
+a	通常	つうじょう	normalmente	usual, ordinary
+a	気の毒	きのどく ana	digno de pena	pitiful, unfortunate, unpardonable
+a	国内	こくない	interior, interno	within the country, inside the county
+a	低い	ひくい ai	baixo	low, close to the ground, short				かなり​背​が	低い	ん​です	。	I'm pretty short.	11285720 small_snow 3893196
+a	優秀	ゆうしゅう ana	excelente	superior, excellent				彼女​は	優秀	な​学生​だ	。	She is an excellent student.	86456 bunbuku 317255
+a	久しぶり	ひさしぶり	há quanto tempo	long time no see, long time				本当に​お	久しぶり	です	。	It's been a long time.	10952580 bunbuku 417006
+a	確実	かくじつ ana	certo	certain, sure, inevitable				この​方法​は	確実	だ	。	This method is sure to work.	1690218 mookeee 57148
+a	甘い	あまい ai	doce	sweet-tasting, sweet, indulgent				それ​は	甘い	の	？	Is that sweet?	8692228 bunbuku 2176362
+a	あらゆる	あらゆる	todo	all, every				私​は​仕事​で	あらゆる	種類​の​人​と​接触​する	。	I come into contact with all kinds of people in my work.	156641 arnab 257893
+a	立派	りっぱ ana	esplêndido	splendid, fine, praiseworthy				彼​は	立派	な​紳士​です	。	He is a fine gentleman.	99026 bunbuku 304673
+a	隣	となり	vizinho, ao lado	next, adjoining					隣	に​座って​も​良いです​か	。	May I sit next to you?	77784 mookeee 325934
+a	大した	たいした	grande coisa	considerable, great				あれ​は	大した	詩​だ	。	That's a great poem.	229686 mookeee 395034
+*	ja-a2-comunicacao-3	A2	comunicacao	Comunicação 3
+s	冗談	じょうだん	brincadeira, piada	joke, jest					冗談	の​つもり​で​言った​ん​です	。	I meant it as a joke.	146111 bunbuku 42846
+s	忠告	ちゅうこく vsn	aviso, recomendação	advice, warning				ご	忠告	に従って​行動​します	。	I'll act on your advice.	217070 bunbuku 16987
+s	答え	こたえ	resposta	answer, reply, solution				もう	答え	は​出ました​か	。	Have you worked out the answer yet?	194015 bunbuku 31184
+s	書	しょ	caligrafia	book, document, calligraphy				参考	書	を​見たい​の​です​が	。	I want to look at the reference books.	169439 bunbuku 245047
+s	返事	へんじ vsn	resposta	reply, answer				すぐ​に	返事	を​お願い​します	。	Please reply soon.	11890845 small_snow 10515891
+s	ブログ	ブログ	blogue, blog	blog
+s	お知らせ	おしらせ	aviso, notificação	notice, notification				結果​が​出​次第	お知らせ	します	。	I will give you a call as soon as the decision comes through.	175880 KK_kaku_ 238585
+s	秘密	ひみつ	segredo, sigilo	secret, secrecy, mystery				この​情報​は、​企業	秘密	です	。	This information is a trade secret.	10796397 small_snow 9674175
+s	応答	おうとう vsn	resposta	reply, answer				ドア​を​ノック​した​が、	応答	は​なかった	。	I knocked on the door, but nobody answered.	10614353 bunbuku 39028
+s	条例	じょうれい	regulamento, ordenança, portaria	regulation, ordinance, regulations
+s	指紋	しもん	impressão digital	fingerprint				警察​は​バン​の	指紋	を​採取​した	。	The police dusted the van for fingerprints.	11965943 bunbuku 5806278
+s	記載	きさい vsn	menção, declaração	mention, record
+s	入力	にゅうりょく vsn	entrada de dados, contribuição	input, entry, power input				名前​を	入力	して	。	Input your name.	11957948 small_snow 10164875
+s	基本	きほん	base	basics, fundamentals				これ​は	基本	です	。	This is basic.	218460 small_snow 548021
+s	翻訳	ほんやく vsn	tradução	translation, deciphering, decoding				この​文​を	翻訳	して​いた​だけ​ませ​ん​か	？	Could you translate this sentence?	8679589 bunbuku 2375608
+s	解説	かいせつ vsn	comentário	explanation, commentary				あなた​の	解説、	好き​だ​よ	。	I like your explanation.	9550137 small_snow 9550132
+s	物語	ものがたり	conto, história	story, tale				これ​は​何とも​悲しい	物語	です	。	This is such a sad story.	1690128 mookeee 1898
+s	形式	けいしき	formato	form, format, formality
+s	無線	むせん	rádio	radio				マルコーニ​は	無線	を​発明​した	。	Marconi invented the radio.	195161 bunbuku 32335
+s	動画	どうが	vídeo	video, video clip, animation				この	動画、	どう​やって​作った​ん​です​か	？	How did you make this video?	3595752 tommy_san 9668425
+s	誤解	ごかい vsn	engano	misunderstanding					誤解	が​ある​よう​です	。	It seems to be a misunderstanding.	174215 bunbuku 8180807
+s	説得	せっとく vsn	persuasão	persuasion				彼​は​彼女​を	説得	しよう​と​した	。	He tried to persuade her.	100796 bunbuku 302901
+s	課	か	lição, seção	section, division, lesson				彼​は​企画	課	で​働いて​いる	。	He works in the planning section.	108686 bunbuku 295002
+s	標的	ひょうてき	alvo	target
+*	ja-a2-atos-4	A2	atos	Atividades 4
+s	指揮	しき vsn	comando	conducting, command, direction				彼​が​我が​軍​の	指揮	官​です	。	He is commander of our troops.	120551 bunbuku 283458
+s	手段	しゅだん	meio	means, way				目的​は	手段	を​選ばない	。	The end justifies the means.	79893 small_snow 26656
+s	所有	しょゆう vsn	propriedade, posse, possessão	possession, ownership, something that one owns				彼​は​その​土地​の	所有	権​を​放棄​した	。	He renounced the ownership of the land.	112490 small_snow 291187
+s	拡大	かくだい vsn	expansão, ampliação, aumento	expansion, extension, magnification				その​市場​は​急速​に	拡大	して​いる	。	That market has been rapidly expanding.	210086 bunbuku 47349
+s	修理	しゅうり vsn	conserto	repair, mending				車​の	修理	を​お願い​します	。	Please repair the car.	221427 small_snow 58751
+s	買い物	かいもの vsn	compra, compras	shopping, purchased goods				一緒​に	買い物	に​行きません​か	。	Will you go shopping with me?	164890 KK_kaku_ 249617
+s	展示	てんじ vsn	exibição, exposição	exhibition, display				毎年、	展示	会​を​開催​しています	。	We hold an exhibition every year.	10568483 bunbuku 249396
+s	困難	こんなん	dificuldade	difficulty, hardship, infeasibility				解決​する​に​は	困難	な​問題​です	。	The problem is too difficult to solve.	10303118 bunbuku 43648
+s	犯罪	はんざい	crime, delito	crime, offence					犯罪	が​増加​して​いる	。	Crime is on the increase.	121227 bunbuku 282779
+s	習慣	しゅうかん	hábito, costume	habit, custom, practice				それ​が	習慣	と​なりました	。	It became a habit.	10668560 small_snow 10668556
+s	別れ	わかれ	despedida, separação	parting, separation, breakup				なんで​あんた​達	別れ	ちゃった​の	？	Why did you break up?	11542001 bunbuku 12475806
+s	構築	こうちく vsn	construção	construction, building
+s	運用	うんよう vsn	operação, gestão	making use of, application, operation
+s	卒業	そつぎょう vsn	formatura, graduação	graduation, completion, leaving					卒業	したら​どう​する​つもり​です​か	。	What'll you do after graduation?	139676 small_snow 7868749
+s	比較	ひかく vsn	comparação	comparison				私​は​この​絵​と​あの​絵​を	比較	した	。	I compared this picture with that one.	160951 bunbuku 895779
+s	掃除	そうじ vsn	limpeza	cleaning, sweeping				お​部屋​の	掃除	を​しましょう​か	？	Shall I clean the room?	9344360 bunbuku 319586
+s	暴力	ぼうりょく	violência	violence, mayhem					暴力	は​どこ​に​でも​ある	。	There's violence everywhere.	11234985 KK_kaku_ 7120321
+s	起動	きどう vsn	ativação, inicialização, arranque	startup, booting up, especially a computer				パソコン​が	起動	しなく​なりました	。	My computer won't boot up.	2869687 tommy_san 4643092
+s	接触	せっしょく vsn	contato, contacto	touch, contact, dealings				私​は​仕事​で​あらゆる​種類​の​人​と	接触	する	。	I come into contact with all kinds of people in my work.	156641 arnab 257893
+s	スポーツ	スポーツ	esporte	sport, sports				どんな	スポーツ	が​好き​です​か	。	What sports do you like?	199574 bunbuku 36776
+s	改正	かいせい vsn	emenda	revision, amendment				時刻​表​が	改正	された	。	The timetable has been revised.	150475 small_snow 264082
+s	適用	てきよう vsn	aplicação, aplicativo	application, application of something				この​ルール​は	適用	されない​場合​が​ある	。	This rule can't be applied to every situation.	1046422 mookeee 1046423
