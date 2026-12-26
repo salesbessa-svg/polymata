@@ -1,7 +1,7 @@
 // Volans no celular · service worker gerado no build (vite.movel.config.ts). Não editar à mão.
-const VERSAO = "8f05299599d1"
+const VERSAO = "d6d5503fd46e"
 const CACHE = 'volans-casca-' + VERSAO
-const ARQUIVOS = ["./","assets/bricolage-grotesque-latin-ext-wght-normal-CcLUaPy7.woff2","assets/bricolage-grotesque-latin-wght-normal-DLoelf7F.woff2","assets/bricolage-grotesque-vietnamese-wght-normal-BUzh504Q.woff2","assets/esm-CytAf3no.js","assets/esm-DIzE38GL.js","assets/esm-DtmUETiy.js","assets/icon-CZgUpCzv.png","assets/movel-BQ9rZO_m.js","assets/movel-CqBKbX3s.css","assets/paraquedista-homem-BVhNJkZe.png","assets/paraquedista-velame-C38xhZzE.png","assets/web-BGY5N_LM.js","assets/web-CF5_7TGB.js","assets/web-D5SDJgR8.js","assets/wllama-Bhc_v9T1.js","assets/wllama-PiaDxA9P.wasm","icones/icone-192.png","icones/icone-512.png","icones/icone-mascara-512.png","index.html","manifest.webmanifest"]
+const ARQUIVOS = ["./","assets/bricolage-grotesque-latin-ext-wght-normal-CcLUaPy7.woff2","assets/bricolage-grotesque-latin-wght-normal-DLoelf7F.woff2","assets/bricolage-grotesque-vietnamese-wght-normal-BUzh504Q.woff2","assets/esm-B7UfOl9-.js","assets/esm-CqGTa_A_.js","assets/esm-hP81Yimu.js","assets/icon-CZgUpCzv.png","assets/movel-CWoitFY8.css","assets/movel-DSqQhbsv.js","assets/paraquedista-homem-BVhNJkZe.png","assets/paraquedista-velame-C38xhZzE.png","assets/web-ClF7YdWx.js","assets/web-Dsi71ZfP.js","assets/web-DwsTxNoo.js","assets/wllama-DXSoa2xq.js","assets/wllama-PiaDxA9P.wasm","icones/icone-192.png","icones/icone-512.png","icones/icone-mascara-512.png","index.html","manifest.webmanifest"]
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ARQUIVOS))) })
 self.addEventListener('activate', (e) => {
   e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k.startsWith('volans-casca-') && k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim()))
