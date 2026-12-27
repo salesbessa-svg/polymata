@@ -1,0 +1,1249 @@
++	A1	hello	I just wanted to say	hello		.		2012661 CK
++	A1	hello	Please say	hello	to your family	.		38901 Swift
++	A1	hello		Hello	there, what's new	?		2258659 _undertoad
++	A1	hello		Hello,	how are you doing	?		505657 Zifre
++	A1	hello	Tom said	hello		.		2549605 CK
++	A1	hi	I just wanted to say	hi		.		2374104 CK
++	A1	hi		Hi,	come on in	.		3130462 CK
++	A1	hi	Have you already said	hi	to Tom	?		7794641 CK
++	A1	hi	Tell Tom	hi	for me	.		3199838 CK
++	A1	hi	Tom says	hi		.		9433378 shekitten
++	A1	good morning	I said	good morning		.		2405823 CK
++	A1	good morning		Good morning,	sweetheart	.		1808502 CK
++	A1	good morning		Good morning,	Tom	.		2549163 CK
++	A1	good morning		Good morning,	everyone	.		22127 CK
++	A1	good morning		Good morning,	everybody	.		22122 CK
++	A1	goodbye	Do you want to say	goodbye		?		2042941 CK
++	A1	goodbye	He quietly said	goodbye		.		922238 zvaigzne
++	A1	goodbye	I suppose this is	goodbye		.		11917897 sundown
++	A1	goodbye	Give me a	goodbye	kiss	.		4531427 CK
++	A1	goodbye	We were just saying	goodbye		.		3313053 CK
++	A1	see you tomorrow		See you tomorrow	at the library	.		323425 CK
++	A1	see you tomorrow	Can I	see you tomorrow		?		3819204 CK
++	A1	see you tomorrow		See you tomorrow		.		497969 FeuDRenais
++	A1	see you tomorrow	We'll	see you tomorrow		.		3311991 CK
++	A1	see you tomorrow	OK,	see you tomorrow		.		9418428 CK
++	A1	my name is		My name is	on the door	.		3426167 CK
++	A1	my name is	Hi,	my name is	Tom	.		4500043 CK
++	A1	my name is		My name is	known to everybody in my school	.		251969 CM
++	A1	what is your name		What is your name		?		70623 sacredceltic
++	A1	what is your name		What is your name,	sir	?		1493518 Spamster
++	A1	nice to meet you		Nice to meet you		.		499617 Shishir
++	A1	nice to meet you	It's	nice to meet you		.		64723 CK
++	A1	nice to meet you	It was	nice to meet you,	Tom	.		3394278 CK
++	A1	how are you		How are you	doing for money	?		1493784 niceguydave
++	A1	how are you		How are you	going to help	?		2891247 CK
++	A1	how are you		How are you	feeling now	?		2976323 Hybrid
++	A1	how are you		How are you	taking it	?		3731824 CM
++	A1	how are you	Hello,	how are you		?		138868 CK
++	A1	i	Can	I	go to bed now	?		3283434 Hybrid
++	A1	i		I	know who I am	.		1828615 Amastan
++	A1	i		I	did it for him	.		1790780 Spamster
++	A1	i		I	live in the city	.		848987 Vulgaris
++	A1	i	Just do what	I	say	.		3393204 CK
++	A1	i	This	I	have to see	.		3722274 CM
++	A1	i	What am	I	here for	?		3393281 CK
++	A1	i	You knew	I	was here	.		3331056 CK
++	A1	i	Could	I	have a sip	?		4829900 Hybrid
++	A1	be	It has to	be	me	.		2649008 CK
++	A1	be	I	was	on the bus	.		4500119 CK
++	A1	be		Is	this a new car	?		5102517 CK
++	A1	be	He	is	still in bed	.		292838 kebukebu
++	A1	be	We know who you	are		.		1828652 Amastan
++	A1	be	She must	be	sick	.		316692 CK
++	A1	fine	This is going to be	fine		.		2892214 CK
++	A1	fine	My computer works	fine	now	.		3729308 CM
++	A1	fine	I said I was	fine		.		2405837 CK
++	A1	fine	They were	fine		.		2243380 CK
++	A1	fine	We did	fine		.		2241067 CK
++	A1	late	I knew it was too	late		.		4135138 CK
++	A1	late	Are we going to be	late		?		2951504 CK
++	A1	late	Please pardon me for coming	late		.		277364 CK
++	A1	late	He came home very	late		.		291589 CK
++	A1	late	Our train is	late		.		2064521 halfb1t
++	A1	thank you	I want to say	thank you		.		2033127 CK
++	A1	thank you		Thank you	for coming with me	.		3096378 CK
++	A1	thank you	We	thank you	very much	!		855385 piksea
++	A1	thank you		Thank you,	my friend	.		1587271 Spamster
++	A1	thank you		Thank you,	Doctor	.		272771 CM
++	A1	please	Can we have a menu,	please		?		4135152 CK
++	A1	please	Give me the car key,	please		.		1808153 pne
++	A1	please		Please	say hello to your parents	.		1127411 CK
++	A1	please	Could you come in here,	please		.		3096330 CK
++	A1	please	Lemon tea without sugar,	please		.		1392600 CM
++	A1	excuse me		Excuse me,	what did you say	?		4117146 CK
++	A1	excuse me	Please	excuse me	for coming late	.		277408 CK
++	A1	excuse me		Excuse me,	but I feel sick	.		51488 CK
++	A1	excuse me		Excuse me,	where is the café	?		403093 Ramses
++	A1	excuse me	He will	excuse me		.		298103 CK
++	A1	i am sorry		I am sorry	for you	.		64682 CM
++	A1	i am sorry		I am sorry	for what I did	.		620127 ulyssemc1
++	A1	i am sorry		I am sorry		.		3120141 harshnisar
++	A1	i am sorry		I am sorry	that my friend is not here	.		252000 CK
++	A1	yes		Yes,	I like it very much	.		35528 CK
++	A1	yes	Just say	yes	or no	.		66672 CK
++	A1	yes	My answer is still	yes		.		3818361 CK
++	A1	yes	He has already said	yes		.		290307 CK
++	A1	yes		Yes,	we can go	.		437862 CM
++	A1	no	I have	no	books to read	.		1498981 weihaiping
++	A1	no		No	news is a good news	.		3736162 CK
++	A1	no	There was	no	money for rebuilding	.		804351 Source_VOA
++	A1	no	We had	no	drinking water	.		1595374 CM
++	A1	no	You people are	no	fun	.		2821604 CK
++	A1	you	Do I have to pay	you		?		1886119 CK
++	A1	you	Did	you	buy a new car	?		1886162 CK
++	A1	you	It is good to see	you		.		1587304 Spamster
++	A1	you	I feel like I know	you		.		2326000 CK
++	A1	you	When do	you	need it by	?		869457 CK
++	A1	you	He wants to talk to	you		.		1931974 Spamster
++	A1	you	We saw	you	come in	.		3313002 CK
++	A1	you	Tell us who	you	are	.		6118884 mailohilohi
++	A1	you	This is not for	you		.		3818150 CK
++	A1	you		You	can go home now	.		31403 CK
++	A1	he		He	asked me to do it	.		1767418 Spamster
++	A1	he		He	has bought a new car	.		299900 CK
++	A1	he	Could you tell what	he	said	?		772776 marloncori
++	A1	he		He	was in his shirt sleeves	.		2258517 _undertoad
++	A1	he	She asked him where	he	lived	.		886986 CK
++	A1	he	I know who	he	is	.		260119 CK
++	A1	he	Where did	he	learn this	?		1723849 Spamster
++	A1	he	I suppose	he	will be late	.		301513 CK
++	A1	he	Can	he	see us	?		1887051 Spamster
++	A1	she	Do you know who	she	is	?		308085 CK
++	A1	she		She	cut the cake in two	.		505940 blay_paul
++	A1	she		She	said she had a cold	.		316854 CK
++	A1	she	Ask her what	she	has done	.		308194 CK
++	A1	she	He asked me where	she	lived	.		297453 CK
++	A1	she		She	came to see us yesterday	.		313823 CK
++	A1	she	Will	she	come home at five	?		310189 Zifre
++	A1	she	Did	she	say it	?		1357260 sacredceltic
++	A1	she	Does	she	live here	?		2802528 Deerhound
++	A1	it	I am going to do	it		.		254788 CK
++	A1	it	Buy a book and read	it		.		2395940 CK
++	A1	it	Tell	it	to him, not me	!		706859 papabear
++	A1	it	What was in	it	for you	?		3731989 CM
++	A1	it	She must have done	it	yesterday	.		311470 CK
++	A1	it	He had fun with	it		.		1723967 Spamster
++	A1	it	We know who did	it		.		4887811 CK
++	A1	it	Is	it	near your house	?		42494 CK
++	A1	it		It	gave me the creeps	.		42354 CK
++	A1	it	Will	it	be hot tomorrow	?		323288 CK
++	A1	it	My dog ate	it		.		3154794 CK
++	A1	we	Do	we	have to go now	?		3738834 CK
++	A1	we		We	live in a big city	.		249049 CK
++	A1	we		We	saw her enter the room	.		249286 CK
++	A1	we	I knew	we	would be friends	.		5214649 CK
++	A1	we		We	ate steak and drank wine	.		248028 CK
++	A1	we	They know where	we	are	.		2546461 CK
++	A1	we	She cut in when	we	were talking	.		247173 CK
++	A1	we	Can	we	help you	?		2766139 CK
++	A1	we	What will	we	eat	?		3217054 Dreamk33
++	A1	they	Do	they	have to do it	?		3823336 CK
++	A1	they		They	live in a big house	.		3763423 cromwellt
++	A1	they	He did what	they	told him	.		1120644 ellasevia
++	A1	they	Yesterday,	they	went to the movies	.		1439497 marcelostockle
++	A1	they	Actually,	they	want to pay us	.		2013855 CK
++	A1	they	I knew	they	were your friends	.		2374814 CK
++	A1	they	When will	they	open the meeting	?		2780722 sharptoothed
++	A1	they		They	had fun with us	.		1723972 Spamster
++	A1	they	We know who	they	are	.		1828806 Amastan
++	A1	they	Can	they	see me	?		1887058 Spamster
++	A1	this	I have to go do	this		.		2360508 CK
++	A1	this	It is hot in	this	room	.		57313 CK
++	A1	this	Can you open	this	for me	?		3328153 CK
++	A1	this	Please tell me what	this	is	.		6383983 CK
++	A1	this		This	medicine will do you good	!		56609 CM
++	A1	this	We need	this	report by tomorrow	.		680462 Source_VOA
++	A1	this		This	must be my book	.		2783841 Gulo_Luscus
++	A1	this	He lives on	this	street	.		289949 CK
++	A1	this	Take	this	home with you	.		4968954 CK
++	A1	this	Where did they learn	this		?		1723848 Spamster
++	A1	who	Do you know	who	I am	?		2726734 WestofEden
++	A1	who	Go and see	who	it is	.		276272 CK
++	A1	who		Who	will the new teacher be	?		1757926 CM
++	A1	who	Just tell me	who	to call	.		3200110 CK
++	A1	who	I knew	who	did it	.		2375738 CK
++	A1	who	We are	who	we are	.		3524784 ConqueRRoR
++	A1	who		Who	lives in this house	?		1358863 CM
++	A1	who	He knows	who	she is	.		1828593 Amastan
++	A1	who	I have friends	who	can help me	.		2359532 CK
++	A1	not	Do you like it or	not		?		5042310 rmdas
++	A1	not	He did	not	read the book	.		2122309 freddy1
++	A1	not	I could	not	speak to him	.		260503 CK
++	A1	not	She is	not	a good person	.		852878 piksea
++	A1	not	This does	not	make me happy	.		2044675 CK
++	A1	not	We must	not	be late	.		277393 adjusting
++	A1	a	I have	a	new red car	.		259020 CK
++	A1	a		A	house is not a home	.		3501308 CK
++	A1	a	Can I buy you	a	drink	?		27375 CK
++	A1	a	It was	a	very big room	.		42681 CK
++	A1	a	He wanted to buy	a	book	.		2564519 CM
++	A1	a	Take the dog for	a	walk	.		2545862 CK
++	A1	a	She has given me	a	shirt	.		2675295 fekundulo
++	A1	a	We eat soup with	a	spoon	.		247989 CK
++	A1	a	This is	an	old book	.		55733 CK
++	A1	a	I am eating	an	apple	.		29612 CK
++	A1	a	I live in	an	apartment	.		252968 CK
++	A1	a	Do you need	an	ambulance	?		19591 CK
++	A1	and	Take a book	and	read it	.		1803 CK
++	A1	and	Will you come	and	see me	?		914062 Jane_Austen
++	A1	and	His house was small	and	old	.		285696 CK
++	A1	and	Go	and	play with your friends	.		3010121 Hybrid
++	A1	and	I have eight brothers	and	sisters	.		249771 CK
++	A1	and	What does two	and	two make	?		11027642 sundown
++	A1	and	He likes ham	and	eggs	.		292421 CK
++	A1	and	They ate	and	drank wine	.		1768814 Spamster
++	A1	and	We are brother	and	sister	.		248611 CK
++	A1	and	Eat	and	drink	.		37659 CM
++	A1	and	Live	and	learn	.		2588711 Dejo
++	A1	or	Did you say yes	or	no	?		5205855 CK
++	A1	or	Is this pencil red	or	white	?		1764751 CK
++	A1	or	Take her to the	OR		.		1311768 CK
++	A1	or	Are they coming at six	or	at seven	?		663915 bluepie88
++	A1	or	Like it	or	not, you must do it	.		1069086 tigro1973
++	A1	or	There were no flowers	or	trees on his street	.		283840 CS
++	A1	or	Give me a day	or	two	.		3151554 CK
++	A1	or	Onions can be eaten raw	or	cooked	.		954225 CK
++	A1	or	For snacks, she eats fruit	or	nuts	.		953269 CK
++	A1	doctor	Did you go to the	doctor		?		28063 CK
++	A1	doctor	He is a very good	doctor		.		2968339 CK
++	A1	doctor	I just spoke with your	doctor		.		2373981 CK
++	A1	doctor	Two	doctors	were talking shop	.		280881 CM
++	A1	doctor	We are	doctors		.		247737 CK
++	A1	student	A	student	wants to see you	.		21456 CK
++	A1	student	I already talked to this	student		.		408051 Dorenda
++	A1	student	There are	students	in the library	.		3225874 CM
++	A1	student	They have many	students		.		1572847 fanty
++	A1	student	Your	student	called me	.		70503 CK
++	A1	teacher	I want to be a	teacher		.		2090872 CK
++	A1	teacher	He asked his	teacher	for advice	.		1671935 Spamster
++	A1	teacher	They are in the	teachers	' room	.		306884 CK
++	A1	teacher	Do you like your	teachers		?		3924647 Hybrid
++	A1	teacher	There comes our	teacher		.		272802 CK
++	A1	my	Can I eat in	my	room	?		3160528 Hybrid
++	A1	my		My	advice is to go home	.		3831274 CK
++	A1	my	Do you like	my	new shirt	?		5304628 CK
++	A1	my	She took me for	my	brother	.		314429 CM
++	A1	my		My	sister has a sweet tooth	.		250961 CK
++	A1	my	The dog ate	my	shoe	.		635903 Zifre
++	A1	my	He called at	my	house	.		297789 CM
++	A1	my	They are	my	old friends	.		914056 Jane_Austen
++	A1	my	Please make	my	bed	.		2259088 _undertoad
++	A1	my	Yesterday was	my	birthday	.		244539 CK
++	A1	your	Do you talk to	your	dog	?		953212 CK
++	A1	your	I want to see	your	boss	.		2222305 Hybrid
++	A1	your	Can I take	your	order now	?		54368 CK
++	A1	your	My car is at	your	disposal	.		251074 CK
++	A1	your		Your	brother will not buy it	.		770168 marloncori
++	A1	your	We know where	your	family lives	.		5548403 CK
++	A1	your	When does	your	summer vacation start	?		1495746 CK
++	A1	your	Go on with	your	work	.		2647174 CK
++	A1	your	Give me	your	money	!		6689356 CM
++	A1	your	Here are	your	keys	.		35586 CK
++	A1	your	Please make	your	bed	.		839048 Scott
++	A1	his		His	house is by a river	.		1213446 alec
++	A1	his	He made it for	his	sister	.		303845 CK
++	A1	his	This is not to	his	liking	.		2259701 _undertoad
++	A1	his	Our teacher likes	his	new car	.		273010 CK
++	A1	his	I helped him with	his	homework	.		260666 CK
++	A1	his		His	dog barks at me	.		285995 CK
++	A1	his	What is she doing in	his	office	?		2426355 Amastan
++	A1	his	The butler brought Tom	his	coffee	.		6620348 Hybrid
++	A1	his	Did you see	his	face	?		1624884 marcelostockle
++	A1	her	I told	her	what to do	.		261160 U2FS
++	A1	her	He bought a dress for	her		.		302728 CK
++	A1	her	Has she finished	her	work yet	?		312333 CK
++	A1	her	Did you see	her	there	?		70008 CK
++	A1	her	The news made	her	happy	.		50076 CK
++	A1	her		Her	family is very large	.		309110 CK
++	A1	her	They are reading	her	book	.		1556175 CK
++	A1	her	We saw	her	dance	.		249287 CK
++	A1	her	Call	her	tomorrow	.		323070 CK
++	A1	her	Bring	her	here	.		2245014 CK
++	A1	our		Our	cat is in the kitchen	.		65516 CK
++	A1	our	We have	our	lives to live	.		3442299 CK
++	A1	our	Do you still need	our	help	?		5354989 joshodude_1308
++	A1	our		Our	meeting room has no windows	.		1650584 Amastan
++	A1	our	What do	our	guests want	?		5851986 CK
++	A1	our	Many people like	our	book	.		3734235 CK
++	A1	our	They are	our	cars	.		41949 CK
++	A1	our	There goes	our	bus	.		71721 CK
++	A1	our	Here comes	our	teacher	.		272782 CK
++	A1	our	Be	our	guest	.		2244996 CK
++	A1	their	We could do with	their	help	.		2740806 raggione
++	A1	their	They are eating	their	apples	.		463150 lukaszpp
++	A1	their	It cost them	their	lives	.		5744904 CM
++	A1	their	Do they have water in	their	houses	?		2590130 CM
++	A1	their		Their	house is near here	.		3071522 sharptoothed
++	A1	their	He asked for	their	advice	.		802952 Source_VOA
++	A1	their		Their	wedding will be tomorrow	.		305184 CK
++	A1	their	Where did you find	their	cat	?		1579490 fanty
++	A1	their	I was moved by	their	kindness	.		305231 Eldad
++	A1	friend	I want us to be	friends		.		2033128 CK
++	A1	friend	What you need is a	friend		.		3494903 Hybrid
++	A1	friend	He asked his	friend	for advice	.		1671939 Spamster
++	A1	friend	They talked together like old	friends		.		280935 CK
++	A1	friend	Where are your	friends	going	?		5193103 Hybrid
++	A1	brother	I want to see my	brother		.		3594700 CK
++	A1	brother	Do you have	brothers	and sisters	?		434566 lukaszpp
++	A1	brother	The two	brothers	are very much alike	.		44633 CK
++	A1	brother	She assisted her	brother	with his homework	.		315906 CK
++	A1	brother	He has three	brothers		.		284807 CK
++	A1	sister	I do not have a	sister		.		261770 CK
++	A1	sister	He did it for his	sister		.		1227724 Eldad
++	A1	sister	My	sister	resembles my grandmother	.		251894 CK
++	A1	sister	Where are your	sisters		?		7453453 CK
++	A1	sister	She has two	sisters		.		1327254 CK
++	A1	family	I read it to my	family		.		247151 CK
++	A1	family	Do you have a big	family		?		4943631 AlanF_US
++	A1	family	She likes cooking for her	family		.		386733 Mouseneb
++	A1	family	Two	families	live in this house	.		11373192 sundown
++	A1	family	He has left his	family		.		294417 CK
++	A1	house	I live in an old	house		.		1719376 CM
++	A1	house	What a big	house	you have	!		63229 CM
++	A1	house	This	house	is far too small	.		1737135 Spamster
++	A1	house	Who does the cooking at your	house		?		3258578 CK
++	A1	house	He has two	houses		.		1829048 Amastan
++	A1	phone	Can I make a	phone	call	?		434374 lukaszpp
++	A1	phone	You are wanted on the	phone		.		17453 CK
++	A1	phone	Please remind me to	phone	him tomorrow	.		323457 CK
++	A1	phone	This is my	phone		.		1898103 CK
++	A1	phone	He has four mobile	phones		.		1775173 Spamster
++	A1	dog	I have a big black	dog		.		259311 lilygilder
++	A1	dog	The	dog	is in the house	.		882704 CK
++	A1	dog	My	dog	ate my homework	.		954184 CK
++	A1	dog	Do you like hot	dogs		?		9969133 CK
++	A1	dog	He has two	dogs		.		295971 CK
++	A1	big	We live near a	big	library	.		249044 CK
++	A1	big	I told him the	big	news	.		260299 CK
++	A1	big	They are very	big	apples	.		41963 CK
++	A1	big	Is it too	big		?		1658057 Spamster
++	A1	big	Would you like	big	bills or small bills	?		1039480 GPHemsley
++	A1	small	He made a	small	dog house	.		299543 CK
++	A1	small	My room is very	small		.		251779 CK
++	A1	small	Do you want	small	bills or large	?		267818 CK
++	A1	small	There were two	small	cakes	.		3749464 allmarangie
++	A1	small	I was too	small		.		4554552 CK
++	A1	want	I	want	to go to bed	.		2054088 CK
++	A1	want	Do you	want	it or not	?		2011636 CK
++	A1	want	The boss	wants	to see you	.		6014217 zumley
++	A1	want	He	wants	a new car	.		299901 CK
++	A1	want	We	want	what we want	.		2011619 CK
++	A1	want	She	wanted	me to come	.		314270 CK
++	A1	eat	What do you like to	eat		?		370691 saeb
++	A1	eat	I read a book while	eating		.		1881 bmorsello
++	A1	eat	The chicken has already been	eaten		.		1830523 CK
++	A1	eat	They	ate	and they drank	.		4902740 CK
++	A1	eat	We could go	eat	together	.		2953593 CK
++	A1	eat	He	eats	too much	.		2258337 _undertoad
++	A1	drink	What do you want to	drink		?		400184 sysko
++	A1	drink	The	drinks	are on the house	.		2780748 sharptoothed
++	A1	drink	I	drank	too much coffee today	.		1812107 Bah_Dure
++	A1	drink	We have no	drinking	water	.		4902741 CK
++	A1	drink	This	drink	is very delicious	.		778128 marloncori
++	A1	drink	He	drinks	like a fish	.		301293 CK
++	A1	like	I	like	milk in my tea	.		7878157 CK
++	A1	like	My grandmother	likes	traveling by train	.		273922 CK
++	A1	like	This car is	like	new	.		58711 CK
++	A1	like	He	likes	to play cards	.		1439030 CK
++	A1	like	Do you know what color she	likes		?		311849 CK
++	A1	like	It feels	like	a setup	.		5748382 CM
++	A1	do		Do	I have to go now	?		1176984 bart
++	A1	do	It just has to be	done		.		2953044 CK
++	A1	do	Are you	doing	this for me	?		2644597 CK
++	A1	do	She	did	not read the book	.		311418 CK
++	A1	do	They could	do	with our help	.		2740810 raggione
++	A1	do	What he	did	was an outrage	.		2259870 _undertoad
++	A1	what		What	do I have to do	?		530044 wma
++	A1	what	I did	what	I was told	.		1901799 Spamster
++	A1	what	He gave me	what	I needed	.		2674416 WestofEden
++	A1	what	Tell me	what	it was like	.		2568582 Hybrid
++	A1	what	This is	what	he said	.		56160 CK
++	A1	what	We know	what	we want	.		2547493 CK
++	A1	what		What	goes on in here	?		3730601 CM
++	A1	what	You are	what	you are	.		2547466 CK
++	A1	very	I go to bed	very	early	.		33484 CK
++	A1	very	This is a	very	good tea	.		55862 CK
++	A1	very	You must be	very	hungry now	.		54128 CK
++	A1	very	It was not	very	cold yesterday	.		244476 CK
++	A1	very	The news depressed him	very	much	.		2255685 _undertoad
++	A1	very	She came home	very	late	.		528259 fanty
++	A1	good	I have	good	news for you	.		71103 CK
++	A1	good	This is going to be	good		.		2892216 CK
++	A1	good	They had a	good	laugh together	.		4597303 Hybrid
++	A1	good	What	good	would it do	?		3424391 CK
++	A1	good	The cookies were	good,	too	.		7118051 CK
++	A1	water	I have to	water	the flowers	.		1744945 Amastan
++	A1	water	Would you like	water	or milk	?		5733303 CM
++	A1	water	They are boiling	water	for tea	.		1769443 wwkudu
++	A1	water		Water	is a good drink	.		10464877 Ooneykcall
++	A1	water	There was no hot	water		.		3304944 Hybrid
++	A1	coffee	Do you like tea or	coffee		?		70153 CK
++	A1	coffee	This is a very mild	coffee		.		55881 CM
++	A1	coffee	He likes his	coffee	black	.		778347 kenken
++	A1	coffee	I ordered two teas and three	coffees		.		253296 CK
++	A1	coffee	We had	coffee	together	.		2645697 CK
++	A1	tea	We drink our	tea	with sugar	.		490841 FeuDRenais
++	A1	tea	Two	teas	and a coffee, please	.		240960 CK
++	A1	tea	I asked him to make	tea		.		260274 CK
++	A1	tea	She made	tea	for me	.		314143 CK
++	A1	tea	Do you like sweet	tea		?		1989696 Spamster
++	A1	milk	There is	milk	in the fridge	.		2122293 freddy1
++	A1	milk	Would you like	milk	and sugar	?		4717981 CK
++	A1	milk	I have an allergy to	milk		.		32221 CK
++	A1	milk	She still buys	milk		.		1088186 sacredceltic
++	A1	milk	Finish drinking your	milk		.		3718080 karloelkebekio
++	A1	bread	When did you buy this	bread		?		6439037 CK
++	A1	bread	The	bread	is in the oven	.		1322189 Eldad
++	A1	bread	I like milk and	bread		.		845339 CK
++	A1	bread	He ate	bread	with butter	.		868767 CM
++	A1	bread	White	bread,	please	.		33102 CM
++	A1	fish	Is eating	fish	good for you	?		953988 CK
++	A1	fish	I want to eat fresh	fish		.		269326 CK
++	A1	fish		Fish	live in the water	.		19346 CK
++	A1	fish	The	fish	was very fresh	.		2268132 _undertoad
++	A1	fish	Can we	fish	there	?		4498714 CK
++	A1	meat	Would you like	meat	or fish	?		64136 Eldad
++	A1	meat	What did he do to my	meat		?		1579318 fanty
++	A1	meat	He cut the	meat	with a knife	.		292240 CK
++	A1	meat		Meat	is very expensive nowadays	.		18720 CK
++	A1	meat	I want to eat	meat	and vegetables	.		1122354 cntrational
++	A1	where		Where	am I going to go	?		3738332 CK
++	A1	where	Tell me	where	the wine is	.		3200340 CK
++	A1	where	He asked her	where	she lived	.		302663 CK
++	A1	where	Your parents know	where	you are	.		3831406 CK
++	A1	where	Please tell us	where	to go	.		7132486 CK
++	A1	where	I live near	where	I work	.		6806543 CK
++	A1	where		Where	can we buy it	?		2697875 CM
++	A1	where	This is	where	we live	.		5009667 CK
++	A1	where	Then	where	did you go	?		3374763 CK
++	A1	the	A cat was on	the	table	.		1078093 keira_n
++	A1	the	Do you live in	the	city	?		69077 CK
++	A1	the	He did it for	the	money	.		1386940 CK
++	A1	the	I know where	the	key is	.		5269380 Hybrid
++	A1	the	Just give me	the	car keys	.		5471293 CK
++	A1	the	She came to like	the	house	.		311156 CM
++	A1	the	Go and open	the	door	.		1455260 CK
++	A1	the		The	dog must be hungry	.		48260 CK
++	A1	the	Has	the	movie started yet	?		26458 CK
++	A1	the	They had	the	work finished	.		305772 CK
++	A1	here	I want you to be	here		.		437079 lukaszpp
++	A1	here	She has not come	here	yet	.		312217 CM
++	A1	here	What is this car doing	here		?		1673274 Amastan
++	A1	here	We have a house	here		.		5008984 CK
++	A1	here	There are five pencils	here		.		61763 CK
++	A1	here		Here	comes the bus	!		33126 CK
++	A1	there	Do I need to go	there		?		246492 CK
++	A1	there		There	were too many people there	.		886284 CM
++	A1	there	She will be	there	by now	.		242065 CK
++	A1	there	My car is right	there		.		6900918 kaiperkins271
++	A1	there	We could walk	there	together	.		3312691 CK
++	A1	there	No students went	there	yesterday	.		244391 CK
++	A1	in	Do you want to go	in		?		3636393 CK
++	A1	in	I live	in	a big city	.		259357 CK
++	A1	in	It was hot	in	the room	.		958896 FeuDRenais
++	A1	in	She is	in	her hotel now	.		313682 CK
++	A1	in	Dogs see	in	black and white	.		239194 CK
++	A1	in	What are they doing	in	there	?		2643110 CK
++	A1	in	He lives	in	his car	.		1837893 Spamster
++	A1	in	We like playing	in	mud	.		3008014 patgfisher
++	A1	in	Come on	in		!		54229 CK
++	A1	in	Bring him	in		.		307895 CK
++	A1	on	I have no money	on	me	.		18607 FSLian
++	A1	on	Do you want in	on	this	?		2546839 CK
++	A1	on	The cat is	on	the table	.		1224114 Ketutar
++	A1	on	Where were you	on	your birthday	?		6044532 zumley
++	A1	on	Go	on	and say it	.		3823364 CK
++	A1	on	She had white shoes	on		.		316163 CK
++	A1	on	Many people are	on	vacation	.		4322292 CK
++	A1	on	He went	on	singing	.		2144278 Dreamk33
++	A1	on	Have pity	on	us	!		4547944 tnnglue
++	A1	on	Come	on	home	.		2245206 CK
++	A1	station	I saw her at the	station		.		2267098 _undertoad
++	A1	station	This is a very busy	station		.		2046803 CK
++	A1	station	His house is near the subway	station		.		1293296 CK
++	A1	station	What	station	is it	?		1495884 CK
++	A1	station	Does this bus go to the train	station		?		60703 CK
++	A1	hotel	The station is near the	hotel		.		1213650 CK
++	A1	hotel	I live in a	hotel		.		2377657 CK
++	A1	hotel	My	hotel	told me to call you	.		33388 CK
++	A1	hotel	This	hotel	will not do	.		60497 CM
++	A1	hotel	There are many	hotels	downtown	.		41101 CK
++	A1	pharmacy	The	pharmacy	is near the hospital	.		462858 lukaszpp
++	A1	pharmacy	I work in a	pharmacy		.		819846 PaulLambeth
++	A1	pharmacy	I have to go to the	pharmacy		.		8953591 Nylez
++	A1	pharmacy	Take this prescription to your	pharmacy		.		324250 CK
++	A1	pharmacy	This medicine is still not sold in	pharmacies		.		1023305 Eldad
++	A1	city	I like being in the	city		.		10255142 AlanF_US
++	A1	city	This	city	is not for me	.		1394643 CM
++	A1	city	What a beautiful	city		!		1460433 piksea
++	A1	city	Do you like	cities		?		2280271 CK
++	A1	city	Tom dislikes noisy	cities		.		1026223 CK
++	A1	street	What	street	do you live on	?		2259874 _undertoad
++	A1	street	Take the	street	on the right	.		2949281 AlanF_US
++	A1	street	This is a quiet	street		.		2514141 Hybrid
++	A1	street	People danced in the	streets		.		807023 Source_VOA
++	A1	street	My house is on Park	Street		.		6265824 CK
++	A1	brazil		Brazil	is a big country	.		2944299 Hybrid
++	A1	brazil	What is the language spoken in	Brazil		?		34223 CN
++	A1	brazil	Her family moved to	Brazil		.		309075 CK
++	A1	brazil	He went to	Brazil	and stayed there	.		877884 CM
++	A1	brazil	I am from	Brazil		.		730626 cruzedu
++	A1	live	I do this for a	living		.		2315145 CK
++	A1	live	Where are you going to	live		?		2892769 CK
++	A1	live	We	live	near the large library	.		1300368 CK
++	A1	live	He still	lives	with his parents	.		3817662 patgfisher
++	A1	live	Our	living	room is sunny	.		24185 CK
++	A1	live	Cats have nine	lives		.		453045 FeuDRenais
++	A1	work	I go to	work	by bus	.		1828454 Amastan
++	A1	work	Who are you	working	for now	?		3821891 CK
++	A1	work	We can make this	work		.		3109587 CK
++	A1	work	My	work	is very important	.		3831264 CK
++	A1	work	He	works	with me at the office	.		294636 CK
++	A1	work	She went on	working		.		316007 CK
++	A1	go	I had to	go	to work	.		3921222 CK
++	A1	go	Are we	going	for a walk	?		2275746 _undertoad
++	A1	go	What	goes	on in this room	?		57359 CM
++	A1	go	My parents made me	go	there	.		325689 CK
++	A1	go	He has	gone	too far	.		2247236 Hybrid
++	A1	go	She	went	with him	.		887593 CK
++	A1	left	I	left	my card at home	.		24252 CK
++	A1	left	The computer is to her	left		.		903055 CK
++	A1	left	They had no money	left		.		802156 Source_VOA
++	A1	left	He	left	a while ago	.		299599 CK
++	A1	left	There were two	left		.		1635522 Amastan
++	A1	left	What was	left		?		2254562 CK
++	A1	right	I want to do it	right		.		2011670 CK
++	A1	right	Are you two busy	right	now	?		1886294 CK
++	A1	right	The library is on the	right		.		3923262 mayon
++	A1	right	Your parents were	right		.		3821146 CK
++	A1	right	Come	right	in	.		64133 CK
++	A1	right	This feels	right		.		2253719 CK
++	A1	then	And	then,	what did you do	?		1886367 CK
++	A1	then	I was still a student	then		.		1216170 jared1981
++	A1	then	Where would we go	then		?		7958435 shekitten
++	A1	then	He had no money with him	then		.		290511 CK
++	A1	then	They were watching the sunset	then		.		50172 CS
++	A1	then	It'll be too late	then		.		47020 CK
++	A1	near	His house is	near	a river	.		1099661 CK
++	A1	near	I want to be	near	you	.		2011665 CK
++	A1	near	He lives	near	my house	.		294406 CK
++	A1	near	The chair is not	near	the window	.		49647 CK
++	A1	near	Does he live	near	here	?		289889 CK
++	A1	near	You live very	near	us	.		6272199 CK
++	A1	me	I need you to help	me		.		773167 marloncori
++	A1	me	This is too much for	me		.		5783456 captcrouton
++	A1	me	Can you take	me	home now	?		3328144 CK
++	A1	me	The apple was eaten by	me		.		770176 marloncori
++	A1	me	He sent	me	a birthday card	.		284002 CK
++	A1	me	My parents had	me	go there	.		325690 CM
++	A1	me	They made	me	do it	.		1723716 Spamster
++	A1	me	Give	me	your car keys	.		2199765 Hybrid
++	A1	me	Who will come with	me		?		855762 piksea
++	A1	me	Tell	me	where she lives	.		308099 CK
++	A1	him	I gave my cold to	him		.		260485 CK
++	A1	him	Will you tell	him	I called	?		285072 CK
++	A1	him	What do you see in	him		?		1891230 Spamster
++	A1	him	She bought a shirt for	him		.		887008 CK
++	A1	him	They saw	him	enter the room	.		307332 CK
++	A1	him	Make an appointment with	him		.		284505 CK
++	A1	him	We made	him	go	.		249270 CK
++	A1	him	People laughed at	him		.		270498 CM
++	A1	him	Have	him	come	.		285193 CM
++	A1	him	Please call	him		.		903267 CK
++	A1	him	He terrified	him		.		853115 piksea
++	A1	us	They want	us	to do it	.		2011703 CK
++	A1	us	Can you take	us	with you	?		3955238 felvideki
++	A1	us	This is too expensive for	us		.		11791400 Fenrir
++	A1	us	He does not like	us		.		773913 BraveSentry
++	A1	us	The teacher gave	us	homework	.		272954 CK
++	A1	us	Our boss made	us	work overtime yesterday	.		3470021 CK
++	A1	us	Come and help	us		.		325000 CK
++	A1	us	Please give	us	room	.		3151311 CK
++	A1	us	She buys	us	shoes	.		1817061 Amastan
++	A1	us	Who betrayed	us		?		2296177 Balamax
++	A1	them	Do you want to see	them		?		3871293 CK
++	A1	them	Have	them	come in right now	.		2266005 _undertoad
++	A1	them	I told	them	what I like	.		3528322 ConqueRRoR
++	A1	them	She asked me to bring	them		.		250121 CK
++	A1	them	You must have seen	them	there	.		3271355 CM
++	A1	them	Tell	them	we need an ambulance	.		3201173 CK
++	A1	them	The news made	them	happy	.		301442 CK
++	A1	them	It took	them	a while	.		4502502 CK
++	A1	them	Will this help	them		?		2983554 CM
++	A1	them	Give	them	money	.		2083333 pinkymahoney
++	A1	to	I am too busy	to	go	.		438382 Plodder
++	A1	to	Do you want	to	do it	?		3636478 CK
++	A1	to	It is too hot	to	work	.		67684 CK
++	A1	to	He wants	to	be like me	.		1364889 CM
++	A1	to	Is he going	to	help us	?		298203 CK
++	A1	to	We had no water	to	drink	.		247342 CK
++	A1	to	You must not talk	to	him	.		2666524 FeuDRenais
++	A1	to	Come	to	my house at eight	.		72311 CK
++	A1	to	The doctor gave it	to	her	.		27921 CK
++	A1	to	Give the scraps	to	the dog	.		2985701 sharptoothed
++	A1	for	I have a gift	for	you	.		2358723 CK
++	A1	for	He did it just	for	fun	.		291634 CK
++	A1	for	She was late	for	the bus	.		311977 CK
++	A1	for	Tea with lemon	for	me, please	.		474114 FeuDRenais
++	A1	for		For	here, or to go	?		263831 CK
++	A1	for	This is good	for	us	.		5001398 CK
++	A1	for	Make him work	for	it	.		2185517 Hybrid
++	A1	for	His parents took him	for	a walk	.		287803 CK
++	A1	for	We sang	for	her	.		263247 CK
++	A1	for	What are they	for		?		41954 CK
++	A1	can	I knew I	could	do it	.		5166597 CK
++	A1	can		Can	you come with me now	?		3328145 CK
++	A1	can	The door	could	not be opened	.		39051 CK
++	A1	can	Where	could	they have gone	?		3096872 CK
++	A1	can	We	can	pay cash	.		4397517 CK
++	A1	can	He	can	read	.		388981 CK
++	A1	help	What can I do to	help		?		3434295 CK
++	A1	help	He asked his friends for	help		.		404173 CK
++	A1	help	The dogs	help	herd the cattle	.		2731632 sharptoothed
++	A1	help	My brother	helped	me with my homework	.		237875 CK
++	A1	help	We would have	helped	them	.		3271761 CM
++	A1	help	She is	helping	him	.		887244 CK
++	A1	give	I will	give	it to you	.		41923 CK
++	A1	give	We	gave	the car a push	.		321369 CK
++	A1	give	My grandma	gave	me this necklace	.		2737507 CM
++	A1	give	Do you feel	giving	gifts is important	?		953186 CK
++	A1	give	No answer was	given		.		4495639 CK
++	A1	give	He	gives	us money	.		1817019 Amastan
++	A1	need	I	need	to go to work	.		1140166 CK
++	A1	need	He asked me what I	needed		.		297446 Swift
++	A1	need	This is just what we	needed		.		5850784 CK
++	A1	need	My dog	needs	a walk	.		1852517 CK
++	A1	need	When do you	need	it	?		3439489 CK
++	A1	need	They say they	need	help	.		4950755 CK
++	A1	talk	I need to	talk	to him	.		2141526 Hybrid
++	A1	talk	He is	talking	on the phone	.		1869018 Eldad
++	A1	talk	Who did you	talk	with	?		1042637 GPHemsley
++	A1	talk	We	talked	for a while	.		5011407 CK
++	A1	talk	Just start	talking		.		2249471 CK
++	A1	talk	They	talked	quietly	.		2243343 CK
++	A1	cold	It was a very	cold	winter	.		41140 CK
++	A1	cold	What	cold	drinks do you have	?		464520 lukaszpp
++	A1	cold	The house is too	cold		.		1764975 CK
++	A1	cold	Soon hot, soon	cold		.		282107 CM
++	A1	cold	I felt	cold		.		256710 CK
++	A1	understand	I want you to	understand	this	.		2013972 CK
++	A1	understand	We have an	understanding		.		4502723 CK
++	A1	understand	Did they	understand		?		619925 ulyssemc1
++	A1	understand	She	understands	him	.		887480 CK
++	A1	understand	Who here	understands	French	?		6263848 CK
++	A1	understand	He	understood	he could not win	.		803051 Source_VOA
++	A1	speak	I have to	speak	with you	.		2360578 CK
++	A1	speak	She is good at	speaking	English	.		312644 CK
++	A1	speak	We	spoke	in the car	.		3183432 CK
++	A1	speak	My grandmother	speaks	slowly	.		273903 CK
++	A1	speak	He was	speaking		.		294105 CK
++	A1	speak	Do your parents	speak	French	?		2451539 CK
++	A1	know	I	know	you can do it	.		2376526 CK
++	A1	know	We do not	know	her	.		853963 piksea
++	A1	know	He	knows	where we live	.		914047 Jane_Austen
++	A1	know	She	knew	what needed to be done	.		1918439 wwkudu
++	A1	know	This is good to	know		.		5752353 CM
++	A1	know	Who	knows	the answers	?		3739486 Eldad
++	A1	read	I want a book to	read		.		259745 CK
++	A1	read	What are you	reading	right now	?		7033260 Hybrid
++	A1	read	Do not	read	while walking	.		320505 CM
++	A1	read		Reading	books is very interesting	.		322102 CK
++	A1	read	We could	read		.		2241061 CK
++	A1	read	He	reads	Arabic	.		434986 lukaszpp
++	A1	learn	What do you want to	learn		?		2220939 CK
++	A1	learn	He is busy	learning	English	.		293993 CK
++	A1	learn	We	learned	by doing	.		5753753 CM
++	A1	learn	I will	learn		.		854406 piksea
++	A1	learn	My parents made me	learn	French	.		12077254 CK
++	A1	learn	It was a	learning	experience	.		5096244 CK
++	A1	will	I know what I	will	do	.		2348085 Adelpa
++	A1	will	He	will	be a good teacher	.		288948 CK
++	A1	will		Would	you like to come in	?		1841514 CK
++	A1	will	This medicine	will	relieve your headache	.		56630 Eldad
++	A1	will	The door	would	not open	.		39055 CK
++	A1	will	Who	would	send me flowers	?		1886563 CK
++	A1	english	I can sing it in	English		.		254801 adjusting
++	A1	english	Do you have an	English	menu	?		3550080 CK
++	A1	english	He went there to learn	English		.		294021 brauliobezerra
++	A1	english		English	is not spoken here	.		26295 CK
++	A1	english	She speaks good	English		.		312693 CK
++	A1	a little	Can you help me	a little		?		39986 CK
++	A1	a little	I have	a little	money now	.		241564 CK
++	A1	a little	My head does hurt	a little		.		1898310 CK
++	A1	a little	There is	a little	water left	.		270809 CK
++	A1	a little	It was	a little	fun	.		3428513 CK
++	A1	slowly	I have to walk	slowly		.		2279509 BraveSentry
++	A1	slowly	He is walking very	slowly		.		320510 CK
++	A1	slowly	Can you speak	slowly,	please	?		2703770 CM
++	A1	slowly	The door closed	slowly		.		3730023 CM
++	A1	slowly	She did it	slowly		.		2179084 Hybrid
++	A1	slowly	Tom	slowly	walked backwards	.		1867892 CK
++	A1	today	You have to do it	today		.		2402228 CK
++	A1	today	Is the meeting	today	or tomorrow	?		2396225 CK
++	A1	today	He must finish his homework	today		.		299380 CK
++	A1	today	I read a book	today		.		2827857 Aisha
++	A1	today	We are at home	today		.		248706 Rafi
++	A1	today		Today	was very hot	.		4272386 abeskies
++	A1	tomorrow	I need to know by	tomorrow		.		323339 CK
++	A1	tomorrow	Will you play with me	tomorrow		?		6776217 Hybrid
++	A1	tomorrow	He said he would call	tomorrow		.		1980025 AryKiss
++	A1	tomorrow	They are having a party	tomorrow		.		307596 CK
++	A1	tomorrow	Could we discuss this	tomorrow		?		4012378 CK
++	A1	tomorrow		Tomorrow	is my birthday	.		71844 CK
++	A1	now	I need to see it	now		.		3821931 CK
++	A1	now	Could we please go home	now		?		3396785 CK
++	A1	now	She is at work right	now		.		313650 CK
++	A1	now	You must be very busy	now		.		2644179 CK
++	A1	now	He has a cold	now		.		296464 CK
++	A1	now	This will do for	now		.		241738 CK
++	A1	home	I can take you	home	now	.		2301363 CK
++	A1	home	Does he come	home	at six	?		288631 CK
++	A1	home	This is not my	home		.		1787924 sadhen
++	A1	home	We had to walk	home		.		3733161 CK
++	A1	home	She has already gone	home		.		2948097 CM
++	A1	home	Are your parents coming	home		?		434260 lukaszpp
++	A1	book	I am reading a	book	now	.		257629 CK
++	A1	book	Where do you see the	books		?		862047 piksea
++	A1	book	What an interesting	book	this is	!		55851 CK
++	A1	book	He lent me two	books		.		297718 CK
++	A1	book	She likes to read	books		.		317038 CK
++	A1	how much		How much	is the bus fare	?		35222 CK
++	A1	how much		How much	cash do you have	?		2912562 CK
++	A1	how much		How much	does a room cost	?		706879 papabear
++	A1	how much	Ask her	how much	soup she wants	.		308681 CK
++	A1	how much	I would like to know	how much	it costs	.		2574488 Dejo
++	A1	how much	Can you tell me	how much	a ticket costs	?		5195236 CK
++	A1	how much	Tom asked	how much	it cost	.		2544016 CK
++	A1	expensive	She is wearing an	expensive	necklace	.		313620 CK
++	A1	expensive	Strawberries are	expensive	in the winter	.		898997 CK
++	A1	expensive	The blue car is	expensive		.		882719 CM
++	A1	expensive	It will be very	expensive		.		5879710 CK
++	A1	expensive	This furniture was	expensive		.		6438942 CK
++	A1	too	Is it	too	far to walk	?		320512 CK
++	A1	too	The water was	too	hot yesterday	.		2094585 MethodGT
++	A1	too	Now I have a headache,	too		.		4499684 CK
++	A1	too	There are just	too	many people	.		5096580 CK
++	A1	too	Do you like me,	too		?		1460136 piksea
++	A1	too	Tomorrow will be	too	late	.		10783278 CK
++	A1	buy	I	bought	her a new car	.		308899 CK
++	A1	buy	What did you	buy	it for	?		24859 CK
++	A1	buy	He wanted to	buy	the book	.		291289 CK
++	A1	buy	Are you still	buying	lottery tickets	?		3150864 CK
++	A1	buy	We	bought	bread and milk	.		3446594 pauldhunt
++	A1	buy	They	buy	us vegetables	.		1817065 Amastan
++	A1	have	I want you to	have	it	.		2011691 CK
++	A1	have	She said she	had	been happy	.		1185356 bart
++	A1	have	My friend	has	a large family	.		324352 CK
++	A1	have		Have	they called the meeting yet	?		2266011 _undertoad
++	A1	have	We	had	fun with them	.		1723971 Spamster
++	A1	have	He is	having	coffee now	.		2144428 Eldad
++	A1	hurt	I was	hurt	by many people	.		259276 Eldad
++	A1	hurt	Does your head still	hurt		?		6887033 Hybrid
++	A1	hurt	It	hurts	to see you like this	.		10009560 DJ_Saidez
++	A1	hurt	My jaw	hurts		.		1405944 CK
++	A1	hurt	He feels	hurt		.		1792406 Spamster
++	A1	hurt	Tom is	hurting	me	.		2273209 CK
++	A1	ticket	Where can I buy a	ticket		?		24537 CK
++	A1	ticket	Have you bought your	ticket	already	?		3826773 CK
++	A1	ticket	This is not my	ticket		.		2661904 WestofEden
++	A1	ticket	There are no	tickets	left	.		463066 lukaszpp
++	A1	ticket	We still need	tickets		.		10855027 Taikian
++	A1	money	I do not need	money	now	.		257450 CK
++	A1	money	He betrayed his friends for	money		.		959321 Sonoriuxo
++	A1	money	Did you give them the	money		?		5182620 CK
++	A1	money	My brother has no	money		.		1807207 pne
++	A1	money	Our	money	is gone	.		3428626 CK
++	A1	dollar	I paid five	dollars	to him	.		260261 CK
++	A1	dollar	Can you lend me a	dollar		?		5924905 Wierdmin
++	A1	dollar	This shirt costs ten	dollars		.		61038 CK
++	A1	dollar	Hot dogs are three	dollars		.		5851329 CK
++	A1	dollar	How much is the	dollar	now	?		1883684 Eldad
++	A1	head	It could cost you your	head		.		1723431 belgavox
++	A1	head	I have a	head	cold	.		318209 CM
++	A1	head	The wine has gone to my	head		.		10634510 sundown
++	A1	head	He shaved his	head		.		2292578 Hybrid
++	A1	head		Heads	or tails	?		318348 CM
++	A1	hospital	Is there a	hospital	near here	?		59628 CK
++	A1	hospital	I went to the	hospital	yesterday	.		244671 CK
++	A1	hospital	He works in a big city	hospital		.		301212 CK
++	A1	hospital		Hospitals	are very expensive	.		318382 CK
++	A1	hospital	You need an appointment for that	hospital		.		67843 CK
++	A1	two	She cut the apple in	two		.		727812 jakov
++	A1	two	What are you	two	doing here	?		2947838 Hybrid
++	A1	two	I have	two	gifts for friends	.		324349 CM
++	A1	two	My room has	two	windows	.		251764 CK
++	A1	two	Ten minus	two	is eight	.		1304581 candistyx
++	A1	three	I have just	three	dollars left	.		2266996 _undertoad
++	A1	three	This meeting room has	three	doors	.		1650581 Amastan
++	A1	three	There are	three	pencils here	.		8034411 CK
++	A1	three	Five minus	three	is two	.		3629663 Katubeltza
++	A1	three	Did you say	three		?		3737767 CK
++	A1	ten	I bought it for	ten	dollars	.		254785 adjusting
++	A1	ten	Were you home at	ten		?		70270 CK
++	A1	ten	There are	ten	people in this room	.		57355 CK
++	A1	ten	Open your book to page	ten		.		698658 papabear
++	A1	ten	He came here	ten	minutes ago	.		289835 CK
++	A1	of course		Of course,	the answer is yes	.		10514372 CK
++	A1	of course	She can speak English,	of course		.		388653 CK
++	A1	of course		Of course,	I will go there with you	.		30552 CM
++	A1	of course	It was a lie,	of course		.		4500618 CK
++	A1	of course	They're right,	of course		.		4494236 CK
++	A1	no problem	I have	no problem	with this	.		2179133 Hybrid
++	A1	no problem	Like I said,	no problem		.		2663529 CK
++	A1	no problem	It was	no problem		.		2663587 CK
++	A1	no problem		No problem	at all	!		21085 blay_paul
++	A1	no problem	There's	no problem		.		2252661 CK
++	A1	yesterday	He came to see you	yesterday		.		283672 CK
++	A1	yesterday		Yesterday,	I bought a red car	.		430197 witbrock
++	A1	yesterday	Were they in the library	yesterday		?		306604 CM
++	A1	yesterday	It has been cold since	yesterday		.		244372 CK
++	A1	yesterday	She went there	yesterday		.		313813 CK
++	A1	yesterday	We had fun	yesterday		.		3506213 CK
++	A1	what time is it		What time is it	there now	?		2182820 CK
++	A1	what time is it		What time is it		?		428402 laofmoonster
++	A1	what time is it		What time is it	in Boston	?		2882527 CK
++	A1	what time is it		What time is it,	anyway	?		42729 CM
++	A1	o clock	It is just five	o'clock		.		40156 CK
++	A1	o clock	Come at two	o'clock		.		2255596 _undertoad
++	A1	o clock	Please be home by three	o'clock		.		6681650 CK
++	A1	o clock	Eleven	o'clock	is good for me	.		73359 CK
++	A1	o clock	Will six	o'clock	suit you	?		72439 CK
++	A1	o clock	He came about four	o'clock		.		535023 blay_paul
++	A1	when		When	do you want to go	?		66023 CK
++	A1	when	We will start	when	he comes	.		263200 CK
++	A1	when	I know	when	your birthday is	.		2543234 CK
++	A1	when	Does it hurt	when	you cough	?		9853831 NurseMeeks
++	A1	when	She could read	when	she was four	.		310179 CK
++	A1	when	He told me	when	to say yes	.		289019 CK
++	A1	when	Can you tell us	when	this was made	?		3442409 CK
++	A1	when	The shop was closed	when	I went there	.		254095 CK
++	A1	when	Shoes are stiff	when	they are new	.		18103 CK
++	A1	at	I like to be	at	home	.		1211180 CM
++	A1	at	Do you work	at	a hospital	?		7844040 CK
++	A1	at	His dog is barking	at	me	.		2948366 AlanF_US
++	A1	at	She saw him	at	the station	.		887366 CK
++	A1	at	The money is	at	your disposal	.		48632 CK
++	A1	at	You will be laughed	at		.		69206 CK
++	A1	at	Can I see you	at	ten tomorrow	?		323075 CK
++	A1	at	They have tea	at	five	.		306486 CK
++	A1	at	He comes	at	noon	.		660441 CS
++	A1	at	We started	at	six	.		713286 CM
++	A1	four	I paid him	four	dollars	.		260399 CK
++	A1	four	There were	four	chairs by the table	.		39631 CK
++	A1	four	What do you need	four	cars for	?		1579422 fanty
++	A1	four	Two and two are	four		.		8112358 Adelpa
++	A1	four	Give me	four	white plates	.		1580089 fanty
++	A1	five	You must be here by	five		.		72506 CK
++	A1	five	He bought it for	five	dollars	.		291460 CK
++	A1	five	There are	five	in our family	.		463050 lukaszpp
++	A1	five	They closed the shop at	five		.		305439 CK
++	A1	five	Seven minus two is	five		.		7977018 deniko
++	A1	six	I finished work at	six		.		262298 CK
++	A1	six	This house has	six	rooms	.		60176 CK
++	A1	six	He has a dog and	six	cats	.		858612 princesamee
++	A1	six		Six	divided by two is three	.		713155 CM
++	A1	six	There are	six	people including him	.		307908 CS
++	A1	seven	I left home at	seven		.		258354 CK
++	A1	seven	A cat has	seven	lives	.		1493550 CM
++	A1	seven	It is	seven	now	.		241586 CK
++	A1	seven	Are you coming at six or at	seven		?		1506932 CM
++	A1	seven	There are	seven	of us	.		22844 adjusting
++	A1	eight	She started dancing when she was	eight		.		310215 CK
++	A1	eight	I will be at your house at	eight		.		252627 CK
++	A1	eight	He is	eight		.		288654 CK
++	A1	eight	Please call me between seven and	eight		.		7285462 CK
++	A1	eight	It's quarter to	eight	now	.		241532 CK
++	A1	nine	I was in bed by	nine		.		2547918 CK
++	A1	nine	A cat has	nine	lives	.		282019 CM
++	A1	nine	Can you come at	nine		?		72284 CK
++	A1	nine	We work from	nine	to five	.		262685 CK
++	A1	nine	She must be on cloud	nine		.		313580 CK
++	A1	in the morning	I need coffee	in the morning		.		6050343 Hybrid
++	A1	in the morning	She was there	in the morning		.		313540 CK
++	A1	in the morning	Birds sing early	in the morning		.		277826 CK
++	A1	in the morning	We have work	in the morning		.		5736278 CM
++	A1	in the morning	What did you eat	in the morning		?		2311561 FeuDRenais
++	A1	in the evening	He came home late	in the evening		.		304493 CK
++	A1	in the evening		In the evening,	I walk with my dog	.		324680 CM
++	A1	in the evening	I seldom drink coffee	in the evening		.		5851079 CK
++	A1	in the evening	We arrived here	in the evening		.		22642 CK
++	A1	in the evening	Tom likes to read	in the evening		.		5485541 CK
++	A1	see	I do want to	see	you	.		2011546 CK
++	A1	see	We	saw	it on the news	.		3312907 CK
++	A1	see	What does he	see	in her	?		1891227 Spamster
++	A1	see	Come and	see	me right now	.		52204 CK
++	A1	see	Have you been	seeing	a shrink	?		3096234 CK
++	A1	see	He was	seen	to go upstairs	.		284077 CM
++	A1	make	He	made	us do the work	.		297346 CK
++	A1	make	Can you	make	room for me	?		272103 CK
++	A1	make	I was	making	a cake	.		62642 CK
++	A1	make	We	made	friends with them	.		249246 CK
++	A1	make	What	makes	people happy	?		5929270 Hybrid
++	A1	make		Make	your bed	.		33965 CK
++	A1	cook	I want to	cook	for you	.		2011777 CK
++	A1	cook	She	cooked	vegetable soup for us	.		314085 CK
++	A1	cook	He is good at	cooking		.		304748 CK
++	A1	cook	What are you	cooking	today	?		3800741 Eldad
++	A1	cook	The accountant	cooked	the books	.		7292489 Hybrid
++	A1	cook	Please help me	cook		.		325796 CK
++	A1	movie	I want to see the	movie		.		254230 CK
++	A1	movie	This	movie	was very interesting	.		4181570 CK
++	A1	movie	Do you like old	movies		?		6949889 CK
++	A1	movie	His new	movie	is disappointing	.		1099705 CK
++	A1	movie	My brother likes horror	movies		.		237860 CK
++	A1	interesting	He has a very	interesting	book	.		1336878 CK
++	A1	interesting	This is going to be	interesting		.		2892218 CK
++	A1	interesting	Was the movie	interesting		?		3324643 CK
++	A1	interesting	What an	interesting	party	!		1913109 CK
++	A1	interesting	His books are	interesting		.		435108 lukaszpp
++	A1	happy	I want you to be	happy		.		1887900 CK
++	A1	happy	Are you	happy	in your house	?		24044 CK
++	A1	happy	It made me very	happy		.		2225432 CK
++	A1	happy	She said she was	happy		.		1490281 niceguydave
++	A1	happy	There are	happy	people and unhappy people	.		897865 calmanani
++	A1	already	I	already	know who you are	.		2291631 CK
++	A1	already	It was	already	too late	.		2059946 Spamster
++	A1	already	The door is	already	open	.		3413044 CK
++	A1	already	Has he gone	already		?		293085 CK
++	A1	already	They	already	told me	.		7822724 eggershead
++	A1	already	We	already	ate	.		2241016 CK
++	A1	still	I	still	have work to do	.		2406655 CK
++	A1	still	What are you	still	doing here	?		1886808 CK
++	A1	still	The party is	still	going on	.		3636057 CK
++	A1	still	We can	still	be friends	.		2718104 Hybrid
++	A1	still	My sister	still	lives with our parents	.		5160990 Barra
++	A1	still	It was	still	there	.		3733385 CK
++	A1	last night	I read a book	last night		.		744897 Swift
++	A1	last night	What did you do	last night		?		401847 CK
++	A1	last night	He came home late	last night		.		296950 CK
++	A1	last night	It was very cold	last night		.		2267405 _undertoad
++	A1	last night	She cooked vegetable soup	last night		.		313848 Barbiche0
++	A1	summer	I wanted to work this	summer		.		60183 CK
++	A1	summer	Will we have a hot	summer		?		6040345 CK
++	A1	summer	Where are you going for the	summer		?		5589581 CK
++	A1	summer		Summer	vacation is soon	.		4356594 CK
++	A1	summer		Summer	has come early	.		3079571 CM
++	A1	winter	This	winter	has been mild	.		57666 CK
++	A1	winter		Winter	is coming soon	.		1052804 CK
++	A1	winter	Fresh vegetables are very expensive in the	winter		.		898996 CK
++	A1	winter	I like	winter		.		259651 CK
++	A1	winter	When does your	winter	vacation begin	?		4662524 CK
++	A1	weekend	What do you do on	weekends		?		9806746 CK
++	A1	weekend	Did you have a good	weekend		?		21296 adjusting
++	A1	weekend	I had a very boring	weekend		.		5798425 CK
++	A1	weekend	They are working this	weekend		.		2611957 CM
++	A1	weekend	Tom is here for the	weekend		.		6833242 CK
++	A1	next week	I will be busy	next week		.		262142 CK
++	A1	next week	She will give a party	next week		.		317373 CK
++	A1	next week	My birthday is	next week		.		6268931 CK
++	A1	next week	Are you coming	next week		?		4134539 CK
++	A1	next week	Come and see me on Sunday	next week		.		325074 CK
++	A1	vacation	I came here for a	vacation		.		7298725 Hybrid
++	A1	vacation	When do you go on	vacation		?		1416028 enteka
++	A1	vacation	Did you have a good	vacation		?		6263470 CK
++	A1	vacation	It'll be summer	vacation	soon	.		1447646 CK
++	A1	vacation	The	vacation	is over now	.		1809 brauliobezerra
++	A1	travel	I want to	travel	with you	.		29042 CK
++	A1	travel	We were	traveling	during the summer	.		2270051 _undertoad
++	A1	travel	She	traveled	by bus	.		1828999 Amastan
++	A1	travel	Do you	travel	much	?		868307 Sonix
++	A1	travel	They	traveled	together	.		1605960 trieuho
++	A1	travel	He	travels	around	.		288721 CM
++	A1	play	He is	playing	in his room	.		302516 CK
++	A1	play	What are you going to	play		?		242370 CK
++	A1	play	I	played	with my brother	.		679479 CK
++	A1	play	We	played	and laughed	.		1609271 marcelostockle
++	A1	play	Who was	playing		?		2254894 CK
++	A1	play	She	plays	Bach	.		328354 fcbond
++	A1	come		Come	on, give it to me	.		1860742 CK
++	A1	come	Are you	coming	in or not	?		1886354 CK
++	A1	come	This is what we	came	for	.		7371385 Hybrid
++	A1	come	My sister and I have	come		.		1328097 txoriburu
++	A1	come	The order	came	too late	.		806869 Source_VOA
++	A1	come	He	comes	home at ten	.		3273611 CM
++	A1	have to	I	have to	go to bed	.		1395 brauliobezerra
++	A1	have to	There	has to	be a key	.		2646521 CK
++	A1	have to	You did what you	had to		.		3356301 CK
++	A1	have to	Do we	have to	do this now	?		2951638 CK
++	A1	have to	She	has to	pay for the book	.		311414 CK
++	A1	together	I want us to be	together		.		2012153 CK
++	A1	together	We could do our homework	together		.		7356905 Hybrid
++	A1	together	What are they doing here	together		?		5787432 Hybrid
++	A1	together	He went	together	with her	.		452694 FeuDRenais
++	A1	together	You must work	together		.		3178284 CK
++	A1	together	Please sing	together		.		6357067 CK
++	A1	soon	The train will be here	soon		.		10759835 CK
++	A1	soon	I need to see you	soon		.		2387726 CK
++	A1	soon	My birthday is coming	soon		.		31606 CK
++	A1	soon	Are we starting	soon		?		3273897 CM
++	A1	soon	Come home	soon		.		2245199 CK
++	A1	soon	It's just too	soon		.		1690677 Spamster
++	A1	airport	Please take me to the	airport		.		4034841 CK
++	A1	airport	I work at the	airport		.		2547330 CK
++	A1	airport	Airplanes land at	airports		.		2163119 Source_VOA
++	A1	airport	How many	airports	does Boston have	?		3024371 CK
++	A1	airport	There is an international	airport	in Narita	.		271348 CK
++	A1	bus stop	Does the	bus stop	here	?		3798934 Eldad
++	A1	bus stop	He brought me to the	bus stop		.		1389784 Zifre
++	A1	bus stop	This is a	bus stop		.		3698146 speedwell
++	A1	bus stop	Please tell me where the	bus stop	is	.		35247 CK
++	A1	bus stop	There's a	bus stop	here	.		880585 CK
++	A1	bus	When will the	bus	be here	?		9176223 CK
++	A1	bus	I already have a	bus	ticket	.		6685093 CK
++	A1	bus	He came by	bus		.		35399 CK
++	A1	bus	This	bus	is going to Minsk	.		778281 kenken
++	A1	bus	Where is the stop for the airport	buses		?		599203 Dejo
++	A1	train	What	train	did you come on	?		2270149 _undertoad
++	A1	train	The	train	has already left	.		43442 CK
++	A1	train	I like	trains	very much	.		2667404 CK
++	A1	train	My	train	is late	.		10064021 sundown
++	A1	train	His car collided with a	train		.		286756 CK
++	A1	car	I paid cash for the	car		.		58707 CK
++	A1	car	Have you seen my new	car		?		251251 CK
++	A1	car	Nowadays many people travel by	car		.		243821 CK
++	A1	car	He has a large house and two	cars		.		1315726 CK
++	A1	car		Cars	are expensive	.		1126518 CK
++	A1	by	I came	by	to say hi	.		3724309 CM
++	A1	by	His house is	by	the river	.		1099663 CK
++	A1	by	He makes his living	by	singing	.		23919 CK
++	A1	by	She was raised	by	her grandmother	.		310588 CS
++	A1	by	Did you come here	by	car	?		4016784 CK
++	A1	by	Are you going home	by	bus	?		1459365 CK
++	A1	by	There is a flower shop near	by		.		18737 piksea
++	A1	by	This work must be finished	by	tomorrow	.		59113 CK
++	A1	by	They went	by	subway	.		613111 CK
++	A1	by	We left	by	train	.		2395 Zifre
++	A1	walk	Are you going for a	walk		?		2264665 _undertoad
++	A1	walk	We	walked	to my room	.		2183935 Hybrid
++	A1	walk	He must like taking	walks		.		1053700 CK
++	A1	walk	I can	walk	home	.		2301418 CK
++	A1	walk	She is	walking		.		1202628 etoile
++	A1	walk	They	walked	together	.		2243354 CK
++	A1	straight ahead	Please go	straight ahead		.		6354995 CK
++	A1	straight ahead	Look	straight ahead		.		32535 CK
++	A1	straight ahead	Go	straight ahead	and you will see the bank	.		3258699 CM
++	A1	far	This is going too	far		.		2524378 CM
++	A1	far	It was very	far		.		5758327 CM
++	A1	far	What do you have so	far		?		2892531 CK
++	A1	far	We live	far	from the airport	.		1723309 belgavox
++	A1	far	Tom will go	far		.		2215683 CK
++	A1	new	Did you buy a	new	phone	?		4007910 Bergthor
++	A1	new	She took to her	new	teacher	.		315150 CM
++	A1	new	This is my	new	car	.		3264677 CK
++	A1	new	The	new	furniture came today	.		2144699 oneconor
++	A1	new	I need	new	shoes	.		2494012 Hybrid
++	A1	old	This is a very	old	book	.		55529 Eldad
++	A1	old	You and I are	old	friends	.		71206 CK
++	A1	old	Am I too	old	for this	?		5353393 CK
++	A1	old	It makes me feel	old		.		6050191 Hybrid
++	A1	old	Two	old	maids live there	.		2763450 sharptoothed
++	A1	beautiful	I have a very	beautiful	dog	.		1643241 Dark
++	A1	beautiful	The curtains make this room	beautiful		.		63838 CK
++	A1	beautiful	Cranes are big	beautiful	birds	.		39742 CK
++	A1	beautiful	Is she	beautiful		?		2502584 irish
++	A1	beautiful	What	beautiful	flowers	!		1959899 CM
++	A1	quiet	She asked us to be	quiet		.		1570523 fanty
++	A1	quiet	I live on a	quiet	street	.		2545618 CK
++	A1	quiet	The house is very	quiet		.		3728073 CM
++	A1	quiet	It was	quiet	in there	.		5008756 CK
++	A1	quiet	Are you always this	quiet		?		4013608 CK
++	A1	hot	Will it still be	hot	tomorrow	?		11157143 sundown
++	A1	hot	The soup is too	hot		.		1106888 Scott
++	A1	hot	I want a	hot	dog	.		2011336 CK
++	A1	hot	Do you have	hot	towels	?		65056 CK
++	A1	hot	Yesterday was	hot		.		853095 piksea
++	A1	red	She was wearing a	red	skirt	.		315401 CK
++	A1	red	The	red	house is new	.		462892 lukaszpp
++	A1	red	Would you like white wine or	red		?		282594 CK
++	A1	red	I have two	red	fish	.		1102689 emilykamalei
++	A1	red	Apples are	red		.		430055 witbrock
++	A1	but	We will go,	but	without you	.		735176 Darkmaster
++	A1	but	Winter is cold,	but	I like it	.		279643 CM
++	A1	but		But	do you like it	?		2154803 oneconor
++	A1	but	I am not a doctor,	but	a teacher	.		256019 CK
++	A1	but	My shoes are old,	but	his are new	.		250671 CK
++	A1	but	The students are happy,	but	the teachers are not	.		271859 CK
++	A1	but	Their punishment was harsh,	but	just	.		374812 saeb
++	A1	but	He eats nothing	but	fruit	.		1362579 CK
++	A1	but	Everyone laughed	but	me	.		8585427 CK
++	A1	apartment	My	apartment	is near the station	.		2642193 CK
++	A1	apartment	I live in a small	apartment		.		4262909 JFMorais
++	A1	apartment	Do you like your new	apartment		?		5955948 mailohilohi
++	A1	apartment	You have a beautiful	apartment		.		3748199 furoraceltica
++	A1	apartment		Apartments	here are very cheap	.		6040489 mailohilohi
++	A1	room	I saw him enter the	room		.		260142 CK
++	A1	room	Will you make	room	for me	?		250354 CK
++	A1	room	Go to your	room	now	!		1127938 CK
++	A1	room	There are four	rooms	in my house	.		4359898 sabretou
++	A1	room	We need three	rooms		.		6357375 CK
++	A1	person	I want	people	to see it	.		5261263 CK
++	A1	person	The boss is an open	person		.		681635 Source_VOA
++	A1	person	What do you	people	do	?		2884542 CK
++	A1	person	He went there in	person		.		298445 CK
++	A1	person	Not many	people	will come	.		9166411 DJ_Saidez
++	A1	stomach	I have butterflies in my	stomach		.		18954 CK
++	A1	stomach	Does your	stomach	hurt	?		2771613 CK
++	A1	stomach	Tom had butterflies in his	stomach		.		6256741 CK
++	A1	stomach	She sleeps on her	stomach		.		2857154 patgfisher
++	A1	stomach	The	stomach	pains are gone	.		757518 sctld
++	A1	feel	I	feel	like taking a walk	.		245134 CK
++	A1	feel	What are you	feeling	right now	?		8050682 Rawrren
++	A1	feel	She	felt	happy to see him	.		316290 CK
++	A1	feel	It makes me	feel	sick	.		2256821 Hybrid
++	A1	feel	We	felt	sympathy for her	.		249291 CK
++	A1	feel	He	feels	at home	.		789169 Eldad
++	A1	sick	She told me you were	sick		.		3272589 CM
++	A1	sick	He pretended to be	sick		.		1876119 Spamster
++	A1	sick	My sister has been	sick		.		251918 CK
++	A1	sick	I called in	sick	today	.		8049317 CK
++	A1	sick	This is	sick		.		2162924 Hybrid
++	A1	fever	Do you have a	fever		?		433669 CK
++	A1	fever	I have no	fever		.		282112 CK
++	A1	fever	They took him to the hospital for his	fever		.		681175 Source_VOA
++	A1	fever	He was burning with	fever		.		287078 CM
++	A1	fever	Tom has hay	fever		.		1025377 CK
++	A1	medicine	I have to buy this	medicine		.		1744749 Amastan
++	A1	medicine	The doctor gave him the	medicine		.		27930 CK
++	A1	medicine	Please give me my	medicine		.		3151312 CK
++	A1	medicine	Did you take your	medicine		?		2888231 CK
++	A1	medicine		Medicine	is expensive	.		12143988 shekitten
++	A1	appointment	I need to make an	appointment		.		5597984 CK
++	A1	appointment	Here is your	appointment	card	.		35585 CM
++	A1	appointment	Tom was early for his	appointment		.		1092419 CK
++	A1	appointment	Where's my	appointment	book	?		3563949 CK
++	A1	appointment	No	appointments	are necessary	.		4495684 CK
++	A1	call	What do you	call	your dog	?		2355492 AlanF_US
++	A1	call	She	called	him on the phone	.		887025 CK
++	A1	call	He	called	a cab for me	.		416345 CK
++	A1	call	I am	calling	my brother	.		1664453 Amastan
++	A1	call	Please	call	an ambulance	.		4571886 CK
++	A1	call	The recipe	calls	for four ripe tomatoes	.		945665 darinmex
++	A1	ambulance	Have you called an	ambulance	yet	?		4132858 CK
++	A1	ambulance	We need an	ambulance		.		489487 adjusting
++	A1	ambulance	Please send an	ambulance		.		19588 CK
++	A1	ambulance	The	ambulance	has arrived	.		10498506 sundown
++	A1	ambulance	The injured were transported by	ambulance		.		755165 sctld
++	A1	since	She has been busy	since	yesterday	.		313811 CK
++	A1	since	Have you been here	since		?		41729 CK
++	A1	since		Since	there was no bus, I had to walk	.		35433 CK
++	A1	since		Since	I was thirsty, I drank water	.		35758 CK
++	A1	since	I have known him	since	September	.		3125907 CM
++	A1	since	Not much has changed	since	then	.		4664820 CK
++	A1	since	We haven't talked	since		.		5451983 CK
++	A1	menu	Please give me the	menu		.		4753739 garborg
++	A1	menu	Do you have a	menu	in English	?		3550079 CK
++	A1	menu	Ask the waitress for the	menu		.		2258124 _undertoad
++	A1	menu	Let me see a	menu		.		31786 CK
++	A1	menu	What's today's	menu		?		703099 papabear
++	A1	bill	I have to pay the	bill		.		1744911 Amastan
++	A1	bill	Have you paid your phone	bill		?		3185866 CK
++	A1	bill	Please bring me my	bill		.		435202 CK
++	A1	bill	Here is your	bill		.		64716 CK
++	A1	bill	They have enough money for their	bills		.		680822 Source_VOA
++	A1	table	The key is on the	table		.		732315 Eldad
++	A1	table	Do you have a	table		?		773397 marloncori
++	A1	table	There are no	tables	in the room	.		1439942 CK
++	A1	table	We want Tom at our	table		.		2012204 CK
++	A1	table	Chairs and	tables	were damaged	.		807090 Source_VOA
++	A1	waiter	The	waiter	brought a new plate	.		19540 CK
++	A1	waiter	The	waiter	spit in the soup	.		4904704 Hybrid
++	A1	waiter		Waiter,	I need a spoon	.		3258572 CM
++	A1	waiter	Are you my	waiter		?		11900741 CK
++	A1	waiter		Waiter,	please bring me some water	.		19541 Dejo
++	A1	soup	The	soup	was too hot	.		2547636 CK
++	A1	soup	I cook	soup	in a big pot	.		259316 CK
++	A1	soup	Do you like your	soup		?		5790133 Eccles17
++	A1	soup	This spoon is for	soup		.		1691832 CK
++	A1	soup	We ate potato	soup		.		2580869 Hybrid
++	A1	chicken	I would like	chicken	soup	.		455789 lukaszpp
++	A1	chicken	Did you just call me a	chicken		?		4016719 CK
++	A1	chicken	The	chicken	was delicious	.		4629001 Hybrid
++	A1	chicken	This meat is	chicken		.		1467285 CM
++	A1	chicken	She bought	chicken		.		313387 CK
++	A1	vegetable	I have to cook the	vegetables		.		1745166 Amastan
++	A1	vegetable	Is a tomato a fruit or a	vegetable		?		37444 CK
++	A1	vegetable	What do you call this	vegetable	in English	?		56634 CK
++	A1	vegetable	Eat your	vegetables		.		1908457 Spamster
++	A1	vegetable	Carrots are	vegetables		.		10166515 ddnktr
++	A1	hungry	I know you must be	hungry		.		2376593 CK
++	A1	hungry	We went to bed	hungry		.		11533452 CK
++	A1	hungry	She is	hungry	for affection	.		312473 CM
++	A1	hungry	The birds were	hungry		.		882810 CM
++	A1	hungry	They feel	hungry		.		306403 CK
++	A1	delicious	The cake was very	delicious		.		5437753 CK
++	A1	delicious	This peanut butter is	delicious		.		3825405 CK
++	A1	delicious	Bananas are	delicious		.		1098563 cntrational
++	A1	delicious	She cooked us a	delicious	dinner	.		314070 CK
++	A1	delicious	Tom makes	delicious	cookies	.		1164425 CK
++	A1	order	Can you	order	it for me	?		265883 CK
++	A1	order	This is not what I	ordered		.		1682992 Spamster
++	A1	order	We have to obey	orders		.		3821727 CK
++	A1	order	He	ordered	us steaks	.		297345 CK
++	A1	order	Just give the	order		.		3151348 CK
++	A1	order	They obeyed	orders		.		3821728 CK
++	A1	without	I can do it	without	you	.		3818111 CK
++	A1	without	They started the meeting	without	me	.		4092483 CK
++	A1	without		Without	water, you could not live	.		854394 piksea
++	A1	without	He likes drinking coffee	without	sugar	.		296682 CK
++	A1	without	You will have to go	without	her	.		35368 CK
++	A1	without	Do you drink coffee with sugar or	without		?		9934948 ddnktr
++	A1	without	A house	without	books is like a room without windows	.		5685287 Hybrid
++	A1	without	Come at eleven	without	fail	.		2264767 _undertoad
++	A1	without	She came	without	notice	.		739435 CK
++	A1	shirt	The	shirt	is large for me	.		50335 CM
++	A1	shirt	I want to buy a	shirt		.		2361771 CK
++	A1	shirt	Do you have this	shirt	in black	?		434594 lukaszpp
++	A1	shirt	She pulled my	shirt		.		314283 CK
++	A1	shirt	He always wears blue	shirts		.		289172 CK
++	A1	dress	She is wearing a blue	dress		.		315378 CK
++	A1	dress	Where do you buy your	dresses		?		6831289 CK
++	A1	dress	A new	dress	was bought for her	.		269087 shanghainese
++	A1	dress	I wore the white	dress		.		4902736 CK
++	A1	dress	Their	dresses	are too big	.		55282 CK
++	A1	shoe	Do you like my new	shoes		?		3264705 CK
++	A1	shoe	What is his	shoe	size	?		3271567 CM
++	A1	shoe	We have to wear	shoes		.		2646252 CK
++	A1	shoe	He wore old	shoes		.		296126 CK
++	A1	shoe	I wanted red	shoes		.		259018 CK
++	A1	size	What	size	helmet do you need	?		1891440 CK
++	A1	size	This	size	is too large for me	.		61057 CK
++	A1	size	It's just the right	size		.		1658059 Spamster
++	A1	size	I wear	size	six gloves	.		252619 CK
++	A1	size	They are manufactured in various	sizes		.		2079266 Eldad
++	A1	color	What	color	car did you buy	?		6265677 CK
++	A1	color	Do you like the	colors		?		2723884 CM
++	A1	color	The rainbow has seven	colors		.		281035 CK
++	A1	color	Red is not your	color		.		4496653 CK
++	A1	color	I like this	color,	too	.		411242 CK
++	A1	white	She dyed her	white	skirt red	.		316160 CK
++	A1	white	He has a	white	cat	.		1300103 CK
++	A1	white	Do you like	white	wine	?		434610 lukaszpp
++	A1	white	Doctors were called to the	White	House	.		805324 Source_VOA
++	A1	white	My dog is	white		.		250774 CK
++	A1	black	Do you see a	black	horse	?		6470372 CarpeLanam
++	A1	black	I like the	black	shoes	.		436741 lukaszpp
++	A1	black	My cat is	black		.		7844818 Ricardo14
++	A1	black	It was	black		.		2549766 CK
++	A1	black	Crows are	black		.		2549571 CK
++	A1	blue	My old dress is	blue		.		456457 lukaszpp
++	A1	blue	I have a	blue	car	.		3825891 CK
++	A1	blue	Do you like	blue	cheese	?		2292585 Hybrid
++	A1	blue	The sky was	blue		.		2342526 Hybrid
++	A1	blue	She likes	blue	dresses	.		315375 CK
++	A1	cheap	Fish is	cheap	today	.		242830 CK
++	A1	cheap	The house went	cheap		.		49380 CM
++	A1	cheap	Apples are	cheap	now	.		6357327 CK
++	A1	cheap	I stayed at a	cheap	hotel	.		1773706 Spamster
++	A1	cheap	Buy	cheap	and waste your money	.		28473 CM
++	A1	wear	What size helmet do you	wear		?		1891441 CK
++	A1	wear	She was	wearing	a beautiful dress	.		2826544 CK
++	A1	wear	I	wore	this yesterday	.		5851096 CK
++	A1	wear	He is	wearing	sunglasses	.		296444 CK
++	A1	wear	Who	wears	the pants in your family	?		661710 darinmex
++	A1	wear	My shoes are	worn	out	.		18117 CK
++	A1	try on	I have to	try on	this dress	.		1744919 Amastan
++	A1	try on	He was eager to	try on	the blue shirt	.		47552 CK
++	A1	try on	Can I	try on	this jacket	?		61040 CK
++	A1	try on		Try on	that shirt	.		68688 CK
++	A1	try on		Try on	another one	.		31543 CK
