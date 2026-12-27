@@ -1,0 +1,339 @@
++	A2	kitchen	The cat is in the	kitchen		.		7091730 Manukavina
++	A2	kitchen	I want a	kitchen	like this	.		2304406 Hybrid
++	A2	kitchen	Do you need help in the	kitchen		?		10492927 Hybrid
++	A2	kitchen	This is my	kitchen		.		463314 lukaszpp
++	A2	bathroom	I have to go the	bathroom		.		5494862 CK
++	A2	bathroom	This house has two	bathrooms		.		60175 CK
++	A2	bathroom	There is a	bathroom	here	.		5170328 tabular
++	A2	bathroom	Do you know where the	bathroom	is	?		2192194 acbarbosa
++	A2	door	I made him open the	door		.		260389 CK
++	A2	door	My	door	was closed	.		6274271 CK
++	A2	door	Do you have the key to this	door		?		3573783 CK
++	A2	door	It is polite to open	doors	for people	.		269897 CM
++	A2	window	I have to open the	window		.		1815926 Chrikaru
++	A2	window	Do you want this	window	opened	?		2014235 CK
++	A2	window	Are there two	windows	in your room	?		70410 CK
++	A2	window	My	windows	were closed	.		7737924 CK
++	A2	bed	You must go to	bed	now	.		16391 CK
++	A2	bed	Are they still in	bed		?		717851 CM
++	A2	bed	I want a room with two	beds		.		2464689 sharptoothed
++	A2	bed	The maid made my	bed		.		64402 CK
++	A2	chair	The dog is on the	chair		.		48278 CK
++	A2	chair	There are no	chairs	in this room	.		703240 papabear
++	A2	chair	I need a new	chair		.		10110282 ddnktr
++	A2	chair	We want three	chairs		.		6357016 CK
++	A2	key	Can you give me the	keys		?		5195288 CK
++	A2	key	I still have your	key		.		2406656 CK
++	A2	key	Here is my	key		.		479006 CK
++	A2	key	Take his car	keys		.		1638296 Spamster
++	A2	fridge	You left the	fridge	open	.		8989557 maaster
++	A2	fridge	Do we have milk in the	fridge		?		2643062 CK
++	A2	fridge	I'm going to buy a	fridge		.		9229844 CK
++	A2	fridge	Our	fridge	is broken	.		574026 Scott
++	A2	under	The cat is	under	the bed	.		6772041 Hybrid
++	A2	under	They left it	under	the table	.		463204 lukaszpp
++	A2	under	He works	under	me	.		297989 CM
++	A2	under	You are	under	oath	.		2247202 CK
++	A2	under	She has him	under	her thumb	.		887180 CK
++	A2	under	We took shelter	under	a tree	.		323637 CK
++	A2	under	Am I	under	suspicion here	?		3730606 CM
++	A2	under	Get	under	my umbrella	.		6147896 sundown
++	A2	next to	He lives	next to	me	.		298017 CK
++	A2	next to	The market is	next to	the pharmacy	.		462808 lukaszpp
++	A2	next to	Is your car	next to	her house	?		1572950 fanty
++	A2	next to	Tom lived	next to	a library	.		6531186 CK
++	A2	next to	I sat	next to	him	.		505904 wma
++	A2	next to	My dog sleeps	next to	my bed	.		6823966 CK
++	A2	next to	We had	next to	nothing in the kitchen	.		275408 CK
++	A2	open	I have to	open	my shop	.		1744730 Amastan
++	A2	open	What did you	open	it with	?		16553 CK
++	A2	open	The door is	opening	now	.		44382 CK
++	A2	open	Help me	open	this window	.		9995790 CK
++	A2	open	She	opens	the window	.		315536 CK
++	A2	open	He	opened	a can of worms	.		2006519 Spamster
++	A2	market	I went to the	market		.		1098058 cntrational
++	A2	market	There is a big	market	for coffee	.		62261 CM
++	A2	market	Is the fish	market	open	?		6886846 voxbubnya
++	A2	market	Did you buy it on the black	market		?		16551 iamgrim
++	A2	fruit	Fresh	fruit	is good for you	.		269323 CK
++	A2	fruit	They water the	fruit	trees	.		796133 awynands
++	A2	fruit	Strictly speaking, a tomato is a	fruit		.		239497 CM
++	A2	fruit	I am eating	fruit		.		1484061 Citrine
++	A2	apple	I intend to eat the	apple		.		2664179 merlin
++	A2	apple		Apples	are good for you	.		3818177 CK
++	A2	apple	Is this your	apple		?		7825172 sharris123
++	A2	apple	My horse likes	apples		.		5996035 Miri
++	A2	banana	This is me eating a	banana		.		1098570 cntrational
++	A2	banana	Do you like	bananas		?		7610672 Hybrid
++	A2	banana	We have	bananas		.		4493758 CK
++	A2	banana	I bought	bananas		.		7046389 CK
++	A2	tomato	Strictly speaking, the	tomato	is a fruit	.		387579 Mouseneb
++	A2	tomato	Do you like	tomatoes		?		6815126 CK
++	A2	tomato	I eat	tomatoes		.		7140944 Luiaard
++	A2	tomato	We need carrots and	tomatoes	for the soup	.		6961240 Eccles17
++	A2	onion	I like	onions		.		6890575 CK
++	A2	onion	The	onions	have already sprouted	.		2268427 _undertoad
++	A2	onion	Tom bought way too many	onions		.		1095744 CK
++	A2	onion	Why do	onions	make you cry	?		2737290 Hybrid
++	A2	kilo	I gained two	kilos	this summer	.		4668890 CK
++	A2	kilo	Can you give me a	kilo	of plums	?		2793095 CM
++	A2	kilo	The book weighs one	kilo		.		8587625 Ooneykcall
++	A2	kilo	Tom needs to lose three or four	kilos		.		3476727 CK
++	A2	fresh	I just want a	fresh	start	.		5259963 CK
++	A2	fresh	The bread is not	fresh		.		1866935 LanguageExpert
++	A2	fresh	That fish lives in	fresh	water	.		48710 CK
++	A2	fresh	Are these eggs	fresh		?		8788902 sundown
++	A2	sweet	My tea is too	sweet		.		1987392 CM
++	A2	sweet	I have a	sweet	tooth	.		256724 CK
++	A2	sweet	Is it	sweet	or sour	?		42531 CM
++	A2	sweet	Peaches are	sweet		.		4285793 CK
++	A2	take	I want to	take	a nap	.		3374722 CK
++	A2	take	Do you have what it	takes		?		2349355 Hybrid
++	A2	take	Please just	take	me home	.		3823805 CK
++	A2	take	She	took	pity on him	.		887467 CK
++	A2	take	He likes	taking	walks	.		1053699 CK
++	A2	take	No cash was	taken		.		4502508 CK
++	A2	cost	This will not	cost	too much	.		2879812 Popolon
++	A2	cost	The book	costs	five dollars	.		2163149 Source_VOA
++	A2	cost	We need to cut	costs		.		1573393 Spamster
++	A2	cost	What did it	cost		?		2273904 CK
++	A2	cost	There were	costs		.		5758100 CM
++	A2	cost	I must help her at any	cost		.		36668 CK
++	A2	recipe	Can you give me the	recipe		?		38355 CK
++	A2	recipe	Do you know where my	recipe	book is	?		2697693 CK
++	A2	recipe	This is my grandmother's	recipe		.		7328615 Hybrid
++	A2	recipe	It's an old	recipe		.		6376008 OsoHombre
++	A2	knife	Will you lend me your	knife		?		36537 CM
++	A2	knife	She cut the apple with a	knife		.		311855 CK
++	A2	knife	There were no	knives		.		3219535 CK
++	A2	knife	Give us two	knives	and four forks, please	.		262535 CK
++	A2	plate	There are two	plates	on the table	.		2084557 CM
++	A2	plate	I want ten	plates		.		437025 lukaszpp
++	A2	plate	Where is my	plate		?		1579429 fanty
++	A2	plate	This	plate	has a crack	.		9841369 AlanF_US
++	A2	pot	He boils water in a coffee	pot		.		1710456 Amastan
++	A2	pot	I made a	pot	roast	.		2380393 CK
++	A2	pot	Cover the	pot	while you cook	.		680593 Source_VOA
++	A2	pot	The flower	pot	is broken	.		4809465 mervert1
++	A2	salt	There is no	salt	left	.		25759 CK
++	A2	salt	Give me the	salt,	please	.		1819127 pne
++	A2	salt	Did you	salt	this	?		2985723 sharptoothed
++	A2	salt	I like to swim in	salt	water	.		2985661 sharptoothed
++	A2	sugar	We have to do without	sugar		.		243590 CM
++	A2	sugar	Would you like	sugar	and milk	?		243587 CK
++	A2	sugar		Sugar	is sweet	.		1588811 CM
++	A2	sugar	I need	sugar		.		2246016 CK
++	A2	butter	Do you like peanut	butter		?		4016816 CK
++	A2	butter	We need a knife for the	butter		.		464422 lukaszpp
++	A2	butter	He likes bread and	butter		.		292413 CK
++	A2	butter	Where can I buy	butter		?		6954653 CK
++	A2	egg	The	eggs	are in the basket	.		3377878 CM
++	A2	egg	Please boil an	egg	for me	.		325231 CK
++	A2	egg	I want a boiled	egg		.		325235 wesley
++	A2	egg	Did you know rotten	eggs	float	?		7237034 CK
++	A2	cheese	I need to buy	cheese		.		6694901 Eccles17
++	A2	cheese	This	cheese	is too expensive	.		6450532 JonLDS
++	A2	cheese	Do you like	cheese		?		3825773 CK
++	A2	cheese	They ate	cheese	and crackers	.		5281810 Hybrid
++	A2	cut	The car	cut	to the left	.		265560 CS
++	A2	cut	She	cut	a cake in two	.		310785 CK
++	A2	cut	We	cut	our living costs	.		271776 CK
++	A2	cut	The butcher is	cutting	the meat	.		2961478 meerkat
++	A2	cut	This knife	cuts	well	.		60761 CK
++	A2	cut	Budget	cuts	are needed	.		4496189 CK
++	A2	forest	They are making for the	forest		.		306920 CM
++	A2	forest	The	forest	was very still	.		269489 CK
++	A2	forest	Many squirrels live in this	forest		.		7683468 Hybrid
++	A2	forest		Forests	are being cut down	.		6113953 mailohilohi
++	A2	mountain	Did they go to the	mountains		?		3273799 CM
++	A2	mountain	I was on the	mountain		.		757390 sctld
++	A2	mountain	I can see	mountains	from here	.		6351737 CK
++	A2	mountain	Tom is a	mountain	climber	.		2644401 CK
++	A2	river	We walked to the	river		.		249358 CK
++	A2	river	I live by the	river		.		12037592 sundown
++	A2	river	Is this a	river		?		56259 CK
++	A2	river	There are many	rivers	in India	.		4025306 eeyinn
++	A2	sky	The	sky	has brightened	.		18339 Zifre
++	A2	sky	How come the	sky	is blue	?		1444874 CM
++	A2	sky	There are clouds in the	sky		.		806995 Source_VOA
++	A2	sky	What impressed me was the blue	sky		.		250464 CM
++	A2	tree	Birds are singing in the	trees		.		267642 CK
++	A2	tree	This is a lemon	tree		.		1419976 Chrikaru
++	A2	tree	We have three	trees	in our backyard	.		4545469 CK
++	A2	tree	The apple	tree	has a beautiful blossom	.		29623 CK
++	A2	flower	I work in a	flower	shop	.		2490419 Hybrid
++	A2	flower	Where did you buy the	flowers		?		2063821 Eldad
++	A2	flower	He says he likes	flowers		.		2150414 Radical
++	A2	flower	This	flower	is very beautiful	.		60054 CK
++	A2	bird	What do you call this	bird		?		57816 CK
++	A2	bird	I saw a beautiful	bird		.		261437 CK
++	A2	bird	The	birds	are singing in the trees	.		278172 Eldad
++	A2	bird	Fine feathers make fine	birds		.		325447 CM
++	A2	cat	The	cat	is in the house	.		5179980 RobinvanderVliet
++	A2	cat	Do you talk to your	cats		?		953211 CK
++	A2	cat	My	cat	eats like a horse	.		3733496 CK
++	A2	cat	I have three dogs and three	cats		.		6530118 CK
++	A2	horse	A pony is a small	horse		.		1815712 Spamster
++	A2	horse	He raises	horses	and cattle	.		302392 CM
++	A2	horse	I have no	horse		.		5313560 mailohilohi
++	A2	horse	Where are your	horses		?		7453439 CK
++	A2	sing	Do you want me to	sing		?		5777739 CK
++	A2	sing	He is good at	singing		.		294489 CK
++	A2	sing	We	sang	for them	.		7998618 raggione
++	A2	sing	The birds are	singing		.		278160 CK
++	A2	sing	I can	sing,	too	.		6358361 CK
++	A2	sing	She	sings	and dances very well	.		881017 CM
++	A2	birthday	Do you feel	birthdays	are important	?		953185 CK
++	A2	birthday	Your	birthday	is coming soon	.		1415912 CK
++	A2	birthday	Please attend my	birthday	party	.		628387 AmberShadow
++	A2	birthday	We have the same	birthday		.		2644254 CK
++	A2	party	Can you come to the	party		?		35697 CK
++	A2	party	My birthday	party	is tomorrow	.		2695001 CM
++	A2	party	He	parties	too much	.		1773390 Spamster
++	A2	party		Parties	are fun	.		1841590 CK
++	A2	guest	The	guests	are in the kitchen	.		4308884 monahxo
++	A2	guest	We have a	guest		.		3527258 adamtrousers
++	A2	guest	You'll be my	guests		.		2547985 CK
++	A2	guest	Tom is our	guest		.		1164507 CK
++	A2	gift	Is this a	gift	for me	?		1937378 Beatminister
++	A2	gift	She was very happy with my	gift		.		388629 CK
++	A2	gift	I like to give	gifts		.		1762369 Amastan
++	A2	gift	Have you bought your Christmas	gifts	yet	?		2101979 Hybrid
++	A2	cake	The	cake	is in the kitchen	.		5587264 Hybrid
++	A2	cake	Can I eat this	cake		?		2315152 CK
++	A2	cake	Their	cakes	are good	.		55296 CK
++	A2	cake	There were two	cakes		.		430064 witbrock
++	A2	wine	Do you need to drink	wine		?		1122357 cntrational
++	A2	wine	This	wine	is very good	.		8007074 CK
++	A2	wine	I drank too much	wine		.		7114550 CK
++	A2	wine	Give me the	wine		.		3151463 CK
++	A2	congratulations	I believe	congratulations	are in order	.		3463976 patgfisher
++	A2	congratulations		Congratulations	on your new job	.		3264747 CK
++	A2	congratulations		Congratulations	to you both	.		2643770 CK
++	A2	congratulations	May I offer my	congratulations		?		2784466 sharptoothed
++	A2	fun	I want you to have	fun		.		2011793 CK
++	A2	fun	We had	fun	at the party	.		3821599 CK
++	A2	fun	He did it for	fun		.		304145 CK
++	A2	fun	Playing cards is	fun		.		36916 CK
++	A2	laugh	I want to see you	laugh		.		2635072 Joseph
++	A2	laugh	She has a very beautiful	laugh		.		965544 FeuDRenais
++	A2	laugh	Are they	laughing	at me	?		6973448 Eccles17
++	A2	laugh	We	laughed	and laughed	.		248890 shanghainese
++	A2	laugh	The students	laughed		.		370609 saeb
++	A2	laugh	Our teacher seldom	laughs		.		262607 CK
++	A2	dance	I want to see you	dance		.		2952576 CK
++	A2	dance	Have you seen me	dance		?		4971275 CK
++	A2	dance	He likes singing and	dancing		.		1173214 sundown
++	A2	dance	She	danced	with him	.		887059 CK
++	A2	dance	We went	dancing		.		5485525 Hybrid
++	A2	dance	They started	dancing		.		2243327 CK
++	A2	office	He came to my	office	yesterday	.		297869 CK
++	A2	office	Are you still at the	office		?		3219239 Hybrid
++	A2	office	I like this	office		.		2377490 CK
++	A2	office	Our head	office	is in Boston	.		5353356 CK
++	A2	coworker	Do you like your	coworkers		?		1098280 cntrational
++	A2	coworker	Is your	coworker	an American	?		1098148 cntrational
++	A2	coworker	I talked to my	coworkers	about it	.		5751267 Hybrid
++	A2	coworker	Tom intervened in his	coworkers	' disagreement	.		681227 Source_VOA
++	A2	boss	Have you called the	boss	already	?		1528888 erikspen
++	A2	boss	My	boss	made me work overtime	.		268313 CK
++	A2	boss	I want to talk to your	boss		.		3248560 Hybrid
++	A2	boss		Bosses	are people, too	.		5066324 CK
++	A2	computer	The	computer	is in the library	.		961724 Eevee
++	A2	computer	I need a new	computer		.		1230758 alec
++	A2	computer	Do you have two	computers		?		397441 sysko
++	A2	computer	Who needs	computers		?		2254865 CK
++	A2	email	I sent an	email	to you	.		3907452 CK
++	A2	email	Could you send it by	email		?		1426798 etoile
++	A2	email	This is my	email	address	.		948281 CK
++	A2	email	Please	email	me your itinerary	.		6936784 Eccles17
++	A2	meeting	I will go to the	meeting		.		490262 sacredceltic
++	A2	meeting	Do we have a	meeting	today	?		6787961 CK
++	A2	meeting	This	meeting	room is small	.		1650224 Amastan
++	A2	meeting	What were the	meetings	like	?		5094801 CK
++	A2	important	This is very	important	to me	.		3065769 serendipity42
++	A2	important	You said you had	important	news	.		2642237 CK
++	A2	important	I have an	important	meeting	.		3667547 Hybrid
++	A2	important	It could be	important		.		3436742 CK
++	A2	busy	I will not be	busy	tomorrow	.		261954 CK
++	A2	busy	He was	busy	with his homework	.		299377 CK
++	A2	busy	Have you been	busy	since yesterday	?		69397 CK
++	A2	busy	She is	busy	learning English	.		312676 CK
++	A2	start	We must make a new	start		.		1170422 CM
++	A2	start	I just	started	reading this book	.		2373983 CK
++	A2	start	When does the movie	start		?		26457 CK
++	A2	start	People are	starting	to talk	.		3724408 CM
++	A2	start	She	starts	working at seven	.		2940715 AlanF_US
++	A2	start	Finish what you	started		.		2848663 CK
++	A2	finish	I have just	finished	my work	.		255024 CK
++	A2	finish	When will you	finish	your homework	?		1207490 CK
++	A2	finish	You can	finish	it at home	.		3722941 CM
++	A2	finish	The party	finished	at nine	.		486992 blay_paul
++	A2	finish	We need to	finish	what we started	.		5762629 CK
++	A2	finish	They	finished	eating	.		2243118 CK
++	A2	shop	He told me where to	shop		.		292021 CK
++	A2	shop	When do the	shops	open	?		3738228 CK
++	A2	shop	I entered a coffee	shop		.		1800023 Bah_Dure
++	A2	shop		Shops	are quiet on weekdays	.		267422 CM
++	A2	price	You have to pay the	price		.		22323 CK
++	A2	price	What is the	price	for this	?		56029 CK
++	A2	price	We need to raise	prices		.		5051478 CK
++	A2	price	Tell me your	price		.		3147949 CK
++	A2	large	He lives in a	large	house	.		296317 CK
++	A2	large	My family is not very	large		.		250576 CK
++	A2	large	Two	large	coffees, please	.		984120 CK
++	A2	large		Large	or small	?		275473 CM
++	A2	pay	I had to	pay	in cash	.		3185814 CK
++	A2	pay	He asked for a	pay	raise	.		1680997 erikspen
++	A2	pay	My friend here will be	paying		.		3724066 CM
++	A2	pay	Was the money actually	paid		?		18589 piksea
++	A2	pay	They made us	pay		.		5158672 CK
++	A2	pay	Who	pays	you	?		2254873 CK
++	A2	cash	I want to pay in	cash		.		6272577 CK
++	A2	cash	Can I borrow	cash	with this card	?		61258 CM
++	A2	cash	Tom needed the	cash		.		1868022 CK
++	A2	cash	We only take	cash		.		6532365 CK
++	A2	card	Do you have a library	card		?		8946712 sundown
++	A2	card	I want to play	cards		.		253304 CK
++	A2	card	Playing	cards	is very interesting	.		1444022 qana
++	A2	card	Please give me your credit	card		.		932517 FeuDRenais
++	A2	with	I want to be	with	you	.		2011668 CK
++	A2	with	What do we do	with	it	?		2892528 CK
++	A2	with	Cut the cake	with	a knife	.		36552 CK
++	A2	with	We need to talk	with	them	.		7113229 CM
++	A2	with	Who did you go there	with		?		3818504 CK
++	A2	with	He was bored	with	his family	.		794171 CM
++	A2	with	Please help me	with	my homework	.		38475 CK
++	A2	with	You can come	with	us	.		1895812 CK
++	A2	with	She came	with	good news	.		312394 CK
++	A2	with	A tea	with	lemon, please	.		29490 CK
++	A2	closed	The door was still	closed		.		3721681 CM
++	A2	closed	I	closed	my umbrella	.		245030 CK
++	A2	closed	We	closed	early	.		2241055 CK
++	A2	closed	They were	closed		.		2243370 CK
++	A2	colleague	He is my	colleague		.		1700362 mookeee
++	A2	colleague	I have many	colleagues		.		9550208 Dmitrij15
++	A2	colleague	We have a	colleague	in Australia	.		8224364 CK
++	A2	colleague	Are Tom and Mary	colleagues		?		10674898 Objectivesea
++	A2	send	I must	send	for the doctor	.		256033 CK
++	A2	send	She	sent	this book to me	.		310854 CK
++	A2	send	Where are they	sending	us	?		3731635 CM
++	A2	send		Send	him in	.		1955972 Spamster
++	A2	send	We	sent	flowers	.		5758279 CM
++	A2	send	My brother	sends	you his regards	.		237827 CK
++	A2	report	When did you read the	report		?		6788758 CK
++	A2	report	I have to	report	this	.		2360560 CK
++	A2	report	Tom has just finished his	report		.		4013552 CK
++	A2	report	He is busy typing the	reports		.		303639 CK
++	A2	must	You	must	not do it now	.		241672 CK
++	A2	must	We	must	learn to work together	.		2982776 Hybrid
++	A2	must	He	must	have entered this room	.		283025 CK
++	A2	must	She	must	be very happy	.		645010 CK
++	A2	must		Must	I go on	?		2721961 Hybrid
++	A2	must	They	must	come	.		2243265 CK
++	A2	early	I left the party too	early		.		3825020 CK
++	A2	early	Remind him to come home	early		.		274016 CK
++	A2	early	He started to go to bed	early		.		300830 CK
++	A2	early	Buy your tickets	early		.		4496243 CK
++	A2	early	Are you	early		?		11895458 CK
++	A2	early	We eat	early		.		2241085 CK
