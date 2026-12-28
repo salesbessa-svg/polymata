@@ -1,1 +1,0 @@
-import{l as e}from"./movel-D0jgdGM8.js";var t;e((()=>{t=`/apps/volans/mobile/app/assets/wllama-PiaDxA9P.wasm`}))();export{t as default};
