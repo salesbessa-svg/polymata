@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/web-DoZcaV33.js","assets/movel-CE_aseaY.js","assets/movel-BnnhiGzP.css"])))=>i.map(i=>d[i]);
-import{c as e,i as t,l as n,r,s as i}from"./movel-CE_aseaY.js";n((()=>{}));var a;n((()=>{i(),t(),a=e(`CapacitorShareTarget`,{web:()=>r(()=>import(`./web-DoZcaV33.js`).then(e=>new e.CapacitorShareTargetWeb),__vite__mapDeps([0,1,2]))})}))();export{a as CapacitorShareTarget};
