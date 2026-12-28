@@ -8,7 +8,7 @@ const nextConfig: NextConfig = {
       {
         source: "/apps/volans/mobile/app/:caminho*",
         headers: [
-          { key: "Content-Security-Policy", value: "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://*.ts.net https://www.polymata.com.br; frame-src https://www.youtube-nocookie.com https://open.spotify.com; base-uri 'self'; form-action 'none'; frame-ancestors 'none'" },
+          { key: "Content-Security-Policy", value: "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://*.ts.net https://www.polymata.com.br; frame-src https://www.youtube-nocookie.com https://open.spotify.com https://widget.deezer.com https://embed.music.apple.com https://embed.tidal.com https://w.soundcloud.com; base-uri 'self'; form-action 'none'; frame-ancestors 'none'" },
           { key: "X-Content-Type-Options", value: "nosniff" },
           { key: "Referrer-Policy", value: "no-referrer" },
           { key: "Permissions-Policy", value: "camera=(self), microphone=(), geolocation=()" },
