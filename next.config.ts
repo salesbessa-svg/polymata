@@ -22,9 +22,16 @@ const nextConfig: NextConfig = {
       { source: "/apps/volans/mobile/app/linguas/indice.json", headers: [{ key: "Cache-Control", value: "no-cache" }] },
     ]
   },
+  // mostruário: sites prontos em public/mostruario, com uma pasta por página (scripts/mostruario.mjs)
+  async rewrites() {
+    return [
+      { source: "/mostruario/cano-bom/:versao(realista|leve|limpa)/:pagina*", destination: "/mostruario/cano-bom/:versao/:pagina*/index.html" },
+    ]
+  },
   // o app nicodemus e buscas antigas apontam para estes endereços
   async redirects() {
     return [
+      { source: "/mostruario", destination: "/mostruario/cano-bom", permanent: false },
       { source: "/esporte", destination: "/esportes", permanent: true },
       { source: "/baseball", destination: "/esportes/baseball", permanent: true },
       { source: "/beisebol", destination: "/esportes/baseball", permanent: true },
