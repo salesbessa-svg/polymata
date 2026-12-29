@@ -99,7 +99,7 @@ export default function Volans() {
                   </h2>
                   <p className="mt-3 text-base leading-relaxed text-white/65">
                     Biblioteca, leituras, flashcards, simulados e plano da semana, com a IA rodando no seu computador. No
-                    celular, para estudar offline.
+                    celular, ligado a ele.
                   </p>
                   <span
                     className="mt-6 inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-medium text-black"
@@ -145,12 +145,12 @@ export default function Volans() {
         <section className="border-t border-white/10 px-6 py-24">
           <div className="mx-auto grid max-w-6xl items-center gap-16 md:grid-cols-2">
             <div>
-              <RevealText text="No celular, até sem internet" as="h2" className="text-3xl font-light leading-tight md:text-4xl" />
+              <RevealText text="No celular, ligado ao seu computador" as="h2" className="text-3xl font-light leading-tight md:text-4xl" />
               <RevealBlock delay={0.1}>
                 <div className="mt-6 space-y-5 leading-relaxed text-white/70">
                   <p>
                     O Volans leva para o celular o que você preparou no computador: cartões, leituras prontas e simulados.
-                    Sem conexão, você estuda o pacote; quando conecta, ele troca só o que mudou, sem gastar dados à toa.
+                    Ele abre com o computador ligado e conectado, e troca só o que mudou, sem gastar dados à toa.
                   </p>
                   <p>
                     Fotos do quadro e do caderno, PDFs e arquivos vão do celular para a biblioteca da disciplina certa,

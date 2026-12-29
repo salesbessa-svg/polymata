@@ -4,7 +4,7 @@ import { SHARE_IMAGES, jsonLdScript, pageMetadata, webPageJsonLd } from "@/lib/s
 const PAGE = {
   title: "Volans no celular | Instalar o app | Polymata",
   description:
-    "Instale o Volans no celular em poucos toques: o app abre pelo site, fica na tela inicial e se liga ao Volans do seu PC lendo um QR. Estude offline o que você preparou no computador.",
+    "Instale o Volans no celular em poucos toques: o app abre pelo site, fica na tela inicial e se liga ao Volans do seu PC lendo um QR. Estude no celular o que você preparou no computador, com ele conectado.",
   path: "/apps/volans/mobile",
   image: SHARE_IMAGES.volans,
 }

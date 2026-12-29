@@ -29,7 +29,7 @@ export const RECURSOS = [
   {
     nome: "No celular",
     texto:
-      "Leva o que o computador preparou para estudar offline, sem gastar dados, e envia fotos e arquivos de volta para a biblioteca, de onde você estiver.",
+      "Abre no celular o que o computador preparou, com ele ligado e conectado, e envia fotos e arquivos de volta para a biblioteca, de onde você estiver.",
   },
 ]
 
@@ -50,9 +50,9 @@ export const VOLANS_FAQ = [
       "Pela sua rede privada do Tailscale, em casa ou à distância, sem abrir portas na internet. Você pareia o celular uma vez pelo QR que aparece no computador, e cada aparelho tem a própria chave, que pode ser revogada.",
   },
   {
-    pergunta: "Funciona sem internet?",
+    pergunta: "O celular funciona sem o computador?",
     resposta:
-      "Sim. O celular guarda um pacote de estudo com cartões, leituras e simulados e troca só o que mudou quando volta a se conectar.",
+      "Não. O Volans no celular só abre com o seu computador ligado e conectado. Sem ele, aparece apenas a tela de conexão, e nada do seu estudo fica à mostra.",
   },
   {
     pergunta: "Posso comprar o Volans?",

@@ -6,7 +6,7 @@ import { VOLANS_FAQ } from "./conteudo"
 const PAGE = {
   title: "Volans | Assistente de estudos com IA local | Polymata",
   description:
-    "Volans é o assistente de estudos da Polymata com inteligência artificial no seu próprio computador: biblioteca, leituras, flashcards com revisão espaçada, simulados e plano da semana, também no celular e offline.",
+    "Volans é o assistente de estudos da Polymata com inteligência artificial no seu próprio computador: biblioteca, leituras, flashcards com revisão espaçada, simulados e plano da semana, também no celular ligado ao seu computador.",
   path: "/volans",
   image: SHARE_IMAGES.volans,
 }
@@ -39,7 +39,7 @@ const volansJsonLd = {
       url: `${SITE_URL}/volans`,
       image: `${SITE_URL}/volans/icone.png`,
       description:
-        "Assistente de estudos com IA local: biblioteca, leituras com conceitos e fontes, flashcards com revisão espaçada, simulados, pergunte à biblioteca com referências em ABNT e plano da semana. No celular, estudo offline com o pacote preparado no computador.",
+        "Assistente de estudos com IA local: biblioteca, leituras com conceitos e fontes, flashcards com revisão espaçada, simulados, pergunte à biblioteca com referências em ABNT e plano da semana. No celular, o mesmo estudo, com o computador conectado.",
       applicationCategory: "EducationalApplication",
       operatingSystem: "Windows; Android e navegador (PWA) como companheiro",
       inLanguage: "pt-BR",

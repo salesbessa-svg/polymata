@@ -20,7 +20,7 @@ const PASSOS = [
   {
     nome: "1. Instale o app",
     texto:
-      "Abra o Volans pelo botão abaixo e toque em Instalar. No iPhone, use o Safari: Compartilhar e depois Adicionar à Tela de Início. Ele fica na tela inicial como um app e abre sem internet.",
+      "Abra o Volans pelo botão abaixo e toque em Instalar. No iPhone, use o Safari: Compartilhar e depois Adicionar à Tela de Início. Ele fica na tela inicial como um app.",
   },
   {
     nome: "2. Ligue o Tailscale",
@@ -64,7 +64,7 @@ export default function VolansMobile() {
             <h1 className="text-4xl font-light leading-tight md:text-6xl">Volans no celular</h1>
             <RevealBlock delay={0.15}>
               <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-white/70">
-                Estude no celular o que você preparou no PC, com ou sem internet. Instale em poucos toques e ligue ao seu
+                Estude no celular o que você preparou no PC, com o computador ligado e conectado. Instale em poucos toques e ligue ao seu
                 computador lendo um QR.
               </p>
             </RevealBlock>
