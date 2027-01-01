@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/web-BHEpu77P.js","assets/movel-DEj_awFv.js","assets/movel-nTDoJdw5.css"])))=>i.map(i=>d[i]);
-import{c as e,i as t,l as n,r,s as i}from"./movel-DEj_awFv.js";n((()=>{}));var a;n((()=>{i(),t(),a=e(`App`,{web:()=>r(()=>import(`./web-BHEpu77P.js`).then(e=>new e.AppWeb),__vite__mapDeps([0,1,2]))})}))();export{a as App};
